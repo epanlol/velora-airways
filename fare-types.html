@@ -1,0 +1,1521 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Compare Essential, Comfort and Flex fares across Velora Airways cabin classes.">
+
+    <title>Fare Types | Velora Airways</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assets/logos/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/fare-types.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/fare-types.js" defer></script>
+
+</head>
+
+<body class="fare-types-page">
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <header id="site-header">
+
+        <a href="index.html">
+            Velora Airways
+        </a>
+
+    </header>
+
+
+    <main id="main-content" tabindex="-1">
+
+
+        <!-- 01. HERO SECTION -->
+
+        <section class="fare-hero">
+
+            <div class="container">
+
+                <nav class="breadcrumb"
+                     aria-label="Breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <a href="book.html">Book</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <span aria-current="page">
+                        Fare Types
+                    </span>
+
+                </nav>
+
+                <div class="fare-hero-content">
+
+                    <span class="eyebrow">
+                        YOUR JOURNEY, YOUR CHOICE
+                    </span>
+
+                    <h1>
+                        A fare for every journey.
+                    </h1>
+
+                    <p>
+                        Whether you are planning a short getaway,
+                        travelling for business or embarking on
+                        your next adventure, discover a fare
+                        that suits the way you travel.
+                    </p>
+
+                    <a href="#fare-comparison"
+                       class="btn btn-white">
+
+                        Compare our fares
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 02. FARE INTRODUCTION -->
+
+        <section class="section fare-introduction">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        MORE WAYS TO TRAVEL
+                    </span>
+
+                    <h2>
+                        Three fares. Endless possibilities.
+                    </h2>
+
+                    <p class="lead">
+
+                        Choose the benefits, flexibility and
+                        comfort that matter most to you.
+
+                    </p>
+
+                </div>
+
+                <div class="grid grid-3 fare-intro-grid">
+
+
+                    <article class="fare-intro-card">
+
+                        <div class="fare-intro-icon">
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#ticket"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Essential</h3>
+
+                        <p>
+                            Everything you need for a comfortable
+                            journey at our most accessible fare.
+                        </p>
+
+                    </article>
+
+
+                    <article class="fare-intro-card">
+
+                        <div class="fare-intro-icon">
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#armchair"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Comfort</h3>
+
+                        <p>
+                            Enjoy additional baggage, standard
+                            seat selection and greater flexibility.
+                        </p>
+
+                    </article>
+
+
+                    <article class="fare-intro-card">
+
+                        <div class="fare-intro-icon">
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#calendar"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Flex</h3>
+
+                        <p>
+                            Travel with our most flexible fare,
+                            generous baggage allowances and
+                            enhanced benefits.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 03. INTERACTIVE FARE COMPARISON -->
+
+        <section id="fare-comparison"
+                 class="section section-light fare-comparison-section">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        FIND YOUR PERFECT FARE
+                    </span>
+
+                    <h2>Compare fare benefits</h2>
+
+                    <p>
+                        Select your preferred cabin class
+                        to explore the benefits of each fare.
+                    </p>
+
+                </div>
+
+
+                <!-- CABIN SELECTOR -->
+
+                <div class="fare-cabin-selector"
+                     role="group"
+                     aria-label="Select cabin class">
+
+                    <button type="button"
+                            class="fare-cabin-button is-active"
+                            data-cabin="economy"
+                            aria-pressed="true">
+
+                        Economy
+
+                    </button>
+
+                    <button type="button"
+                            class="fare-cabin-button"
+                            data-cabin="premium-economy"
+                            aria-pressed="false">
+
+                        Premium Economy
+
+                    </button>
+
+                    <button type="button"
+                            class="fare-cabin-button"
+                            data-cabin="business"
+                            aria-pressed="false">
+
+                        Business
+
+                    </button>
+
+                    <button type="button"
+                            class="fare-cabin-button"
+                            data-cabin="first"
+                            aria-pressed="false">
+
+                        First Class
+
+                    </button>
+
+                </div>
+
+
+                <!-- LOADING STATE -->
+
+                <div id="fare-loading"
+                     class="fare-state-card"
+                     role="status">
+
+                    <div class="fare-spinner"
+                         aria-hidden="true">
+                    </div>
+
+                    <h3>Loading fare information</h3>
+
+                    <p>
+                        Retrieving our fare benefits.
+                    </p>
+
+                </div>
+
+
+                <!-- ERROR STATE -->
+
+                <div id="fare-error"
+                     class="fare-state-card"
+                     role="alert"
+                     hidden>
+
+                    <svg class="icon icon-xl"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#info"></use>
+
+                    </svg>
+
+                    <h3>Fare information unavailable</h3>
+
+                    <p id="fare-error-message">
+                        Please refresh the page and try again.
+                    </p>
+
+                    <button id="fare-retry"
+                            type="button"
+                            class="btn btn-primary">
+
+                        Try again
+
+                    </button>
+
+                </div>
+
+
+                <!-- DYNAMIC FARE INTERFACE -->
+
+                <div id="fare-interface" hidden>
+
+
+                    <!-- SELECTED CABIN OVERVIEW -->
+
+                    <article class="fare-cabin-overview">
+
+                        <img id="fare-cabin-image"
+                             src="assets/images/cabins/economy.webp"
+                             alt="Illustrative Economy cabin"
+                             loading="lazy">
+
+                        <div class="fare-cabin-content">
+
+                            <span class="eyebrow">
+                                YOUR TRAVEL EXPERIENCE
+                            </span>
+
+                            <h3 id="fare-cabin-title">
+                                Economy
+                            </h3>
+
+                            <p id="fare-cabin-description">
+
+                                Comfort in every journey.
+
+                            </p>
+
+                            <div class="fare-cabin-highlights">
+
+                                <span>
+
+                                    <svg class="icon icon-sm"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#luggage"></use>
+
+                                    </svg>
+
+                                    <strong id="fare-cabin-baggage">
+                                        7 kg cabin baggage
+                                    </strong>
+
+                                </span>
+
+                                <span>
+
+                                    <svg class="icon icon-sm"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#utensils"></use>
+
+                                    </svg>
+
+                                    Complimentary meals
+
+                                </span>
+
+                            </div>
+
+                            <a id="fare-cabin-link"
+                               href="economy.html"
+                               class="text-link">
+
+                                Explore this cabin
+
+                                <svg class="icon icon-sm"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                                </svg>
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- FARE PACKAGE CARDS -->
+
+                    <div id="fare-package-cards"
+                         class="fare-package-grid">
+
+                        <!-- Generated by JavaScript -->
+
+                    </div>
+
+
+                    <!-- COMPARISON TABLE -->
+
+                    <div class="fare-table-section">
+
+                        <div class="fare-table-heading">
+
+                            <span class="eyebrow">
+                                THE FINER DETAILS
+                            </span>
+
+                            <h3>
+                                Compare all benefits
+                            </h3>
+
+                            <p>
+                                Explore the complete differences
+                                between our three fare packages.
+                            </p>
+
+                        </div>
+
+                        <div class="fare-table-wrapper"
+                             tabindex="0"
+                             role="region"
+                             aria-label="Scrollable fare comparison table">
+
+                            <table class="fare-comparison-table">
+
+                                <caption class="sr-only">
+
+                                    Fare benefits comparison
+                                    for the selected cabin class.
+
+                                </caption>
+
+                                <thead>
+
+                                    <tr>
+
+                                        <th scope="col">
+                                            Fare benefits
+                                        </th>
+
+                                        <th scope="col">
+                                            Essential
+                                        </th>
+
+                                        <th scope="col"
+                                            class="fare-comfort-column">
+
+                                            Comfort
+
+                                        </th>
+
+                                        <th scope="col">
+                                            Flex
+                                        </th>
+
+                                    </tr>
+
+                                </thead>
+
+                                <tbody id="fare-comparison-body">
+
+                                    <!-- Generated by JavaScript -->
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                        <p class="fare-mobile-table-hint">
+
+                            Swipe horizontally to compare
+                            all fare benefits.
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- FARE CONDITIONS NOTE -->
+
+                    <div class="fare-conditions-note">
+
+                        <svg class="icon icon-lg"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#info"></use>
+
+                        </svg>
+
+                        <div>
+
+                            <strong>
+                                Important fare information
+                            </strong>
+
+                            <p>
+
+                                Fare benefits are subject to
+                                the selected cabin class,
+                                aircraft and route. Flight
+                                changes are subject to availability
+                                and applicable fare differences.
+                                Additional service fees may apply.
+
+                            </p>
+
+                            <a href="conditions.html"
+                               class="text-link">
+
+                                View Conditions of Carriage
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 04. FARE FLEXIBILITY -->
+
+        <section class="section fare-flexibility-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        TRAVEL WITH CONFIDENCE
+                    </span>
+
+                    <h2>
+                        Understand your fare conditions
+                    </h2>
+
+                    <p>
+                        Know what is included before
+                        you complete your booking.
+                    </p>
+
+                </div>
+
+                <div class="grid grid-3 fare-condition-grid">
+
+
+                    <article class="fare-condition-card">
+
+                        <div class="fare-condition-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#calendar"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Flight changes</h3>
+
+                        <p>
+                            All three fare packages allow
+                            flight changes, subject to their
+                            respective fare conditions.
+                        </p>
+
+                        <ul class="fare-condition-list">
+
+                            <li>
+                                <strong>Essential:</strong>
+                                Standard change fee.
+                            </li>
+
+                            <li>
+                                <strong>Comfort:</strong>
+                                Reduced change fee.
+                            </li>
+
+                            <li>
+                                <strong>Flex:</strong>
+                                No change fee.
+                            </li>
+
+                        </ul>
+
+                        <small>
+                            Applicable fare differences
+                            may still be payable.
+                        </small>
+
+                    </article>
+
+
+                    <article class="fare-condition-card">
+
+                        <div class="fare-condition-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#wallet"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Cancellations and refunds</h3>
+
+                        <p>
+                            Choose a fare that provides the
+                            flexibility you need if your
+                            travel plans change.
+                        </p>
+
+                        <ul class="fare-condition-list">
+
+                            <li>
+                                <strong>Essential:</strong>
+                                Non-refundable fare.
+                            </li>
+
+                            <li>
+                                <strong>Comfort:</strong>
+                                Refundable with a fee.
+                            </li>
+
+                            <li>
+                                <strong>Flex:</strong>
+                                Refundable without a fare
+                                cancellation fee.
+                            </li>
+
+                        </ul>
+
+                        <small>
+                            Additional purchased services
+                            are non-refundable under the
+                            demonstration booking policy.
+                        </small>
+
+                    </article>
+
+
+                    <article class="fare-condition-card">
+
+                        <div class="fare-condition-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#armchair"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Seat selection</h3>
+
+                        <p>
+                            Select your preferred seat
+                            according to the benefits
+                            included in your fare.
+                        </p>
+
+                        <ul class="fare-condition-list">
+
+                            <li>
+                                <strong>Essential:</strong>
+                                Paid advance seat selection
+                                where applicable.
+                            </li>
+
+                            <li>
+                                <strong>Comfort:</strong>
+                                Complimentary standard seats.
+                            </li>
+
+                            <li>
+                                <strong>Flex:</strong>
+                                Complimentary standard
+                                and preferred seats.
+                            </li>
+
+                        </ul>
+
+                        <small>
+                            First Class advance seat selection
+                            is complimentary across all fares.
+                            Seat availability applies.
+                        </small>
+
+                    </article>
+
+                </div>
+
+                <div class="fare-policy-notice">
+
+                    <svg class="icon"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#info"></use>
+
+                    </svg>
+
+                    <p>
+
+                        The demonstration website supports
+                        booking cancellation but does not
+                        currently process post-booking
+                        flight or date changes. These fare
+                        conditions describe the fictional
+                        airline's intended service policy.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 05. BAGGAGE ALLOWANCE -->
+
+        <section class="section section-light fare-baggage-section">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        PACK MORE POSSIBILITIES
+                    </span>
+
+                    <h2>
+                        Baggage allowance at a glance
+                    </h2>
+
+                    <p>
+                        Compare checked baggage allowances
+                        across all cabin classes and fare packages.
+                    </p>
+
+                </div>
+
+                <div class="fare-table-wrapper"
+                     tabindex="0"
+                     role="region"
+                     aria-label="Scrollable baggage allowance table">
+
+                    <table class="fare-comparison-table fare-baggage-table">
+
+                        <caption class="sr-only">
+
+                            Checked and cabin baggage
+                            allowances by fare and cabin.
+
+                        </caption>
+
+                        <thead>
+
+                            <tr>
+
+                                <th scope="col">
+                                    Cabin class
+                                </th>
+
+                                <th scope="col">
+                                    Essential
+                                </th>
+
+                                <th scope="col">
+                                    Comfort
+                                </th>
+
+                                <th scope="col">
+                                    Flex
+                                </th>
+
+                                <th scope="col">
+                                    Cabin baggage
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="fare-baggage-body">
+
+                            <!-- Generated by JavaScript -->
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <div class="fare-baggage-footer">
+
+                    <p>
+
+                        Allowances are shown per passenger.
+                        Baggage size restrictions and
+                        additional conditions apply.
+
+                    </p>
+
+                    <a href="baggage.html"
+                       class="btn btn-outline">
+
+                        Explore baggage information
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 06. HORIZON POINTS -->
+
+        <section class="section fare-horizon-section">
+
+            <div class="container">
+
+                <div class="fare-horizon-banner">
+
+                    <div class="fare-horizon-content">
+
+                        <span class="eyebrow">
+                            VELORA HORIZON
+                        </span>
+
+                        <h2>
+                            Every journey brings you closer.
+                        </h2>
+
+                        <p>
+                            Earn Horizon Points whenever you
+                            fly with Velora Airways. Choose
+                            a fare that brings you closer
+                            to your next reward.
+                        </p>
+
+                        <div class="fare-points-grid">
+
+                            <div>
+
+                                <strong id="fare-essential-points">
+                                    75%
+                                </strong>
+
+                                <span>Essential</span>
+
+                            </div>
+
+                            <div>
+
+                                <strong id="fare-comfort-points">
+                                    100%
+                                </strong>
+
+                                <span>Comfort</span>
+
+                            </div>
+
+                            <div>
+
+                                <strong id="fare-flex-points">
+                                    150%
+                                </strong>
+
+                                <span>Flex</span>
+
+                            </div>
+
+                        </div>
+
+                        <p class="fare-points-note">
+
+                            Percentages represent the fare
+                            package multiplier applied to
+                            eligible base points. Cabin and
+                            membership tier bonuses may apply.
+
+                        </p>
+
+                        <div class="fare-horizon-actions">
+
+                            <a href="horizon.html"
+                               class="btn btn-white">
+
+                                Discover Horizon
+
+                            </a>
+
+                            <a href="points-calculator.html"
+                               class="btn fare-horizon-outline">
+
+                                Calculate your points
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="fare-horizon-image">
+
+                        <img src="assets/images/services/lounge.webp"
+                             alt="Illustrative premium airport lounge"
+                             loading="lazy">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 07. FREQUENTLY ASKED QUESTIONS -->
+
+        <section class="section section-light fare-faq-section">
+
+            <div class="container">
+
+                <div class="fare-faq-layout">
+
+                    <div class="fare-faq-introduction">
+
+                        <span class="eyebrow">
+                            HERE TO HELP
+                        </span>
+
+                        <h2>
+                            Frequently asked questions
+                        </h2>
+
+                        <p>
+
+                            Find answers to common questions
+                            about Velora Airways fare packages.
+
+                        </p>
+
+                        <a href="faq.html"
+                           class="btn btn-outline">
+
+                            View all FAQs
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                            </svg>
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="fare-faq-list">
+
+
+                        <details class="fare-faq-item">
+
+                            <summary>
+
+                                What is the difference between
+                                Essential, Comfort and Flex?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="fare-faq-answer">
+
+                                <p>
+
+                                    Essential includes the core
+                                    benefits of your selected cabin.
+                                    Comfort provides additional
+                                    baggage and greater flexibility.
+                                    Flex offers our most generous
+                                    baggage allowance, complimentary
+                                    preferred seat selection and
+                                    flexible fare conditions.
+
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="fare-faq-item">
+
+                            <summary>
+
+                                Are fare packages available
+                                in every cabin class?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="fare-faq-answer">
+
+                                <p>
+
+                                    Yes. Essential, Comfort and
+                                    Flex are offered in Economy,
+                                    Premium Economy, Business
+                                    and First Class where the
+                                    selected cabin is available
+                                    on the operating aircraft.
+
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="fare-faq-item">
+
+                            <summary>
+
+                                Can I select different fares
+                                for my outbound and return flights?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="fare-faq-answer">
+
+                                <p>
+
+                                    Yes. You may choose different
+                                    fare packages for each direction
+                                    of your return journey. The
+                                    respective fare benefits and
+                                    conditions apply to each direction.
+
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="fare-faq-item">
+
+                            <summary>
+
+                                Does Flex include free flight changes?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="fare-faq-answer">
+
+                                <p>
+
+                                    Flex waives the standard flight
+                                    change fee. However, any
+                                    applicable fare difference
+                                    remains payable. Flight changes
+                                    are subject to availability.
+                                    Post-booking flight changes
+                                    are not implemented in this
+                                    demonstration website.
+
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="fare-faq-item">
+
+                            <summary>
+
+                                Are meals included in every fare?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="fare-faq-answer">
+
+                                <p>
+
+                                    Yes. Complimentary onboard
+                                    meals are included across all
+                                    Velora Airways fare packages.
+                                    Meal offerings vary according
+                                    to the route and cabin class.
+
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="fare-faq-item">
+
+                            <summary>
+
+                                Can I purchase additional baggage?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="fare-faq-answer">
+
+                                <p>
+
+                                    Yes. Additional checked baggage
+                                    can be selected during the
+                                    booking process. Charges vary
+                                    according to the flight region
+                                    and additional weight selected.
+
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="fare-faq-item">
+
+                            <summary>
+
+                                Are taxes included in displayed fares?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="fare-faq-answer">
+
+                                <p>
+
+                                    Yes. The demonstration fares
+                                    displayed in our flight search
+                                    results include applicable
+                                    simulated taxes. Optional
+                                    services are calculated
+                                    separately before confirmation.
+
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="fare-faq-item">
+
+                            <summary>
+
+                                Can I make a real booking
+                                through this website?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="fare-faq-answer">
+
+                                <p>
+
+                                    No. Velora Airways is a
+                                    fictional airline created
+                                    for an academic project.
+                                    All fares, reservations,
+                                    payments and travel documents
+                                    are simulated and are not
+                                    valid for actual travel.
+
+                                </p>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 08. BOOKING CALL TO ACTION -->
+
+        <section class="section-compact section-dark">
+
+            <div class="container">
+
+                <div class="fare-booking-banner">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            EVERY JOURNEY, ELEVATED
+                        </span>
+
+                        <h2>
+                            Your next journey starts here.
+                        </h2>
+
+                        <p>
+
+                            Explore our destinations, find
+                            your preferred flight and choose
+                            the fare that works for you.
+
+                        </p>
+
+                    </div>
+
+                    <a href="book.html"
+                       class="btn btn-white btn-lg">
+
+                        Book a flight
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 09. ACADEMIC SIMULATION NOTICE -->
+
+        <section class="fare-simulation-section">
+
+            <div class="container">
+
+                <div class="fare-simulation-notice">
+
+                    <svg class="icon"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#info"></use>
+
+                    </svg>
+
+                    <p>
+
+                        <strong>Academic demonstration:</strong>
+
+                        Velora Airways is a fictional airline.
+                        Fare packages, benefits, prices and
+                        loyalty rewards presented on this
+                        website are for educational purposes only.
+
+                        <a href="disclaimer.html">
+                            Learn more.
+                        </a>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- SHARED FOOTER -->
+
+    <footer id="site-footer">
+
+        <p>
+            Velora Airways — Academic demonstration website.
+        </p>
+
+    </footer>
+
+
+    <!-- FARE PACKAGE CARD TEMPLATE -->
+
+    <template id="fare-package-template">
+
+        <article class="fare-package-card">
+
+            <div class="fare-package-recommendation"
+                 data-field="recommendation"
+                 hidden>
+
+                BALANCED BENEFITS
+
+            </div>
+
+            <div class="fare-package-header">
+
+                <div class="fare-package-icon"
+                     data-field="icon">
+
+                </div>
+
+                <span class="eyebrow"
+                      data-field="tagline">
+                </span>
+
+                <h3 data-field="name"></h3>
+
+                <p data-field="description"></p>
+
+            </div>
+
+            <div class="fare-package-baggage">
+
+                <svg class="icon icon-lg"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#luggage"></use>
+
+                </svg>
+
+                <div>
+
+                    <strong data-field="checked-baggage"></strong>
+
+                    <span>Checked baggage</span>
+
+                </div>
+
+            </div>
+
+            <ul class="fare-package-benefits"
+                data-field="benefits">
+
+                <!-- Generated by JavaScript -->
+
+            </ul>
+
+            <div class="fare-package-points">
+
+                <svg class="icon"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#award"></use>
+
+                </svg>
+
+                <div>
+
+                    <strong data-field="points"></strong>
+
+                    <span>Horizon Points multiplier</span>
+
+                </div>
+
+            </div>
+
+            <div class="fare-package-footer">
+
+                <a href="book.html"
+                   class="btn btn-outline btn-block"
+                   data-field="book-link">
+
+                    Find flights
+
+                    <svg class="icon icon-sm"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                    </svg>
+
+                </a>
+
+                <small>
+                    Prices vary by route and travel date.
+                </small>
+
+            </div>
+
+        </article>
+
+    </template>
+
+
+    <!-- FARE BENEFIT TEMPLATE -->
+
+    <template id="fare-benefit-template">
+
+        <li class="fare-benefit-item">
+
+            <span class="fare-benefit-icon"
+                  data-field="icon">
+
+            </span>
+
+            <span data-field="text"></span>
+
+        </li>
+
+    </template>
+
+
+    <!-- ACCESSIBILITY ANNOUNCEMENT -->
+
+    <div id="fare-announcement"
+         class="sr-only"
+         aria-live="polite"
+         aria-atomic="true">
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,1235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Read the latest announcements, corporate updates and stories from the Velora Airways Newsroom.">
+
+    <meta name="theme-color" content="#102D65">
+
+    <title>News Article | Velora Airways</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assets/logos/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/experience.css">
+    <link rel="stylesheet" href="css/corporate.css">
+    <link rel="stylesheet" href="css/newsroom.css">
+    <link rel="stylesheet" href="css/news-article.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/news-article.js" defer></script>
+
+</head>
+
+
+<body data-corporate="news-article">
+
+
+    <!-- =================================================
+         ACCESSIBILITY
+         ================================================= -->
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+    <!-- =================================================
+         GLOBAL HEADER
+         ================================================= -->
+
+    <header id="site-header"></header>
+
+
+    <!-- =================================================
+         MAIN CONTENT
+         ================================================= -->
+
+    <main id="main-content">
+
+
+        <!-- =============================================
+             PAGE BANNER
+             ============================================= -->
+
+        <section class="corporate-page-hero news-article-banner">
+
+            <div class="container corporate-page-hero-inner">
+
+                <nav class="breadcrumb corporate-breadcrumb"
+                     aria-label="Breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <a href="about.html">About Us</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <a href="newsroom.html">Newsroom</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <span aria-current="page">
+                        News Article
+                    </span>
+
+                </nav>
+
+                <div class="corporate-page-hero-content">
+
+                    <span class="eyebrow">
+                        VELORA AIRWAYS NEWSROOM
+                    </span>
+
+                    <h1>Stories from Velora</h1>
+
+                    <p>
+                        Discover the announcements, developments
+                        and stories shaping our journey.
+                    </p>
+
+                    <div class="corporate-page-hero-actions">
+
+                        <a href="newsroom.html"
+                           class="btn btn-white">
+
+                            <span aria-hidden="true">
+                                &larr;
+                            </span>
+
+                            Back to Newsroom
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             CORPORATE NAVIGATION
+             ============================================= -->
+
+        <nav class="corporate-navigation"
+             aria-label="About Velora Airways">
+
+            <div class="container corporate-navigation-inner">
+
+                <a href="about.html"
+                   class="corporate-navigation-link">
+                    About Us
+                </a>
+
+                <a href="history.html"
+                   class="corporate-navigation-link">
+                    Our History
+                </a>
+
+                <a href="leadership.html"
+                   class="corporate-navigation-link">
+                    Leadership
+                </a>
+
+                <a href="sustainability.html"
+                   class="corporate-navigation-link">
+                    Sustainability
+                </a>
+
+                <a href="newsroom.html"
+                   class="corporate-navigation-link is-active"
+                   aria-current="location">
+                    Newsroom
+                </a>
+
+                <a href="careers.html"
+                   class="corporate-navigation-link">
+                    Careers
+                </a>
+
+            </div>
+
+        </nav>
+
+
+        <!-- =============================================
+             ARTICLE LOADING STATE
+             ============================================= -->
+
+        <section class="section"
+                 id="article-loading"
+                 aria-live="polite"
+                 aria-busy="true">
+
+            <div class="container">
+
+                <div class="corporate-loading">
+
+                    <span class="corporate-spinner"
+                          aria-hidden="true">
+                    </span>
+
+                    <h2>Loading announcement</h2>
+
+                    <p>
+                        Please wait while we retrieve
+                        the latest article information.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             ARTICLE ERROR STATE
+             ============================================= -->
+
+        <section class="section"
+                 id="article-error"
+                 hidden>
+
+            <div class="container">
+
+                <div class="corporate-empty-state news-article-error">
+
+                    <svg class="icon icon-xl"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#info"></use>
+
+                    </svg>
+
+                    <h2 id="article-error-title">
+                        Announcement unavailable
+                    </h2>
+
+                    <p id="article-error-message"
+                       role="alert">
+
+                        We could not retrieve the requested
+                        announcement. Please try again or
+                        return to the Newsroom.
+
+                    </p>
+
+                    <div class="news-article-error-actions">
+
+                        <button type="button"
+                                class="btn btn-primary"
+                                id="article-retry">
+
+                            Try again
+
+                        </button>
+
+                        <a href="newsroom.html"
+                           class="btn btn-outline">
+
+                            Back to Newsroom
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             DYNAMIC ARTICLE INTERFACE
+             ============================================= -->
+
+        <div id="article-interface" hidden>
+
+
+            <!-- =========================================
+                 ARTICLE HEADER
+                 ========================================= -->
+
+            <section class="section news-article-heading-section">
+
+                <div class="container">
+
+                    <header class="news-article-heading">
+
+                        <a href="newsroom.html"
+                           class="news-article-back-link">
+
+                            <span aria-hidden="true">
+                                &larr;
+                            </span>
+
+                            All announcements
+
+                        </a>
+
+
+                        <!-- Article metadata -->
+
+                        <div class="news-article-heading-meta">
+
+                            <a href="newsroom.html"
+                               class="newsroom-category"
+                               id="article-category">
+
+                                Corporate
+
+                            </a>
+
+                            <span class="news-article-meta-item">
+
+                                <svg class="icon icon-sm"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#calendar"></use>
+
+                                </svg>
+
+                                <time id="article-date"></time>
+
+                            </span>
+
+                            <span class="news-article-meta-item">
+
+                                <svg class="icon icon-sm"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#clock"></use>
+
+                                </svg>
+
+                                <span id="article-reading-time">
+                                </span>
+
+                            </span>
+
+                        </div>
+
+
+                        <!-- Dynamic article title -->
+
+                        <h2 id="article-title"
+                            class="news-article-title"
+                            tabindex="-1">
+                        </h2>
+
+
+                        <!-- Article introduction -->
+
+                        <p class="news-article-description"
+                           id="article-description">
+                        </p>
+
+
+                        <!-- Author and location -->
+
+                        <div class="news-article-byline">
+
+                            <div class="news-article-author-logo">
+
+                                <img src="assets/logos/logo-symbol.svg"
+                                     alt=""
+                                     width="44"
+                                     height="44">
+
+                            </div>
+
+                            <div class="news-article-author-details">
+
+                                <span>Published by</span>
+
+                                <strong id="article-author">
+                                    Velora Airways Corporate Communications
+                                </strong>
+
+                                <span class="news-article-location">
+
+                                    <svg class="icon icon-sm"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#map-pin"></use>
+
+                                    </svg>
+
+                                    <span id="article-location">
+                                        Kuala Lumpur, Malaysia
+                                    </span>
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </header>
+
+
+                    <!-- Article cover image -->
+
+                    <figure class="news-article-cover"
+                            id="article-cover">
+
+                        <img id="article-image"
+                             alt=""
+                             decoding="async"
+                             fetchpriority="high">
+
+                        <figcaption id="article-image-caption">
+
+                            Illustrative imagery used for
+                            the Velora Airways academic project.
+
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================================
+                 ARTICLE CONTENT AND SIDEBAR
+                 ========================================= -->
+
+            <section class="section news-article-content-section">
+
+                <div class="container">
+
+                    <div class="news-article-layout">
+
+
+                        <!-- Main article column -->
+
+                        <article class="news-article-main"
+                                 aria-labelledby="article-title">
+
+
+                            <!-- Publication label -->
+
+                            <div class="news-article-publication-label">
+
+                                <span class="eyebrow">
+                                    CORPORATE COMMUNICATIONS
+                                </span>
+
+                                <span class="news-article-publication-type">
+                                    News announcement
+                                </span>
+
+                            </div>
+
+
+                            <!-- Dynamic article paragraphs -->
+
+                            <div class="news-article-body"
+                                 id="article-body">
+
+                                <!--
+                                    Article headings and paragraphs
+                                    are generated by JavaScript.
+                                -->
+
+                            </div>
+
+
+                            <!-- Article tags -->
+
+                            <section class="news-article-tags-section"
+                                     id="article-tags-section"
+                                     aria-labelledby="article-tags-heading"
+                                     hidden>
+
+                                <h3 id="article-tags-heading">
+                                    Article topics
+                                </h3>
+
+                                <div class="news-article-tags"
+                                     id="article-tags">
+
+                                    <!-- Dynamic article tags -->
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- Academic disclaimer -->
+
+                            <div class="corporate-disclaimer news-article-disclaimer">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#info"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <h3>About this announcement</h3>
+
+                                    <p>
+                                        This article is a fictional
+                                        corporate announcement created
+                                        for the Velora Airways academic
+                                        website project. It does not
+                                        represent an actual airline
+                                        announcement or commercial
+                                        aviation operation.
+                                    </p>
+
+                                    <a href="disclaimer.html"
+                                       class="text-link">
+
+                                        Read our project disclaimer
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Article sharing -->
+
+                            <section class="news-article-share"
+                                     aria-labelledby="article-share-heading">
+
+                                <div class="news-article-share-heading">
+
+                                    <h3 id="article-share-heading">
+                                        Share this announcement
+                                    </h3>
+
+                                    <p>
+                                        Share or save this article
+                                        for future reference.
+                                    </p>
+
+                                </div>
+
+                                <div class="news-article-share-actions">
+
+                                    <button type="button"
+                                            class="btn btn-outline"
+                                            id="article-copy-link">
+
+                                        <svg class="icon icon-sm"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                                        </svg>
+
+                                        Copy link
+
+                                    </button>
+
+                                    <button type="button"
+                                            class="btn btn-outline"
+                                            id="article-native-share"
+                                            hidden>
+
+                                        <svg class="icon icon-sm"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#globe"></use>
+
+                                        </svg>
+
+                                        Share article
+
+                                    </button>
+
+                                    <a href="#"
+                                       class="btn btn-outline"
+                                       id="article-email-share">
+
+                                        <svg class="icon icon-sm"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#mail"></use>
+
+                                        </svg>
+
+                                        Email
+
+                                    </a>
+
+                                    <button type="button"
+                                            class="btn btn-outline"
+                                            id="article-print">
+
+                                        Print article
+
+                                    </button>
+
+                                </div>
+
+                                <p class="news-article-action-status"
+                                   id="article-action-status"
+                                   role="status"
+                                   aria-live="polite">
+                                </p>
+
+                            </section>
+
+                        </article>
+
+
+                        <!-- =============================
+                             ARTICLE SIDEBAR
+                             ============================= -->
+
+                        <aside class="news-article-sidebar"
+                               aria-label="Additional article information">
+
+
+                            <!-- Table of contents -->
+
+                            <section class="news-article-sidebar-card"
+                                     id="article-contents-card"
+                                     aria-labelledby="article-contents-heading"
+                                     hidden>
+
+                                <span class="eyebrow">
+                                    ARTICLE GUIDE
+                                </span>
+
+                                <h3 id="article-contents-heading">
+                                    In this article
+                                </h3>
+
+                                <nav aria-label="Article contents">
+
+                                    <ol class="news-article-contents"
+                                        id="article-contents">
+
+                                        <!--
+                                            Generated from article
+                                            section headings.
+                                        -->
+
+                                    </ol>
+
+                                </nav>
+
+                            </section>
+
+
+                            <!-- Relevant pages -->
+
+                            <section class="news-article-sidebar-card"
+                                     id="article-links-card"
+                                     aria-labelledby="article-links-heading"
+                                     hidden>
+
+                                <span class="eyebrow">
+                                    EXPLORE MORE
+                                </span>
+
+                                <h3 id="article-links-heading">
+                                    Useful links
+                                </h3>
+
+                                <ul class="news-article-useful-links"
+                                    id="article-related-links">
+
+                                    <!-- Dynamic relevant links -->
+
+                                </ul>
+
+                            </section>
+
+
+                            <!-- Corporate profile -->
+
+                            <section class="news-article-sidebar-card news-article-company-card">
+
+                                <img src="assets/logos/logo-white.svg"
+                                     alt="Velora Airways"
+                                     class="news-article-company-logo">
+
+                                <span class="eyebrow">
+                                    OUR AIRLINE
+                                </span>
+
+                                <h3>
+                                    Every Journey, Elevated.
+                                </h3>
+
+                                <p>
+                                    Connecting Malaysia with
+                                    the world through genuine
+                                    hospitality, thoughtful
+                                    innovation and distinctive
+                                    travel experiences.
+                                </p>
+
+                                <dl class="news-article-company-facts">
+
+                                    <div>
+
+                                        <dt>Established</dt>
+
+                                        <dd>2010</dd>
+
+                                    </div>
+
+                                    <div>
+
+                                        <dt>Fleet</dt>
+
+                                        <dd data-article-fact="fleet">
+                                            48 aircraft
+                                        </dd>
+
+                                    </div>
+
+                                    <div>
+
+                                        <dt>Destinations</dt>
+
+                                        <dd data-article-fact="destinations">
+                                            40 destinations
+                                        </dd>
+
+                                    </div>
+
+                                    <div>
+
+                                        <dt>Primary hub</dt>
+
+                                        <dd>Kuala Lumpur</dd>
+
+                                    </div>
+
+                                </dl>
+
+                                <a href="about.html"
+                                   class="btn btn-white btn-block">
+
+                                    About Velora Airways
+
+                                    <svg class="icon icon-sm"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                                    </svg>
+
+                                </a>
+
+                            </section>
+
+
+                            <!-- Media enquiries -->
+
+                            <section class="news-article-sidebar-card">
+
+                                <div class="news-article-sidebar-icon">
+
+                                    <svg class="icon icon-lg"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#mail"></use>
+
+                                    </svg>
+
+                                </div>
+
+                                <h3>Media enquiries</h3>
+
+                                <p>
+                                    Explore our corporate information,
+                                    brand resources and demonstration
+                                    enquiry channels.
+                                </p>
+
+                                <a href="newsroom.html#media-enquiries"
+                                   class="text-link">
+
+                                    Media resources
+
+                                    <svg class="icon icon-sm"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                                    </svg>
+
+                                </a>
+
+                            </section>
+
+                        </aside>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================================
+                 PREVIOUS AND NEXT ARTICLES
+                 ========================================= -->
+
+            <section class="section-compact news-article-navigation-section"
+                     id="article-navigation-section"
+                     hidden>
+
+                <div class="container">
+
+                    <nav class="news-article-navigation"
+                         aria-label="Navigate news articles">
+
+                        <a href="newsroom.html"
+                           class="news-article-navigation-card article-previous"
+                           id="article-previous"
+                           hidden>
+
+                            <span class="news-article-navigation-label">
+
+                                <span aria-hidden="true">
+                                    &larr;
+                                </span>
+
+                                Previous announcement
+
+                            </span>
+
+                            <strong id="article-previous-title">
+                            </strong>
+
+                            <time id="article-previous-date">
+                            </time>
+
+                        </a>
+
+                        <a href="newsroom.html"
+                           class="news-article-navigation-card article-next"
+                           id="article-next"
+                           hidden>
+
+                            <span class="news-article-navigation-label">
+
+                                Next announcement
+
+                                <span aria-hidden="true">
+                                    &rarr;
+                                </span>
+
+                            </span>
+
+                            <strong id="article-next-title">
+                            </strong>
+
+                            <time id="article-next-date">
+                            </time>
+
+                        </a>
+
+                    </nav>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================================
+                 RELATED ANNOUNCEMENTS
+                 ========================================= -->
+
+            <section class="section section-light"
+                     id="article-related-section"
+                     aria-labelledby="article-related-heading"
+                     hidden>
+
+                <div class="container">
+
+                    <div class="news-article-related-heading">
+
+                        <div class="section-heading">
+
+                            <span class="eyebrow">
+                                MORE FROM OUR NEWSROOM
+                            </span>
+
+                            <h2 id="article-related-heading">
+                                Related announcements
+                            </h2>
+
+                            <p>
+                                Continue exploring the latest
+                                developments and stories
+                                from Velora Airways.
+                            </p>
+
+                        </div>
+
+                        <a href="newsroom.html"
+                           class="btn btn-outline">
+
+                            View all announcements
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                            </svg>
+
+                        </a>
+
+                    </div>
+
+                    <div class="newsroom-article-grid"
+                         id="article-related-grid">
+
+                        <!--
+                            Up to three related articles
+                            generated from news.json.
+                        -->
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- =============================================
+             CORPORATE RESOURCES
+             ============================================= -->
+
+        <section class="section section-white"
+                 id="article-corporate-resources">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        DISCOVER VELORA AIRWAYS
+                    </span>
+
+                    <h2>
+                        Beyond the headlines
+                    </h2>
+
+                    <p>
+                        Learn more about our organisation,
+                        our people and the experiences
+                        that define Velora Airways.
+                    </p>
+
+                </div>
+
+                <div class="corporate-explore-grid">
+
+
+                    <!-- About Us -->
+
+                    <a href="about.html"
+                       class="corporate-explore-card">
+
+                        <span class="corporate-explore-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#info"></use>
+
+                            </svg>
+
+                        </span>
+
+                        <h3>About our airline</h3>
+
+                        <p>
+                            Discover our corporate identity,
+                            vision, mission and values.
+                        </p>
+
+                        <span class="corporate-explore-link">
+
+                            About Us
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                            </svg>
+
+                        </span>
+
+                    </a>
+
+
+                    <!-- Fleet -->
+
+                    <a href="fleet.html"
+                       class="corporate-explore-card">
+
+                        <span class="corporate-explore-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#plane"></use>
+
+                            </svg>
+
+                        </span>
+
+                        <h3>Our fleet</h3>
+
+                        <p>
+                            Explore the aircraft connecting
+                            passengers across our network.
+                        </p>
+
+                        <span class="corporate-explore-link">
+
+                            Discover our fleet
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                            </svg>
+
+                        </span>
+
+                    </a>
+
+
+                    <!-- Route Network -->
+
+                    <a href="route-network.html"
+                       class="corporate-explore-card">
+
+                        <span class="corporate-explore-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#globe"></use>
+
+                            </svg>
+
+                        </span>
+
+                        <h3>Our global network</h3>
+
+                        <p>
+                            Discover destinations across
+                            seven geographical regions.
+                        </p>
+
+                        <span class="corporate-explore-link">
+
+                            Explore our network
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                            </svg>
+
+                        </span>
+
+                    </a>
+
+
+                    <!-- Careers -->
+
+                    <a href="careers.html"
+                       class="corporate-explore-card">
+
+                        <span class="corporate-explore-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#users"></use>
+
+                            </svg>
+
+                        </span>
+
+                        <h3>Careers at Velora</h3>
+
+                        <p>
+                            Explore the people and professions
+                            behind every passenger journey.
+                        </p>
+
+                        <span class="corporate-explore-link">
+
+                            Explore careers
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                            </svg>
+
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             FINAL CALL TO ACTION
+             ============================================= -->
+
+        <section class="corporate-cta news-article-cta">
+
+            <div class="container corporate-cta-inner">
+
+                <div class="corporate-cta-content">
+
+                    <span class="eyebrow">
+                        EVERY JOURNEY, ELEVATED.
+                    </span>
+
+                    <h2>
+                        Your next journey begins here.
+                    </h2>
+
+                    <p>
+                        Discover new destinations, explore
+                        our cabin experiences and find
+                        inspiration for your next journey
+                        with Velora Airways.
+                    </p>
+
+                </div>
+
+                <div class="corporate-cta-actions">
+
+                    <a href="book.html"
+                       class="btn btn-white">
+
+                        Search flights
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                        </svg>
+
+                    </a>
+
+                    <a href="destinations.html"
+                       class="btn corporate-cta-secondary">
+
+                        Explore destinations
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             BACK TO TOP
+             ============================================= -->
+
+        <button type="button"
+                class="news-article-back-top"
+                id="article-back-top"
+                aria-label="Back to top"
+                title="Back to top"
+                hidden>
+
+            <span aria-hidden="true">
+                &uarr;
+            </span>
+
+        </button>
+
+
+        <!-- =============================================
+             JAVASCRIPT DISABLED
+             ============================================= -->
+
+        <noscript>
+
+            <div class="container section-compact">
+
+                <div class="alert alert-warning">
+
+                    <p>
+                        JavaScript is required to retrieve
+                        individual news announcements.
+                        Please enable JavaScript and reload
+                        this page.
+                    </p>
+
+                    <a href="newsroom.html">
+                        Return to the Newsroom
+                    </a>
+
+                </div>
+
+            </div>
+
+        </noscript>
+
+    </main>
+
+
+    <!-- =================================================
+         GLOBAL FOOTER
+         ================================================= -->
+
+    <footer id="site-footer"></footer>
+
+
+</body>
+
+</html>

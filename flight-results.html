@@ -1,0 +1,1011 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Compare flights and select your preferred journey with Velora Airways.">
+
+    <title>Select Flights | Velora Airways</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assets/logos/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link rel="stylesheet" href="css/booking-pages.css">
+    <link rel="stylesheet" href="css/flight-results.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/flight-engine.js" defer></script>
+    <script src="js/flight-results.js" defer></script>
+</head>
+
+<body class="flight-results-page">
+
+<a href="#main-content" class="skip-link">
+    Skip to main content
+</a>
+
+<!-- SHARED HEADER -->
+
+<header id="site-header">
+    <nav class="fallback-navigation"
+         aria-label="Main navigation">
+        <a href="index.html">Velora Airways</a>
+        <a href="book.html">Book a flight</a>
+        <a href="help.html">Help &amp; Support</a>
+    </nav>
+</header>
+
+<main id="main-content" tabindex="-1">
+
+    <!-- BOOKING PROGRESS -->
+
+    <section class="booking-progress-section">
+
+        <div class="container">
+
+            <nav aria-label="Booking progress">
+
+                <ol class="booking-progress">
+
+                    <li class="progress-step is-current"
+                        aria-current="step">
+
+                        <span class="progress-number">1</span>
+
+                        <span class="progress-label">
+                            Select flights
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step">
+
+                        <span class="progress-number">2</span>
+
+                        <span class="progress-label">
+                            Passenger details
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step">
+
+                        <span class="progress-number">3</span>
+
+                        <span class="progress-label">
+                            Seats &amp; extras
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step">
+
+                        <span class="progress-number">4</span>
+
+                        <span class="progress-label">
+                            Review booking
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step">
+
+                        <span class="progress-number">5</span>
+
+                        <span class="progress-label">
+                            Confirmation
+                        </span>
+
+                    </li>
+
+                </ol>
+
+            </nav>
+
+        </div>
+
+    </section>
+
+
+    <!-- JOURNEY SUMMARY -->
+
+    <section class="results-journey-banner">
+
+        <div class="container results-journey-inner">
+
+            <div class="results-journey-content">
+
+                <span class="results-eyebrow">
+                    YOUR JOURNEY
+                </span>
+
+                <h1 id="journey-title">
+                    Select your flights
+                </h1>
+
+                <div class="journey-meta">
+
+                    <span id="journey-dates">
+                        Loading travel dates...
+                    </span>
+
+                    <span class="journey-meta-separator"
+                          aria-hidden="true">
+                        &bull;
+                    </span>
+
+                    <span id="journey-passengers"></span>
+
+                    <span class="journey-meta-separator"
+                          aria-hidden="true">
+                        &bull;
+                    </span>
+
+                    <span id="journey-cabin"></span>
+
+                </div>
+
+            </div>
+
+            <a href="book.html"
+               id="modify-search"
+               class="btn btn-white">
+
+                Modify search
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN RESULTS AREA -->
+
+    <section class="results-main-section">
+
+        <div class="container">
+
+            <!-- LOADING STATE -->
+
+            <div id="results-loading"
+                 class="results-state"
+                 role="status"
+                 aria-live="polite">
+
+                <div class="results-spinner"
+                     aria-hidden="true">
+                </div>
+
+                <h2>Finding your flights</h2>
+
+                <p>
+                    We're searching our network for
+                    your available journeys.
+                </p>
+
+            </div>
+
+
+            <!-- ERROR STATE -->
+
+            <div id="results-error"
+                 class="results-state results-error-state"
+                 role="alert"
+                 hidden>
+
+                <svg class="icon icon-xl"
+                     aria-hidden="true">
+                    <use href="assets/icons/icons.svg#info">
+                    </use>
+                </svg>
+
+                <h2>Unable to complete your search</h2>
+
+                <p id="results-error-message"></p>
+
+                <a href="book.html"
+                   class="btn btn-primary">
+                    Start a new search
+                </a>
+
+            </div>
+
+
+            <!-- RESULTS INTERFACE -->
+
+            <div id="results-interface" hidden>
+
+                <!-- JOURNEY SELECTION TABS -->
+
+                <div class="journey-selection-tabs"
+                     role="group"
+                     aria-label="Select journey direction">
+
+                    <button type="button"
+                            id="outbound-tab"
+                            class="journey-selection-tab is-active"
+                            aria-pressed="true">
+
+                        <svg class="icon"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#plane-takeoff">
+                            </use>
+                        </svg>
+
+                        <span>
+
+                            <strong>Outbound flight</strong>
+
+                            <small id="outbound-tab-date"></small>
+
+                        </span>
+
+                        <span id="outbound-selected-indicator"
+                              class="journey-selected-indicator"
+                              hidden>
+
+                            <svg class="icon"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#check-circle">
+                                </use>
+                            </svg>
+
+                        </span>
+
+                    </button>
+
+                    <button type="button"
+                            id="inbound-tab"
+                            class="journey-selection-tab"
+                            aria-pressed="false"
+                            disabled>
+
+                        <svg class="icon"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#plane-landing">
+                            </use>
+                        </svg>
+
+                        <span>
+
+                            <strong>Return flight</strong>
+
+                            <small id="inbound-tab-date"></small>
+
+                        </span>
+
+                        <span id="inbound-selected-indicator"
+                              class="journey-selected-indicator"
+                              hidden>
+
+                            <svg class="icon"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#check-circle">
+                                </use>
+                            </svg>
+
+                        </span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- RESULTS LAYOUT -->
+
+                <div class="flight-results-layout">
+
+                    <!-- FILTER SIDEBAR -->
+
+                    <aside class="results-sidebar">
+
+                        <div class="results-filter-card">
+
+                            <div class="results-filter-heading">
+
+                                <h2>Filter flights</h2>
+
+                                <button type="button"
+                                        id="reset-filters"
+                                        class="results-text-button">
+                                    Reset
+                                </button>
+
+                            </div>
+
+                            <div class="results-filter-group">
+
+                                <h3>Stops</h3>
+
+                                <label class="results-checkbox">
+
+                                    <input type="checkbox"
+                                           id="filter-nonstop">
+
+                                    <span>Nonstop flights only</span>
+
+                                </label>
+
+                            </div>
+
+                            <div class="results-filter-group">
+
+                                <label for="filter-departure"
+                                       class="results-filter-label">
+                                    Departure time
+                                </label>
+
+                                <select id="filter-departure"
+                                        class="form-control">
+
+                                    <option value="">
+                                        Any time
+                                    </option>
+
+                                    <option value="morning">
+                                        Morning (06:00–11:59)
+                                    </option>
+
+                                    <option value="afternoon">
+                                        Afternoon (12:00–17:59)
+                                    </option>
+
+                                    <option value="evening">
+                                        Evening (18:00–23:59)
+                                    </option>
+
+                                    <option value="night">
+                                        Night (00:00–05:59)
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="results-filter-group">
+
+                                <label for="filter-aircraft"
+                                       class="results-filter-label">
+                                    Aircraft type
+                                </label>
+
+                                <select id="filter-aircraft"
+                                        class="form-control">
+
+                                    <option value="">
+                                        All aircraft
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="results-filter-group">
+
+                                <label for="filter-price"
+                                       class="results-filter-label">
+                                    Maximum fare (MYR)
+                                </label>
+
+                                <input type="number"
+                                       id="filter-price"
+                                       class="form-control"
+                                       min="0"
+                                       step="0.01"
+                                       placeholder="No maximum">
+
+                                <small class="form-hint">
+                                    Total for all passengers,
+                                    per journey direction.
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- FARE INFORMATION -->
+
+                        <div class="results-sidebar-information">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#ticket">
+                                </use>
+                            </svg>
+
+                            <h3>Your fare, your way</h3>
+
+                            <p>
+                                Compare Essential, Comfort
+                                and Flex fares to find the
+                                right balance of value
+                                and flexibility.
+                            </p>
+
+                            <a href="fare-types.html"
+                               class="text-link">
+
+                                Explore fare packages
+
+                            </a>
+
+                        </div>
+
+                    </aside>
+
+
+                    <!-- FLIGHT RESULTS -->
+
+                    <div class="results-content">
+
+                        <div class="results-content-heading">
+
+                            <div>
+
+                                <span class="eyebrow"
+                                      id="results-direction-label">
+
+                                    OUTBOUND JOURNEY
+
+                                </span>
+
+                                <h2 id="results-route-title">
+                                    Available flights
+                                </h2>
+
+                                <p id="results-travel-date"></p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- DATE NAVIGATION -->
+
+                        <div class="results-date-navigation">
+
+                            <button type="button"
+                                    id="previous-date"
+                                    class="results-date-button"
+                                    aria-label="Search previous day">
+
+                                &larr;
+
+                            </button>
+
+                            <div id="results-date-strip"
+                                 class="results-date-strip">
+
+                                <!-- Dates generated by JavaScript -->
+
+                            </div>
+
+                            <button type="button"
+                                    id="next-date"
+                                    class="results-date-button"
+                                    aria-label="Search next day">
+
+                                &rarr;
+
+                            </button>
+
+                        </div>
+
+
+                        <!-- SORTING -->
+
+                        <div class="results-toolbar">
+
+                            <p id="results-count"
+                               role="status"
+                               aria-live="polite">
+
+                                Searching flights...
+
+                            </p>
+
+                            <div class="results-sort">
+
+                                <label for="sort-flights">
+                                    Sort by
+                                </label>
+
+                                <select id="sort-flights"
+                                        class="form-control">
+
+                                    <option value="departure">
+                                        Departure time
+                                    </option>
+
+                                    <option value="price">
+                                        Lowest price
+                                    </option>
+
+                                    <option value="duration">
+                                        Shortest duration
+                                    </option>
+
+                                    <option value="arrival">
+                                        Arrival time
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- SELECTED OUTBOUND SUMMARY -->
+
+                        <div id="selected-outbound-summary"
+                             class="selected-flight-summary"
+                             hidden>
+
+                            <div>
+
+                                <span class="eyebrow">
+                                    SELECTED OUTBOUND
+                                </span>
+
+                                <p id="selected-outbound-description">
+                                </p>
+
+                            </div>
+
+                            <button type="button"
+                                    id="change-outbound"
+                                    class="results-text-button">
+
+                                Change
+
+                            </button>
+
+                        </div>
+
+
+                        <!-- DYNAMIC FLIGHT CARDS -->
+
+                        <div id="flight-list"
+                             class="flight-list"
+                             aria-label="Available flight options">
+
+                            <!-- Flight cards generated by JavaScript -->
+
+                        </div>
+
+
+                        <!-- NO FLIGHTS STATE -->
+
+                        <div id="no-flights"
+                             class="results-state"
+                             hidden>
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#plane">
+                                </use>
+                            </svg>
+
+                            <h3>No matching flights</h3>
+
+                            <p id="no-flights-message">
+
+                                Try another travel date
+                                or adjust your search filters.
+
+                            </p>
+
+                            <button type="button"
+                                    id="clear-empty-filters"
+                                    class="btn btn-outline">
+
+                                Clear filters
+
+                            </button>
+
+                            <a href="book.html"
+                               class="text-link">
+
+                                Modify your search
+
+                            </a>
+
+                        </div>
+
+
+                        <!-- PRICE INFORMATION -->
+
+                        <div class="results-price-information">
+
+                            <svg class="icon"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#info">
+                                </use>
+                            </svg>
+
+                            <p>
+                                All displayed fares are in MYR
+                                and include simulated taxes.
+                                Flight times are shown in local
+                                airport time. Optional services
+                                may incur additional charges.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RUNNING BOOKING SUMMARY -->
+
+    <section id="booking-selection-bar"
+             class="booking-selection-bar"
+             aria-label="Selected flight summary"
+             hidden>
+
+        <div class="container booking-selection-inner">
+
+            <div class="booking-selection-information">
+
+                <span id="selection-status"
+                      class="booking-selection-status">
+
+                    Select your preferred flight
+
+                </span>
+
+                <span id="selection-description"
+                      class="booking-selection-description">
+
+                    No flights selected
+
+                </span>
+
+            </div>
+
+            <div class="booking-selection-price">
+
+                <span>Total for all passengers</span>
+
+                <strong id="selection-total">
+                    MYR 0.00
+                </strong>
+
+                <small>Taxes included</small>
+
+            </div>
+
+            <button type="button"
+                    id="continue-booking"
+                    class="btn btn-primary btn-lg"
+                    disabled>
+
+                <span id="continue-booking-label">
+                    Continue
+                </span>
+
+                <svg class="icon"
+                     aria-hidden="true">
+                    <use href="assets/icons/icons.svg#arrow-right">
+                    </use>
+                </svg>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SIMULATION NOTICE -->
+
+    <section class="results-simulation-section">
+
+        <div class="container">
+
+            <div class="booking-simulation-notice">
+
+                <svg class="icon"
+                     aria-hidden="true">
+                    <use href="assets/icons/icons.svg#info">
+                    </use>
+                </svg>
+
+                <p>
+                    Velora Airways is a fictional airline
+                    created for academic purposes.
+                    Flight schedules, fares and reservations
+                    are simulated. No real tickets are issued.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FLIGHT CARD TEMPLATE -->
+
+<template id="flight-card-template">
+
+    <article class="flight-result-card">
+
+        <div class="flight-card-header">
+
+            <div class="flight-card-airline">
+
+                <img src="assets/logos/logo-symbol.svg"
+                     alt=""
+                     class="flight-airline-symbol">
+
+                <div>
+
+                    <strong>Velora Airways</strong>
+
+                    <span data-field="flight-numbers"></span>
+
+                </div>
+
+            </div>
+
+            <span class="flight-card-tag"
+                  data-field="flight-tag"
+                  hidden>
+            </span>
+
+        </div>
+
+
+        <!-- FLIGHT TIMELINE -->
+
+        <div class="flight-card-main">
+
+            <div class="flight-timeline">
+
+                <div class="flight-time-block">
+
+                    <strong class="flight-time"
+                            data-field="departure-time">
+                    </strong>
+
+                    <span class="flight-airport-code"
+                          data-field="origin-code">
+                    </span>
+
+                    <small data-field="origin-city"></small>
+
+                </div>
+
+                <div class="flight-timeline-middle">
+
+                    <span class="flight-duration"
+                          data-field="duration">
+                    </span>
+
+                    <div class="flight-timeline-line">
+
+                        <span class="timeline-point"></span>
+
+                        <span class="timeline-track"></span>
+
+                        <svg class="icon"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#plane">
+                            </use>
+                        </svg>
+
+                        <span class="timeline-track"></span>
+
+                        <span class="timeline-point"></span>
+
+                    </div>
+
+                    <span class="flight-stops"
+                          data-field="stops">
+                    </span>
+
+                </div>
+
+                <div class="flight-time-block arrival-block">
+
+                    <div class="flight-arrival-time">
+
+                        <strong class="flight-time"
+                                data-field="arrival-time">
+                        </strong>
+
+                        <sup data-field="arrival-offset"></sup>
+
+                    </div>
+
+                    <span class="flight-airport-code"
+                          data-field="destination-code">
+                    </span>
+
+                    <small data-field="destination-city"></small>
+
+                </div>
+
+            </div>
+
+
+            <!-- STARTING FARE -->
+
+            <div class="flight-starting-fare">
+
+                <span>From</span>
+
+                <strong data-field="starting-price"></strong>
+
+                <small data-field="price-description"></small>
+
+                <button type="button"
+                        class="btn btn-primary flight-select-button"
+                        data-action="toggle-fares"
+                        aria-expanded="false">
+
+                    Select flight
+
+                    <svg class="icon icon-sm"
+                         aria-hidden="true">
+                        <use href="assets/icons/icons.svg#chevron-down">
+                        </use>
+                    </svg>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- FLIGHT DETAILS TOGGLE -->
+
+        <div class="flight-card-footer">
+
+            <span data-field="aircraft-summary"></span>
+
+            <button type="button"
+                    class="results-text-button"
+                    data-action="toggle-details"
+                    aria-expanded="false">
+
+                Flight details
+
+                <svg class="icon icon-sm"
+                     aria-hidden="true">
+                    <use href="assets/icons/icons.svg#chevron-down">
+                    </use>
+                </svg>
+
+            </button>
+
+        </div>
+
+
+        <!-- EXPANDABLE DETAILS -->
+
+        <div class="flight-expanded-details"
+             data-panel="details"
+             hidden>
+
+            <h3>Your flight itinerary</h3>
+
+            <div data-field="segment-details"></div>
+
+        </div>
+
+
+        <!-- EXPANDABLE FARE OPTIONS -->
+
+        <div class="flight-fare-options"
+             data-panel="fares"
+             hidden>
+
+            <div class="flight-fare-heading">
+
+                <h3>Choose your fare</h3>
+
+                <p>
+                    Select the fare package that
+                    suits your journey.
+                </p>
+
+            </div>
+
+            <div class="flight-fare-options-grid"
+                 data-field="fare-options">
+
+                <!-- Fare cards generated by JavaScript -->
+
+            </div>
+
+        </div>
+
+    </article>
+
+</template>
+
+
+<!-- FARE OPTION TEMPLATE -->
+
+<template id="fare-option-template">
+
+    <article class="flight-fare-option">
+
+        <span class="flight-fare-option-label"
+              data-field="fare-label">
+        </span>
+
+        <h4 data-field="fare-name"></h4>
+
+        <p class="flight-fare-option-description"
+           data-field="fare-description">
+        </p>
+
+        <div class="flight-fare-option-price">
+
+            <strong data-field="fare-price"></strong>
+
+            <small data-field="fare-passengers"></small>
+
+        </div>
+
+        <ul class="flight-fare-option-benefits"
+            data-field="fare-benefits">
+        </ul>
+
+        <button type="button"
+                class="btn btn-outline btn-block"
+                data-action="choose-fare">
+
+            Select fare
+
+        </button>
+
+    </article>
+
+</template>
+
+
+<!-- SHARED FOOTER -->
+
+<footer id="site-footer">
+
+    <p>
+        Velora Airways — Every Journey, Elevated.
+    </p>
+
+    <p>
+        Fictional airline created for academic purposes.
+    </p>
+
+</footer>
+
+</body>
+</html>

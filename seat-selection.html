@@ -1,0 +1,1956 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Personalise your Velora Airways journey with seat selection, additional baggage, meal preferences and in-flight connectivity.">
+
+    <title>Seats &amp; Extras | Velora Airways</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assets/logos/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link rel="stylesheet" href="css/booking-pages.css">
+    <link rel="stylesheet" href="css/flight-results.css">
+    <link rel="stylesheet" href="css/passenger-details.css">
+    <link rel="stylesheet" href="css/seat-selection.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/flight-engine.js" defer></script>
+    <script src="js/seat-engine.js" defer></script>
+    <script src="js/seat-selection.js" defer></script>
+
+</head>
+
+<body class="seat-selection-page">
+
+<a href="#main-content" class="skip-link">
+    Skip to main content
+</a>
+
+
+<!-- SHARED HEADER -->
+
+<header id="site-header">
+
+    <nav class="fallback-navigation"
+         aria-label="Main navigation">
+
+        <a href="index.html">Velora Airways</a>
+        <a href="book.html">Book a flight</a>
+        <a href="help.html">Help &amp; Support</a>
+
+    </nav>
+
+</header>
+
+
+<main id="main-content" tabindex="-1">
+
+
+    <!-- BOOKING PROGRESS -->
+
+    <section class="booking-progress-section">
+
+        <div class="container">
+
+            <nav aria-label="Booking progress">
+
+                <ol class="booking-progress">
+
+                    <li class="progress-step is-complete">
+
+                        <span class="progress-number">
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#check-circle"></use>
+
+                            </svg>
+
+                        </span>
+
+                        <span class="progress-label">
+                            Select flights
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step is-complete">
+
+                        <span class="progress-number">
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#check-circle"></use>
+
+                            </svg>
+
+                        </span>
+
+                        <span class="progress-label">
+                            Passenger details
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step is-current"
+                        aria-current="step">
+
+                        <span class="progress-number">3</span>
+
+                        <span class="progress-label">
+                            Seats &amp; extras
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step">
+
+                        <span class="progress-number">4</span>
+
+                        <span class="progress-label">
+                            Review booking
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step">
+
+                        <span class="progress-number">5</span>
+
+                        <span class="progress-label">
+                            Confirmation
+                        </span>
+
+                    </li>
+
+                </ol>
+
+            </nav>
+
+        </div>
+
+    </section>
+
+
+    <!-- JOURNEY BANNER -->
+
+    <section class="results-journey-banner">
+
+        <div class="container results-journey-inner">
+
+            <div class="results-journey-content">
+
+                <span class="results-eyebrow">
+                    PERSONALISE YOUR JOURNEY
+                </span>
+
+                <h1 id="journey-title">
+                    Seats &amp; extras
+                </h1>
+
+                <div class="journey-meta">
+
+                    <span id="journey-dates"></span>
+
+                    <span class="journey-meta-separator"
+                          aria-hidden="true">
+                        &bull;
+                    </span>
+
+                    <span id="journey-passengers"></span>
+
+                    <span class="journey-meta-separator"
+                          aria-hidden="true">
+                        &bull;
+                    </span>
+
+                    <span id="journey-cabin"></span>
+
+                </div>
+
+            </div>
+
+            <a href="passenger-details.html"
+               class="btn btn-white">
+
+                Edit passenger details
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+
+    <section class="seat-main-section">
+
+        <div class="container">
+
+
+            <!-- LOADING STATE -->
+
+            <div id="seat-loading"
+                 class="results-state"
+                 role="status"
+                 aria-live="polite">
+
+                <div class="results-spinner"
+                     aria-hidden="true">
+                </div>
+
+                <h2>Preparing your aircraft</h2>
+
+                <p>
+                    Please wait while we retrieve your
+                    flights and available seats.
+                </p>
+
+            </div>
+
+
+            <!-- ERROR STATE -->
+
+            <div id="seat-error"
+                 class="results-state results-error-state"
+                 role="alert"
+                 hidden>
+
+                <svg class="icon icon-xl"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#info"></use>
+
+                </svg>
+
+                <h2>Unable to retrieve your booking</h2>
+
+                <p id="seat-error-message"></p>
+
+                <a href="passenger-details.html"
+                   class="btn btn-primary">
+
+                    Return to passenger details
+
+                </a>
+
+                <a href="book.html"
+                   class="btn btn-outline">
+
+                    Start a new booking
+
+                </a>
+
+            </div>
+
+
+            <!-- SEAT SELECTION INTERFACE -->
+
+            <div id="seat-interface" hidden>
+
+                <div class="seat-page-heading">
+
+                    <span class="eyebrow">
+                        STEP 3 OF 5
+                    </span>
+
+                    <h2>Make your journey yours</h2>
+
+                    <p>
+                        Choose your preferred seats and
+                        personalise your flight with
+                        additional travel services.
+                    </p>
+
+                </div>
+
+
+                <!-- SIMULATION NOTICE -->
+
+                <div class="passenger-demo-notice">
+
+                    <svg class="icon icon-lg"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#shield-check"></use>
+
+                    </svg>
+
+                    <div>
+
+                        <strong>
+                            Academic booking simulation
+                        </strong>
+
+                        <p>
+                            Aircraft layouts, seat availability
+                            and additional service prices are
+                            simulated. No real seats or services
+                            will be reserved.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SECTION NAVIGATION -->
+
+                <div class="seat-section-tabs"
+                     role="tablist"
+                     aria-label="Personalise your booking">
+
+                    <button type="button"
+                            id="seats-tab"
+                            class="seat-section-tab is-active"
+                            role="tab"
+                            aria-selected="true"
+                            aria-controls="seats-panel">
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#armchair"></use>
+
+                        </svg>
+
+                        <span>Seat selection</span>
+
+                        <span id="seats-tab-status"
+                              class="seat-tab-status">
+                        </span>
+
+                    </button>
+
+                    <button type="button"
+                            id="extras-tab"
+                            class="seat-section-tab"
+                            role="tab"
+                            aria-selected="false"
+                            aria-controls="extras-panel"
+                            tabindex="-1">
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#luggage"></use>
+
+                        </svg>
+
+                        <span>Additional services</span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- MAIN LAYOUT -->
+
+                <div class="seat-booking-layout">
+
+
+                    <!-- MAIN SELECTION CONTENT -->
+
+                    <div class="seat-booking-content">
+
+
+                        <!-- SEAT SELECTION PANEL -->
+
+                        <section id="seats-panel"
+                                 role="tabpanel"
+                                 aria-labelledby="seats-tab">
+
+
+                            <!-- FLIGHT SEGMENT SELECTOR -->
+
+                            <section class="seat-card">
+
+                                <div class="seat-card-header">
+
+                                    <svg class="icon icon-lg"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#plane"></use>
+
+                                    </svg>
+
+                                    <div>
+
+                                        <h3>Select your flight</h3>
+
+                                        <p>
+                                            Choose seats separately
+                                            for each flight segment.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="seat-card-body">
+
+                                    <div id="seat-segment-list"
+                                         class="seat-segment-list"
+                                         role="group"
+                                         aria-label="Flight segments">
+
+                                        <!-- Generated by JavaScript -->
+
+                                    </div>
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- PASSENGER SELECTOR -->
+
+                            <section class="seat-card">
+
+                                <div class="seat-card-header">
+
+                                    <svg class="icon icon-lg"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#users"></use>
+
+                                    </svg>
+
+                                    <div>
+
+                                        <h3>Select a passenger</h3>
+
+                                        <p>
+                                            Choose the passenger
+                                            you wish to assign
+                                            a seat to.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="seat-card-body">
+
+                                    <div id="seat-passenger-list"
+                                         class="seat-passenger-list"
+                                         role="group"
+                                         aria-label="Passengers">
+
+                                        <!-- Generated by JavaScript -->
+
+                                    </div>
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- AIRCRAFT SEAT MAP -->
+
+                            <section class="seat-card aircraft-seat-card">
+
+                                <div class="seat-card-header">
+
+                                    <svg class="icon icon-lg"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#armchair"></use>
+
+                                    </svg>
+
+                                    <div>
+
+                                        <h3 id="seat-map-title">
+                                            Choose your seat
+                                        </h3>
+
+                                        <p id="seat-map-subtitle">
+                                            Aircraft seat map
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <!-- AIRCRAFT INFORMATION -->
+
+                                <div class="seat-aircraft-information">
+
+                                    <div>
+
+                                        <span class="eyebrow">
+                                            YOUR AIRCRAFT
+                                        </span>
+
+                                        <h4 id="seat-aircraft-name">
+                                            Aircraft
+                                        </h4>
+
+                                        <p id="seat-aircraft-cabin">
+                                            Cabin class
+                                        </p>
+
+                                    </div>
+
+                                    <img id="seat-aircraft-image"
+                                         class="seat-aircraft-image"
+                                         alt=""
+                                         hidden>
+
+                                </div>
+
+
+                                <!-- FARE BENEFITS -->
+
+                                <div class="seat-fare-notice">
+
+                                    <svg class="icon"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#ticket"></use>
+
+                                    </svg>
+
+                                    <div>
+
+                                        <strong id="seat-fare-name">
+                                            Your fare package
+                                        </strong>
+
+                                        <p id="seat-fare-description">
+                                            Seat selection benefits
+                                            will appear here.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <!-- SEAT LEGEND -->
+
+                                <div class="seat-map-legend"
+                                     aria-label="Seat map legend">
+
+                                    <div class="seat-legend-item">
+
+                                        <span class="seat-legend-symbol is-available"
+                                              aria-hidden="true">
+                                        </span>
+
+                                        <span>Standard</span>
+
+                                    </div>
+
+                                    <div class="seat-legend-item">
+
+                                        <span class="seat-legend-symbol is-preferred"
+                                              aria-hidden="true">
+                                        </span>
+
+                                        <span>Preferred</span>
+
+                                    </div>
+
+                                    <div class="seat-legend-item">
+
+                                        <span class="seat-legend-symbol is-selected"
+                                              aria-hidden="true">
+                                        </span>
+
+                                        <span>Your selection</span>
+
+                                    </div>
+
+                                    <div class="seat-legend-item">
+
+                                        <span class="seat-legend-symbol is-occupied"
+                                              aria-hidden="true">
+                                        </span>
+
+                                        <span>Unavailable</span>
+
+                                    </div>
+
+                                    <div class="seat-legend-item">
+
+                                        <span class="seat-legend-symbol is-assigned"
+                                              aria-hidden="true">
+                                        </span>
+
+                                        <span>Other passenger</span>
+
+                                    </div>
+
+                                </div>
+
+
+                                <!-- SEAT MAP PRICES -->
+
+                                <div class="seat-map-price-guide">
+
+                                    <div>
+
+                                        <span>Standard seat</span>
+
+                                        <strong id="standard-seat-price">
+                                            MYR 0.00
+                                        </strong>
+
+                                    </div>
+
+                                    <div>
+
+                                        <span>Preferred seat</span>
+
+                                        <strong id="preferred-seat-price">
+                                            MYR 0.00
+                                        </strong>
+
+                                    </div>
+
+                                </div>
+
+
+                                <!-- INTERACTIVE SEAT MAP -->
+
+                                <div class="seat-map-scroll"
+                                     tabindex="0"
+                                     role="region"
+                                     aria-label="Scrollable aircraft seat map">
+
+                                    <div class="aircraft-seat-map"
+                                         id="aircraft-seat-map">
+
+
+                                        <!-- AIRCRAFT NOSE -->
+
+                                        <div class="aircraft-nose"
+                                             aria-hidden="true">
+
+                                            <svg viewBox="0 0 320 100"
+                                                 xmlns="http://www.w3.org/2000/svg">
+
+                                                <path class="aircraft-nose-outline"
+                                                      d="M10 100 C15 55 80 5 160 5 C240 5 305 55 310 100 Z"/>
+
+                                                <path class="aircraft-cockpit-window"
+                                                      d="M115 35 Q160 15 205 35 L195 52 Q160 36 125 52 Z"/>
+
+                                            </svg>
+
+                                            <span>
+                                                Front of aircraft
+                                            </span>
+
+                                        </div>
+
+
+                                        <!-- CABIN -->
+
+                                        <div class="aircraft-cabin">
+
+                                            <div id="seat-cabin-label"
+                                                 class="seat-cabin-label">
+                                            </div>
+
+                                            <div id="seat-column-labels"
+                                                 class="seat-column-labels"
+                                                 aria-hidden="true">
+
+                                                <!-- Generated by JS -->
+
+                                            </div>
+
+                                            <div id="seat-map-rows"
+                                                 class="seat-map-rows"
+                                                 role="group"
+                                                 aria-label="Available aircraft seats">
+
+                                                <!-- Generated by JS -->
+
+                                            </div>
+
+                                        </div>
+
+
+                                        <!-- AIRCRAFT REAR -->
+
+                                        <div class="aircraft-rear"
+                                             aria-hidden="true">
+
+                                            <span>
+                                                End of selected cabin
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+
+                                <!-- SEAT MAP DISCLAIMER -->
+
+                                <p class="seat-map-disclaimer">
+
+                                    Seat maps are illustrative
+                                    and are not drawn to scale.
+                                    Preferred seats do not guarantee
+                                    additional legroom.
+
+                                </p>
+
+
+                                <!-- SELECTED SEAT INFORMATION -->
+
+                                <div class="selected-seat-panel">
+
+                                    <div class="selected-seat-details">
+
+                                        <span class="eyebrow">
+                                            CURRENT PASSENGER
+                                        </span>
+
+                                        <h4 id="selected-passenger-name">
+                                            Passenger
+                                        </h4>
+
+                                        <p id="selected-seat-description">
+                                            No seat selected
+                                        </p>
+
+                                    </div>
+
+                                    <div class="selected-seat-number">
+
+                                        <span>Seat</span>
+
+                                        <strong id="selected-seat-number">
+                                            &mdash;
+                                        </strong>
+
+                                    </div>
+
+                                    <div class="selected-seat-cost">
+
+                                        <span>Seat fee</span>
+
+                                        <strong id="selected-seat-price">
+                                            MYR 0.00
+                                        </strong>
+
+                                    </div>
+
+                                </div>
+
+
+                                <!-- SEAT ACTIONS -->
+
+                                <div class="seat-map-actions">
+
+                                    <button type="button"
+                                            id="remove-seat"
+                                            class="btn btn-outline"
+                                            disabled>
+
+                                        Remove selection
+
+                                    </button>
+
+                                    <button type="button"
+                                            id="auto-assign-seat"
+                                            class="btn btn-secondary">
+
+                                        Assign automatically
+
+                                    </button>
+
+                                </div>
+
+                                <p id="seat-announcement"
+                                   class="sr-only"
+                                   role="status"
+                                   aria-live="polite"
+                                   aria-atomic="true">
+                                </p>
+
+                            </section>
+
+
+                            <!-- AUTOMATIC ASSIGNMENT -->
+
+                            <section class="seat-auto-assignment">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#info"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <h3>
+                                        Prefer not to choose a seat?
+                                    </h3>
+
+                                    <p>
+                                        You can receive a complimentary
+                                        automatic seat assignment.
+                                        Passengers travelling together
+                                        are not guaranteed adjacent seats.
+                                    </p>
+
+                                    <button type="button"
+                                            id="auto-assign-all"
+                                            class="btn btn-outline">
+
+                                        Assign all remaining seats
+
+                                    </button>
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- NEXT SECTION -->
+
+                            <div class="seat-panel-actions">
+
+                                <button type="button"
+                                        id="continue-to-extras"
+                                        class="btn btn-primary btn-lg">
+
+                                    Continue to additional services
+
+                                    <svg class="icon"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                                    </svg>
+
+                                </button>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- ADDITIONAL SERVICES PANEL -->
+
+                        <section id="extras-panel"
+                                 role="tabpanel"
+                                 aria-labelledby="extras-tab"
+                                 hidden>
+
+
+                            <!-- EXTRAS FLIGHT SELECTOR -->
+
+                            <section class="seat-card">
+
+                                <div class="seat-card-header">
+
+                                    <svg class="icon icon-lg"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#plane"></use>
+
+                                    </svg>
+
+                                    <div>
+
+                                        <h3>Select your flight</h3>
+
+                                        <p>
+                                            Personalise additional
+                                            services for each segment.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="seat-card-body">
+
+                                    <div id="extras-segment-list"
+                                         class="seat-segment-list"
+                                         role="group"
+                                         aria-label="Flight segments">
+
+                                        <!-- Generated by JS -->
+
+                                    </div>
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- EXTRAS PASSENGER SELECTOR -->
+
+                            <section class="seat-card">
+
+                                <div class="seat-card-header">
+
+                                    <svg class="icon icon-lg"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#users"></use>
+
+                                    </svg>
+
+                                    <div>
+
+                                        <h3>Select a passenger</h3>
+
+                                        <p>
+                                            Manage services for
+                                            each traveller.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="seat-card-body">
+
+                                    <div id="extras-passenger-list"
+                                         class="seat-passenger-list"
+                                         role="group"
+                                         aria-label="Passengers">
+
+                                        <!-- Generated by JS -->
+
+                                    </div>
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- EXTRA BAGGAGE -->
+
+                            <section class="seat-card extras-service-card">
+
+                                <div class="seat-card-header">
+
+                                    <svg class="icon icon-lg"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#luggage"></use>
+
+                                    </svg>
+
+                                    <div>
+
+                                        <h3>Extra checked baggage</h3>
+
+                                        <p>
+                                            Bring more of what matters.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="seat-card-body">
+
+                                    <div class="extras-included-benefit">
+
+                                        <svg class="icon"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#check-circle"></use>
+
+                                        </svg>
+
+                                        <div>
+
+                                            <strong>
+                                                Included baggage allowance
+                                            </strong>
+
+                                            <p id="included-baggage">
+                                                0 kg checked baggage
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+                                    <fieldset class="extras-fieldset">
+
+                                        <legend>
+                                            Additional baggage allowance
+                                        </legend>
+
+                                        <div id="baggage-options"
+                                             class="extras-option-grid">
+
+                                            <!-- Generated by JS -->
+
+                                        </div>
+
+                                    </fieldset>
+
+                                    <div class="extras-service-total">
+
+                                        <div>
+
+                                            <span>
+                                                Total checked allowance
+                                            </span>
+
+                                            <strong id="total-baggage">
+                                                0 kg
+                                            </strong>
+
+                                        </div>
+
+                                        <div>
+
+                                            <span>
+                                                Additional fee
+                                            </span>
+
+                                            <strong id="baggage-price">
+                                                MYR 0.00
+                                            </strong>
+
+                                        </div>
+
+                                    </div>
+
+                                    <p class="form-hint">
+
+                                        Additional baggage is priced
+                                        per passenger, per flight
+                                        segment.
+
+                                    </p>
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- MEAL PREFERENCES -->
+
+                            <section class="seat-card extras-service-card">
+
+                                <div class="extras-service-image">
+
+                                    <img src="assets/images/services/dining.webp"
+                                         alt="Illustrative airline meal served on board"
+                                         loading="lazy">
+
+                                </div>
+
+                                <div class="seat-card-header">
+
+                                    <svg class="icon icon-lg"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#utensils"></use>
+
+                                    </svg>
+
+                                    <div>
+
+                                        <h3>Dining preferences</h3>
+
+                                        <p>
+                                            Enjoy a meal suited to
+                                            your preferences.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="seat-card-body">
+
+                                    <div class="extras-included-benefit">
+
+                                        <svg class="icon"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#check-circle"></use>
+
+                                        </svg>
+
+                                        <div>
+
+                                            <strong>
+                                                Complimentary dining
+                                            </strong>
+
+                                            <p>
+                                                Meal preferences are
+                                                available at no
+                                                additional charge.
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="meal-preference"
+                                               class="form-label">
+
+                                            Select meal preference
+
+                                        </label>
+
+                                        <select id="meal-preference"
+                                                class="form-control">
+
+                                            <!-- Generated by JS -->
+
+                                        </select>
+
+                                    </div>
+
+                                    <p id="meal-description"
+                                       class="extras-meal-description">
+                                    </p>
+
+                                    <div class="extras-service-total">
+
+                                        <span>Meal selection fee</span>
+
+                                        <strong id="meal-price">
+                                            MYR 0.00
+                                        </strong>
+
+                                    </div>
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- IN-FLIGHT WI-FI -->
+
+                            <section class="seat-card extras-service-card">
+
+                                <div class="extras-service-image">
+
+                                    <img src="assets/images/services/connectivity.webp"
+                                         alt="Illustrative in-flight connectivity experience"
+                                         loading="lazy">
+
+                                </div>
+
+                                <div class="seat-card-header">
+
+                                    <svg class="icon icon-lg"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#wifi"></use>
+
+                                    </svg>
+
+                                    <div>
+
+                                        <h3>Stay connected</h3>
+
+                                        <p>
+                                            Choose an in-flight
+                                            connectivity package.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="seat-card-body">
+
+                                    <fieldset class="extras-fieldset">
+
+                                        <legend>
+                                            Wi-Fi packages
+                                        </legend>
+
+                                        <div id="wifi-options"
+                                             class="extras-wifi-options">
+
+                                            <!-- Generated by JS -->
+
+                                        </div>
+
+                                    </fieldset>
+
+                                    <div class="extras-service-total">
+
+                                        <span>Connectivity fee</span>
+
+                                        <strong id="wifi-price">
+                                            MYR 0.00
+                                        </strong>
+
+                                    </div>
+
+                                    <p class="form-hint">
+
+                                        Connectivity packages are
+                                        simulated and do not provide
+                                        actual internet access.
+
+                                    </p>
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- RESET EXTRAS -->
+
+                            <div class="extras-reset-section">
+
+                                <button type="button"
+                                        id="reset-passenger-extras"
+                                        class="btn btn-outline">
+
+                                    Reset extras for this passenger
+
+                                </button>
+
+                            </div>
+
+
+                            <!-- EXTRAS ACTIONS -->
+
+                            <div class="seat-panel-actions">
+
+                                <button type="button"
+                                        id="back-to-seats"
+                                        class="btn btn-outline">
+
+                                    Back to seat selection
+
+                                </button>
+
+                                <button type="button"
+                                        id="review-extras"
+                                        class="btn btn-primary btn-lg">
+
+                                    Review booking
+
+                                    <svg class="icon"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                                    </svg>
+
+                                </button>
+
+                            </div>
+
+                        </section>
+
+                    </div>
+
+
+                    <!-- BOOKING SUMMARY SIDEBAR -->
+
+                    <aside class="seat-booking-sidebar"
+                           aria-label="Booking price summary">
+
+                        <div class="passenger-summary-card">
+
+                            <div class="passenger-summary-heading">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#ticket"></use>
+
+                                </svg>
+
+                                <h3>Your booking</h3>
+
+                            </div>
+
+
+                            <!-- FLIGHT SUMMARY -->
+
+                            <div class="seat-sidebar-journey">
+
+                                <div id="sidebar-outbound"
+                                     class="seat-sidebar-flight">
+
+                                    <!-- Generated by JS -->
+
+                                </div>
+
+                                <div id="sidebar-inbound"
+                                     class="seat-sidebar-flight"
+                                     hidden>
+
+                                    <!-- Generated by JS -->
+
+                                </div>
+
+                                <p id="sidebar-passenger-count"></p>
+
+                            </div>
+
+
+                            <!-- SEAT SUMMARY -->
+
+                            <div class="seat-sidebar-section">
+
+                                <div class="seat-sidebar-section-heading">
+
+                                    <h4>Seat assignments</h4>
+
+                                    <span id="seat-completion-count">
+                                        0 / 0
+                                    </span>
+
+                                </div>
+
+                                <progress id="seat-completion-progress"
+                                          class="seat-completion-progress"
+                                          value="0"
+                                          max="1"
+                                          aria-label="Seat assignment progress">
+
+                                    0%
+
+                                </progress>
+
+                                <div id="seat-assignment-summary"
+                                     class="seat-assignment-summary">
+
+                                    <!-- Generated by JS -->
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- ADDITIONAL SERVICES SUMMARY -->
+
+                            <div class="seat-sidebar-section">
+
+                                <h4>Additional services</h4>
+
+                                <div id="extras-selection-summary"
+                                     class="extras-selection-summary">
+
+                                    <p>
+                                        No additional services selected.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- PRICE BREAKDOWN -->
+
+                            <div class="passenger-price-breakdown">
+
+                                <h4>Price breakdown</h4>
+
+                                <div class="passenger-price-row">
+
+                                    <span>Flight fares</span>
+
+                                    <strong id="base-flight-total">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row">
+
+                                    <span>Seat selection</span>
+
+                                    <strong id="seat-fees-total">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row">
+
+                                    <span>Extra baggage</span>
+
+                                    <strong id="baggage-fees-total">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row">
+
+                                    <span>Meal preferences</span>
+
+                                    <strong id="meal-fees-total">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row">
+
+                                    <span>In-flight Wi-Fi</span>
+
+                                    <strong id="wifi-fees-total">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row">
+
+                                    <span>Taxes and fees</span>
+
+                                    <strong>Included</strong>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- TOTAL -->
+
+                            <div class="passenger-summary-total">
+
+                                <span>Total for all passengers</span>
+
+                                <strong id="final-booking-total">
+                                    MYR 0.00
+                                </strong>
+
+                                <small>
+                                    Including simulated taxes
+                                    and selected services.
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- SUPPORT -->
+
+                        <div class="passenger-support-card">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#headphones"></use>
+
+                            </svg>
+
+                            <h3>Need assistance?</h3>
+
+                            <p>
+                                Learn more about our baggage
+                                allowances, cabin experience
+                                and additional services.
+                            </p>
+
+                            <a href="baggage.html"
+                               class="text-link">
+
+                                Baggage information
+
+                            </a>
+
+                            <a href="help.html"
+                               class="text-link">
+
+                                Help &amp; Support
+
+                            </a>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+
+                <!-- ERROR MESSAGE -->
+
+                <div id="seat-form-error"
+                     class="alert alert-error"
+                     role="alert"
+                     tabindex="-1"
+                     hidden>
+                </div>
+
+
+                <!-- BOTTOM NAVIGATION -->
+
+                <div class="seat-bottom-navigation">
+
+                    <a href="passenger-details.html"
+                       class="btn btn-outline">
+
+                        Back to passenger details
+
+                    </a>
+
+                    <button type="button"
+                            id="skip-to-review"
+                            class="seat-text-button">
+
+                        Skip remaining optional selections
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STICKY BOOKING BAR -->
+
+    <section id="seat-booking-bar"
+             class="booking-selection-bar"
+             aria-label="Booking total"
+             hidden>
+
+        <div class="container booking-selection-inner">
+
+            <div class="booking-selection-information">
+
+                <span id="seat-booking-status"
+                      class="booking-selection-status">
+
+                    Personalise your journey
+
+                </span>
+
+                <span id="seat-booking-description"
+                      class="booking-selection-description">
+
+                    Seats and additional services
+
+                </span>
+
+            </div>
+
+            <div class="booking-selection-price">
+
+                <span>Total for all passengers</span>
+
+                <strong id="sticky-booking-total"
+                        aria-live="polite">
+
+                    MYR 0.00
+
+                </strong>
+
+                <small>Taxes included</small>
+
+            </div>
+
+            <button type="button"
+                    id="continue-booking"
+                    class="btn btn-primary btn-lg">
+
+                <span id="continue-booking-label">
+                    Continue to extras
+                </span>
+
+                <svg class="icon"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                </svg>
+
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FLIGHT SEGMENT TEMPLATE -->
+
+<template id="seat-segment-template">
+
+    <button type="button"
+            class="seat-segment-button"
+            aria-pressed="false">
+
+        <span class="seat-segment-direction"
+              data-field="direction">
+        </span>
+
+        <span class="seat-segment-route">
+
+            <strong data-field="origin"></strong>
+
+            <svg class="icon icon-sm"
+                 aria-hidden="true">
+
+                <use href="assets/icons/icons.svg#plane"></use>
+
+            </svg>
+
+            <strong data-field="destination"></strong>
+
+        </span>
+
+        <span class="seat-segment-flight"
+              data-field="flight-number">
+        </span>
+
+        <span class="seat-segment-date"
+              data-field="date">
+        </span>
+
+        <span class="seat-segment-aircraft"
+              data-field="aircraft">
+        </span>
+
+        <span class="seat-segment-status"
+              data-field="status">
+        </span>
+
+    </button>
+
+</template>
+
+
+<!-- PASSENGER SELECTOR TEMPLATE -->
+
+<template id="seat-passenger-template">
+
+    <button type="button"
+            class="seat-passenger-button"
+            aria-pressed="false">
+
+        <span class="seat-passenger-icon">
+
+            <svg class="icon"
+                 aria-hidden="true">
+
+                <use href="assets/icons/icons.svg#user"></use>
+
+            </svg>
+
+        </span>
+
+        <span class="seat-passenger-information">
+
+            <strong data-field="name"></strong>
+
+            <small data-field="description"></small>
+
+        </span>
+
+        <span class="seat-passenger-assignment"
+              data-field="assignment">
+        </span>
+
+    </button>
+
+</template>
+
+
+<!-- INDIVIDUAL SEAT TEMPLATE -->
+
+<template id="aircraft-seat-template">
+
+    <button type="button"
+            class="aircraft-seat"
+            aria-pressed="false">
+
+        <svg class="icon"
+             aria-hidden="true">
+
+            <use href="assets/icons/icons.svg#armchair"></use>
+
+        </svg>
+
+        <span class="aircraft-seat-label"
+              data-field="seat-number">
+        </span>
+
+    </button>
+
+</template>
+
+
+<!-- SEAT ROW TEMPLATE -->
+
+<template id="aircraft-row-template">
+
+    <div class="aircraft-seat-row">
+
+        <span class="aircraft-row-number"
+              data-field="row-number"
+              aria-hidden="true">
+        </span>
+
+        <div class="aircraft-row-seats"
+             data-field="seats">
+
+            <!-- Seat groups and aisles generated by JS -->
+
+        </div>
+
+        <span class="aircraft-row-number"
+              data-field="row-number-end"
+              aria-hidden="true">
+        </span>
+
+    </div>
+
+</template>
+
+
+<!-- BAGGAGE OPTION TEMPLATE -->
+
+<template id="baggage-option-template">
+
+    <label class="extras-option-card">
+
+        <input type="radio"
+               name="extra-baggage">
+
+        <span class="extras-option-content">
+
+            <strong data-field="label"></strong>
+
+            <small data-field="description"></small>
+
+            <span class="extras-option-price"
+                  data-field="price">
+            </span>
+
+        </span>
+
+    </label>
+
+</template>
+
+
+<!-- WI-FI OPTION TEMPLATE -->
+
+<template id="wifi-option-template">
+
+    <label class="extras-wifi-option">
+
+        <input type="radio"
+               name="wifi-package">
+
+        <span class="extras-wifi-content">
+
+            <span class="extras-wifi-heading">
+
+                <strong data-field="name"></strong>
+
+                <strong data-field="price"></strong>
+
+            </span>
+
+            <small data-field="description"></small>
+
+        </span>
+
+    </label>
+
+</template>
+
+
+<!-- SIDEBAR FLIGHT TEMPLATE -->
+
+<template id="seat-sidebar-flight-template">
+
+    <div class="seat-sidebar-flight-content">
+
+        <span class="seat-sidebar-direction"
+              data-field="direction">
+        </span>
+
+        <div class="seat-sidebar-route">
+
+            <strong data-field="origin"></strong>
+
+            <svg class="icon"
+                 aria-hidden="true">
+
+                <use href="assets/icons/icons.svg#plane"></use>
+
+            </svg>
+
+            <strong data-field="destination"></strong>
+
+        </div>
+
+        <p data-field="date"></p>
+
+        <p data-field="cabin-fare"></p>
+
+        <p data-field="flight-numbers"></p>
+
+    </div>
+
+</template>
+
+
+<!-- SEAT ASSIGNMENT SUMMARY TEMPLATE -->
+
+<template id="seat-assignment-template">
+
+    <div class="seat-assignment-row">
+
+        <div>
+
+            <strong data-field="passenger"></strong>
+
+            <small data-field="flight"></small>
+
+        </div>
+
+        <div class="seat-assignment-value">
+
+            <strong data-field="seat"></strong>
+
+            <small data-field="price"></small>
+
+        </div>
+
+    </div>
+
+</template>
+
+
+<!-- EXTRAS SUMMARY TEMPLATE -->
+
+<template id="extras-summary-template">
+
+    <div class="extras-summary-row">
+
+        <div>
+
+            <strong data-field="service"></strong>
+
+            <small data-field="details"></small>
+
+        </div>
+
+        <strong data-field="price"></strong>
+
+    </div>
+
+</template>
+
+
+<!-- AUTOMATIC ASSIGNMENT CONFIRMATION -->
+
+<dialog id="auto-assignment-dialog"
+        class="seat-dialog"
+        aria-labelledby="auto-assignment-title">
+
+    <div class="seat-dialog-content">
+
+        <svg class="icon icon-xl"
+             aria-hidden="true">
+
+            <use href="assets/icons/icons.svg#armchair"></use>
+
+        </svg>
+
+        <h2 id="auto-assignment-title">
+            Automatic seat assignment
+        </h2>
+
+        <p id="auto-assignment-message">
+
+            Available standard seats will be assigned
+            to passengers without a selected seat,
+            at no additional charge.
+
+        </p>
+
+        <p>
+
+            Existing seat selections will be retained.
+            Adjacent seats are not guaranteed.
+
+        </p>
+
+        <div class="seat-dialog-actions">
+
+            <button type="button"
+                    id="cancel-auto-assignment"
+                    class="btn btn-outline">
+
+                Cancel
+
+            </button>
+
+            <button type="button"
+                    id="confirm-auto-assignment"
+                    class="btn btn-primary">
+
+                Confirm assignment
+
+            </button>
+
+        </div>
+
+    </div>
+
+</dialog>
+
+
+<!-- SHARED FOOTER -->
+
+<footer id="site-footer">
+
+    <p>
+        Velora Airways — Every Journey, Elevated.
+    </p>
+
+    <p>
+        Fictional airline created for academic purposes.
+    </p>
+
+</footer>
+
+</body>
+</html>

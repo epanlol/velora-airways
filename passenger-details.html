@@ -1,0 +1,1288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Enter your passenger and contact details for your Velora Airways journey.">
+
+    <title>Passenger Details | Velora Airways</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assets/logos/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link rel="stylesheet" href="css/booking-pages.css">
+    <link rel="stylesheet" href="css/flight-results.css">
+    <link rel="stylesheet" href="css/passenger-details.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/flight-engine.js" defer></script>
+    <script src="js/passenger-details.js" defer></script>
+
+</head>
+
+<body class="passenger-details-page">
+
+<a href="#main-content" class="skip-link">
+    Skip to main content
+</a>
+
+
+<!-- SHARED HEADER -->
+
+<header id="site-header">
+
+    <nav class="fallback-navigation"
+         aria-label="Main navigation">
+
+        <a href="index.html">Velora Airways</a>
+        <a href="book.html">Book a flight</a>
+        <a href="help.html">Help &amp; Support</a>
+
+    </nav>
+
+</header>
+
+
+<main id="main-content" tabindex="-1">
+
+
+    <!-- BOOKING PROGRESS -->
+
+    <section class="booking-progress-section">
+
+        <div class="container">
+
+            <nav aria-label="Booking progress">
+
+                <ol class="booking-progress">
+
+                    <li class="progress-step is-complete">
+
+                        <span class="progress-number">
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#check-circle"></use>
+
+                            </svg>
+
+                        </span>
+
+                        <span class="progress-label">
+                            Select flights
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step is-current"
+                        aria-current="step">
+
+                        <span class="progress-number">2</span>
+
+                        <span class="progress-label">
+                            Passenger details
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step">
+
+                        <span class="progress-number">3</span>
+
+                        <span class="progress-label">
+                            Seats &amp; extras
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step">
+
+                        <span class="progress-number">4</span>
+
+                        <span class="progress-label">
+                            Review booking
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step">
+
+                        <span class="progress-number">5</span>
+
+                        <span class="progress-label">
+                            Confirmation
+                        </span>
+
+                    </li>
+
+                </ol>
+
+            </nav>
+
+        </div>
+
+    </section>
+
+
+    <!-- JOURNEY BANNER -->
+
+    <section class="results-journey-banner">
+
+        <div class="container results-journey-inner">
+
+            <div class="results-journey-content">
+
+                <span class="results-eyebrow">
+                    YOUR JOURNEY
+                </span>
+
+                <h1 id="journey-title">
+                    Passenger details
+                </h1>
+
+                <div class="journey-meta">
+
+                    <span id="journey-dates"></span>
+
+                    <span class="journey-meta-separator"
+                          aria-hidden="true">
+                        &bull;
+                    </span>
+
+                    <span id="journey-passengers"></span>
+
+                    <span class="journey-meta-separator"
+                          aria-hidden="true">
+                        &bull;
+                    </span>
+
+                    <span id="journey-cabin"></span>
+
+                </div>
+
+            </div>
+
+            <a href="book.html"
+               id="change-flights"
+               class="btn btn-white">
+
+                Change flights
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- PASSENGER DETAILS CONTENT -->
+
+    <section class="passenger-main-section">
+
+        <div class="container">
+
+
+            <!-- LOADING STATE -->
+
+            <div id="passenger-loading"
+                 class="results-state"
+                 role="status"
+                 aria-live="polite">
+
+                <div class="results-spinner"
+                     aria-hidden="true">
+                </div>
+
+                <h2>Preparing your booking</h2>
+
+                <p>
+                    Please wait while we retrieve
+                    your selected journey.
+                </p>
+
+            </div>
+
+
+            <!-- ERROR STATE -->
+
+            <div id="passenger-error"
+                 class="results-state results-error-state"
+                 role="alert"
+                 hidden>
+
+                <svg class="icon icon-xl"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#info"></use>
+
+                </svg>
+
+                <h2>Booking unavailable</h2>
+
+                <p id="passenger-error-message"></p>
+
+                <a href="book.html"
+                   class="btn btn-primary">
+
+                    Start a new booking
+
+                </a>
+
+            </div>
+
+
+            <!-- PASSENGER INTERFACE -->
+
+            <div id="passenger-interface" hidden>
+
+                <div class="passenger-page-heading">
+
+                    <span class="eyebrow">
+                        STEP 2 OF 5
+                    </span>
+
+                    <h2>Who's travelling?</h2>
+
+                    <p>
+                        Enter the details of everyone
+                        travelling on this booking.
+                    </p>
+
+                </div>
+
+
+                <!-- SIMULATION NOTICE -->
+
+                <div class="passenger-demo-notice">
+
+                    <svg class="icon icon-lg"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#shield-check"></use>
+
+                    </svg>
+
+                    <div>
+
+                        <strong>Academic booking simulation</strong>
+
+                        <p>
+                            Please use fictional passenger and
+                            contact information. Do not enter
+                            real passport numbers, identification
+                            numbers or other sensitive personal data.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MAIN LAYOUT -->
+
+                <div class="passenger-layout">
+
+
+                    <!-- PASSENGER FORM -->
+
+                    <form id="passenger-form"
+                          class="passenger-form"
+                          novalidate>
+
+
+                        <!-- PERSONAL INFORMATION -->
+
+                        <div class="passenger-section-heading">
+
+                            <h3>Passenger information</h3>
+
+                            <p>
+                                Fields marked with an asterisk
+                                (*) are required.
+                            </p>
+
+                        </div>
+
+                        <div id="passenger-list">
+
+                            <!-- Passenger forms generated by JS -->
+
+                        </div>
+
+
+                        <!-- CONTACT INFORMATION -->
+
+                        <section class="passenger-card">
+
+                            <div class="passenger-card-header">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#mail"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <h3>Contact information</h3>
+
+                                    <p>
+                                        Contact details for
+                                        this simulated reservation.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="passenger-card-body">
+
+                                <div class="passenger-fields-grid">
+
+                                    <div class="form-group">
+
+                                        <label for="contact-email"
+                                               class="form-label">
+
+                                            Email address
+                                            <span class="required">*</span>
+
+                                        </label>
+
+                                        <input type="email"
+                                               id="contact-email"
+                                               name="contactEmail"
+                                               class="form-control"
+                                               placeholder="traveller@example.com"
+                                               maxlength="254"
+                                               autocomplete="off"
+                                               required>
+
+                                        <small class="form-error"
+                                               id="contact-email-error"
+                                               hidden>
+                                        </small>
+
+                                    </div>
+
+
+                                    <div class="form-group">
+
+                                        <label for="confirm-email"
+                                               class="form-label">
+
+                                            Confirm email address
+                                            <span class="required">*</span>
+
+                                        </label>
+
+                                        <input type="email"
+                                               id="confirm-email"
+                                               name="confirmEmail"
+                                               class="form-control"
+                                               placeholder="Re-enter email address"
+                                               maxlength="254"
+                                               autocomplete="off"
+                                               required>
+
+                                        <small class="form-error"
+                                               id="confirm-email-error"
+                                               hidden>
+                                        </small>
+
+                                    </div>
+
+
+                                    <div class="form-group">
+
+                                        <label for="contact-country-code"
+                                               class="form-label">
+
+                                            Country calling code
+                                            <span class="required">*</span>
+
+                                        </label>
+
+                                        <select id="contact-country-code"
+                                                name="countryCode"
+                                                class="form-control"
+                                                required>
+
+                                            <option value="+60">
+                                                Malaysia (+60)
+                                            </option>
+
+                                            <option value="+65">
+                                                Singapore (+65)
+                                            </option>
+
+                                            <option value="+62">
+                                                Indonesia (+62)
+                                            </option>
+
+                                            <option value="+66">
+                                                Thailand (+66)
+                                            </option>
+
+                                            <option value="+63">
+                                                Philippines (+63)
+                                            </option>
+
+                                            <option value="+84">
+                                                Vietnam (+84)
+                                            </option>
+
+                                            <option value="+81">
+                                                Japan (+81)
+                                            </option>
+
+                                            <option value="+82">
+                                                South Korea (+82)
+                                            </option>
+
+                                            <option value="+86">
+                                                China (+86)
+                                            </option>
+
+                                            <option value="+852">
+                                                Hong Kong (+852)
+                                            </option>
+
+                                            <option value="+886">
+                                                Taiwan (+886)
+                                            </option>
+
+                                            <option value="+91">
+                                                India (+91)
+                                            </option>
+
+                                            <option value="+960">
+                                                Maldives (+960)
+                                            </option>
+
+                                            <option value="+971">
+                                                United Arab Emirates (+971)
+                                            </option>
+
+                                            <option value="+974">
+                                                Qatar (+974)
+                                            </option>
+
+                                            <option value="+966">
+                                                Saudi Arabia (+966)
+                                            </option>
+
+                                            <option value="+90">
+                                                Türkiye (+90)
+                                            </option>
+
+                                            <option value="+61">
+                                                Australia (+61)
+                                            </option>
+
+                                            <option value="+64">
+                                                New Zealand (+64)
+                                            </option>
+
+                                            <option value="+44">
+                                                United Kingdom (+44)
+                                            </option>
+
+                                            <option value="+33">
+                                                France (+33)
+                                            </option>
+
+                                            <option value="+49">
+                                                Germany (+49)
+                                            </option>
+
+                                            <option value="+31">
+                                                Netherlands (+31)
+                                            </option>
+
+                                            <option value="+1">
+                                                United States / Canada (+1)
+                                            </option>
+
+                                            <option value="other">
+                                                Other
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+
+                                    <div class="form-group">
+
+                                        <label for="contact-phone"
+                                               class="form-label">
+
+                                            Mobile number
+                                            <span class="required">*</span>
+
+                                        </label>
+
+                                        <input type="tel"
+                                               id="contact-phone"
+                                               name="contactPhone"
+                                               class="form-control"
+                                               placeholder="Enter fictional number"
+                                               maxlength="20"
+                                               autocomplete="off"
+                                               required>
+
+                                        <small class="form-error"
+                                               id="contact-phone-error"
+                                               hidden>
+                                        </small>
+
+                                    </div>
+
+
+                                    <div class="form-group passenger-field-full"
+                                         id="custom-country-code-field"
+                                         hidden>
+
+                                        <label for="custom-country-code"
+                                               class="form-label">
+
+                                            Other calling code
+                                            <span class="required">*</span>
+
+                                        </label>
+
+                                        <input type="tel"
+                                               id="custom-country-code"
+                                               name="customCountryCode"
+                                               class="form-control"
+                                               placeholder="+000"
+                                               maxlength="5"
+                                               disabled>
+
+                                        <small class="form-error"
+                                               id="custom-country-code-error"
+                                               hidden>
+                                        </small>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="passenger-information-note">
+
+                                    <svg class="icon"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#info"></use>
+
+                                    </svg>
+
+                                    <p>
+                                        No actual booking confirmation,
+                                        email or SMS will be sent.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- ACKNOWLEDGEMENT -->
+
+                        <section class="passenger-card">
+
+                            <div class="passenger-card-header">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#shield-check"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <h3>Before you continue</h3>
+
+                                    <p>
+                                        Review your passenger information.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="passenger-card-body">
+
+                                <label class="passenger-checkbox">
+
+                                    <input type="checkbox"
+                                           id="details-confirmed"
+                                           name="detailsConfirmed"
+                                           required>
+
+                                    <span>
+
+                                        I confirm that the information
+                                        entered is correct for this
+                                        simulated booking.
+
+                                    </span>
+
+                                </label>
+
+                                <label class="passenger-checkbox">
+
+                                    <input type="checkbox"
+                                           id="simulation-confirmed"
+                                           name="simulationConfirmed"
+                                           required>
+
+                                    <span>
+
+                                        I understand that Velora Airways
+                                        is a fictional airline and that
+                                        this reservation does not create
+                                        a real ticket.
+
+                                    </span>
+
+                                </label>
+
+                                <small class="form-error"
+                                       id="acknowledgement-error"
+                                       hidden>
+                                </small>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- FORM VALIDATION SUMMARY -->
+
+                        <div id="passenger-form-error"
+                             class="alert alert-error"
+                             role="alert"
+                             tabindex="-1"
+                             hidden>
+
+                            Please review the highlighted fields
+                            before continuing.
+
+                        </div>
+
+
+                        <!-- FORM ACTIONS -->
+
+                        <div class="passenger-form-actions">
+
+                            <a href="book.html"
+                               id="back-to-flights"
+                               class="btn btn-outline">
+
+                                Back to flights
+
+                            </a>
+
+                            <button type="submit"
+                                    id="continue-to-seats"
+                                    class="btn btn-primary btn-lg">
+
+                                Continue to seats &amp; extras
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                                </svg>
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+
+                    <!-- JOURNEY SUMMARY SIDEBAR -->
+
+                    <aside class="passenger-sidebar"
+                           aria-label="Booking summary">
+
+                        <div class="passenger-summary-card">
+
+                            <div class="passenger-summary-heading">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#ticket"></use>
+
+                                </svg>
+
+                                <h3>Your journey</h3>
+
+                            </div>
+
+
+                            <!-- OUTBOUND SUMMARY -->
+
+                            <div id="outbound-summary"
+                                 class="passenger-journey-summary">
+
+                                <!-- Generated by JavaScript -->
+
+                            </div>
+
+
+                            <!-- RETURN SUMMARY -->
+
+                            <div id="inbound-summary"
+                                 class="passenger-journey-summary"
+                                 hidden>
+
+                                <!-- Generated by JavaScript -->
+
+                            </div>
+
+
+                            <!-- PRICE BREAKDOWN -->
+
+                            <div class="passenger-price-breakdown">
+
+                                <h4>Price breakdown</h4>
+
+                                <div class="passenger-price-row">
+
+                                    <span>Outbound fare</span>
+
+                                    <strong id="outbound-price">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row"
+                                     id="inbound-price-row"
+                                     hidden>
+
+                                    <span>Return fare</span>
+
+                                    <strong id="inbound-price">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row">
+
+                                    <span>Passengers</span>
+
+                                    <strong id="summary-passengers">
+                                        1
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row">
+
+                                    <span>Taxes and fees</span>
+
+                                    <strong>Included</strong>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- TOTAL PRICE -->
+
+                            <div class="passenger-summary-total">
+
+                                <span>Total for all passengers</span>
+
+                                <strong id="booking-total">
+                                    MYR 0.00
+                                </strong>
+
+                                <small>
+                                    Including simulated taxes.
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- SUPPORT CARD -->
+
+                        <div class="passenger-support-card">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#headphones"></use>
+
+                            </svg>
+
+                            <h3>Need assistance?</h3>
+
+                            <p>
+                                Find information about passenger
+                                requirements and travelling
+                                with Velora Airways.
+                            </p>
+
+                            <a href="help.html"
+                               class="text-link">
+
+                                Help &amp; Support
+
+                            </a>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- PASSENGER FORM TEMPLATE -->
+
+<template id="passenger-template">
+
+    <section class="passenger-card"
+             data-passenger-card>
+
+        <div class="passenger-card-header">
+
+            <svg class="icon icon-lg"
+                 aria-hidden="true">
+
+                <use href="assets/icons/icons.svg#user"></use>
+
+            </svg>
+
+            <div>
+
+                <h3 data-field="passenger-heading">
+                    Passenger
+                </h3>
+
+                <p data-field="passenger-description">
+                    Adult passenger
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="passenger-card-body">
+
+            <div class="passenger-fields-grid">
+
+
+                <!-- TITLE -->
+
+                <div class="form-group">
+
+                    <label class="form-label"
+                           data-label="title">
+
+                        Title
+                        <span class="required">*</span>
+
+                    </label>
+
+                    <select class="form-control"
+                            data-input="title"
+                            required>
+
+                        <option value="">Select title</option>
+                        <option value="Mr">Mr</option>
+                        <option value="Ms">Ms</option>
+                        <option value="Mrs">Mrs</option>
+                        <option value="Mx">Mx</option>
+                        <option value="Dr">Dr</option>
+
+                    </select>
+
+                    <small class="form-error"
+                           data-error="title"
+                           hidden>
+                    </small>
+
+                </div>
+
+
+                <!-- NATIONALITY -->
+
+                <div class="form-group">
+
+                    <label class="form-label"
+                           data-label="nationality">
+
+                        Nationality
+                        <span class="required">*</span>
+
+                    </label>
+
+                    <select class="form-control"
+                            data-input="nationality"
+                            required>
+
+                        <option value="">
+                            Select nationality
+                        </option>
+
+                        <!-- Options generated by JavaScript -->
+
+                    </select>
+
+                    <small class="form-error"
+                           data-error="nationality"
+                           hidden>
+                    </small>
+
+                </div>
+
+
+                <!-- GIVEN NAME -->
+
+                <div class="form-group">
+
+                    <label class="form-label"
+                           data-label="givenName">
+
+                        Given name(s)
+                        <span class="required">*</span>
+
+                    </label>
+
+                    <input type="text"
+                           class="form-control"
+                           data-input="givenName"
+                           placeholder="Enter given name(s)"
+                           maxlength="80"
+                           autocomplete="off"
+                           required>
+
+                    <small class="form-error"
+                           data-error="givenName"
+                           hidden>
+                    </small>
+
+                </div>
+
+
+                <!-- SURNAME -->
+
+                <div class="form-group">
+
+                    <label class="form-label"
+                           data-label="surname">
+
+                        Surname
+
+                    </label>
+
+                    <input type="text"
+                           class="form-control"
+                           data-input="surname"
+                           placeholder="Enter surname, if applicable"
+                           maxlength="80"
+                           autocomplete="off">
+
+                    <small class="form-error"
+                           data-error="surname"
+                           hidden>
+                    </small>
+
+                </div>
+
+
+                <!-- DATE OF BIRTH -->
+
+                <div class="form-group">
+
+                    <label class="form-label"
+                           data-label="dateOfBirth">
+
+                        Date of birth
+                        <span class="required">*</span>
+
+                    </label>
+
+                    <input type="date"
+                           class="form-control"
+                           data-input="dateOfBirth"
+                           autocomplete="off"
+                           required>
+
+                    <small class="form-error"
+                           data-error="dateOfBirth"
+                           hidden>
+                    </small>
+
+                </div>
+
+
+                <!-- HORIZON MEMBERSHIP -->
+
+                <div class="form-group">
+
+                    <label class="form-label"
+                           data-label="membership">
+
+                        Horizon membership number
+
+                    </label>
+
+                    <input type="text"
+                           class="form-control"
+                           data-input="membership"
+                           placeholder="Optional"
+                           maxlength="20"
+                           autocomplete="off">
+
+                    <small class="form-hint">
+                        Enter a fictional membership number.
+                    </small>
+
+                    <small class="form-error"
+                           data-error="membership"
+                           hidden>
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <!-- PASSENGER NAME INFORMATION -->
+
+            <div class="passenger-information-note">
+
+                <svg class="icon"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#info"></use>
+
+                </svg>
+
+                <p>
+                    Use fictional names for this demonstration.
+                    Passengers without a surname may leave
+                    the surname field empty.
+                </p>
+
+            </div>
+
+
+            <!-- SPECIAL ASSISTANCE -->
+
+            <div class="passenger-assistance-section">
+
+                <h4>Special assistance</h4>
+
+                <p>
+                    Let us know if this passenger requires
+                    additional support during the journey.
+                </p>
+
+                <label class="passenger-checkbox">
+
+                    <input type="checkbox"
+                           data-input="assistanceRequested">
+
+                    <span>
+                        Request special assistance
+                    </span>
+
+                </label>
+
+                <div class="passenger-assistance-options"
+                     data-panel="assistance"
+                     hidden>
+
+                    <div class="form-group">
+
+                        <label class="form-label"
+                               data-label="assistanceType">
+
+                            Assistance type
+                            <span class="required">*</span>
+
+                        </label>
+
+                        <select class="form-control"
+                                data-input="assistanceType"
+                                disabled>
+
+                            <option value="">
+                                Select assistance type
+                            </option>
+
+                            <option value="wheelchair-airport">
+                                Wheelchair assistance at airport
+                            </option>
+
+                            <option value="wheelchair-steps">
+                                Assistance with aircraft steps
+                            </option>
+
+                            <option value="wheelchair-cabin">
+                                Assistance to aircraft seat
+                            </option>
+
+                            <option value="visual">
+                                Visual assistance
+                            </option>
+
+                            <option value="hearing">
+                                Hearing assistance
+                            </option>
+
+                            <option value="other">
+                                Other assistance
+                            </option>
+
+                        </select>
+
+                        <small class="form-error"
+                               data-error="assistanceType"
+                               hidden>
+                        </small>
+
+                    </div>
+
+                    <p class="form-hint">
+                        This request is for demonstration only.
+                        No actual assistance will be arranged.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</template>
+
+
+<!-- JOURNEY SUMMARY TEMPLATE -->
+
+<template id="journey-summary-template">
+
+    <div class="passenger-journey-content">
+
+        <span class="passenger-journey-label"
+              data-field="direction">
+        </span>
+
+        <div class="passenger-summary-route">
+
+            <div>
+
+                <strong data-field="origin"></strong>
+
+                <small data-field="origin-city"></small>
+
+            </div>
+
+            <svg class="icon"
+                 aria-hidden="true">
+
+                <use href="assets/icons/icons.svg#plane"></use>
+
+            </svg>
+
+            <div>
+
+                <strong data-field="destination"></strong>
+
+                <small data-field="destination-city"></small>
+
+            </div>
+
+        </div>
+
+        <p data-field="date"></p>
+
+        <p data-field="flight-time"></p>
+
+        <p data-field="flight-number"></p>
+
+        <div class="passenger-summary-fare">
+
+            <span data-field="cabin"></span>
+
+            <span aria-hidden="true">&bull;</span>
+
+            <span data-field="fare"></span>
+
+        </div>
+
+        <div class="passenger-summary-baggage">
+
+            <svg class="icon icon-sm"
+                 aria-hidden="true">
+
+                <use href="assets/icons/icons.svg#luggage"></use>
+
+            </svg>
+
+            <span data-field="baggage"></span>
+
+        </div>
+
+    </div>
+
+</template>
+
+
+<!-- SHARED FOOTER -->
+
+<footer id="site-footer">
+
+    <p>
+        Velora Airways — Every Journey, Elevated.
+    </p>
+
+    <p>
+        Fictional airline created for academic purposes.
+    </p>
+
+</footer>
+
+</body>
+</html>

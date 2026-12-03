@@ -1,0 +1,1764 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Discover Velora Airways, a fictional Malaysian
+          full-service airline connecting extraordinary destinations
+          with exceptional hospitality.">
+
+    <meta name="theme-color" content="#102D65">
+
+    <title>Velora Airways | Every Journey, Elevated.</title>
+
+    <!-- FAVICON -->
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assets/logos/favicon.svg">
+
+    <!-- STYLESHEETS -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/home.js" defer></script>
+    <script src="js/booking.js" defer></script>
+
+</head>
+
+<body>
+
+<!-- ACCESSIBILITY -->
+
+<a href="#main-content" class="skip-link">
+    Skip to main content
+</a>
+
+
+<!-- SHARED HEADER -->
+
+<header id="site-header">
+
+    <nav class="fallback-navigation"
+         aria-label="Basic navigation">
+
+        <a href="index.html">Home</a>
+        <a href="book.html">Book</a>
+        <a href="destinations.html">Explore</a>
+        <a href="economy.html">Experience</a>
+        <a href="baggage.html">Travel Info</a>
+        <a href="horizon.html">Horizon</a>
+        <a href="about.html">About Us</a>
+        <a href="help.html">Help &amp; Support</a>
+
+    </nav>
+
+</header>
+
+
+<main id="main-content" tabindex="-1">
+
+
+<!-- ==================================================
+     01. HERO SLIDESHOW
+     ================================================== -->
+
+<section class="home-hero"
+         id="home-hero"
+         aria-label="Featured promotions"
+         aria-roledescription="carousel">
+
+    <div class="hero-slides">
+
+
+        <!-- SLIDE 01 -->
+
+        <article class="hero-slide is-active"
+                 aria-roledescription="slide"
+                 aria-label="1 of 3">
+
+            <img src="assets/images/hero/hero-01.webp"
+                 alt="Passenger aircraft flying against a sunset sky"
+                 class="hero-image"
+                 fetchpriority="high">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-inner">
+
+                <div class="hero-content">
+
+                    <span class="hero-eyebrow">
+                        Welcome to Velora Airways
+                    </span>
+
+                    <h1>Every Journey, Elevated.</h1>
+
+                    <p>
+                        Discover a world of extraordinary
+                        experiences and a new standard of
+                        air travel.
+                    </p>
+
+                    <a href="about.html"
+                       class="btn btn-white btn-lg">
+
+                        Discover Velora
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- SLIDE 02 -->
+
+        <article class="hero-slide"
+                 aria-roledescription="slide"
+                 aria-label="2 of 3"
+                 hidden>
+
+            <img src="assets/images/hero/hero-02.webp"
+                 alt="Chureito Pagoda overlooking Mount Fuji
+                 during cherry blossom season"
+                 class="hero-image">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-inner">
+
+                <div class="hero-content">
+
+                    <span class="hero-eyebrow">
+                        Your world awaits
+                    </span>
+
+                    <h2>Discover the Extraordinary.</h2>
+
+                    <p>
+                        From iconic cities to unforgettable
+                        landscapes, your next adventure
+                        begins with us.
+                    </p>
+
+                    <a href="destinations.html"
+                       class="btn btn-white btn-lg">
+
+                        Explore destinations
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- SLIDE 03 -->
+
+        <article class="hero-slide hero-slide-split"
+                 aria-roledescription="slide"
+                 aria-label="3 of 3"
+                 hidden>
+
+            <img src="assets/images/hero/hero-03.webp"
+                 alt="Illustrative premium airline business class seat"
+                 class="hero-image">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-inner">
+
+                <div class="hero-content">
+
+                    <span class="hero-eyebrow">
+                        The Velora experience
+                    </span>
+
+                    <h2>A New Standard of Comfort.</h2>
+
+                    <p>
+                        Experience thoughtfully designed
+                        spaces and exceptional hospitality
+                        at every altitude.
+                    </p>
+
+                    <a href="business.html"
+                       class="btn btn-white btn-lg">
+
+                        Explore our cabins
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- SLIDESHOW CONTROLS -->
+
+    <div class="container hero-controls-container">
+
+        <div class="hero-controls">
+
+            <button type="button"
+                    class="hero-control"
+                    id="hero-previous"
+                    aria-label="Previous slide">
+
+                <svg viewBox="0 0 24 24"
+                     class="icon"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     aria-hidden="true">
+                    <path d="m15 18-6-6 6-6"/>
+                </svg>
+
+            </button>
+
+            <div class="hero-indicators"
+                 aria-label="Choose a slide">
+
+                <button type="button"
+                        class="hero-indicator is-active"
+                        data-slide="0"
+                        aria-label="Show slide 1"
+                        aria-current="true">
+                </button>
+
+                <button type="button"
+                        class="hero-indicator"
+                        data-slide="1"
+                        aria-label="Show slide 2"
+                        aria-current="false">
+                </button>
+
+                <button type="button"
+                        class="hero-indicator"
+                        data-slide="2"
+                        aria-label="Show slide 3"
+                        aria-current="false">
+                </button>
+
+            </div>
+
+            <button type="button"
+                    class="hero-control"
+                    id="hero-next"
+                    aria-label="Next slide">
+
+                <svg viewBox="0 0 24 24"
+                     class="icon"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     aria-hidden="true">
+                    <path d="m9 18 6-6-6-6"/>
+                </svg>
+
+            </button>
+
+            <button type="button"
+                    class="hero-control"
+                    id="hero-pause"
+                    aria-label="Pause slideshow">
+
+                <svg viewBox="0 0 24 24"
+                     class="icon"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     aria-hidden="true">
+                    <path d="M9 5v14M15 5v14"/>
+                </svg>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     02. FLOATING BOOKING PANEL
+     ================================================== -->
+
+<section class="home-booking-section"
+         aria-label="Plan and manage your journey">
+
+    <div class="container">
+
+        <div class="booking-widget">
+
+
+            <!-- BOOKING TABS -->
+
+            <div class="booking-tabs"
+                 role="tablist"
+                 aria-label="Travel services">
+
+                <button type="button"
+                        class="booking-tab is-active"
+                        id="tab-book"
+                        role="tab"
+                        aria-selected="true"
+                        aria-controls="panel-book"
+                        tabindex="0">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#plane"></use>
+                    </svg>
+
+                    <span>Book a flight</span>
+
+                </button>
+
+                <button type="button"
+                        class="booking-tab"
+                        id="tab-manage"
+                        role="tab"
+                        aria-selected="false"
+                        aria-controls="panel-manage"
+                        tabindex="-1">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#ticket"></use>
+                    </svg>
+
+                    <span>Manage booking</span>
+
+                </button>
+
+                <button type="button"
+                        class="booking-tab"
+                        id="tab-checkin"
+                        role="tab"
+                        aria-selected="false"
+                        aria-controls="panel-checkin"
+                        tabindex="-1">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#check-circle"></use>
+                    </svg>
+
+                    <span>Check-in</span>
+
+                </button>
+
+                <button type="button"
+                        class="booking-tab"
+                        id="tab-status"
+                        role="tab"
+                        aria-selected="false"
+                        aria-controls="panel-status"
+                        tabindex="-1">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#clock"></use>
+                    </svg>
+
+                    <span>Flight status</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- BOOK A FLIGHT -->
+
+            <div class="booking-panel"
+                 id="panel-book"
+                 role="tabpanel"
+                 aria-labelledby="tab-book">
+
+                <form id="flight-search-form"
+                      action="flight-results.html"
+                      method="get">
+
+                    <fieldset class="trip-type">
+
+                        <legend class="sr-only">
+                            Trip type
+                        </legend>
+
+                        <label class="trip-option">
+
+                            <input type="radio"
+                                   name="trip"
+                                   value="return"
+                                   checked>
+
+                            <span>Return</span>
+
+                        </label>
+
+                        <label class="trip-option">
+
+                            <input type="radio"
+                                   name="trip"
+                                   value="one-way">
+
+                            <span>One way</span>
+
+                        </label>
+
+                    </fieldset>
+
+
+                    <!-- AIRPORT SELECTION -->
+
+                    <div class="booking-route">
+
+                        <div class="booking-field airport-field">
+
+                            <label for="origin">From</label>
+
+                            <div class="booking-input-wrap">
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#plane-takeoff"></use>
+                                </svg>
+
+                                <input type="text"
+                                       id="origin"
+                                       name="origin"
+                                       value="Kuala Lumpur (KUL)"
+                                       placeholder="Departure airport"
+                                       autocomplete="off"
+                                       required>
+
+                            </div>
+
+                            <div class="airport-suggestions"
+                                 id="origin-suggestions"
+                                 hidden>
+                            </div>
+
+                        </div>
+
+
+                        <!-- SWAP AIRPORTS -->
+
+                        <button type="button"
+                                class="airport-swap"
+                                id="swap-airports"
+                                aria-label="Swap departure and arrival airports">
+
+                            <svg class="icon"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-left-right"></use>
+                            </svg>
+
+                        </button>
+
+
+                        <div class="booking-field airport-field">
+
+                            <label for="destination">To</label>
+
+                            <div class="booking-input-wrap">
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#plane-landing"></use>
+                                </svg>
+
+                                <input type="text"
+                                       id="destination"
+                                       name="destination"
+                                       placeholder="Select destination"
+                                       autocomplete="off"
+                                       required>
+
+                            </div>
+
+                            <div class="airport-suggestions"
+                                 id="destination-suggestions"
+                                 hidden>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DATES AND PASSENGERS -->
+
+                    <div class="booking-details">
+
+                        <div class="booking-field">
+
+                            <label for="departure-date">
+                                Departure
+                            </label>
+
+                            <input type="date"
+                                   id="departure-date"
+                                   name="departure"
+                                   required>
+
+                        </div>
+
+                        <div class="booking-field"
+                             id="return-date-field">
+
+                            <label for="return-date">
+                                Return
+                            </label>
+
+                            <input type="date"
+                                   id="return-date"
+                                   name="return"
+                                   required>
+
+                        </div>
+
+                        <div class="booking-field">
+
+                            <label for="passengers">
+                                Passengers
+                            </label>
+
+                            <select id="passengers"
+                                    name="passengers">
+
+                                <option value="1">1 Passenger</option>
+                                <option value="2">2 Passengers</option>
+                                <option value="3">3 Passengers</option>
+                                <option value="4">4 Passengers</option>
+                                <option value="5">5 Passengers</option>
+                                <option value="6">6 Passengers</option>
+                                <option value="7">7 Passengers</option>
+                                <option value="8">8 Passengers</option>
+                                <option value="9">9 Passengers</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="booking-field">
+
+                            <label for="cabin">
+                                Cabin class
+                            </label>
+
+                            <select id="cabin" name="cabin">
+
+                                <option value="economy">
+                                    Economy
+                                </option>
+
+                                <option value="premium-economy">
+                                    Premium Economy
+                                </option>
+
+                                <option value="business">
+                                    Business
+                                </option>
+
+                                <option value="first">
+                                    First Class
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- BOOKING ACTIONS -->
+
+                    <div class="booking-actions">
+
+                        <a href="fare-types.html"
+                           class="booking-fare-link">
+
+                            Explore our fare types
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </a>
+
+                        <button type="submit"
+                                class="btn btn-primary btn-lg">
+
+                            <svg class="icon"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#search"></use>
+                            </svg>
+
+                            Search flights
+
+                        </button>
+
+                    </div>
+
+                    <p class="booking-error"
+                       id="flight-search-error"
+                       role="alert"
+                       hidden>
+                    </p>
+
+                </form>
+
+            </div>
+
+
+            <!-- MANAGE BOOKING -->
+
+            <div class="booking-panel"
+                 id="panel-manage"
+                 role="tabpanel"
+                 aria-labelledby="tab-manage"
+                 hidden>
+
+                <div class="booking-panel-heading">
+
+                    <h2>Manage your booking</h2>
+
+                    <p>
+                        View your itinerary, manage your
+                        seats and personalise your journey.
+                    </p>
+
+                </div>
+
+                <form id="manage-preview-form"
+                      action="manage-booking.html"
+                      method="get">
+
+                    <div class="booking-service-fields">
+
+                        <div class="booking-field">
+
+                            <label for="manage-reference">
+                                Booking reference
+                            </label>
+
+                            <input type="text"
+                                   id="manage-reference"
+                                   placeholder="e.g. VA7X2K"
+                                   maxlength="6"
+                                   minlength="6"
+                                   pattern="[A-Za-z0-9]{6}"
+                                   required>
+
+                        </div>
+
+                        <div class="booking-field">
+
+                            <label for="manage-surname">
+                                Last name
+                            </label>
+
+                            <input type="text"
+                                   id="manage-surname"
+                                   placeholder="Demo passenger surname"
+                                   required>
+
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-primary btn-lg">
+
+                            Retrieve booking
+
+                        </button>
+
+                    </div>
+
+                    <p class="booking-demo-note">
+                        Demonstration only. Use fictional passenger details.
+                    </p>
+
+                </form>
+
+            </div>
+
+
+            <!-- ONLINE CHECK-IN -->
+
+            <div class="booking-panel"
+                 id="panel-checkin"
+                 role="tabpanel"
+                 aria-labelledby="tab-checkin"
+                 hidden>
+
+                <div class="booking-panel-heading">
+
+                    <h2>Online check-in</h2>
+
+                    <p>
+                        Prepare for departure and enjoy
+                        a smoother airport experience.
+                    </p>
+
+                </div>
+
+                <form id="checkin-preview-form"
+                      action="check-in.html"
+                      method="get">
+
+                    <div class="booking-service-fields">
+
+                        <div class="booking-field">
+
+                            <label for="checkin-reference">
+                                Booking reference
+                            </label>
+
+                            <input type="text"
+                                   id="checkin-reference"
+                                   placeholder="e.g. VA7X2K"
+                                   maxlength="6"
+                                   minlength="6"
+                                   pattern="[A-Za-z0-9]{6}"
+                                   required>
+
+                        </div>
+
+                        <div class="booking-field">
+
+                            <label for="checkin-surname">
+                                Last name
+                            </label>
+
+                            <input type="text"
+                                   id="checkin-surname"
+                                   placeholder="Demo passenger surname"
+                                   required>
+
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-primary btn-lg">
+
+                            Check in now
+
+                        </button>
+
+                    </div>
+
+                    <p class="booking-demo-note">
+                        Demonstration only. No real boarding pass is issued.
+                    </p>
+
+                </form>
+
+            </div>
+
+
+            <!-- FLIGHT STATUS -->
+
+            <div class="booking-panel"
+                 id="panel-status"
+                 role="tabpanel"
+                 aria-labelledby="tab-status"
+                 hidden>
+
+                <div class="booking-panel-heading">
+
+                    <h2>Check your flight status</h2>
+
+                    <p>
+                        Find simulated departure and arrival
+                        information for Velora Airways flights.
+                    </p>
+
+                </div>
+
+                <form id="status-preview-form"
+                      action="flight-status.html"
+                      method="get">
+
+                    <div class="booking-service-fields">
+
+                        <div class="booking-field">
+
+                            <label for="flight-number">
+                                Flight number
+                            </label>
+
+                            <input type="text"
+                                   id="flight-number"
+                                   name="flight"
+                                   placeholder="e.g. VA101"
+                                   maxlength="8"
+                                   required>
+
+                        </div>
+
+                        <div class="booking-field">
+
+                            <label for="status-date">
+                                Flight date
+                            </label>
+
+                            <input type="date"
+                                   id="status-date"
+                                   name="date"
+                                   required>
+
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-primary btn-lg">
+
+                            Check status
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <p class="home-demo-notice">
+
+            <svg class="icon icon-sm" aria-hidden="true">
+                <use href="assets/icons/icons.svg#info"></use>
+            </svg>
+
+            This website is an academic airline simulation.
+            No real reservations or payments are processed.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     03. FEATURED DESTINATIONS
+     ================================================== -->
+
+<section class="section home-destinations">
+
+    <div class="container">
+
+        <div class="home-section-heading">
+
+            <div>
+
+                <span class="eyebrow">
+                    Discover the world
+                </span>
+
+                <h2>Your next adventure awaits.</h2>
+
+                <p class="lead">
+                    Extraordinary destinations.
+                    Unforgettable experiences.
+                    Find your next journey with Velora.
+                </p>
+
+            </div>
+
+            <a href="destinations.html"
+               class="btn btn-outline">
+
+                All destinations
+
+                <svg class="icon icon-sm" aria-hidden="true">
+                    <use href="assets/icons/icons.svg#arrow-right"></use>
+                </svg>
+
+            </a>
+
+        </div>
+
+
+        <div class="home-destination-grid">
+
+
+            <!-- TOKYO -->
+
+            <a href="destination.html?city=tokyo"
+               class="destination-card">
+
+                <div class="destination-image-wrap">
+
+                    <img src="assets/images/destinations/tokyo.webp"
+                         alt="Tokyo Tower against a blue sky"
+                         loading="lazy">
+
+                    <span class="destination-region">
+                        East Asia
+                    </span>
+
+                </div>
+
+                <div class="destination-content">
+
+                    <span class="destination-country">
+                        Japan
+                    </span>
+
+                    <h3>Tokyo</h3>
+
+                    <p>Where tradition meets tomorrow.</p>
+
+                    <div class="destination-card-bottom">
+
+                        <div class="destination-fare">
+
+                            <span>Return from MYR</span>
+                            <strong>1,299</strong>
+
+                        </div>
+
+                        <span class="destination-arrow">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+
+            <!-- LONDON -->
+
+            <a href="destination.html?city=london"
+               class="destination-card">
+
+                <div class="destination-image-wrap">
+
+                    <img src="assets/images/destinations/london.webp"
+                         alt="Big Ben and the Palace of Westminster"
+                         loading="lazy">
+
+                    <span class="destination-region">
+                        Europe
+                    </span>
+
+                </div>
+
+                <div class="destination-content">
+
+                    <span class="destination-country">
+                        United Kingdom
+                    </span>
+
+                    <h3>London</h3>
+
+                    <p>Timeless heritage and modern culture.</p>
+
+                    <div class="destination-card-bottom">
+
+                        <div class="destination-fare">
+
+                            <span>Return from MYR</span>
+                            <strong>2,899</strong>
+
+                        </div>
+
+                        <span class="destination-arrow">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+
+            <!-- SYDNEY -->
+
+            <a href="destination.html?city=sydney"
+               class="destination-card">
+
+                <div class="destination-image-wrap">
+
+                    <img src="assets/images/destinations/sydney.webp"
+                         alt="Sydney Opera House beside the harbour"
+                         loading="lazy">
+
+                    <span class="destination-region">
+                        Oceania
+                    </span>
+
+                </div>
+
+                <div class="destination-content">
+
+                    <span class="destination-country">
+                        Australia
+                    </span>
+
+                    <h3>Sydney</h3>
+
+                    <p>Iconic landmarks and coastal adventures.</p>
+
+                    <div class="destination-card-bottom">
+
+                        <div class="destination-fare">
+
+                            <span>Return from MYR</span>
+                            <strong>1,899</strong>
+
+                        </div>
+
+                        <span class="destination-arrow">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+
+            <!-- SEOUL -->
+
+            <a href="destination.html?city=seoul"
+               class="destination-card">
+
+                <div class="destination-image-wrap">
+
+                    <img src="assets/images/destinations/seoul.webp"
+                         alt="Seoul city skyline at sunset"
+                         loading="lazy">
+
+                    <span class="destination-region">
+                        East Asia
+                    </span>
+
+                </div>
+
+                <div class="destination-content">
+
+                    <span class="destination-country">
+                        South Korea
+                    </span>
+
+                    <h3>Seoul</h3>
+
+                    <p>A vibrant blend of heritage and innovation.</p>
+
+                    <div class="destination-card-bottom">
+
+                        <div class="destination-fare">
+
+                            <span>Return from MYR</span>
+                            <strong>1,199</strong>
+
+                        </div>
+
+                        <span class="destination-arrow">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+
+            <!-- DUBAI -->
+
+            <a href="destination.html?city=dubai"
+               class="destination-card">
+
+                <div class="destination-image-wrap">
+
+                    <img src="assets/images/destinations/dubai.webp"
+                         alt="Dubai's modern skyscrapers"
+                         loading="lazy">
+
+                    <span class="destination-region">
+                        Middle East
+                    </span>
+
+                </div>
+
+                <div class="destination-content">
+
+                    <span class="destination-country">
+                        United Arab Emirates
+                    </span>
+
+                    <h3>Dubai</h3>
+
+                    <p>Discover a city beyond imagination.</p>
+
+                    <div class="destination-card-bottom">
+
+                        <div class="destination-fare">
+
+                            <span>Return from MYR</span>
+                            <strong>1,799</strong>
+
+                        </div>
+
+                        <span class="destination-arrow">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+
+            <!-- SINGAPORE -->
+
+            <a href="destination.html?city=singapore"
+               class="destination-card">
+
+                <div class="destination-image-wrap">
+
+                    <img src="assets/images/destinations/singapore.webp"
+                         alt="Singapore's Marina Bay waterfront"
+                         loading="lazy">
+
+                    <span class="destination-region">
+                        Southeast Asia
+                    </span>
+
+                </div>
+
+                <div class="destination-content">
+
+                    <span class="destination-country">
+                        Singapore
+                    </span>
+
+                    <h3>Singapore</h3>
+
+                    <p>A world of possibilities, closer to home.</p>
+
+                    <div class="destination-card-bottom">
+
+                        <div class="destination-fare">
+
+                            <span>Return from MYR</span>
+                            <strong>299</strong>
+
+                        </div>
+
+                        <span class="destination-arrow">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+        </div>
+
+        <p class="destination-fare-note">
+            Illustrative return Economy fares from Kuala Lumpur.
+            Prices are fictional and for demonstration purposes only.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     04. CABIN EXPERIENCE
+     ================================================== -->
+
+<section class="section home-experience section-light">
+
+    <div class="container">
+
+        <div class="section-heading centered">
+
+            <span class="eyebrow">
+                The Velora experience
+            </span>
+
+            <h2>Exceptional in every class.</h2>
+
+            <p class="lead">
+                Four distinctive cabin experiences.
+                One commitment to extraordinary hospitality.
+            </p>
+
+        </div>
+
+        <div class="home-cabin-grid">
+
+
+            <!-- ECONOMY -->
+
+            <a href="economy.html" class="home-cabin-card">
+
+                <img src="assets/images/cabins/economy.webp"
+                     alt="Illustrative Economy Class cabin"
+                     loading="lazy">
+
+                <div class="cabin-card-overlay"></div>
+
+                <div class="cabin-card-content">
+
+                    <span>Comfort in every journey</span>
+
+                    <h3>Economy</h3>
+
+                    <div class="cabin-card-link">
+
+                        Discover Economy
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+
+            <!-- PREMIUM ECONOMY -->
+
+            <a href="premium-economy.html"
+               class="home-cabin-card">
+
+                <img src="assets/images/cabins/premium-economy.webp"
+                     alt="Illustrative Premium Economy Class cabin"
+                     loading="lazy">
+
+                <div class="cabin-card-overlay"></div>
+
+                <div class="cabin-card-content">
+
+                    <span>A little more extraordinary</span>
+
+                    <h3>Premium Economy</h3>
+
+                    <div class="cabin-card-link">
+
+                        Discover Premium Economy
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+
+            <!-- BUSINESS -->
+
+            <a href="business.html" class="home-cabin-card">
+
+                <img src="assets/images/cabins/business.webp"
+                     alt="Illustrative Business Class cabin"
+                     loading="lazy">
+
+                <div class="cabin-card-overlay"></div>
+
+                <div class="cabin-card-content">
+
+                    <span>Elevate the way you travel</span>
+
+                    <h3>Business</h3>
+
+                    <div class="cabin-card-link">
+
+                        Discover Business
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+
+            <!-- FIRST CLASS -->
+
+            <a href="first-class.html"
+               class="home-cabin-card">
+
+                <img src="assets/images/cabins/first-class.webp"
+                     alt="Illustrative luxury First Class suite"
+                     loading="lazy">
+
+                <div class="cabin-card-overlay"></div>
+
+                <div class="cabin-card-content">
+
+                    <span>Beyond exceptional</span>
+
+                    <h3>First Class</h3>
+
+                    <div class="cabin-card-link">
+
+                        Discover First Class
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     05. FLEET INTRODUCTION
+     ================================================== -->
+
+<section class="section home-fleet">
+
+    <div class="container">
+
+        <div class="home-fleet-layout">
+
+            <div class="home-fleet-image">
+
+                <img src="assets/images/aircraft/a350-1000.webp"
+                     alt="Airbus A350-1000 aircraft"
+                     loading="lazy">
+
+                <div class="fleet-image-caption">
+
+                    <span>Our flagship aircraft</span>
+
+                    <strong>Airbus A350-1000</strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="home-fleet-content">
+
+                <span class="eyebrow">
+                    Our fleet
+                </span>
+
+                <h2>Engineering extraordinary journeys.</h2>
+
+                <p>
+                    From regional adventures to long-haul
+                    discoveries, our fleet brings together
+                    modern aircraft, thoughtful cabin design
+                    and exceptional onboard experiences.
+                </p>
+
+                <div class="home-fleet-stats">
+
+                    <div class="fleet-stat">
+
+                        <strong>48</strong>
+                        <span>Aircraft</span>
+
+                    </div>
+
+                    <div class="fleet-stat">
+
+                        <strong>6</strong>
+                        <span>Aircraft types</span>
+
+                    </div>
+
+                    <div class="fleet-stat">
+
+                        <strong>40</strong>
+                        <span>Destinations</span>
+
+                    </div>
+
+                </div>
+
+                <a href="fleet.html"
+                   class="btn btn-primary">
+
+                    Discover our fleet
+
+                    <svg class="icon icon-sm"
+                         aria-hidden="true">
+                        <use href="assets/icons/icons.svg#arrow-right"></use>
+                    </svg>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     06. VELORA HORIZON
+     ================================================== -->
+
+<section class="home-horizon">
+
+    <div class="container">
+
+        <div class="home-horizon-layout">
+
+            <div class="home-horizon-content">
+
+                <span class="horizon-eyebrow">
+                    Your journey. Your rewards.
+                </span>
+
+                <h2>Every journey brings more.</h2>
+
+                <p>
+                    Welcome to Velora Horizon, our loyalty
+                    programme designed to make every
+                    journey more rewarding.
+                </p>
+
+                <p>
+                    Earn Horizon Points, unlock exclusive
+                    privileges and discover extraordinary
+                    experiences around the world.
+                </p>
+
+                <div class="horizon-actions">
+
+                    <a href="register.html"
+                       class="btn btn-white btn-lg">
+
+                        Join Horizon
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </a>
+
+                    <a href="horizon.html"
+                       class="horizon-learn-link">
+
+                        Learn more
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- DECORATIVE MEMBERSHIP CARD -->
+
+            <div class="horizon-card-display"
+                 aria-hidden="true">
+
+                <div class="horizon-member-card">
+
+                    <div class="horizon-card-top">
+
+                        <img src="assets/logos/logo-white.svg"
+                             alt="">
+
+                        <span>PLATINUM</span>
+
+                    </div>
+
+                    <div class="horizon-card-brand">
+                        HORIZON
+                    </div>
+
+                    <div class="horizon-card-bottom">
+
+                        <div>
+
+                            <span>HORIZON MEMBER</span>
+
+                            <strong>YOUR NAME</strong>
+
+                        </div>
+
+                        <svg class="icon">
+                            <use href="assets/icons/icons.svg#award"></use>
+                        </svg>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     07. TRAVEL ESSENTIALS
+     ================================================== -->
+
+<section class="section home-travel-essentials">
+
+    <div class="container">
+
+        <div class="section-heading centered">
+
+            <span class="eyebrow">
+                Before you fly
+            </span>
+
+            <h2>Travel with confidence.</h2>
+
+            <p class="lead">
+                Everything you need to prepare for
+                a seamless journey.
+            </p>
+
+        </div>
+
+        <div class="home-essentials-grid">
+
+
+            <!-- BAGGAGE -->
+
+            <a href="baggage.html"
+               class="essential-card">
+
+                <div class="essential-icon">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#luggage"></use>
+                    </svg>
+
+                </div>
+
+                <h3>Baggage allowance</h3>
+
+                <p>
+                    Find out what you can bring on board
+                    and explore our checked baggage allowances.
+                </p>
+
+                <span class="essential-link">
+
+                    View baggage information
+
+                    <svg class="icon icon-sm"
+                         aria-hidden="true">
+                        <use href="assets/icons/icons.svg#arrow-right"></use>
+                    </svg>
+
+                </span>
+
+            </a>
+
+
+            <!-- TRAVEL REQUIREMENTS -->
+
+            <a href="travel-requirements.html"
+               class="essential-card">
+
+                <div class="essential-icon">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#shield-check"></use>
+                    </svg>
+
+                </div>
+
+                <h3>Travel requirements</h3>
+
+                <p>
+                    Prepare your travel documents and
+                    check destination entry requirements
+                    before departure.
+                </p>
+
+                <span class="essential-link">
+
+                    Prepare for your journey
+
+                    <svg class="icon icon-sm"
+                         aria-hidden="true">
+                        <use href="assets/icons/icons.svg#arrow-right"></use>
+                    </svg>
+
+                </span>
+
+            </a>
+
+
+            <!-- SPECIAL ASSISTANCE -->
+
+            <a href="accessibility.html"
+               class="essential-card">
+
+                <div class="essential-icon">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#accessibility"></use>
+                    </svg>
+
+                </div>
+
+                <h3>Special assistance</h3>
+
+                <p>
+                    Discover the support available to
+                    make air travel more accessible
+                    and comfortable.
+                </p>
+
+                <span class="essential-link">
+
+                    Explore assistance services
+
+                    <svg class="icon icon-sm"
+                         aria-hidden="true">
+                        <use href="assets/icons/icons.svg#arrow-right"></use>
+                    </svg>
+
+                </span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- ==================================================
+     08. SHARED FOOTER
+     ================================================== -->
+
+<footer id="site-footer">
+
+    <nav class="fallback-navigation"
+         aria-label="Basic footer navigation">
+
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="help.html">Help Centre</a>
+        <a href="sitemap.html">Sitemap</a>
+        <a href="disclaimer.html">Disclaimer</a>
+
+    </nav>
+
+    <div class="container section-compact">
+
+        <p>
+            Velora Airways is a fictional airline
+            created for an academic website project.
+        </p>
+
+    </div>
+
+</footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,2973 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Check in online for your Velora Airways flight, confirm your passenger details and access your demonstration boarding pass.">
+
+    <meta name="theme-color" content="#102D65">
+
+    <title>Online Check-in | Velora Airways</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assets/logos/favicon.svg">
+
+    <!-- Stylesheets -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link rel="stylesheet" href="css/booking-pages.css">
+    <link rel="stylesheet" href="css/flight-results.css">
+    <link rel="stylesheet" href="css/passenger-details.css">
+    <link rel="stylesheet" href="css/booking-summary.css">
+    <link rel="stylesheet" href="css/confirmation.css">
+    <link rel="stylesheet" href="css/manage-booking.css">
+    <link rel="stylesheet" href="css/check-in.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- JavaScript -->
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/flight-engine.js" defer></script>
+    <script src="js/check-in.js" defer></script>
+
+</head>
+
+<body class="checkin-page">
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+
+    <!-- ==========================================
+         SHARED HEADER
+         ========================================== -->
+
+    <header id="site-header">
+
+        <div class="container">
+
+            <a href="index.html">
+                <img src="assets/logos/logo-primary.svg"
+                     alt="Velora Airways"
+                     width="190">
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main id="main-content" tabindex="-1">
+
+
+        <!-- ======================================
+             01. PAGE HERO
+             ====================================== -->
+
+        <section class="checkin-hero">
+
+            <div class="container">
+
+                <nav class="breadcrumb"
+                     aria-label="Breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <a href="book.html">Book</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <span aria-current="page">
+                        Online check-in
+                    </span>
+
+                </nav>
+
+                <div class="checkin-hero-content">
+
+                    <span class="eyebrow">
+                        A SEAMLESS START TO YOUR JOURNEY
+                    </span>
+
+                    <h1>Online check-in</h1>
+
+                    <p>
+                        Spend less time at the airport and
+                        more time enjoying your journey.
+                        Check in online and access your
+                        boarding pass before departure.
+                    </p>
+
+                    <div class="checkin-hero-availability">
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#clock"></use>
+
+                        </svg>
+
+                        <span>
+                            Available from 48 hours to
+                            1 hour before departure
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             02. BOOKING RETRIEVAL
+             ====================================== -->
+
+        <section id="checkin-retrieval-section"
+                 class="checkin-retrieval-section"
+                 aria-labelledby="checkin-retrieval-title">
+
+            <div class="container">
+
+                <div class="checkin-retrieval-card">
+
+                    <div class="checkin-retrieval-heading">
+
+                        <div class="checkin-retrieval-icon">
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#ticket"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <div>
+
+                            <h2 id="checkin-retrieval-title">
+                                Find your booking
+                            </h2>
+
+                            <p>
+                                Enter your reservation details
+                                to begin online check-in.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <form id="checkin-retrieval-form"
+                          novalidate>
+
+                        <div class="checkin-form-grid">
+
+                            <div class="form-group">
+
+                                <label class="form-label"
+                                       for="checkin-reference-input">
+
+                                    Booking reference
+
+                                    <span class="required">*</span>
+
+                                </label>
+
+                                <div class="checkin-input-wrap">
+
+                                    <svg class="icon"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#ticket"></use>
+
+                                    </svg>
+
+                                    <input type="text"
+                                           id="checkin-reference-input"
+                                           name="reference"
+                                           class="form-control"
+                                           placeholder="e.g. V7K9M2"
+                                           maxlength="6"
+                                           autocomplete="off"
+                                           autocapitalize="characters"
+                                           spellcheck="false"
+                                           aria-describedby="checkin-reference-hint checkin-reference-error"
+                                           required>
+
+                                </div>
+
+                                <small id="checkin-reference-hint"
+                                       class="form-hint">
+
+                                    Your six-character booking
+                                    reference.
+
+                                </small>
+
+                                <small id="checkin-reference-error"
+                                       class="form-error"
+                                       hidden>
+                                </small>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label class="form-label"
+                                       for="checkin-surname-input">
+
+                                    Passenger surname
+
+                                    <span class="required">*</span>
+
+                                </label>
+
+                                <div class="checkin-input-wrap">
+
+                                    <svg class="icon"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#user"></use>
+
+                                    </svg>
+
+                                    <input type="text"
+                                           id="checkin-surname-input"
+                                           name="surname"
+                                           class="form-control"
+                                           placeholder="Enter surname"
+                                           maxlength="100"
+                                           autocomplete="off"
+                                           aria-describedby="checkin-surname-hint checkin-surname-error"
+                                           required>
+
+                                </div>
+
+                                <small id="checkin-surname-hint"
+                                       class="form-hint">
+
+                                    As entered during your
+                                    reservation. Use your given
+                                    name if no surname was provided.
+
+                                </small>
+
+                                <small id="checkin-surname-error"
+                                       class="form-error"
+                                       hidden>
+                                </small>
+
+                            </div>
+
+
+                            <div class="checkin-submit-group">
+
+                                <button type="submit"
+                                        id="checkin-retrieve-button"
+                                        class="btn btn-primary">
+
+                                    Check in
+
+                                    <svg class="icon icon-sm"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                                    </svg>
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+                        <div id="checkin-retrieval-error"
+                             class="alert alert-error"
+                             role="alert"
+                             hidden>
+
+                            <svg class="icon"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#info"></use>
+
+                            </svg>
+
+                            <p id="checkin-retrieval-error-message"></p>
+
+                        </div>
+
+                    </form>
+
+
+                    <details class="manage-reference-help">
+
+                        <summary>
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#circle-help"></use>
+
+                            </svg>
+
+                            Where can I find my booking reference?
+
+                        </summary>
+
+                        <div class="manage-reference-help-content">
+
+                            <p>
+                                Your booking reference is displayed
+                                on your booking confirmation page.
+                                It consists of six letters and
+                                numbers.
+                            </p>
+
+                            <div class="manage-reference-example">
+
+                                <span>BOOKING REFERENCE</span>
+
+                                <strong>V7K9M2</strong>
+
+                                <small>Illustrative example only</small>
+
+                            </div>
+
+                            <a href="manage-booking.html"
+                               class="text-link">
+
+                                Manage your booking
+
+                            </a>
+
+                        </div>
+
+                    </details>
+
+                </div>
+
+
+                <div class="checkin-storage-notice">
+
+                    <svg class="icon"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#shield-check"></use>
+
+                    </svg>
+
+                    <p>
+
+                        <strong>Academic demonstration:</strong>
+
+                        Online check-in is available only for
+                        fictional reservations created in this
+                        browser. Boarding passes generated by
+                        this website are not valid for travel.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             03. LOADING STATE
+             ====================================== -->
+
+        <section id="checkin-loading"
+                 class="checkin-state-section"
+                 aria-live="polite"
+                 hidden>
+
+            <div class="container">
+
+                <div class="results-state">
+
+                    <div class="results-spinner"
+                         aria-hidden="true">
+                    </div>
+
+                    <h2>Retrieving your reservation</h2>
+
+                    <p>
+                        Please wait while we check your
+                        booking and flight eligibility.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             04. CHECK-IN INTERFACE
+             ====================================== -->
+
+        <div id="checkin-interface" hidden>
+
+
+            <!-- Booking overview -->
+
+            <section class="checkin-overview-section">
+
+                <div class="container">
+
+                    <div class="checkin-overview-banner">
+
+                        <div class="checkin-overview-content">
+
+                            <span class="eyebrow">
+                                YOUR UPCOMING JOURNEY
+                            </span>
+
+                            <h2 id="checkin-journey-title"
+                                tabindex="-1">
+                                Your journey
+                            </h2>
+
+                            <div class="checkin-journey-meta">
+
+                                <span id="checkin-journey-dates">
+                                    —
+                                </span>
+
+                                <span aria-hidden="true">·</span>
+
+                                <span id="checkin-passenger-count">
+                                    —
+                                </span>
+
+                                <span aria-hidden="true">·</span>
+
+                                <span id="checkin-cabin-name">
+                                    —
+                                </span>
+
+                            </div>
+
+                            <span id="checkin-booking-status"
+                                  class="checkin-status-badge">
+
+                                Confirmed
+
+                            </span>
+
+                        </div>
+
+
+                        <div class="checkin-reference-card">
+
+                            <span>BOOKING REFERENCE</span>
+
+                            <strong id="checkin-booking-reference">
+                                ——————
+                            </strong>
+
+                            <a id="checkin-manage-link"
+                               href="manage-booking.html"
+                               class="btn btn-outline btn-sm">
+
+                                Manage booking
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="checkin-overview-actions">
+
+                        <button type="button"
+                                id="checkin-another-booking"
+                                class="btn btn-ghost btn-sm">
+
+                            Retrieve another booking
+
+                        </button>
+
+                        <button type="button"
+                                id="checkin-close-booking"
+                                class="btn btn-ghost btn-sm">
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#x"></use>
+
+                            </svg>
+
+                            Close booking
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Booking notices -->
+
+            <section id="checkin-notice-section"
+                     class="checkin-notice-section"
+                     hidden>
+
+                <div class="container">
+
+                    <div id="checkin-booking-notice"
+                         class="alert alert-info"
+                         role="status">
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#info"></use>
+
+                        </svg>
+
+                        <div>
+
+                            <strong id="checkin-notice-title"></strong>
+
+                            <p id="checkin-notice-message"></p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Check-in progress -->
+
+            <section class="checkin-progress-section">
+
+                <div class="container">
+
+                    <nav aria-label="Check-in progress">
+
+                        <ol class="checkin-progress">
+
+                            <li id="checkin-step-1"
+                                class="checkin-progress-step is-current"
+                                aria-current="step">
+
+                                <span class="checkin-progress-number">
+                                    1
+                                </span>
+
+                                <span>Select flight</span>
+
+                            </li>
+
+                            <li id="checkin-step-2"
+                                class="checkin-progress-step">
+
+                                <span class="checkin-progress-number">
+                                    2
+                                </span>
+
+                                <span>Select passengers</span>
+
+                            </li>
+
+                            <li id="checkin-step-3"
+                                class="checkin-progress-step">
+
+                                <span class="checkin-progress-number">
+                                    3
+                                </span>
+
+                                <span>Travel declaration</span>
+
+                            </li>
+
+                            <li id="checkin-step-4"
+                                class="checkin-progress-step">
+
+                                <span class="checkin-progress-number">
+                                    4
+                                </span>
+
+                                <span>Boarding passes</span>
+
+                            </li>
+
+                        </ol>
+
+                    </nav>
+
+                </div>
+
+            </section>
+
+
+            <!-- Main check-in layout -->
+
+            <section id="checkin-workspace"
+                     class="checkin-workspace">
+
+                <div class="container">
+
+                    <div class="checkin-layout">
+
+                        <div class="checkin-content">
+
+
+                            <!-- ==================
+                                 STEP 1: FLIGHTS
+                                 ================== -->
+
+                            <section id="checkin-flight-panel"
+                                     class="checkin-panel">
+
+                                <div class="checkin-panel-heading">
+
+                                    <span class="eyebrow">
+                                        STEP 01
+                                    </span>
+
+                                    <h2>Select your flight</h2>
+
+                                    <p>
+                                        Choose an eligible flight
+                                        to check in for.
+                                    </p>
+
+                                </div>
+
+
+                                <div id="checkin-flight-list"
+                                     class="checkin-flight-list">
+                                </div>
+
+
+                                <div id="checkin-no-flights"
+                                     class="checkin-empty-state"
+                                     hidden>
+
+                                    <svg class="icon icon-xl"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#clock"></use>
+
+                                    </svg>
+
+                                    <h3>No eligible flights</h3>
+
+                                    <p>
+                                        Online check-in may not
+                                        have opened yet, or the
+                                        check-in window may have
+                                        closed.
+                                    </p>
+
+                                    <a href="check-in-info.html"
+                                       class="text-link">
+
+                                        View check-in information
+
+                                    </a>
+
+                                </div>
+
+
+                                <div class="checkin-panel-actions">
+
+                                    <button type="button"
+                                            id="checkin-continue-flight"
+                                            class="btn btn-primary"
+                                            disabled>
+
+                                        Continue
+
+                                        <svg class="icon icon-sm"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- ==================
+                                 STEP 2: PASSENGERS
+                                 ================== -->
+
+                            <section id="checkin-passenger-panel"
+                                     class="checkin-panel"
+                                     hidden>
+
+                                <div class="checkin-panel-heading">
+
+                                    <span class="eyebrow">
+                                        STEP 02
+                                    </span>
+
+                                    <h2>Select passengers</h2>
+
+                                    <p>
+                                        Choose the passengers
+                                        you would like to check
+                                        in for this flight.
+                                    </p>
+
+                                </div>
+
+
+                                <div id="checkin-selected-flight"
+                                     class="checkin-selected-flight">
+                                </div>
+
+
+                                <div class="checkin-passenger-toolbar">
+
+                                    <label class="passenger-checkbox">
+
+                                        <input type="checkbox"
+                                               id="checkin-select-all">
+
+                                        <span>
+                                            Select all eligible
+                                            passengers
+                                        </span>
+
+                                    </label>
+
+                                    <span id="checkin-selection-count"
+                                          aria-live="polite">
+
+                                        0 selected
+
+                                    </span>
+
+                                </div>
+
+
+                                <div id="checkin-passenger-list"
+                                     class="checkin-passenger-list">
+                                </div>
+
+
+                                <div class="checkin-information-note">
+
+                                    <svg class="icon"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#armchair"></use>
+
+                                    </svg>
+
+                                    <div>
+
+                                        <strong>
+                                            Your seat assignments
+                                        </strong>
+
+                                        <p>
+                                            Your existing seat
+                                            assignments will be
+                                            retained during
+                                            online check-in.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div id="checkin-passenger-error"
+                                     class="alert alert-error"
+                                     role="alert"
+                                     hidden>
+                                </div>
+
+
+                                <div class="checkin-panel-actions">
+
+                                    <button type="button"
+                                            id="checkin-back-passengers"
+                                            class="btn btn-outline">
+
+                                        Back
+
+                                    </button>
+
+                                    <button type="button"
+                                            id="checkin-continue-passengers"
+                                            class="btn btn-primary"
+                                            disabled>
+
+                                        Continue
+
+                                        <svg class="icon icon-sm"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                            </section>
+
+
+                            <!-- ==================
+                                 STEP 3: DECLARATION
+                                 ================== -->
+
+                            <section id="checkin-declaration-panel"
+                                     class="checkin-panel"
+                                     hidden>
+
+                                <div class="checkin-panel-heading">
+
+                                    <span class="eyebrow">
+                                        STEP 03
+                                    </span>
+
+                                    <h2>Travel declaration</h2>
+
+                                    <p>
+                                        Review the following
+                                        information before
+                                        completing check-in.
+                                    </p>
+
+                                </div>
+
+
+                                <div id="checkin-declaration-summary"
+                                     class="checkin-declaration-summary">
+                                </div>
+
+
+                                <article class="checkin-safety-card">
+
+                                    <div class="checkin-safety-heading">
+
+                                        <svg class="icon icon-lg"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#shield-check"></use>
+
+                                        </svg>
+
+                                        <h3>
+                                            Dangerous goods
+                                            and restricted items
+                                        </h3>
+
+                                    </div>
+
+                                    <p>
+                                        Certain items are prohibited
+                                        or restricted in cabin and
+                                        checked baggage for the
+                                        safety of all passengers.
+                                    </p>
+
+                                    <div class="checkin-restricted-grid">
+
+                                        <div class="checkin-restricted-item">
+
+                                            <svg class="icon icon-lg"
+                                                 aria-hidden="true">
+
+                                                <use href="assets/icons/icons.svg#info"></use>
+
+                                            </svg>
+
+                                            <strong>
+                                                Explosives and fireworks
+                                            </strong>
+
+                                            <span>Prohibited</span>
+
+                                        </div>
+
+                                        <div class="checkin-restricted-item">
+
+                                            <svg class="icon icon-lg"
+                                                 aria-hidden="true">
+
+                                                <use href="assets/icons/icons.svg#info"></use>
+
+                                            </svg>
+
+                                            <strong>
+                                                Flammable substances
+                                            </strong>
+
+                                            <span>Restricted or prohibited</span>
+
+                                        </div>
+
+                                        <div class="checkin-restricted-item">
+
+                                            <svg class="icon icon-lg"
+                                                 aria-hidden="true">
+
+                                                <use href="assets/icons/icons.svg#info"></use>
+
+                                            </svg>
+
+                                            <strong>
+                                                Toxic and corrosive materials
+                                            </strong>
+
+                                            <span>Restricted or prohibited</span>
+
+                                        </div>
+
+                                        <div class="checkin-restricted-item">
+
+                                            <svg class="icon icon-lg"
+                                                 aria-hidden="true">
+
+                                                <use href="assets/icons/icons.svg#luggage"></use>
+
+                                            </svg>
+
+                                            <strong>
+                                                Spare lithium batteries
+                                            </strong>
+
+                                            <span>
+                                                Subject to cabin
+                                                baggage restrictions
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                    <a href="baggage.html"
+                                       class="text-link">
+
+                                        View baggage restrictions
+
+                                    </a>
+
+                                </article>
+
+
+                                <article class="checkin-document-card">
+
+                                    <div class="checkin-safety-heading">
+
+                                        <svg class="icon icon-lg"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#ticket"></use>
+
+                                        </svg>
+
+                                        <h3>Travel documents</h3>
+
+                                    </div>
+
+                                    <p>
+                                        Passengers are responsible
+                                        for ensuring they hold the
+                                        necessary identification,
+                                        passports, visas and other
+                                        travel documents required
+                                        for their journey.
+                                    </p>
+
+                                    <a href="travel-requirements.html"
+                                       class="text-link">
+
+                                        View travel requirements
+
+                                    </a>
+
+                                    <div class="checkin-information-note">
+
+                                        <svg class="icon"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#info"></use>
+
+                                        </svg>
+
+                                        <p>
+                                            This academic demonstration
+                                            does not verify travel
+                                            documents. Do not provide
+                                            real passport or identity
+                                            document numbers.
+                                        </p>
+
+                                    </div>
+
+                                </article>
+
+
+                                <form id="checkin-declaration-form"
+                                      novalidate>
+
+                                    <div class="checkin-acknowledgements">
+
+                                        <h3>Passenger declarations</h3>
+
+                                        <label class="checkin-acknowledgement">
+
+                                            <input type="checkbox"
+                                                   id="checkin-details-confirmed"
+                                                   required>
+
+                                            <span>
+
+                                                <strong>
+                                                    Passenger details
+                                                </strong>
+
+                                                I confirm that the
+                                                selected passenger
+                                                information is correct.
+
+                                            </span>
+
+                                        </label>
+
+
+                                        <label class="checkin-acknowledgement">
+
+                                            <input type="checkbox"
+                                                   id="checkin-baggage-confirmed"
+                                                   required>
+
+                                            <span>
+
+                                                <strong>
+                                                    Baggage safety
+                                                </strong>
+
+                                                I have reviewed the
+                                                dangerous goods and
+                                                baggage restrictions.
+
+                                            </span>
+
+                                        </label>
+
+
+                                        <label class="checkin-acknowledgement">
+
+                                            <input type="checkbox"
+                                                   id="checkin-documents-confirmed"
+                                                   required>
+
+                                            <span>
+
+                                                <strong>
+                                                    Travel requirements
+                                                </strong>
+
+                                                I understand that
+                                                passengers are responsible
+                                                for meeting applicable
+                                                travel requirements.
+
+                                            </span>
+
+                                        </label>
+
+
+                                        <label class="checkin-acknowledgement">
+
+                                            <input type="checkbox"
+                                                   id="checkin-demo-confirmed"
+                                                   required>
+
+                                            <span>
+
+                                                <strong>
+                                                    Demonstration acknowledgement
+                                                </strong>
+
+                                                I understand that
+                                                this is a fictional
+                                                airline website and
+                                                that the generated
+                                                boarding passes are
+                                                not valid for travel.
+
+                                            </span>
+
+                                        </label>
+
+                                    </div>
+
+
+                                    <div id="checkin-declaration-error"
+                                         class="alert alert-error"
+                                         role="alert"
+                                         hidden>
+                                    </div>
+
+
+                                    <div class="checkin-panel-actions">
+
+                                        <button type="button"
+                                                id="checkin-back-declaration"
+                                                class="btn btn-outline">
+
+                                            Back
+
+                                        </button>
+
+                                        <button type="submit"
+                                                id="checkin-complete-button"
+                                                class="btn btn-primary">
+
+                                            Complete check-in
+
+                                            <svg class="icon icon-sm"
+                                                 aria-hidden="true">
+
+                                                <use href="assets/icons/icons.svg#check-circle"></use>
+
+                                            </svg>
+
+                                        </button>
+
+                                    </div>
+
+                                </form>
+
+                            </section>
+
+
+                            <!-- ==================
+                                 STEP 4: BOARDING PASSES
+                                 ================== -->
+
+                            <section id="checkin-boarding-panel"
+                                     class="checkin-panel"
+                                     hidden>
+
+                                <div class="checkin-success-heading">
+
+                                    <div class="checkin-success-icon">
+
+                                        <svg class="icon icon-xl"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#check-circle"></use>
+
+                                        </svg>
+
+                                    </div>
+
+                                    <span class="eyebrow">
+                                        READY FOR YOUR JOURNEY
+                                    </span>
+
+                                    <h2>You're checked in!</h2>
+
+                                    <p id="checkin-success-message">
+
+                                        Your demonstration boarding
+                                        passes are ready.
+
+                                    </p>
+
+                                </div>
+
+
+                                <div class="checkin-boarding-notice">
+
+                                    <svg class="icon"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#info"></use>
+
+                                    </svg>
+
+                                    <p>
+
+                                        <strong>Not valid for travel.</strong>
+
+                                        These boarding passes are
+                                        generated for academic
+                                        demonstration purposes only.
+
+                                    </p>
+
+                                </div>
+
+
+                                <div class="checkin-boarding-toolbar">
+
+                                    <h3>Your boarding passes</h3>
+
+                                    <button type="button"
+                                            id="checkin-print-all"
+                                            class="btn btn-outline btn-sm">
+
+                                        <svg class="icon icon-sm"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#download"></use>
+
+                                        </svg>
+
+                                        Print / Save as PDF
+
+                                    </button>
+
+                                </div>
+
+
+                                <div id="checkin-boarding-pass-list"
+                                     class="checkin-boarding-pass-list">
+                                </div>
+
+
+                                <article class="checkin-next-steps">
+
+                                    <h3>Before you fly</h3>
+
+                                    <div class="checkin-next-step">
+
+                                        <svg class="icon icon-lg"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#luggage"></use>
+
+                                        </svg>
+
+                                        <div>
+
+                                            <h4>Drop off your baggage</h4>
+
+                                            <p>
+                                                If you have checked
+                                                baggage, visit the
+                                                designated baggage
+                                                drop counter before
+                                                its closing time.
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="checkin-next-step">
+
+                                        <svg class="icon icon-lg"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#shield-check"></use>
+
+                                        </svg>
+
+                                        <div>
+
+                                            <h4>Security and immigration</h4>
+
+                                            <p>
+                                                Allow sufficient time
+                                                for security screening
+                                                and immigration checks,
+                                                where applicable.
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="checkin-next-step">
+
+                                        <svg class="icon icon-lg"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#plane-takeoff"></use>
+
+                                        </svg>
+
+                                        <div>
+
+                                            <h4>Proceed to your boarding gate</h4>
+
+                                            <p>
+                                                Confirm your boarding
+                                                gate and boarding time
+                                                using official airport
+                                                flight information
+                                                displays.
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+                                </article>
+
+
+                                <div class="checkin-panel-actions">
+
+                                    <button type="button"
+                                            id="checkin-other-flight"
+                                            class="btn btn-outline">
+
+                                        Check in for another flight
+
+                                    </button>
+
+                                    <a id="checkin-finish-link"
+                                       href="manage-booking.html"
+                                       class="btn btn-primary">
+
+                                        Manage booking
+
+                                    </a>
+
+                                </div>
+
+                            </section>
+
+                        </div>
+
+
+                        <!-- ======================
+                             CHECK-IN SIDEBAR
+                             ====================== -->
+
+                        <aside class="checkin-sidebar"
+                               aria-label="Check-in summary">
+
+                            <article class="passenger-summary-card">
+
+                                <div class="passenger-card-header">
+
+                                    <h3>Check-in summary</h3>
+
+                                </div>
+
+                                <div class="passenger-card-body">
+
+                                    <div class="checkin-sidebar-route">
+
+                                        <div>
+
+                                            <strong id="checkin-sidebar-origin">
+                                                —
+                                            </strong>
+
+                                            <span id="checkin-sidebar-origin-city">
+                                                —
+                                            </span>
+
+                                        </div>
+
+                                        <svg class="icon icon-lg"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#plane"></use>
+
+                                        </svg>
+
+                                        <div>
+
+                                            <strong id="checkin-sidebar-destination">
+                                                —
+                                            </strong>
+
+                                            <span id="checkin-sidebar-destination-city">
+                                                —
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <dl class="checkin-sidebar-details">
+
+                                        <div>
+
+                                            <dt>Flight</dt>
+
+                                            <dd id="checkin-sidebar-flight">
+                                                Not selected
+                                            </dd>
+
+                                        </div>
+
+                                        <div>
+
+                                            <dt>Departure</dt>
+
+                                            <dd id="checkin-sidebar-departure">
+                                                —
+                                            </dd>
+
+                                        </div>
+
+                                        <div>
+
+                                            <dt>Cabin</dt>
+
+                                            <dd id="checkin-sidebar-cabin">
+                                                —
+                                            </dd>
+
+                                        </div>
+
+                                        <div>
+
+                                            <dt>Passengers selected</dt>
+
+                                            <dd id="checkin-sidebar-passengers">
+                                                0
+                                            </dd>
+
+                                        </div>
+
+                                        <div>
+
+                                            <dt>Check-in status</dt>
+
+                                            <dd id="checkin-sidebar-status">
+                                                Not started
+                                            </dd>
+
+                                        </div>
+
+                                    </dl>
+
+                                </div>
+
+                            </article>
+
+
+                            <article class="checkin-timing-card">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#clock"></use>
+
+                                </svg>
+
+                                <h3>Check-in window</h3>
+
+                                <dl>
+
+                                    <div>
+
+                                        <dt>Opens</dt>
+
+                                        <dd>48 hours before departure</dd>
+
+                                    </div>
+
+                                    <div>
+
+                                        <dt>Closes</dt>
+
+                                        <dd>1 hour before departure</dd>
+
+                                    </div>
+
+                                </dl>
+
+                                <p id="checkin-sidebar-timing">
+
+                                    Select a flight to view
+                                    its check-in availability.
+
+                                </p>
+
+                            </article>
+
+
+                            <article class="passenger-support-card">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#headphones"></use>
+
+                                </svg>
+
+                                <h3>Need assistance?</h3>
+
+                                <p>
+                                    Find helpful information
+                                    about checking in and
+                                    preparing for your journey.
+                                </p>
+
+                                <a href="help.html"
+                                   class="text-link">
+
+                                    Help and support
+
+                                </a>
+
+                                <a href="check-in-info.html"
+                                   class="text-link">
+
+                                    Check-in information
+
+                                </a>
+
+                            </article>
+
+                        </aside>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- ======================================
+             05. HOW ONLINE CHECK-IN WORKS
+             ====================================== -->
+
+        <section id="checkin-guide-section"
+                 class="section checkin-guide-section">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        SIMPLE AND CONVENIENT
+                    </span>
+
+                    <h2>Check in in four easy steps</h2>
+
+                    <p>
+                        Prepare for your flight from the
+                        comfort of your home.
+                    </p>
+
+                </div>
+
+
+                <div class="grid grid-4 checkin-guide-grid">
+
+                    <article class="checkin-guide-card">
+
+                        <span class="checkin-guide-number">
+                            01
+                        </span>
+
+                        <div class="checkin-guide-icon">
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#ticket"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Find your booking</h3>
+
+                        <p>
+                            Enter your booking reference
+                            and passenger surname.
+                        </p>
+
+                    </article>
+
+
+                    <article class="checkin-guide-card">
+
+                        <span class="checkin-guide-number">
+                            02
+                        </span>
+
+                        <div class="checkin-guide-icon">
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#users"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Select passengers</h3>
+
+                        <p>
+                            Choose your flight and the
+                            passengers you wish to check in.
+                        </p>
+
+                    </article>
+
+
+                    <article class="checkin-guide-card">
+
+                        <span class="checkin-guide-number">
+                            03
+                        </span>
+
+                        <div class="checkin-guide-icon">
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#shield-check"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Confirm your details</h3>
+
+                        <p>
+                            Review your travel information
+                            and passenger declarations.
+                        </p>
+
+                    </article>
+
+
+                    <article class="checkin-guide-card">
+
+                        <span class="checkin-guide-number">
+                            04
+                        </span>
+
+                        <div class="checkin-guide-icon">
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#download"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Get your boarding pass</h3>
+
+                        <p>
+                            Access, print or save your
+                            demonstration boarding pass.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             06. CHECK-IN TIMELINE
+             ====================================== -->
+
+        <section id="checkin-timeline-section"
+                 class="section section-light checkin-timeline-section">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        PLAN YOUR DEPARTURE
+                    </span>
+
+                    <h2>Know your check-in window</h2>
+
+                    <p>
+                        Complete online check-in within
+                        the designated time before your flight.
+                    </p>
+
+                </div>
+
+
+                <div class="checkin-timeline">
+
+                    <article class="checkin-timeline-item">
+
+                        <div class="checkin-timeline-marker">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#clock"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <strong class="checkin-timeline-time">
+                            48 hours
+                        </strong>
+
+                        <h3>Online check-in opens</h3>
+
+                        <p>
+                            Retrieve your reservation
+                            and begin check-in.
+                        </p>
+
+                    </article>
+
+
+                    <article class="checkin-timeline-item">
+
+                        <div class="checkin-timeline-marker">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#luggage"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <strong class="checkin-timeline-time">
+                            3 hours
+                        </strong>
+
+                        <h3>Recommended arrival</h3>
+
+                        <p>
+                            Arrive early for international
+                            flights to allow sufficient time
+                            for airport procedures.
+                        </p>
+
+                    </article>
+
+
+                    <article class="checkin-timeline-item">
+
+                        <div class="checkin-timeline-marker">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#clock"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <strong class="checkin-timeline-time">
+                            1 hour
+                        </strong>
+
+                        <h3>Online check-in closes</h3>
+
+                        <p>
+                            Online check-in is no longer
+                            available for the departing flight.
+                        </p>
+
+                    </article>
+
+
+                    <article class="checkin-timeline-item">
+
+                        <div class="checkin-timeline-marker">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#plane-takeoff"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <strong class="checkin-timeline-time">
+                            Departure
+                        </strong>
+
+                        <h3>Your journey begins</h3>
+
+                        <p>
+                            Sit back, relax and enjoy
+                            the Velora Airways experience.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <p class="checkin-timeline-caption">
+
+                    All times are relative to the scheduled
+                    departure of your flight. Airport arrival
+                    recommendations and check-in windows are
+                    illustrative Velora Airways policies.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             07. TRAVEL ESSENTIALS
+             ====================================== -->
+
+        <section id="checkin-travel-section"
+                 class="section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        BE PREPARED
+                    </span>
+
+                    <h2>Before you head to the airport</h2>
+
+                    <p>
+                        Everything you need for a
+                        smoother departure.
+                    </p>
+
+                </div>
+
+
+                <div class="grid grid-3">
+
+                    <a href="baggage.html"
+                       class="manage-travel-card">
+
+                        <svg class="icon icon-xl"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#luggage"></use>
+
+                        </svg>
+
+                        <h3>Baggage information</h3>
+
+                        <p>
+                            Review baggage allowances,
+                            size limits and restricted items.
+                        </p>
+
+                        <span class="text-link">
+
+                            View baggage information
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                            </svg>
+
+                        </span>
+
+                    </a>
+
+
+                    <a href="travel-requirements.html"
+                       class="manage-travel-card">
+
+                        <svg class="icon icon-xl"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#ticket"></use>
+
+                        </svg>
+
+                        <h3>Travel requirements</h3>
+
+                        <p>
+                            Prepare the necessary documents
+                            for your destination.
+                        </p>
+
+                        <span class="text-link">
+
+                            View travel requirements
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                            </svg>
+
+                        </span>
+
+                    </a>
+
+
+                    <a href="accessibility.html"
+                       class="manage-travel-card">
+
+                        <svg class="icon icon-xl"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#accessibility"></use>
+
+                        </svg>
+
+                        <h3>Special assistance</h3>
+
+                        <p>
+                            Discover assistance services
+                            designed to make travel more
+                            accessible.
+                        </p>
+
+                        <span class="text-link">
+
+                            Explore assistance services
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                            </svg>
+
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             08. FREQUENTLY ASKED QUESTIONS
+             ====================================== -->
+
+        <section id="checkin-faq-section"
+                 class="section section-light checkin-faq-section">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        WE ARE HERE TO HELP
+                    </span>
+
+                    <h2>Frequently asked questions</h2>
+
+                </div>
+
+
+                <div class="manage-faq-list">
+
+                    <details class="manage-faq-item">
+
+                        <summary>
+                            When can I check in online?
+                        </summary>
+
+                        <div class="manage-faq-answer">
+
+                            <p>
+                                Online check-in opens 48 hours
+                                before your scheduled departure
+                                and closes 1 hour before
+                                departure. Eligibility is
+                                calculated separately for
+                                each flight segment.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+
+                    <details class="manage-faq-item">
+
+                        <summary>
+                            Can I check in for other passengers
+                            in my booking?
+                        </summary>
+
+                        <div class="manage-faq-answer">
+
+                            <p>
+                                Yes. You can select multiple
+                                eligible passengers travelling
+                                under the same booking reference.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+
+                    <details class="manage-faq-item">
+
+                        <summary>
+                            Can I check in for connecting flights?
+                        </summary>
+
+                        <div class="manage-faq-answer">
+
+                            <p>
+                                Each connecting flight can be
+                                checked in separately when its
+                                online check-in window opens.
+                                Select the relevant flight from
+                                your reservation.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+
+                    <details class="manage-faq-item">
+
+                        <summary>
+                            What happens to my seat assignment?
+                        </summary>
+
+                        <div class="manage-faq-answer">
+
+                            <p>
+                                Your previously assigned seat
+                                will be retained and displayed
+                                on your demonstration boarding
+                                pass.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+
+                    <details class="manage-faq-item">
+
+                        <summary>
+                            Can I check in online if I have
+                            checked baggage?
+                        </summary>
+
+                        <div class="manage-faq-answer">
+
+                            <p>
+                                Yes. In a real airline journey,
+                                passengers with checked baggage
+                                would still need to visit the
+                                designated baggage drop counter
+                                at the airport.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+
+                    <details class="manage-faq-item">
+
+                        <summary>
+                            How do I save my boarding pass?
+                        </summary>
+
+                        <div class="manage-faq-answer">
+
+                            <p>
+                                After completing check-in,
+                                select Print / Save as PDF.
+                                Your browser's print dialogue
+                                allows you to print the
+                                demonstration boarding pass
+                                or save it as a PDF.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+
+                    <details class="manage-faq-item">
+
+                        <summary>
+                            Can I use this boarding pass
+                            at an airport?
+                        </summary>
+
+                        <div class="manage-faq-answer">
+
+                            <p>
+                                No. Velora Airways is a fictional
+                                airline created for an academic
+                                website project. All reservations,
+                                check-in records and boarding
+                                passes are simulated and are
+                                not valid for travel.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                </div>
+
+
+                <div class="manage-faq-footer">
+
+                    <a href="faq.html"
+                       class="btn btn-outline">
+
+                        View all frequently asked questions
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             09. SUPPORT BANNER
+             ====================================== -->
+
+        <section id="checkin-support-section"
+                 class="section-compact section-dark">
+
+            <div class="container">
+
+                <div class="checkin-support-banner">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            HERE FOR EVERY JOURNEY
+                        </span>
+
+                        <h2>Need help checking in?</h2>
+
+                        <p>
+                            Explore our travel information
+                            and customer support resources.
+                        </p>
+
+                    </div>
+
+                    <a href="help.html"
+                       class="btn btn-white">
+
+                        Help and support
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         SHARED FOOTER
+         ========================================== -->
+
+    <footer id="site-footer">
+
+        <div class="container">
+
+            <p>
+                &copy; 2026 Velora Airways.
+                Fictional airline for academic purposes.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ==========================================
+         10. FLIGHT SELECTION TEMPLATE
+         ========================================== -->
+
+    <template id="checkin-flight-template">
+
+        <article class="checkin-flight-card">
+
+            <div class="checkin-flight-card-header">
+
+                <div>
+
+                    <span class="eyebrow"
+                          data-field="direction">
+                    </span>
+
+                    <h3 data-field="flight-number"></h3>
+
+                    <p data-field="aircraft"></p>
+
+                </div>
+
+                <span class="checkin-flight-status"
+                      data-field="status">
+                </span>
+
+            </div>
+
+
+            <div class="checkin-flight-route">
+
+                <div class="checkin-flight-point">
+
+                    <strong data-field="departure-time"></strong>
+
+                    <span class="checkin-airport-code"
+                          data-field="origin">
+                    </span>
+
+                    <span data-field="origin-city"></span>
+
+                    <small data-field="departure-date"></small>
+
+                </div>
+
+
+                <div class="checkin-flight-path">
+
+                    <span data-field="duration"></span>
+
+                    <div class="checkin-flight-path-line">
+
+                        <span></span>
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#plane"></use>
+
+                        </svg>
+
+                        <span></span>
+
+                    </div>
+
+                    <small data-field="cabin"></small>
+
+                </div>
+
+
+                <div class="checkin-flight-point">
+
+                    <strong data-field="arrival-time"></strong>
+
+                    <span class="checkin-airport-code"
+                          data-field="destination">
+                    </span>
+
+                    <span data-field="destination-city"></span>
+
+                    <small data-field="arrival-date"></small>
+
+                </div>
+
+            </div>
+
+
+            <div class="checkin-flight-window">
+
+                <svg class="icon"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#clock"></use>
+
+                </svg>
+
+                <div>
+
+                    <strong data-field="window-title"></strong>
+
+                    <p data-field="window-description"></p>
+
+                </div>
+
+            </div>
+
+
+            <div class="checkin-flight-card-footer">
+
+                <span data-field="passenger-status"></span>
+
+                <div class="checkin-flight-card-actions">
+
+                    <button type="button"
+                            class="btn btn-outline btn-sm"
+                            data-action="view-boarding-passes"
+                            hidden>
+
+                        View boarding passes
+
+                    </button>
+
+                    <button type="button"
+                            class="btn btn-primary btn-sm"
+                            data-action="select-flight"
+                            aria-pressed="false">
+
+                        Select flight
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </template>
+
+
+    <!-- ==========================================
+         11. PASSENGER SELECTION TEMPLATE
+         ========================================== -->
+
+    <template id="checkin-passenger-template">
+
+        <label class="checkin-passenger-card">
+
+            <input type="checkbox"
+                   class="checkin-passenger-checkbox"
+                   data-field="checkbox">
+
+            <div class="checkin-passenger-avatar">
+
+                <svg class="icon icon-lg"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#user"></use>
+
+                </svg>
+
+            </div>
+
+            <div class="checkin-passenger-information">
+
+                <span class="eyebrow"
+                      data-field="passenger-number">
+                </span>
+
+                <strong data-field="name"></strong>
+
+                <span data-field="type"></span>
+
+                <small data-field="ticket-number"></small>
+
+            </div>
+
+            <div class="checkin-passenger-seat">
+
+                <span>SEAT</span>
+
+                <strong data-field="seat"></strong>
+
+                <small data-field="seat-position"></small>
+
+            </div>
+
+            <span class="checkin-passenger-status"
+                  data-field="status">
+            </span>
+
+        </label>
+
+    </template>
+
+
+    <!-- ==========================================
+         12. SELECTED FLIGHT TEMPLATE
+         ========================================== -->
+
+    <template id="checkin-selected-flight-template">
+
+        <article class="checkin-selected-flight-card">
+
+            <svg class="icon icon-lg"
+                 aria-hidden="true">
+
+                <use href="assets/icons/icons.svg#plane"></use>
+
+            </svg>
+
+            <div>
+
+                <strong data-field="route"></strong>
+
+                <p data-field="flight-details"></p>
+
+            </div>
+
+            <span data-field="cabin"></span>
+
+        </article>
+
+    </template>
+
+
+    <!-- ==========================================
+         13. DECLARATION SUMMARY TEMPLATE
+         ========================================== -->
+
+    <template id="checkin-declaration-template">
+
+        <article class="checkin-declaration-card">
+
+            <h3>Check-in details</h3>
+
+            <dl>
+
+                <div>
+
+                    <dt>Flight</dt>
+
+                    <dd data-field="flight"></dd>
+
+                </div>
+
+                <div>
+
+                    <dt>Route</dt>
+
+                    <dd data-field="route"></dd>
+
+                </div>
+
+                <div>
+
+                    <dt>Departure</dt>
+
+                    <dd data-field="departure"></dd>
+
+                </div>
+
+                <div>
+
+                    <dt>Cabin</dt>
+
+                    <dd data-field="cabin"></dd>
+
+                </div>
+
+            </dl>
+
+            <h4>Selected passengers</h4>
+
+            <ul data-field="passengers"></ul>
+
+        </article>
+
+    </template>
+
+
+    <!-- ==========================================
+         14. BOARDING PASS TEMPLATE
+         ========================================== -->
+
+    <template id="checkin-boarding-pass-template">
+
+        <article class="checkin-boarding-pass">
+
+            <div class="boarding-pass-header">
+
+                <img src="assets/logos/logo-white.svg"
+                     alt="Velora Airways"
+                     width="180">
+
+                <div>
+
+                    <span>BOARDING PASS</span>
+
+                    <strong data-field="cabin"></strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="boarding-pass-body">
+
+                <div class="boarding-pass-main">
+
+                    <div class="boarding-pass-demo-label">
+
+                        DEMONSTRATION — NOT VALID FOR TRAVEL
+
+                    </div>
+
+
+                    <div class="boarding-pass-passenger">
+
+                        <span>PASSENGER NAME</span>
+
+                        <strong data-field="passenger-name"></strong>
+
+                    </div>
+
+
+                    <div class="boarding-pass-route">
+
+                        <div>
+
+                            <strong data-field="origin"></strong>
+
+                            <span data-field="origin-city"></span>
+
+                        </div>
+
+                        <div class="boarding-pass-route-icon">
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#plane"></use>
+
+                            </svg>
+
+                        </div>
+
+                        <div>
+
+                            <strong data-field="destination"></strong>
+
+                            <span data-field="destination-city"></span>
+
+                        </div>
+
+                    </div>
+
+
+                    <dl class="boarding-pass-details">
+
+                        <div>
+
+                            <dt>FLIGHT</dt>
+
+                            <dd data-field="flight-number"></dd>
+
+                        </div>
+
+                        <div>
+
+                            <dt>DATE</dt>
+
+                            <dd data-field="departure-date"></dd>
+
+                        </div>
+
+                        <div>
+
+                            <dt>DEPARTURE</dt>
+
+                            <dd data-field="departure-time"></dd>
+
+                        </div>
+
+                        <div>
+
+                            <dt>TERMINAL</dt>
+
+                            <dd data-field="terminal"></dd>
+
+                        </div>
+
+                        <div>
+
+                            <dt>GATE</dt>
+
+                            <dd data-field="gate">TBA</dd>
+
+                        </div>
+
+                        <div>
+
+                            <dt>BOARDING</dt>
+
+                            <dd data-field="boarding-time"></dd>
+
+                        </div>
+
+                        <div>
+
+                            <dt>SEAT</dt>
+
+                            <dd class="boarding-pass-seat"
+                                data-field="seat">
+                            </dd>
+
+                        </div>
+
+                        <div>
+
+                            <dt>BOARDING GROUP</dt>
+
+                            <dd data-field="boarding-group"></dd>
+
+                        </div>
+
+                    </dl>
+
+
+                    <div class="boarding-pass-reference-row">
+
+                        <div>
+
+                            <span>BOOKING REFERENCE</span>
+
+                            <strong data-field="reference"></strong>
+
+                        </div>
+
+                        <div>
+
+                            <span>DEMO PASS ID</span>
+
+                            <strong data-field="pass-id"></strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="boarding-pass-stub">
+
+                    <div class="boarding-pass-stub-brand">
+
+                        <img src="assets/logos/logo-symbol.svg"
+                             alt=""
+                             width="40"
+                             height="40">
+
+                        <span>VELORA AIRWAYS</span>
+
+                    </div>
+
+
+                    <div class="boarding-pass-stub-passenger">
+
+                        <span>PASSENGER</span>
+
+                        <strong data-field="stub-name"></strong>
+
+                    </div>
+
+
+                    <div class="boarding-pass-stub-route">
+
+                        <strong data-field="stub-origin"></strong>
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#plane"></use>
+
+                        </svg>
+
+                        <strong data-field="stub-destination"></strong>
+
+                    </div>
+
+
+                    <dl class="boarding-pass-stub-details">
+
+                        <div>
+
+                            <dt>FLIGHT</dt>
+
+                            <dd data-field="stub-flight"></dd>
+
+                        </div>
+
+                        <div>
+
+                            <dt>SEAT</dt>
+
+                            <dd data-field="stub-seat"></dd>
+
+                        </div>
+
+                        <div>
+
+                            <dt>DATE</dt>
+
+                            <dd data-field="stub-date"></dd>
+
+                        </div>
+
+                        <div>
+
+                            <dt>GROUP</dt>
+
+                            <dd data-field="stub-group"></dd>
+
+                        </div>
+
+                    </dl>
+
+
+                    <div class="boarding-pass-demo-code"
+                         aria-label="Demonstration identification symbol. Not scannable.">
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#qr-code"></use>
+
+                        </svg>
+
+                        <strong>DEMO ONLY</strong>
+
+                        <small>Not scannable</small>
+
+                    </div>
+
+
+                    <span class="boarding-pass-stub-disclaimer">
+
+                        NOT VALID FOR TRAVEL
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="boarding-pass-footer">
+
+                <p>
+                    All times are local to the departure airport.
+                    This document is for academic demonstration
+                    purposes only.
+                </p>
+
+                <button type="button"
+                        class="btn btn-outline btn-sm"
+                        data-action="print-boarding-pass">
+
+                    <svg class="icon icon-sm"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#download"></use>
+
+                    </svg>
+
+                    Print boarding pass
+
+                </button>
+
+            </div>
+
+        </article>
+
+    </template>
+
+
+    <!-- ==========================================
+         15. CHECK-IN CONFIRMATION DIALOG
+         ========================================== -->
+
+    <dialog id="checkin-confirmation-dialog"
+            class="checkin-dialog"
+            aria-labelledby="checkin-dialog-title"
+            aria-describedby="checkin-dialog-description">
+
+        <div class="checkin-dialog-content">
+
+            <div class="checkin-dialog-icon">
+
+                <svg class="icon icon-xl"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#check-circle"></use>
+
+                </svg>
+
+            </div>
+
+            <h2 id="checkin-dialog-title">
+                Complete online check-in?
+            </h2>
+
+            <p id="checkin-dialog-description">
+
+                Confirm that you wish to check in the
+                selected passengers for this flight.
+                Demonstration boarding passes will
+                be generated and saved in this browser.
+
+            </p>
+
+
+            <div class="checkin-dialog-summary">
+
+                <dl>
+
+                    <div>
+
+                        <dt>Flight</dt>
+
+                        <dd id="checkin-dialog-flight">—</dd>
+
+                    </div>
+
+                    <div>
+
+                        <dt>Route</dt>
+
+                        <dd id="checkin-dialog-route">—</dd>
+
+                    </div>
+
+                    <div>
+
+                        <dt>Passengers</dt>
+
+                        <dd id="checkin-dialog-passengers">—</dd>
+
+                    </div>
+
+                </dl>
+
+            </div>
+
+
+            <div class="checkin-information-note">
+
+                <svg class="icon"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#info"></use>
+
+                </svg>
+
+                <p>
+                    Under our demonstration policy,
+                    a reservation cannot be cancelled
+                    after online check-in is completed.
+                </p>
+
+            </div>
+
+
+            <div id="checkin-dialog-error"
+                 class="alert alert-error"
+                 role="alert"
+                 hidden>
+            </div>
+
+
+            <div class="checkin-dialog-actions">
+
+                <button type="button"
+                        id="checkin-dialog-cancel"
+                        class="btn btn-outline">
+
+                    Go back
+
+                </button>
+
+                <button type="button"
+                        id="checkin-dialog-confirm"
+                        class="btn btn-primary">
+
+                    Confirm check-in
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </dialog>
+
+
+    <!-- Accessibility announcements -->
+
+    <div id="checkin-announcement"
+         class="sr-only"
+         role="status"
+         aria-live="polite"
+         aria-atomic="true">
+    </div>
+
+</body>
+
+</html>

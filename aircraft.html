@@ -1,0 +1,2032 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore aircraft specifications, cabin configurations and destinations across the Velora Airways fleet.">
+
+    <meta name="theme-color" content="#102D65">
+
+    <title>Aircraft Details | Velora Airways</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assets/logos/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/experience.css">
+    <link rel="stylesheet" href="css/aircraft.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/aircraft.js" defer></script>
+</head>
+
+<body data-experience="aircraft">
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <header id="site-header"></header>
+
+    <main id="main-content">
+
+
+        <!-- 01. LOADING STATE -->
+
+        <section id="aircraft-loading"
+                 class="section section-white aircraft-page-state"
+                 role="status">
+
+            <div class="container">
+
+                <div class="experience-loading">
+
+                    <span class="experience-spinner"
+                          aria-hidden="true"></span>
+
+                    <h2>Preparing your aircraft experience...</h2>
+
+                    <p>
+                        Retrieving aircraft information
+                        from the Velora Airways fleet.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 02. ERROR STATE -->
+
+        <section id="aircraft-error"
+                 class="section section-light aircraft-page-state"
+                 role="alert"
+                 hidden>
+
+            <div class="container-narrow">
+
+                <div class="aircraft-error-card">
+
+                    <svg class="icon icon-xl" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#plane"></use>
+                    </svg>
+
+                    <h1 id="aircraft-error-title">
+                        Aircraft unavailable
+                    </h1>
+
+                    <p id="aircraft-error-message">
+                        We could not retrieve the requested
+                        aircraft information.
+                    </p>
+
+                    <div class="aircraft-error-actions">
+
+                        <button type="button"
+                                id="aircraft-retry"
+                                class="btn btn-primary">
+
+                            Try again
+
+                        </button>
+
+                        <a href="fleet.html"
+                           class="btn btn-outline">
+
+                            Return to our fleet
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <noscript>
+
+            <section class="section section-white">
+
+                <div class="container-narrow">
+
+                    <div class="alert alert-info">
+
+                        Please enable JavaScript to view
+                        individual aircraft information.
+
+                        <a href="fleet.html">
+                            Return to our fleet.
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </noscript>
+
+
+        <!-- 03. MAIN AIRCRAFT INTERFACE -->
+
+        <div id="aircraft-interface" hidden>
+
+
+            <!-- AIRCRAFT HERO -->
+
+            <section class="experience-hero aircraft-hero">
+
+                <img id="aircraft-hero-image"
+                     class="experience-hero-image"
+                     alt=""
+                     fetchpriority="high"
+                     hidden>
+
+                <div class="experience-hero-overlay"></div>
+
+                <div class="container experience-hero-content">
+
+                    <nav class="breadcrumb experience-breadcrumb"
+                         aria-label="Breadcrumb">
+
+                        <a href="index.html">Home</a>
+
+                        <span aria-hidden="true">/</span>
+
+                        <span>Experience</span>
+
+                        <span aria-hidden="true">/</span>
+
+                        <a href="fleet.html">Our Fleet</a>
+
+                        <span aria-hidden="true">/</span>
+
+                        <span id="aircraft-breadcrumb-name"
+                              aria-current="page">
+
+                            Aircraft
+
+                        </span>
+
+                    </nav>
+
+                    <div class="experience-hero-copy">
+
+                        <span id="aircraft-hero-label"
+                              class="experience-hero-label">
+
+                            THE VELORA AIRWAYS FLEET
+
+                        </span>
+
+                        <h1 id="aircraft-name"></h1>
+
+                        <p id="aircraft-tagline"></p>
+
+                        <div class="experience-hero-actions">
+
+                            <a href="#aircraft-overview"
+                               class="btn btn-white btn-lg">
+
+                                Discover this aircraft
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#arrow-right"></use>
+                                </svg>
+
+                            </a>
+
+                            <a href="fleet.html"
+                               class="btn experience-hero-secondary btn-lg">
+
+                                View all aircraft
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <span class="experience-hero-caption">
+                        Illustrative aircraft photography
+                    </span>
+
+                </div>
+
+            </section>
+
+
+            <!-- 04. AIRCRAFT SWITCHER -->
+
+            <section class="aircraft-switcher">
+
+                <div class="container aircraft-switcher-inner">
+
+                    <div class="aircraft-switcher-heading">
+
+                        <svg class="icon icon-lg" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#plane"></use>
+                        </svg>
+
+                        <div>
+
+                            <strong>Explore our fleet</strong>
+
+                            <span>
+                                Select another aircraft
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="aircraft-switcher-control">
+
+                        <label for="aircraft-selector"
+                               class="sr-only">
+
+                            Select aircraft
+
+                        </label>
+
+                        <select id="aircraft-selector"
+                                class="form-control">
+
+                            <!-- Generated from aircraft database -->
+
+                        </select>
+
+                        <button type="button"
+                                id="aircraft-switch-button"
+                                class="btn btn-primary">
+
+                            View aircraft
+
+                            <svg class="icon icon-sm" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- 05. AIRCRAFT QUICK NAVIGATION -->
+
+            <nav class="aircraft-navigation"
+                 aria-label="Aircraft page navigation">
+
+                <div class="container aircraft-navigation-inner">
+
+                    <a href="#aircraft-overview">
+                        Overview
+                    </a>
+
+                    <a href="#aircraft-specifications">
+                        Specifications
+                    </a>
+
+                    <a href="#aircraft-cabins">
+                        Cabin classes
+                    </a>
+
+                    <a href="#aircraft-seat-map">
+                        Seat map
+                    </a>
+
+                    <a href="#aircraft-routes">
+                        Destinations
+                    </a>
+
+                </div>
+
+            </nav>
+
+
+            <!-- 06. AIRCRAFT STATISTICS -->
+
+            <section class="aircraft-statistics"
+                     aria-label="Aircraft statistics">
+
+                <div class="container">
+
+                    <div class="aircraft-statistics-grid">
+
+                        <article class="aircraft-statistic">
+
+                            <svg class="icon icon-lg" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#plane"></use>
+                            </svg>
+
+                            <strong id="aircraft-fleet-count">
+                                &mdash;
+                            </strong>
+
+                            <span>Aircraft in fleet</span>
+
+                        </article>
+
+                        <article class="aircraft-statistic">
+
+                            <svg class="icon icon-lg" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#armchair"></use>
+                            </svg>
+
+                            <strong id="aircraft-total-seats">
+                                &mdash;
+                            </strong>
+
+                            <span>Seats per aircraft</span>
+
+                        </article>
+
+                        <article class="aircraft-statistic">
+
+                            <svg class="icon icon-lg" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#users"></use>
+                            </svg>
+
+                            <strong id="aircraft-cabin-count">
+                                &mdash;
+                            </strong>
+
+                            <span>Cabin classes</span>
+
+                        </article>
+
+                        <article class="aircraft-statistic">
+
+                            <svg class="icon icon-lg" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#globe"></use>
+                            </svg>
+
+                            <strong id="aircraft-destination-count">
+                                &mdash;
+                            </strong>
+
+                            <span>Scheduled destinations</span>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- 07. AIRCRAFT OVERVIEW -->
+
+            <section id="aircraft-overview"
+                     class="section section-white">
+
+                <div class="container">
+
+                    <div class="experience-feature">
+
+                        <div class="experience-feature-image">
+
+                            <img id="aircraft-overview-image"
+                                 alt=""
+                                 loading="lazy"
+                                 hidden>
+
+                            <span class="experience-image-caption">
+                                Illustrative aircraft photography
+                            </span>
+
+                        </div>
+
+                        <div class="experience-feature-content">
+
+                            <span id="aircraft-overview-label"
+                                  class="eyebrow">
+
+                                DISCOVER OUR AIRCRAFT
+
+                            </span>
+
+                            <h2 id="aircraft-overview-title"></h2>
+
+                            <p id="aircraft-overview-description"></p>
+
+                            <p id="aircraft-overview-secondary"></p>
+
+                            <ul id="aircraft-overview-features"
+                                class="experience-feature-list">
+
+                                <!-- Dynamic aircraft features -->
+
+                            </ul>
+
+                            <a href="#aircraft-cabins"
+                               class="btn btn-outline">
+
+                                Explore cabin configurations
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#arrow-right"></use>
+                                </svg>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- 08. FLAGSHIP EXCLUSIVE SECTION -->
+
+            <section id="aircraft-flagship-section"
+                     class="section section-light"
+                     hidden>
+
+                <div class="container">
+
+                    <div class="aircraft-flagship-banner">
+
+                        <div class="aircraft-flagship-image">
+
+                            <img src="assets/images/cabins/first-class.webp"
+                                 alt="Illustrative First Class cabin"
+                                 loading="lazy">
+
+                        </div>
+
+                        <div class="aircraft-flagship-content">
+
+                            <span class="aircraft-flagship-label">
+                                EXCLUSIVE TO OUR FLAGSHIP
+                            </span>
+
+                            <h2>Beyond exceptional.</h2>
+
+                            <p>
+                                Discover First Class aboard
+                                the Airbus A350-1000, our most
+                                exclusive expression of
+                                thoughtful Malaysian hospitality.
+                            </p>
+
+                            <p>
+                                Experience refined dining,
+                                enhanced privacy and premium
+                                privileges throughout your journey.
+                            </p>
+
+                            <a href="first-class.html"
+                               class="btn btn-white">
+
+                                Discover First Class
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#arrow-right"></use>
+                                </svg>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- 09. AIRCRAFT SPECIFICATIONS -->
+
+            <section id="aircraft-specifications"
+                     class="section section-light">
+
+                <div class="container">
+
+                    <div class="section-heading centered">
+
+                        <span class="eyebrow">
+                            ENGINEERING AND DESIGN
+                        </span>
+
+                        <h2>Aircraft specifications</h2>
+
+                        <p>
+                            Discover the aircraft's technical
+                            characteristics and its configuration
+                            within the Velora Airways fleet.
+                        </p>
+
+                    </div>
+
+                    <div class="aircraft-specifications-layout">
+
+                        <article class="aircraft-specification-card">
+
+                            <span class="experience-card-label">
+                                AIRCRAFT INFORMATION
+                            </span>
+
+                            <h3>Technical characteristics</h3>
+
+                            <dl id="aircraft-technical-specifications"
+                                class="aircraft-specification-list">
+
+                                <!-- Dynamic technical specifications -->
+
+                            </dl>
+
+                        </article>
+
+                        <article class="aircraft-specification-card">
+
+                            <span class="experience-card-label">
+                                VELORA CONFIGURATION
+                            </span>
+
+                            <h3>Our aircraft configuration</h3>
+
+                            <dl id="aircraft-operational-specifications"
+                                class="aircraft-specification-list">
+
+                                <!-- Dynamic fleet specifications -->
+
+                            </dl>
+
+                        </article>
+
+                    </div>
+
+                    <p class="experience-section-note">
+
+                        Technical characteristics are indicative
+                        aircraft model specifications. Seating
+                        capacities and operational configurations
+                        represent the fictional Velora Airways fleet.
+
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- 10. CABIN CONFIGURATION -->
+
+            <section id="aircraft-cabins"
+                     class="section section-white">
+
+                <div class="container">
+
+                    <div class="section-heading centered">
+
+                        <span class="eyebrow">
+                            YOUR COMFORT ONBOARD
+                        </span>
+
+                        <h2>Cabin configurations</h2>
+
+                        <p id="aircraft-cabin-introduction">
+
+                            Discover the cabin classes
+                            available aboard this aircraft.
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- CABIN DISTRIBUTION -->
+
+                    <div class="aircraft-cabin-distribution">
+
+                        <div class="aircraft-cabin-distribution-header">
+
+                            <div>
+
+                                <span class="experience-card-label">
+                                    PASSENGER SEATING
+                                </span>
+
+                                <h3>Cabin capacity distribution</h3>
+
+                            </div>
+
+                            <div class="aircraft-cabin-total">
+
+                                <strong id="aircraft-cabin-total">
+                                    &mdash;
+                                </strong>
+
+                                <span>Total seats</span>
+
+                            </div>
+
+                        </div>
+
+                        <div id="aircraft-cabin-distribution-bar"
+                             class="aircraft-cabin-distribution-bar"
+                             role="img"
+                             aria-label="Cabin seating distribution">
+
+                            <!-- Dynamic cabin distribution segments -->
+
+                        </div>
+
+                        <div id="aircraft-cabin-distribution-legend"
+                             class="aircraft-cabin-distribution-legend">
+
+                            <!-- Dynamic cabin legend -->
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CABIN CARDS -->
+
+                    <div id="aircraft-cabin-grid"
+                         class="aircraft-cabin-grid">
+
+                        <!-- Dynamic cabin cards -->
+
+                    </div>
+
+                    <p class="experience-section-note">
+
+                        Cabin photographs are illustrative.
+                        Seating configurations are specific
+                        to the Velora Airways demonstration
+                        aircraft database.
+
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- 11. INTERACTIVE SEAT MAP -->
+
+            <section id="aircraft-seat-map"
+                     class="section section-light">
+
+                <div class="container">
+
+                    <div class="section-heading centered">
+
+                        <span class="eyebrow">
+                            TAKE A CLOSER LOOK
+                        </span>
+
+                        <h2>Explore the seating layout.</h2>
+
+                        <p>
+                            Select a cabin class to view its
+                            seating arrangement and explore
+                            the individual seat positions.
+                        </p>
+
+                    </div>
+
+                    <div class="aircraft-seat-map-panel">
+
+
+                        <!-- CABIN SELECTION -->
+
+                        <div class="aircraft-seat-map-header">
+
+                            <div>
+
+                                <span class="experience-card-label">
+                                    INTERACTIVE CABIN VIEW
+                                </span>
+
+                                <h3 id="seat-map-aircraft-name"></h3>
+
+                            </div>
+
+                            <span class="aircraft-preview-label">
+
+                                CONFIGURATION PREVIEW
+
+                            </span>
+
+                        </div>
+
+                        <div id="aircraft-seat-cabin-tabs"
+                             class="aircraft-seat-cabin-tabs"
+                             role="group"
+                             aria-label="Select cabin for seat map">
+
+                            <!-- Dynamic cabin selection buttons -->
+
+                        </div>
+
+
+                        <!-- SEAT MAP CONTENT -->
+
+                        <div class="aircraft-seat-map-layout">
+
+                            <div class="aircraft-seat-map-main">
+
+                                <div class="aircraft-seat-map-title">
+
+                                    <h4 id="seat-map-cabin-name"></h4>
+
+                                    <p id="seat-map-cabin-description"></p>
+
+                                </div>
+
+                                <div class="aircraft-seat-map-legend">
+
+                                    <span>
+
+                                        <span class="aircraft-seat-key is-window"></span>
+
+                                        Window
+
+                                    </span>
+
+                                    <span>
+
+                                        <span class="aircraft-seat-key is-middle"></span>
+
+                                        Middle
+
+                                    </span>
+
+                                    <span>
+
+                                        <span class="aircraft-seat-key is-aisle"></span>
+
+                                        Aisle
+
+                                    </span>
+
+                                    <span>
+
+                                        <span class="aircraft-seat-key is-selected"></span>
+
+                                        Selected
+
+                                    </span>
+
+                                </div>
+
+                                <div id="aircraft-seat-map-scroll"
+                                     class="aircraft-seat-map-scroll"
+                                     role="region"
+                                     aria-label="Aircraft seating layout"
+                                     tabindex="0">
+
+                                    <div class="aircraft-fuselage">
+
+                                        <div class="aircraft-cabin-front">
+
+                                            <svg class="icon icon-lg"
+                                                 aria-hidden="true">
+
+                                                <use href="assets/icons/icons.svg#plane"></use>
+
+                                            </svg>
+
+                                            <span>
+                                                FRONT OF AIRCRAFT
+                                            </span>
+
+                                        </div>
+
+                                        <div id="aircraft-seat-columns"
+                                             class="aircraft-seat-columns">
+
+                                            <!-- Seat column letters -->
+
+                                        </div>
+
+                                        <div id="aircraft-seat-rows"
+                                             class="aircraft-seat-rows">
+
+                                            <!-- Interactive seating rows -->
+
+                                        </div>
+
+                                        <div class="aircraft-cabin-rear">
+
+                                            END OF CABIN
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <div id="aircraft-seat-map-unavailable"
+                                     class="experience-empty"
+                                     hidden>
+
+                                    <svg class="icon icon-xl"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#armchair"></use>
+
+                                    </svg>
+
+                                    <h3>Seat layout unavailable</h3>
+
+                                    <p>
+                                        Seating arrangement information
+                                        is unavailable for this cabin.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- SEAT INFORMATION SIDEBAR -->
+
+                            <aside class="aircraft-seat-map-sidebar">
+
+                                <article class="aircraft-seat-information">
+
+                                    <span class="experience-card-label">
+                                        CABIN INFORMATION
+                                    </span>
+
+                                    <h3 id="seat-information-cabin"></h3>
+
+                                    <dl class="aircraft-specification-list">
+
+                                        <div>
+
+                                            <dt>Cabin capacity</dt>
+
+                                            <dd id="seat-information-capacity">
+                                                &mdash;
+                                            </dd>
+
+                                        </div>
+
+                                        <div>
+
+                                            <dt>Seating arrangement</dt>
+
+                                            <dd id="seat-information-arrangement">
+                                                &mdash;
+                                            </dd>
+
+                                        </div>
+
+                                        <div>
+
+                                            <dt>Cabin rows</dt>
+
+                                            <dd id="seat-information-rows">
+                                                &mdash;
+                                            </dd>
+
+                                        </div>
+
+                                    </dl>
+
+                                </article>
+
+                                <article class="aircraft-selected-seat-card"
+                                         aria-live="polite">
+
+                                    <span class="experience-card-label">
+                                        SEAT EXPLORER
+                                    </span>
+
+                                    <div id="aircraft-seat-selection-empty">
+
+                                        <svg class="icon icon-xl"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#armchair"></use>
+
+                                        </svg>
+
+                                        <h3>Select a seat</h3>
+
+                                        <p>
+                                            Choose any seat on the
+                                            layout to view its details.
+                                        </p>
+
+                                    </div>
+
+                                    <div id="aircraft-seat-selection-details"
+                                         hidden>
+
+                                        <strong id="selected-aircraft-seat"
+                                                class="aircraft-selected-seat-number">
+
+                                            &mdash;
+
+                                        </strong>
+
+                                        <dl class="aircraft-specification-list">
+
+                                            <div>
+
+                                                <dt>Cabin</dt>
+
+                                                <dd id="selected-seat-cabin">
+                                                    &mdash;
+                                                </dd>
+
+                                            </div>
+
+                                            <div>
+
+                                                <dt>Row</dt>
+
+                                                <dd id="selected-seat-row">
+                                                    &mdash;
+                                                </dd>
+
+                                            </div>
+
+                                            <div>
+
+                                                <dt>Position</dt>
+
+                                                <dd id="selected-seat-position">
+                                                    &mdash;
+                                                </dd>
+
+                                            </div>
+
+                                        </dl>
+
+                                        <button type="button"
+                                                id="aircraft-clear-seat"
+                                                class="btn btn-outline btn-block">
+
+                                            Clear selection
+
+                                        </button>
+
+                                    </div>
+
+                                </article>
+
+                                <div class="aircraft-seat-preview-notice">
+
+                                    <svg class="icon icon-sm"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#info"></use>
+
+                                    </svg>
+
+                                    <p>
+                                        This is a seating configuration
+                                        preview, not a live seat
+                                        availability or reservation system.
+                                    </p>
+
+                                </div>
+
+                                <a href="book.html"
+                                   class="btn btn-primary btn-block"
+                                   id="aircraft-seat-book-link">
+
+                                    Search flights
+
+                                    <svg class="icon icon-sm"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                                    </svg>
+
+                                </a>
+
+                            </aside>
+
+                        </div>
+
+                    </div>
+
+                    <p class="experience-section-note">
+
+                        This schematic layout is generated
+                        from the fictional aircraft seating
+                        database. It is not to scale and
+                        does not represent an official aircraft
+                        evacuation or emergency exit diagram.
+
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- 12. ONBOARD EXPERIENCE -->
+
+            <section class="section section-white">
+
+                <div class="container">
+
+                    <div class="section-heading centered">
+
+                        <span class="eyebrow">
+                            MORE THAN A FLIGHT
+                        </span>
+
+                        <h2>Discover your onboard experience.</h2>
+
+                        <p>
+                            Thoughtful services designed
+                            to complement your journey.
+                        </p>
+
+                    </div>
+
+                    <div class="experience-related-grid">
+
+                        <a href="dining.html"
+                           class="experience-related-card">
+
+                            <img src="assets/images/services/dining.webp"
+                                 alt=""
+                                 loading="lazy">
+
+                            <div class="experience-related-overlay"></div>
+
+                            <div class="experience-related-content">
+
+                                <span>ONBOARD DINING</span>
+
+                                <h3>A taste of Velora</h3>
+
+                                <p>
+                                    Discover thoughtfully
+                                    prepared inflight meals.
+                                </p>
+
+                                <span class="experience-related-link">
+
+                                    Explore dining
+
+                                    <svg class="icon icon-sm" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#arrow-right"></use>
+                                    </svg>
+
+                                </span>
+
+                            </div>
+
+                        </a>
+
+                        <a href="entertainment.html"
+                           class="experience-related-card">
+
+                            <img src="assets/images/services/entertainment.webp"
+                                 alt=""
+                                 loading="lazy">
+
+                            <div class="experience-related-overlay"></div>
+
+                            <div class="experience-related-content">
+
+                                <span>INFLIGHT ENTERTAINMENT</span>
+
+                                <h3>Entertainment above the clouds</h3>
+
+                                <p>
+                                    Discover entertainment
+                                    options for your journey.
+                                </p>
+
+                                <span class="experience-related-link">
+
+                                    Explore entertainment
+
+                                    <svg class="icon icon-sm" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#arrow-right"></use>
+                                    </svg>
+
+                                </span>
+
+                            </div>
+
+                        </a>
+
+                        <a href="connectivity.html"
+                           class="experience-related-card">
+
+                            <img src="assets/images/services/connectivity.webp"
+                                 alt=""
+                                 loading="lazy">
+
+                            <div class="experience-related-overlay"></div>
+
+                            <div class="experience-related-content">
+
+                                <span>INFLIGHT CONNECTIVITY</span>
+
+                                <h3>Stay connected</h3>
+
+                                <p>
+                                    Explore our inflight
+                                    connectivity options.
+                                </p>
+
+                                <span class="experience-related-link">
+
+                                    Explore connectivity
+
+                                    <svg class="icon icon-sm" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#arrow-right"></use>
+                                    </svg>
+
+                                </span>
+
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                    <p class="experience-section-note">
+
+                        Onboard services and equipment may
+                        vary by aircraft, cabin class and route.
+
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- 13. SCHEDULED DESTINATIONS -->
+
+            <section id="aircraft-routes"
+                     class="section section-light">
+
+                <div class="container">
+
+                    <div class="section-heading centered">
+
+                        <span class="eyebrow">
+                            WHERE THIS AIRCRAFT FLIES
+                        </span>
+
+                        <h2>Discover its destinations.</h2>
+
+                        <p id="aircraft-route-introduction">
+
+                            Explore destinations served by
+                            this aircraft from our Kuala Lumpur hub.
+
+                        </p>
+
+                    </div>
+
+                    <div id="aircraft-routes-loading"
+                         class="experience-loading"
+                         role="status">
+
+                        <span class="experience-spinner"
+                              aria-hidden="true"></span>
+
+                        <p>Retrieving scheduled destinations...</p>
+
+                    </div>
+
+                    <div id="aircraft-routes-error"
+                         class="alert alert-info"
+                         hidden>
+
+                        <div>
+
+                            <strong>
+                                Route information unavailable.
+                            </strong>
+
+                            <p>
+                                Please try again to retrieve
+                                scheduled destinations.
+                            </p>
+
+                            <button type="button"
+                                    id="aircraft-routes-retry"
+                                    class="btn btn-outline btn-sm">
+
+                                Try again
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div id="aircraft-routes-interface" hidden>
+
+                        <div class="aircraft-route-filter-panel">
+
+                            <div class="form-group">
+
+                                <label for="aircraft-route-search"
+                                       class="form-label">
+
+                                    Search destinations
+
+                                </label>
+
+                                <div class="aircraft-route-search-field">
+
+                                    <svg class="icon icon-sm"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#search"></use>
+
+                                    </svg>
+
+                                    <input type="search"
+                                           id="aircraft-route-search"
+                                           class="form-control"
+                                           placeholder="Search city or airport code"
+                                           autocomplete="off">
+
+                                </div>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="aircraft-route-region"
+                                       class="form-label">
+
+                                    Destination region
+
+                                </label>
+
+                                <select id="aircraft-route-region"
+                                        class="form-control">
+
+                                    <option value="all">
+                                        All regions
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                        <div class="experience-results-toolbar">
+
+                            <p id="aircraft-route-results-count"
+                               role="status"
+                               aria-live="polite">
+
+                                Scheduled destinations
+
+                            </p>
+
+                            <button type="button"
+                                    id="aircraft-route-reset"
+                                    class="btn btn-ghost btn-sm"
+                                    hidden>
+
+                                Reset filters
+
+                            </button>
+
+                        </div>
+
+                        <div id="aircraft-route-grid"
+                             class="aircraft-route-grid">
+
+                            <!-- Dynamic destination cards -->
+
+                        </div>
+
+                        <div id="aircraft-route-empty"
+                             class="experience-empty"
+                             hidden>
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#globe"></use>
+
+                            </svg>
+
+                            <h3>No matching destinations.</h3>
+
+                            <p>
+                                Try another search term
+                                or destination region.
+                            </p>
+
+                            <button type="button"
+                                    id="aircraft-route-empty-reset"
+                                    class="btn btn-outline">
+
+                                Reset filters
+
+                            </button>
+
+                        </div>
+
+                        <div class="experience-centered-action">
+
+                            <button type="button"
+                                    id="aircraft-route-load-more"
+                                    class="btn btn-outline"
+                                    hidden>
+
+                                Show more destinations
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="experience-centered-action">
+
+                        <a href="route-network.html"
+                           class="btn btn-primary">
+
+                            Explore our complete route network
+
+                            <svg class="icon icon-sm" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </a>
+
+                    </div>
+
+                    <p class="experience-section-note">
+
+                        Aircraft assignments and frequencies
+                        are based on the fictional Velora Airways
+                        flight schedule. A route may also be
+                        operated by other aircraft types.
+
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- 14. OTHER AIRCRAFT -->
+
+            <section class="section section-white">
+
+                <div class="container">
+
+                    <div class="section-heading centered">
+
+                        <span class="eyebrow">
+                            EXPLORE MORE OF OUR FLEET
+                        </span>
+
+                        <h2>Discover our other aircraft.</h2>
+
+                        <p>
+                            Explore the diverse aircraft
+                            connecting the Velora Airways network.
+                        </p>
+
+                    </div>
+
+                    <div id="related-aircraft-grid"
+                         class="related-aircraft-grid">
+
+                        <!-- Dynamic related aircraft cards -->
+
+                    </div>
+
+                    <div class="experience-centered-action">
+
+                        <a href="fleet.html"
+                           class="btn btn-outline">
+
+                            View our complete fleet
+
+                            <svg class="icon icon-sm" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- 15. AIRCRAFT FAQ -->
+
+            <section class="section section-light">
+
+                <div class="container-narrow">
+
+                    <div class="section-heading centered">
+
+                        <span class="eyebrow">
+                            YOUR QUESTIONS ANSWERED
+                        </span>
+
+                        <h2>Aircraft frequently asked questions</h2>
+
+                    </div>
+
+                    <div class="experience-faq-list">
+
+                        <details class="experience-faq">
+
+                            <summary>
+
+                                How many passengers can this aircraft accommodate?
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+                                </svg>
+
+                            </summary>
+
+                            <div class="experience-faq-answer">
+
+                                <p id="aircraft-faq-capacity"></p>
+
+                            </div>
+
+                        </details>
+
+                        <details class="experience-faq">
+
+                            <summary>
+
+                                Which cabin classes are available?
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+                                </svg>
+
+                            </summary>
+
+                            <div class="experience-faq-answer">
+
+                                <p id="aircraft-faq-cabins"></p>
+
+                                <a href="#aircraft-cabins"
+                                   class="text-link">
+
+                                    Explore cabin configurations
+
+                                </a>
+
+                            </div>
+
+                        </details>
+
+                        <details class="experience-faq">
+
+                            <summary>
+
+                                Can I reserve a seat using this seat map?
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+                                </svg>
+
+                            </summary>
+
+                            <div class="experience-faq-answer">
+
+                                <p>
+                                    No. This interactive seat map
+                                    is a configuration preview.
+                                    Demonstration seat reservations
+                                    can be made during the
+                                    flight booking process.
+                                </p>
+
+                                <a href="book.html"
+                                   class="text-link">
+
+                                    Search flights
+
+                                </a>
+
+                            </div>
+
+                        </details>
+
+                        <details class="experience-faq">
+
+                            <summary>
+
+                                Can I choose which aircraft I fly on?
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+                                </svg>
+
+                            </summary>
+
+                            <div class="experience-faq-answer">
+
+                                <p>
+                                    You can review the scheduled
+                                    aircraft type when comparing
+                                    flight search results and
+                                    select a suitable flight.
+                                    Aircraft assignments follow
+                                    our demonstration schedules.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+                        <details class="experience-faq">
+
+                            <summary>
+
+                                Is inflight Wi-Fi available?
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+                                </svg>
+
+                            </summary>
+
+                            <div class="experience-faq-answer">
+
+                                <p>
+                                    Connectivity options form
+                                    part of the Velora Airways
+                                    demonstration experience.
+                                    Actual equipment availability
+                                    may differ between aircraft
+                                    in real-world operations.
+                                </p>
+
+                                <a href="connectivity.html"
+                                   class="text-link">
+
+                                    Explore connectivity
+
+                                </a>
+
+                            </div>
+
+                        </details>
+
+                        <details class="experience-faq">
+
+                            <summary>
+
+                                Does the aircraft offer special assistance?
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+                                </svg>
+
+                            </summary>
+
+                            <div class="experience-faq-answer">
+
+                                <p>
+                                    Our demonstration booking
+                                    process allows passengers
+                                    to indicate special assistance
+                                    requirements. Assistance
+                                    arrangements would depend on
+                                    individual needs and aircraft
+                                    capabilities in real operations.
+                                </p>
+
+                                <a href="accessibility.html"
+                                   class="text-link">
+
+                                    Explore accessibility services
+
+                                </a>
+
+                            </div>
+
+                        </details>
+
+                        <details class="experience-faq">
+
+                            <summary>
+
+                                Are these official aircraft configurations?
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#chevron-down"></use>
+                                </svg>
+
+                            </summary>
+
+                            <div class="experience-faq-answer">
+
+                                <p>
+                                    No. Velora Airways is a fictional
+                                    airline created for an educational
+                                    website project. Its aircraft
+                                    quantities, seating configurations
+                                    and scheduled operations are simulated.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- 16. FINAL BOOKING CTA -->
+
+            <section class="experience-booking-cta">
+
+                <div class="container">
+
+                    <div class="experience-booking-cta-inner">
+
+                        <span class="eyebrow">
+                            EVERY JOURNEY, ELEVATED
+                        </span>
+
+                        <h2>Your next journey starts here.</h2>
+
+                        <p>
+                            Explore our destinations,
+                            discover your preferred cabin
+                            and experience the world
+                            with Velora Airways.
+                        </p>
+
+                        <div class="experience-booking-cta-actions">
+
+                            <a href="book.html"
+                               class="btn btn-white btn-lg">
+
+                                Search flights
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#arrow-right"></use>
+                                </svg>
+
+                            </a>
+
+                            <a href="fleet.html"
+                               class="btn experience-cta-secondary btn-lg">
+
+                                Explore our fleet
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- 17. SPECIFICATION ROW TEMPLATE -->
+
+    <template id="aircraft-specification-template">
+
+        <div class="aircraft-specification-row">
+
+            <dt data-field="label"></dt>
+
+            <dd data-field="value"></dd>
+
+        </div>
+
+    </template>
+
+
+    <!-- 18. CABIN DISTRIBUTION LEGEND TEMPLATE -->
+
+    <template id="aircraft-cabin-legend-template">
+
+        <div class="aircraft-cabin-legend-item">
+
+            <span class="aircraft-cabin-legend-dot"
+                  data-field="colour"></span>
+
+            <div>
+
+                <strong data-field="name"></strong>
+
+                <span data-field="capacity"></span>
+
+            </div>
+
+            <strong data-field="percentage"></strong>
+
+        </div>
+
+    </template>
+
+
+    <!-- 19. CABIN CARD TEMPLATE -->
+
+    <template id="aircraft-cabin-template">
+
+        <article class="aircraft-cabin-card">
+
+            <div class="aircraft-cabin-image">
+
+                <img data-field="image"
+                     alt=""
+                     loading="lazy">
+
+                <span class="aircraft-cabin-capacity-label"
+                      data-field="capacity-label"></span>
+
+            </div>
+
+            <div class="aircraft-cabin-content">
+
+                <span class="experience-card-label"
+                      data-field="label"></span>
+
+                <h3 data-field="name"></h3>
+
+                <p data-field="description"></p>
+
+                <dl class="aircraft-cabin-specifications">
+
+                    <div>
+
+                        <dt>Cabin seats</dt>
+
+                        <dd data-field="seats"></dd>
+
+                    </div>
+
+                    <div>
+
+                        <dt>Seating layout</dt>
+
+                        <dd data-field="layout"></dd>
+
+                    </div>
+
+                    <div>
+
+                        <dt>Cabin rows</dt>
+
+                        <dd data-field="rows"></dd>
+
+                    </div>
+
+                </dl>
+
+                <div class="aircraft-cabin-actions">
+
+                    <button type="button"
+                            class="btn btn-primary btn-block"
+                            data-field="seat-map">
+
+                        View seat map
+
+                        <svg class="icon icon-sm" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#armchair"></use>
+                        </svg>
+
+                    </button>
+
+                    <a href="fleet.html"
+                       class="text-link"
+                       data-field="link">
+
+                        Discover cabin experience
+
+                        <svg class="icon icon-sm" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </template>
+
+
+    <!-- 20. DESTINATION CARD TEMPLATE -->
+
+    <template id="aircraft-route-template">
+
+        <article class="aircraft-route-card">
+
+            <div class="aircraft-route-image">
+
+                <img data-field="image"
+                     alt=""
+                     loading="lazy"
+                     hidden>
+
+                <div class="aircraft-route-placeholder"
+                     data-field="placeholder">
+
+                    <svg class="icon icon-xl" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#plane"></use>
+                    </svg>
+
+                </div>
+
+                <span class="aircraft-route-region"
+                      data-field="region"></span>
+
+            </div>
+
+            <div class="aircraft-route-content">
+
+                <span class="aircraft-route-country"
+                      data-field="country"></span>
+
+                <h3 data-field="city"></h3>
+
+                <div class="aircraft-route-airport-codes">
+
+                    <strong>KUL</strong>
+
+                    <svg class="icon icon-sm" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#plane"></use>
+                    </svg>
+
+                    <strong data-field="code"></strong>
+
+                </div>
+
+                <dl class="aircraft-route-specifications">
+
+                    <div>
+
+                        <dt>Flight duration</dt>
+
+                        <dd data-field="duration"></dd>
+
+                    </div>
+
+                    <div>
+
+                        <dt>Weekly departures</dt>
+
+                        <dd data-field="frequency"></dd>
+
+                    </div>
+
+                </dl>
+
+                <div class="aircraft-route-actions">
+
+                    <a href="book.html"
+                       class="btn btn-primary btn-block"
+                       data-field="book-link">
+
+                        Search flights
+
+                    </a>
+
+                    <a href="destinations.html"
+                       class="text-link"
+                       data-field="destination-link">
+
+                        Discover destination
+
+                        <svg class="icon icon-sm" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </template>
+
+
+    <!-- 21. RELATED AIRCRAFT TEMPLATE -->
+
+    <template id="related-aircraft-template">
+
+        <article class="related-aircraft-card">
+
+            <div class="related-aircraft-image">
+
+                <img data-field="image"
+                     alt=""
+                     loading="lazy"
+                     hidden>
+
+                <div class="related-aircraft-placeholder"
+                     data-field="placeholder">
+
+                    <svg class="icon icon-xl" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#plane"></use>
+                    </svg>
+
+                </div>
+
+                <span class="related-aircraft-category"
+                      data-field="category"></span>
+
+            </div>
+
+            <div class="related-aircraft-content">
+
+                <span class="experience-card-label"
+                      data-field="manufacturer"></span>
+
+                <h3 data-field="name"></h3>
+
+                <p data-field="description"></p>
+
+                <dl class="related-aircraft-specifications">
+
+                    <div>
+
+                        <dt>Fleet quantity</dt>
+
+                        <dd data-field="fleet-count"></dd>
+
+                    </div>
+
+                    <div>
+
+                        <dt>Seats per aircraft</dt>
+
+                        <dd data-field="seat-count"></dd>
+
+                    </div>
+
+                </dl>
+
+                <a href="fleet.html"
+                   class="btn btn-outline btn-block"
+                   data-field="link">
+
+                    Explore aircraft
+
+                    <svg class="icon icon-sm" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#arrow-right"></use>
+                    </svg>
+
+                </a>
+
+            </div>
+
+        </article>
+
+    </template>
+
+    <footer id="site-footer"></footer>
+
+</body>
+</html>

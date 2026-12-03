@@ -1,0 +1,1352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign in to your Velora Horizon account to manage your membership, points and rewards.">
+    <meta name="theme-color" content="#102D65">
+
+    <title>Sign In | Velora Horizon | Velora Airways</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/logos/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/experience.css">
+    <link rel="stylesheet" href="css/horizon.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/horizon.js" defer></script>
+    <script src="js/register.js" defer></script>
+    <script src="js/login.js" defer></script>
+
+</head>
+
+<body data-horizon="login">
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <header id="site-header"></header>
+
+    <main id="main-content">
+
+
+        <!-- =============================================
+             01. LOGIN HERO
+             ============================================= -->
+
+        <section class="login-hero">
+
+            <div class="container login-hero-inner">
+
+                <nav class="breadcrumb login-breadcrumb"
+                     aria-label="Breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <a href="horizon.html">Velora Horizon</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <span aria-current="page">Sign in</span>
+
+                </nav>
+
+                <div class="login-hero-content">
+
+                    <span class="login-hero-label">
+                        YOUR WORLD OF POSSIBILITIES
+                    </span>
+
+                    <h1>Welcome back to Horizon.</h1>
+
+                    <p>
+                        Your next rewarding journey begins here.
+                        Sign in to discover your membership benefits,
+                        manage your points and explore new possibilities.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             02. HORIZON NAVIGATION
+             ============================================= -->
+
+        <nav class="horizon-navigation"
+             aria-label="Velora Horizon navigation">
+
+            <div class="container horizon-navigation-inner">
+
+                <a href="horizon.html"
+                   class="horizon-navigation-link">
+                    Overview
+                </a>
+
+                <a href="membership-tiers.html"
+                   class="horizon-navigation-link">
+                    Membership tiers
+                </a>
+
+                <a href="rewards.html"
+                   class="horizon-navigation-link">
+                    Rewards &amp; benefits
+                </a>
+
+                <a href="points-calculator.html"
+                   class="horizon-navigation-link">
+                    Points calculator
+                </a>
+
+                <a href="dashboard.html"
+                   class="horizon-navigation-link">
+                    My Horizon
+                </a>
+
+            </div>
+
+        </nav>
+
+
+        <!-- =============================================
+             03. SIGN-IN SECTION
+             ============================================= -->
+
+        <section class="section section-light"
+                 id="login-section">
+
+            <div class="container">
+
+                <div class="login-layout"
+                     id="login-layout">
+
+
+                    <!-- SIGN-IN FORM -->
+
+                    <div class="login-form-card"
+                         id="login-form-card">
+
+                        <div class="login-brand">
+
+                            <img src="assets/logos/logo-primary.svg"
+                                 alt="Velora Airways">
+
+                            <span>HORIZON</span>
+
+                        </div>
+
+                        <div class="login-form-heading">
+
+                            <span class="eyebrow">
+                                MY HORIZON
+                            </span>
+
+                            <h2>Sign in to your account</h2>
+
+                            <p>
+                                Access your personal membership
+                                dashboard and make every journey count.
+                            </p>
+
+                        </div>
+
+
+                        <!-- DEMONSTRATION NOTICE -->
+
+                        <div class="login-simulation-notice">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#info"></use>
+                            </svg>
+
+                            <div>
+
+                                <strong>Demonstration account</strong>
+
+                                <p>
+                                    Use the fictional account credentials
+                                    created on this website. Do not enter
+                                    passwords from your real accounts.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- LOGIN FORM -->
+
+                        <form id="login-form"
+                              method="post"
+                              autocomplete="off"
+                              novalidate>
+
+                            <div class="form-group">
+
+                                <label for="login-identifier"
+                                       class="form-label">
+
+                                    Email or membership number
+
+                                    <span class="required">*</span>
+
+                                </label>
+
+                                <div class="login-input-wrapper">
+
+                                    <svg class="icon login-input-icon"
+                                         aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#user"></use>
+                                    </svg>
+
+                                    <input type="text"
+                                           id="login-identifier"
+                                           name="identifier"
+                                           class="form-control"
+                                           placeholder="Email address or VH12345678"
+                                           maxlength="254"
+                                           autocapitalize="none"
+                                           spellcheck="false"
+                                           required>
+
+                                </div>
+
+                                <p class="form-hint">
+
+                                    Your membership number begins with VH
+                                    followed by eight digits.
+
+                                </p>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="login-password"
+                                       class="form-label">
+
+                                    Demonstration password
+
+                                    <span class="required">*</span>
+
+                                </label>
+
+                                <div class="login-input-wrapper login-password-field">
+
+                                    <svg class="icon login-input-icon"
+                                         aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#shield-check"></use>
+                                    </svg>
+
+                                    <input type="password"
+                                           id="login-password"
+                                           name="password"
+                                           class="form-control"
+                                           placeholder="Enter your demonstration password"
+                                           maxlength="128"
+                                           autocomplete="off"
+                                           required>
+
+                                    <button type="button"
+                                            id="login-password-toggle"
+                                            class="login-password-toggle"
+                                            aria-controls="login-password"
+                                            aria-pressed="false">
+
+                                        Show
+
+                                    </button>
+
+                                </div>
+
+                                <p class="login-caps-lock"
+                                   id="login-caps-lock"
+                                   role="status"
+                                   hidden>
+
+                                    Caps Lock is on.
+
+                                </p>
+
+                            </div>
+
+
+                            <!-- LOGIN OPTIONS -->
+
+                            <div class="login-form-options">
+
+                                <label class="login-remember">
+
+                                    <input type="checkbox"
+                                           id="login-remember"
+                                           name="remember">
+
+                                    <span>Remember my membership number</span>
+
+                                </label>
+
+                                <button type="button"
+                                        class="login-help-link"
+                                        id="login-forgot-password">
+
+                                    Forgot password?
+
+                                </button>
+
+                            </div>
+
+
+                            <!-- VALIDATION MESSAGES -->
+
+                            <div class="alert alert-error"
+                                 id="login-error"
+                                 role="alert"
+                                 tabindex="-1"
+                                 hidden>
+
+                                <strong>Unable to sign in</strong>
+
+                                <p id="login-error-message"></p>
+
+                            </div>
+
+
+                            <!-- SUBMIT BUTTON -->
+
+                            <button type="submit"
+                                    id="login-submit"
+                                    class="btn btn-primary btn-lg btn-block">
+
+                                <span id="login-submit-label">
+                                    Sign in to My Horizon
+                                </span>
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#arrow-right"></use>
+                                </svg>
+
+                            </button>
+
+                            <p class="login-processing"
+                               id="login-processing"
+                               role="status"
+                               hidden>
+
+                                Verifying your demonstration account...
+
+                            </p>
+
+                            <p class="login-session-note">
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#info"></use>
+                                </svg>
+
+                                Your sign-in session is stored locally
+                                in this browser tab.
+
+                            </p>
+
+                        </form>
+
+                        <noscript>
+
+                            <div class="alert alert-warning">
+
+                                JavaScript is required to access the
+                                demonstration membership system.
+
+                            </div>
+
+                        </noscript>
+
+
+                        <!-- REGISTRATION LINK -->
+
+                        <div class="login-divider">
+
+                            <span>New to Velora Horizon?</span>
+
+                        </div>
+
+                        <a href="register.html"
+                           class="btn btn-outline btn-lg btn-block">
+
+                            Create a free account
+
+                        </a>
+
+                        <p class="login-registration-note">
+
+                            Complimentary membership.
+                            More rewarding journeys.
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- MEMBERSHIP PROMOTIONAL PANEL -->
+
+                    <aside class="login-promo-card"
+                           aria-label="Discover Velora Horizon">
+
+                        <img src="assets/images/services/lounge.webp"
+                             alt=""
+                             class="login-promo-image">
+
+                        <div class="login-promo-overlay"></div>
+
+                        <div class="login-promo-content">
+
+                            <span class="login-promo-label">
+                                EVERY JOURNEY, ELEVATED
+                            </span>
+
+                            <h2>More than miles. More possibilities.</h2>
+
+                            <p>
+                                Discover a loyalty programme designed
+                                to make your travel experiences
+                                even more rewarding.
+                            </p>
+
+                            <div class="login-promo-benefits">
+
+                                <div class="login-promo-benefit">
+
+                                    <svg class="icon icon-lg" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#gift"></use>
+                                    </svg>
+
+                                    <div>
+
+                                        <h3>Unlock rewarding experiences</h3>
+
+                                        <p>
+                                            Explore flight rewards,
+                                            upgrades and travel extras.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="login-promo-benefit">
+
+                                    <svg class="icon icon-lg" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#award"></use>
+                                    </svg>
+
+                                    <div>
+
+                                        <h3>Elevate your membership</h3>
+
+                                        <p>
+                                            Progress through four
+                                            distinctive membership tiers.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="login-promo-benefit">
+
+                                    <svg class="icon icon-lg" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#plane"></use>
+                                    </svg>
+
+                                    <div>
+
+                                        <h3>Make every journey count</h3>
+
+                                        <p>
+                                            Earn points through eligible
+                                            simulated flight activity.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <a href="horizon.html"
+                               class="btn horizon-btn-gold">
+
+                                Discover Velora Horizon
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#arrow-right"></use>
+                                </svg>
+
+                            </a>
+
+                            <p class="login-promo-caption">
+
+                                Illustrative lounge imagery.
+
+                            </p>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+
+                <!-- =====================================
+                     ALREADY SIGNED-IN PANEL
+                     ===================================== -->
+
+                <div class="login-existing-card"
+                     id="login-existing-member"
+                     tabindex="-1"
+                     hidden>
+
+                    <div class="login-existing-icon">
+
+                        <svg class="icon icon-xl" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#check-circle"></use>
+                        </svg>
+
+                    </div>
+
+                    <span class="eyebrow">
+                        YOUR HORIZON ACCOUNT
+                    </span>
+
+                    <h2 id="login-existing-greeting">
+                        Welcome back, Horizon member.
+                    </h2>
+
+                    <p>
+                        You are already signed in to your
+                        Velora Horizon account.
+                    </p>
+
+                    <div class="login-existing-membership"
+                         id="login-existing-membership"
+                         data-tier="blue">
+
+                        <div class="login-existing-brand">
+
+                            <img src="assets/logos/logo-white.svg"
+                                 alt="Velora Airways">
+
+                            <span>HORIZON</span>
+
+                        </div>
+
+                        <div class="login-existing-number">
+
+                            <small>MEMBERSHIP NUMBER</small>
+
+                            <strong id="login-existing-number">
+                                VH00000000
+                            </strong>
+
+                        </div>
+
+                        <div class="login-existing-card-bottom">
+
+                            <div>
+
+                                <small>MEMBER NAME</small>
+
+                                <strong id="login-existing-name">
+                                    Horizon Member
+                                </strong>
+
+                            </div>
+
+                            <strong id="login-existing-tier">
+                                BLUE
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                    <div class="login-existing-stats">
+
+                        <div>
+
+                            <span>Membership tier</span>
+
+                            <strong id="login-existing-tier-name">
+                                Blue
+                            </strong>
+
+                        </div>
+
+                        <div>
+
+                            <span>Available Horizon Points</span>
+
+                            <strong id="login-existing-points">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                    <div class="login-existing-actions">
+
+                        <a href="dashboard.html"
+                           class="btn btn-primary btn-lg">
+
+                            Access My Horizon
+
+                            <svg class="icon icon-sm" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </a>
+
+                        <button type="button"
+                                class="btn btn-outline btn-lg"
+                                id="login-switch-account">
+
+                            Sign out and switch account
+
+                        </button>
+
+                    </div>
+
+                    <p class="login-existing-note">
+
+                        Your membership is a local educational
+                        demonstration account.
+
+                    </p>
+
+                </div>
+
+
+                <!-- =====================================
+                     SUCCESSFUL LOGIN PANEL
+                     ===================================== -->
+
+                <div class="login-success-card"
+                     id="login-success"
+                     tabindex="-1"
+                     hidden>
+
+                    <div class="login-success-icon">
+
+                        <svg class="icon icon-xl" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#check-circle"></use>
+                        </svg>
+
+                    </div>
+
+                    <span class="eyebrow">
+                        SUCCESSFULLY SIGNED IN
+                    </span>
+
+                    <h2 id="login-success-title">
+                        Welcome back!
+                    </h2>
+
+                    <p id="login-success-message">
+
+                        Your demonstration account
+                        has been successfully verified.
+
+                    </p>
+
+                    <div class="login-success-details">
+
+                        <div>
+
+                            <span>Membership number</span>
+
+                            <strong id="login-success-number">
+                                VH00000000
+                            </strong>
+
+                        </div>
+
+                        <div>
+
+                            <span>Membership tier</span>
+
+                            <strong id="login-success-tier">
+                                Blue
+                            </strong>
+
+                        </div>
+
+                        <div>
+
+                            <span>Horizon Points</span>
+
+                            <strong id="login-success-points">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                    <a href="dashboard.html"
+                       id="login-continue"
+                       class="btn btn-primary btn-lg">
+
+                        Continue to My Horizon
+
+                        <svg class="icon icon-sm" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </a>
+
+                    <p class="login-success-note">
+
+                        You can now access your membership,
+                        points and simulated rewards.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             04. ACCOUNT RECOVERY DIALOG
+             ============================================= -->
+
+        <dialog class="login-recovery-dialog"
+                id="login-recovery-dialog"
+                aria-labelledby="login-recovery-title">
+
+            <div class="login-dialog-header">
+
+                <div class="login-dialog-icon">
+
+                    <svg class="icon icon-lg" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#circle-help"></use>
+                    </svg>
+
+                </div>
+
+                <button type="button"
+                        class="login-dialog-close"
+                        id="login-recovery-close"
+                        aria-label="Close account recovery">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#x"></use>
+                    </svg>
+
+                </button>
+
+            </div>
+
+            <h2 id="login-recovery-title">
+                Need help signing in?
+            </h2>
+
+            <p>
+                Velora Horizon is a browser-based educational
+                demonstration. Account recovery works differently
+                from a real airline membership service.
+            </p>
+
+            <div class="login-recovery-options">
+
+                <article class="login-recovery-option">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#user"></use>
+                    </svg>
+
+                    <div>
+
+                        <h3>Forgot your membership number?</h3>
+
+                        <p>
+                            You can sign in using the fictional email
+                            address associated with your account.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="login-recovery-option">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#shield-check"></use>
+                    </svg>
+
+                    <div>
+
+                        <h3>Forgot your password?</h3>
+
+                        <p>
+                            Password reset emails and identity
+                            verification are not available in
+                            this demonstration.
+                        </p>
+
+                        <p>
+                            If you cannot remember your demonstration
+                            password, you may create another fictional
+                            account using a different email address.
+                            Existing points and rewards cannot be transferred.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="login-recovery-option">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#info"></use>
+                    </svg>
+
+                    <div>
+
+                        <h3>Cannot find your account?</h3>
+
+                        <p>
+                            Make sure you are using the same browser,
+                            browser profile and website address where
+                            you originally registered.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="login-recovery-actions">
+
+                <a href="register.html"
+                   class="btn btn-primary btn-block">
+
+                    Create a demonstration account
+
+                </a>
+
+                <button type="button"
+                        id="login-recovery-return"
+                        class="btn btn-outline btn-block">
+
+                    Return to sign in
+
+                </button>
+
+            </div>
+
+        </dialog>
+
+
+        <!-- =============================================
+             05. MEMBERSHIP QUICK LINKS
+             ============================================= -->
+
+        <section class="section section-white">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        EXPLORE YOUR POSSIBILITIES
+                    </span>
+
+                    <h2>Discover more with Horizon</h2>
+
+                    <p>
+                        Everything you need to make the most
+                        of your membership.
+                    </p>
+
+                </div>
+
+                <div class="login-quick-grid">
+
+                    <a href="membership-tiers.html"
+                       class="login-quick-card">
+
+                        <div class="login-quick-icon">
+
+                            <svg class="icon icon-lg" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#award"></use>
+                            </svg>
+
+                        </div>
+
+                        <h3>Membership tiers</h3>
+
+                        <p>
+                            Discover Blue, Silver, Gold
+                            and Platinum membership.
+                        </p>
+
+                        <span class="login-quick-link">
+
+                            Explore tiers
+
+                            <svg class="icon icon-sm" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </span>
+
+                    </a>
+
+                    <a href="rewards.html"
+                       class="login-quick-card">
+
+                        <div class="login-quick-icon">
+
+                            <svg class="icon icon-lg" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#gift"></use>
+                            </svg>
+
+                        </div>
+
+                        <h3>Rewards &amp; benefits</h3>
+
+                        <p>
+                            Explore the possibilities
+                            available with Horizon Points.
+                        </p>
+
+                        <span class="login-quick-link">
+
+                            Discover rewards
+
+                            <svg class="icon icon-sm" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </span>
+
+                    </a>
+
+                    <a href="points-calculator.html"
+                       class="login-quick-card">
+
+                        <div class="login-quick-icon">
+
+                            <svg class="icon icon-lg" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#wallet"></use>
+                            </svg>
+
+                        </div>
+
+                        <h3>Points calculator</h3>
+
+                        <p>
+                            Estimate the points you could
+                            earn on your next journey.
+                        </p>
+
+                        <span class="login-quick-link">
+
+                            Calculate points
+
+                            <svg class="icon icon-sm" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </span>
+
+                    </a>
+
+                    <a href="help.html"
+                       class="login-quick-card">
+
+                        <div class="login-quick-icon">
+
+                            <svg class="icon icon-lg" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#headphones"></use>
+                            </svg>
+
+                        </div>
+
+                        <h3>Help &amp; support</h3>
+
+                        <p>
+                            Find helpful information
+                            about your Horizon membership.
+                        </p>
+
+                        <span class="login-quick-link">
+
+                            Get assistance
+
+                            <svg class="icon icon-sm" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             06. FREQUENTLY ASKED QUESTIONS
+             ============================================= -->
+
+        <section class="section section-light">
+
+            <div class="container-narrow">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        ACCOUNT ASSISTANCE
+                    </span>
+
+                    <h2>Frequently asked questions</h2>
+
+                    <p>
+                        Helpful information about accessing
+                        your Horizon account.
+                    </p>
+
+                </div>
+
+                <div class="experience-faq-list"
+                     id="login-faq">
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            How do I sign in to Velora Horizon?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                Enter your registered fictional email
+                                address or Horizon membership number,
+                                followed by your demonstration password.
+                                Select Sign in to access your account.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Where can I find my membership number?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                Your membership number is displayed
+                                after successful registration and
+                                within your My Horizon dashboard.
+                                It begins with VH followed by eight digits.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Can I reset my password?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                Automated password recovery is not
+                                available because this educational
+                                website does not operate an email
+                                verification or identity recovery service.
+                            </p>
+
+                            <p>
+                                If you cannot access your account,
+                                you can create another demonstration
+                                account using a different fictional email.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            What does remembering my membership number do?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                This optional feature saves your
+                                membership number in the browser
+                                so that it can be filled in automatically
+                                during your next visit to the sign-in page.
+                            </p>
+
+                            <p>
+                                It does not save your password or
+                                keep you permanently signed in.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Why is my account unavailable on another device?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                Velora Horizon accounts are stored
+                                locally in the browser where they
+                                were created. There is no central
+                                membership database or cross-device
+                                account synchronisation.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Will signing out remove my points?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                No. Signing out ends your current
+                                session without deleting your locally
+                                stored membership, points or rewards.
+                                Clearing browser storage, however,
+                                may remove your demonstration account.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Is this a real airline membership account?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                No. Velora Airways and Velora Horizon
+                                are fictional. The account system is
+                                designed to demonstrate web development
+                                functionality and does not provide
+                                real-world membership benefits or
+                                production-grade account security.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             07. EDUCATIONAL DISCLAIMER
+             ============================================= -->
+
+        <section class="section-compact section-white">
+
+            <div class="container">
+
+                <div class="horizon-disclaimer">
+
+                    <svg class="icon icon-lg" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#info"></use>
+                    </svg>
+
+                    <div>
+
+                        <h3>Educational demonstration</h3>
+
+                        <p>
+                            Velora Horizon uses local browser storage
+                            to demonstrate membership registration,
+                            sign-in, points management and rewards.
+                            It is not a production authentication system.
+                            Please use fictional information and
+                            demonstration credentials only.
+                        </p>
+
+                        <a href="privacy.html"
+                           class="text-link">
+
+                            Read our Privacy Policy
+
+                        </a>
+
+                        <span aria-hidden="true"> · </span>
+
+                        <a href="disclaimer.html"
+                           class="text-link">
+
+                            Website disclaimer
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             08. MEMBERSHIP CALL TO ACTION
+             ============================================= -->
+
+        <section class="horizon-join-cta">
+
+            <div class="container horizon-join-cta-inner">
+
+                <div class="horizon-join-cta-content">
+
+                    <span class="eyebrow">
+                        YOUR JOURNEY STARTS HERE
+                    </span>
+
+                    <h2>Every journey deserves more.</h2>
+
+                    <p>
+                        Become a Velora Horizon member and
+                        discover a world of rewarding possibilities.
+                        Membership is complimentary.
+                    </p>
+
+                </div>
+
+                <div class="horizon-join-cta-actions">
+
+                    <a href="register.html"
+                       class="btn horizon-btn-gold btn-lg"
+                       data-horizon-join>
+
+                        Join Velora Horizon
+
+                        <svg class="icon icon-sm" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </a>
+
+                    <a href="horizon.html"
+                       class="btn horizon-btn-transparent btn-lg">
+
+                        Explore Horizon
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="site-footer"></footer>
+
+</body>
+
+</html>

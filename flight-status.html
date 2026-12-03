@@ -1,0 +1,2323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Check scheduled departures, arrivals and flight information with Velora Airways.">
+
+    <meta name="theme-color" content="#102D65">
+
+    <title>Flight Status | Velora Airways</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assets/logos/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link rel="stylesheet" href="css/booking-pages.css">
+    <link rel="stylesheet" href="css/flight-status.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/flight-engine.js" defer></script>
+    <script src="js/flight-status.js" defer></script>
+
+</head>
+
+<body class="flight-status-page">
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+    <!-- ==========================================
+         SITE HEADER
+         ========================================== -->
+
+    <header id="site-header">
+
+        <div class="container">
+
+            <a href="index.html">
+
+                <img src="assets/logos/logo-primary.svg"
+                     alt="Velora Airways"
+                     width="200">
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main id="main-content" tabindex="-1">
+
+
+        <!-- ======================================
+             01. HERO SECTION
+             ====================================== -->
+
+        <section class="flight-status-hero">
+
+            <div class="container">
+
+                <nav class="breadcrumb"
+                     aria-label="Breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <a href="book.html">Book</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <span aria-current="page">
+                        Flight status
+                    </span>
+
+                </nav>
+
+
+                <div class="flight-status-hero-content">
+
+                    <span class="eyebrow">
+                        STAY INFORMED
+                    </span>
+
+                    <h1>Flight status</h1>
+
+                    <p>
+                        Stay informed at every stage of your
+                        journey. Check scheduled departure
+                        and arrival times, aircraft information
+                        and the status of your Velora Airways
+                        flight.
+                    </p>
+
+                    <div class="flight-status-hero-notice">
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#info">
+                            </use>
+
+                        </svg>
+
+                        <span>
+                            Demonstration flight information
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             02. FLIGHT STATUS SEARCH
+             ====================================== -->
+
+        <section class="status-search-section"
+                 aria-labelledby="status-search-heading">
+
+            <div class="container">
+
+                <div class="status-search-card">
+
+                    <div class="status-search-heading">
+
+                        <div class="status-search-icon">
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#plane">
+                                </use>
+
+                            </svg>
+
+                        </div>
+
+                        <div>
+
+                            <h2 id="status-search-heading">
+                                Find your flight
+                            </h2>
+
+                            <p>
+                                Search using your flight number
+                                or departure and arrival airports.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SEARCH METHOD TABS -->
+
+                    <div class="status-search-tabs"
+                         role="tablist"
+                         aria-label="Flight search method">
+
+                        <button type="button"
+                                id="status-number-tab"
+                                class="status-search-tab is-active"
+                                role="tab"
+                                aria-selected="true"
+                                aria-controls="status-number-panel"
+                                tabindex="0">
+
+                            <svg class="icon"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#ticket">
+                                </use>
+
+                            </svg>
+
+                            Flight number
+
+                        </button>
+
+
+                        <button type="button"
+                                id="status-route-tab"
+                                class="status-search-tab"
+                                role="tab"
+                                aria-selected="false"
+                                aria-controls="status-route-panel"
+                                tabindex="-1">
+
+                            <svg class="icon"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#map-pin">
+                                </use>
+
+                            </svg>
+
+                            Route
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- SEARCH BY FLIGHT NUMBER -->
+
+                    <div id="status-number-panel"
+                         class="status-search-panel"
+                         role="tabpanel"
+                         aria-labelledby="status-number-tab">
+
+                        <form id="status-number-form"
+                              novalidate>
+
+                            <div class="status-number-grid">
+
+                                <div class="form-group">
+
+                                    <label class="form-label"
+                                           for="status-flight-number">
+
+                                        Flight number
+
+                                        <span class="required">*</span>
+
+                                    </label>
+
+                                    <div class="status-input-wrap">
+
+                                        <svg class="icon"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#plane">
+                                            </use>
+
+                                        </svg>
+
+                                        <input type="text"
+                                               id="status-flight-number"
+                                               name="flight"
+                                               class="form-control"
+                                               placeholder="e.g. VL101"
+                                               maxlength="10"
+                                               autocomplete="off"
+                                               autocapitalize="characters"
+                                               spellcheck="false"
+                                               aria-describedby="status-flight-hint status-flight-error"
+                                               required>
+
+                                    </div>
+
+                                    <small id="status-flight-hint"
+                                           class="form-hint">
+
+                                        Enter your Velora Airways
+                                        flight number.
+
+                                    </small>
+
+                                    <span id="status-flight-error"
+                                          class="form-error"
+                                          hidden>
+                                    </span>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label class="form-label"
+                                           for="status-number-date">
+
+                                        Departure date
+
+                                        <span class="required">*</span>
+
+                                    </label>
+
+                                    <div class="status-input-wrap">
+
+                                        <svg class="icon"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#calendar">
+                                            </use>
+
+                                        </svg>
+
+                                        <input type="date"
+                                               id="status-number-date"
+                                               name="date"
+                                               class="form-control"
+                                               aria-describedby="status-number-date-error"
+                                               required>
+
+                                    </div>
+
+                                    <span id="status-number-date-error"
+                                          class="form-error"
+                                          hidden>
+                                    </span>
+
+                                </div>
+
+
+                                <div class="status-submit-group">
+
+                                    <button type="submit"
+                                            id="status-number-submit"
+                                            class="btn btn-primary">
+
+                                        <svg class="icon"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#search">
+                                            </use>
+
+                                        </svg>
+
+                                        Search flight
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+
+                    <!-- SEARCH BY ROUTE -->
+
+                    <div id="status-route-panel"
+                         class="status-search-panel"
+                         role="tabpanel"
+                         aria-labelledby="status-route-tab"
+                         hidden>
+
+                        <form id="status-route-form"
+                              novalidate>
+
+                            <div class="status-route-grid">
+
+                                <div class="form-group">
+
+                                    <label class="form-label"
+                                           for="status-origin">
+
+                                        From
+
+                                        <span class="required">*</span>
+
+                                    </label>
+
+                                    <div class="status-airport-field">
+
+                                        <div class="status-input-wrap">
+
+                                            <svg class="icon"
+                                                 aria-hidden="true">
+
+                                                <use href="assets/icons/icons.svg#plane-takeoff">
+                                                </use>
+
+                                            </svg>
+
+                                            <input type="text"
+                                                   id="status-origin"
+                                                   name="origin"
+                                                   class="form-control"
+                                                   placeholder="Departure airport"
+                                                   role="combobox"
+                                                   aria-autocomplete="list"
+                                                   aria-expanded="false"
+                                                   aria-controls="status-origin-suggestions"
+                                                   aria-describedby="status-origin-error"
+                                                   autocomplete="off"
+                                                   required>
+
+                                        </div>
+
+                                        <ul id="status-origin-suggestions"
+                                            class="status-airport-suggestions"
+                                            role="listbox"
+                                            aria-label="Departure airports"
+                                            hidden>
+                                        </ul>
+
+                                    </div>
+
+                                    <span id="status-origin-error"
+                                          class="form-error"
+                                          hidden>
+                                    </span>
+
+                                </div>
+
+
+                                <div class="status-swap-group">
+
+                                    <button type="button"
+                                            id="status-swap-airports"
+                                            class="status-swap-button"
+                                            aria-label="Swap departure and arrival airports"
+                                            title="Swap airports">
+
+                                        <svg class="icon"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#arrow-left-right">
+                                            </use>
+
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label class="form-label"
+                                           for="status-destination">
+
+                                        To
+
+                                        <span class="required">*</span>
+
+                                    </label>
+
+                                    <div class="status-airport-field">
+
+                                        <div class="status-input-wrap">
+
+                                            <svg class="icon"
+                                                 aria-hidden="true">
+
+                                                <use href="assets/icons/icons.svg#plane-landing">
+                                                </use>
+
+                                            </svg>
+
+                                            <input type="text"
+                                                   id="status-destination"
+                                                   name="destination"
+                                                   class="form-control"
+                                                   placeholder="Arrival airport"
+                                                   role="combobox"
+                                                   aria-autocomplete="list"
+                                                   aria-expanded="false"
+                                                   aria-controls="status-destination-suggestions"
+                                                   aria-describedby="status-destination-error"
+                                                   autocomplete="off"
+                                                   required>
+
+                                        </div>
+
+                                        <ul id="status-destination-suggestions"
+                                            class="status-airport-suggestions"
+                                            role="listbox"
+                                            aria-label="Arrival airports"
+                                            hidden>
+                                        </ul>
+
+                                    </div>
+
+                                    <span id="status-destination-error"
+                                          class="form-error"
+                                          hidden>
+                                    </span>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label class="form-label"
+                                           for="status-route-date">
+
+                                        Departure date
+
+                                        <span class="required">*</span>
+
+                                    </label>
+
+                                    <div class="status-input-wrap">
+
+                                        <svg class="icon"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#calendar">
+                                            </use>
+
+                                        </svg>
+
+                                        <input type="date"
+                                               id="status-route-date"
+                                               name="date"
+                                               class="form-control"
+                                               aria-describedby="status-route-date-error"
+                                               required>
+
+                                    </div>
+
+                                    <span id="status-route-date-error"
+                                          class="form-error"
+                                          hidden>
+                                    </span>
+
+                                </div>
+
+
+                                <div class="status-submit-group">
+
+                                    <button type="submit"
+                                            id="status-route-submit"
+                                            class="btn btn-primary">
+
+                                        <svg class="icon"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#search">
+                                            </use>
+
+                                        </svg>
+
+                                        Search flights
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+
+                    <!-- DATE SHORTCUTS -->
+
+                    <div class="status-date-shortcuts">
+
+                        <span>Quick dates:</span>
+
+                        <button type="button"
+                                class="status-date-button"
+                                data-date-offset="-1">
+
+                            Yesterday
+
+                        </button>
+
+                        <button type="button"
+                                class="status-date-button is-active"
+                                data-date-offset="0">
+
+                            Today
+
+                        </button>
+
+                        <button type="button"
+                                class="status-date-button"
+                                data-date-offset="1">
+
+                            Tomorrow
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- SEARCH ERROR -->
+
+                    <div id="status-search-error"
+                         class="alert alert-error"
+                         role="alert"
+                         hidden>
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#info">
+                            </use>
+
+                        </svg>
+
+                        <p id="status-search-error-message"></p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="status-simulation-notice">
+
+                    <svg class="icon"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#info">
+                        </use>
+
+                    </svg>
+
+                    <p>
+
+                        <strong>About this information:</strong>
+
+                        Flight statuses are calculated using
+                        fictional flight schedules and the current
+                        time. This website does not receive live
+                        aircraft tracking, airport operations or
+                        airline data.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             03. LOADING STATE
+             ====================================== -->
+
+        <section id="status-loading"
+                 class="status-state-section"
+                 aria-live="polite"
+                 hidden>
+
+            <div class="container">
+
+                <div class="status-state-card">
+
+                    <div class="status-spinner"
+                         aria-hidden="true">
+                    </div>
+
+                    <h2>Finding your flight</h2>
+
+                    <p>
+                        Retrieving scheduled flight information.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             04. FLIGHT SEARCH RESULTS
+             ====================================== -->
+
+        <section id="status-results-section"
+                 class="status-results-section"
+                 aria-labelledby="status-results-title"
+                 hidden>
+
+            <div class="container">
+
+
+                <!-- RESULTS HEADING -->
+
+                <div class="status-results-heading">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            FLIGHT INFORMATION
+                        </span>
+
+                        <h2 id="status-results-title"
+                            tabindex="-1">
+
+                            Flight results
+
+                        </h2>
+
+                        <p id="status-results-description">
+                        </p>
+
+                    </div>
+
+
+                    <div class="status-refresh-area">
+
+                        <div class="status-last-updated">
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#clock">
+                                </use>
+
+                            </svg>
+
+                            <span>
+                                Last calculated:
+                                <strong id="status-last-updated">
+                                    —
+                                </strong>
+                            </span>
+
+                        </div>
+
+                        <button type="button"
+                                id="status-refresh"
+                                class="btn btn-outline">
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#clock">
+                                </use>
+
+                            </svg>
+
+                            Refresh status
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DATE NAVIGATION -->
+
+                <div class="status-date-navigation">
+
+                    <button type="button"
+                            id="status-previous-date"
+                            class="btn btn-outline"
+                            aria-label="View previous departure date">
+
+                        <span aria-hidden="true">←</span>
+
+                        Previous day
+
+                    </button>
+
+
+                    <div class="status-current-date">
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#calendar">
+                            </use>
+
+                        </svg>
+
+                        <strong id="status-results-date">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <button type="button"
+                            id="status-next-date"
+                            class="btn btn-outline"
+                            aria-label="View next departure date">
+
+                        Next day
+
+                        <span aria-hidden="true">→</span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- RESULTS TOOLBAR -->
+
+                <div id="status-results-toolbar"
+                     class="status-results-toolbar"
+                     hidden>
+
+                    <p id="status-result-count"
+                       aria-live="polite">
+
+                        0 flights found
+
+                    </p>
+
+                    <div class="status-results-controls">
+
+                        <div class="status-filter-group">
+
+                            <label for="status-filter">
+                                Status
+                            </label>
+
+                            <select id="status-filter"
+                                    class="form-control">
+
+                                <option value="all">
+                                    All statuses
+                                </option>
+
+                                <option value="scheduled">
+                                    Scheduled
+                                </option>
+
+                                <option value="check-in-open">
+                                    Check-in open
+                                </option>
+
+                                <option value="check-in-closed">
+                                    Check-in closed
+                                </option>
+
+                                <option value="boarding">
+                                    Boarding
+                                </option>
+
+                                <option value="in-flight">
+                                    In flight
+                                </option>
+
+                                <option value="arrived">
+                                    Arrived
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="status-filter-group">
+
+                            <label for="status-sort">
+                                Sort by
+                            </label>
+
+                            <select id="status-sort"
+                                    class="form-control">
+
+                                <option value="departure-asc">
+                                    Earliest departure
+                                </option>
+
+                                <option value="departure-desc">
+                                    Latest departure
+                                </option>
+
+                                <option value="arrival-asc">
+                                    Earliest arrival
+                                </option>
+
+                                <option value="flight-number">
+                                    Flight number
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DYNAMIC FLIGHT CARDS -->
+
+                <div id="status-flight-list"
+                     class="status-flight-list">
+                </div>
+
+
+                <!-- NO RESULTS -->
+
+                <div id="status-no-results"
+                     class="status-empty-state"
+                     hidden>
+
+                    <div class="status-empty-icon">
+
+                        <svg class="icon icon-xl"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#search">
+                            </use>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>No flights found</h3>
+
+                    <p id="status-no-results-message">
+
+                        No scheduled flights match your search.
+                        Try a different date or flight number.
+
+                    </p>
+
+                    <button type="button"
+                            id="status-modify-search"
+                            class="btn btn-primary">
+
+                        Modify search
+
+                    </button>
+
+                </div>
+
+
+                <!-- FILTER EMPTY STATE -->
+
+                <div id="status-filter-empty"
+                     class="status-empty-state"
+                     hidden>
+
+                    <svg class="icon icon-xl"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#search">
+                        </use>
+
+                    </svg>
+
+                    <h3>No matching flights</h3>
+
+                    <p>
+                        Try selecting a different flight status.
+                    </p>
+
+                    <button type="button"
+                            id="status-clear-filter"
+                            class="btn btn-outline">
+
+                        Clear filter
+
+                    </button>
+
+                </div>
+
+
+                <div class="status-timezone-note">
+
+                    <svg class="icon icon-sm"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#globe">
+                        </use>
+
+                    </svg>
+
+                    <p>
+                        All departure and arrival times are
+                        displayed in the respective airport's
+                        local time. Flight statuses are simulated
+                        and are not operational updates.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             05. FLIGHT STATUS GUIDE
+             ====================================== -->
+
+        <section class="section section-white"
+                 id="status-guide-section"
+                 aria-labelledby="status-guide-heading">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        UNDERSTANDING YOUR FLIGHT
+                    </span>
+
+                    <h2 id="status-guide-heading">
+                        What does your flight status mean?
+                    </h2>
+
+                    <p>
+                        Follow your journey from the scheduled
+                        departure to arrival at your destination.
+                    </p>
+
+                </div>
+
+
+                <div class="grid grid-3 status-guide-grid">
+
+
+                    <!-- SCHEDULED -->
+
+                    <article class="status-guide-card">
+
+                        <div class="status-guide-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#calendar">
+                                </use>
+
+                            </svg>
+
+                        </div>
+
+                        <span class="flight-status-badge"
+                              data-status="scheduled">
+
+                            Scheduled
+
+                        </span>
+
+                        <h3>Ready for your journey</h3>
+
+                        <p>
+                            Your flight is listed in our schedule.
+                            The online check-in window has not
+                            opened yet.
+                        </p>
+
+                    </article>
+
+
+                    <!-- CHECK-IN OPEN -->
+
+                    <article class="status-guide-card">
+
+                        <div class="status-guide-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#ticket">
+                                </use>
+
+                            </svg>
+
+                        </div>
+
+                        <span class="flight-status-badge"
+                              data-status="check-in-open">
+
+                            Check-in open
+
+                        </span>
+
+                        <h3>Prepare for departure</h3>
+
+                        <p>
+                            Online check-in is available from
+                            48 hours until one hour before
+                            scheduled departure.
+                        </p>
+
+                        <a href="check-in.html"
+                           class="text-link">
+
+                            Check in online
+
+                        </a>
+
+                    </article>
+
+
+                    <!-- CHECK-IN CLOSED -->
+
+                    <article class="status-guide-card">
+
+                        <div class="status-guide-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#clock">
+                                </use>
+
+                            </svg>
+
+                        </div>
+
+                        <span class="flight-status-badge"
+                              data-status="check-in-closed">
+
+                            Check-in closed
+
+                        </span>
+
+                        <h3>Departure approaching</h3>
+
+                        <p>
+                            The online check-in window has closed.
+                            Scheduled boarding time is approaching.
+                        </p>
+
+                    </article>
+
+
+                    <!-- BOARDING -->
+
+                    <article class="status-guide-card">
+
+                        <div class="status-guide-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#users">
+                                </use>
+
+                            </svg>
+
+                        </div>
+
+                        <span class="flight-status-badge"
+                              data-status="boarding">
+
+                            Boarding
+
+                        </span>
+
+                        <h3>Time to board</h3>
+
+                        <p>
+                            The flight has reached its simulated
+                            boarding window, beginning 40 minutes
+                            before scheduled departure.
+                        </p>
+
+                    </article>
+
+
+                    <!-- IN FLIGHT -->
+
+                    <article class="status-guide-card">
+
+                        <div class="status-guide-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#plane">
+                                </use>
+
+                            </svg>
+
+                        </div>
+
+                        <span class="flight-status-badge"
+                              data-status="in-flight">
+
+                            In flight
+
+                        </span>
+
+                        <h3>On the way</h3>
+
+                        <p>
+                            The scheduled departure time has passed,
+                            and the flight is within its planned
+                            journey duration.
+                        </p>
+
+                    </article>
+
+
+                    <!-- ARRIVED -->
+
+                    <article class="status-guide-card">
+
+                        <div class="status-guide-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#plane-landing">
+                                </use>
+
+                            </svg>
+
+                        </div>
+
+                        <span class="flight-status-badge"
+                              data-status="arrived">
+
+                            Arrived
+
+                        </span>
+
+                        <h3>Welcome to your destination</h3>
+
+                        <p>
+                            The scheduled arrival time has passed,
+                            marking the completion of the simulated
+                            flight.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             06. JOURNEY ESSENTIALS
+             ====================================== -->
+
+        <section class="section section-light"
+                 aria-labelledby="status-essentials-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        BEFORE YOU FLY
+                    </span>
+
+                    <h2 id="status-essentials-heading">
+                        Make the most of your journey
+                    </h2>
+
+                    <p>
+                        Everything you need to prepare for
+                        a smoother travel experience.
+                    </p>
+
+                </div>
+
+
+                <div class="grid grid-3 status-essentials-grid">
+
+
+                    <article class="card card-hover">
+
+                        <img src="assets/images/corporate/ground-operations.webp"
+                             class="card-image"
+                             alt="Airport ground staff loading baggage onto an aircraft"
+                             loading="lazy">
+
+                        <div class="card-body">
+
+                            <span class="eyebrow">
+                                TRAVEL INFORMATION
+                            </span>
+
+                            <h3 class="card-title">
+                                Baggage allowance
+                            </h3>
+
+                            <p>
+                                Discover your baggage allowance,
+                                additional baggage options and
+                                packing guidelines.
+                            </p>
+
+                            <a href="baggage.html"
+                               class="text-link">
+
+                                Explore baggage information
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="card card-hover">
+
+                        <img src="assets/images/corporate/headquarters.webp"
+                             class="card-image"
+                             alt="Modern architectural building"
+                             loading="lazy">
+
+                        <div class="card-body">
+
+                            <span class="eyebrow">
+                                PLAN AHEAD
+                            </span>
+
+                            <h3 class="card-title">
+                                Travel requirements
+                            </h3>
+
+                            <p>
+                                Prepare the necessary travel
+                                documents before heading to
+                                the airport.
+                            </p>
+
+                            <a href="travel-requirements.html"
+                               class="text-link">
+
+                                View travel requirements
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="card card-hover">
+
+                        <img src="assets/images/services/lounge.webp"
+                             class="card-image"
+                             alt="Comfortable airport lounge seating"
+                             loading="lazy">
+
+                        <div class="card-body">
+
+                            <span class="eyebrow">
+                                THE VELORA EXPERIENCE
+                            </span>
+
+                            <h3 class="card-title">
+                                Velora Lounge
+                            </h3>
+
+                            <p>
+                                Relax before your departure
+                                and discover our premium
+                                airport lounge experience.
+                            </p>
+
+                            <a href="lounge.html"
+                               class="text-link">
+
+                                Discover our lounge
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             07. FREQUENTLY ASKED QUESTIONS
+             ====================================== -->
+
+        <section class="section section-white"
+                 aria-labelledby="status-faq-heading">
+
+            <div class="container">
+
+                <div class="status-faq-layout">
+
+                    <div class="status-faq-introduction">
+
+                        <span class="eyebrow">
+                            WE ARE HERE TO HELP
+                        </span>
+
+                        <h2 id="status-faq-heading">
+                            Frequently asked questions
+                        </h2>
+
+                        <p>
+                            Find answers to common questions
+                            about checking your flight status.
+                        </p>
+
+                        <a href="faq.html"
+                           class="btn btn-outline">
+
+                            View all FAQs
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#arrow-right">
+                                </use>
+
+                            </svg>
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="status-faq-list">
+
+
+                        <details class="status-faq-item">
+
+                            <summary>
+
+                                Where can I find my flight number?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down">
+                                    </use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="status-faq-answer">
+
+                                <p>
+                                    Your flight number appears on
+                                    your booking confirmation,
+                                    itinerary and demonstration
+                                    boarding pass. Velora Airways
+                                    flight numbers begin with VL,
+                                    followed by a series of digits.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="status-faq-item">
+
+                            <summary>
+
+                                Is the flight status information live?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down">
+                                    </use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="status-faq-answer">
+
+                                <p>
+                                    No. This academic demonstration
+                                    calculates flight statuses using
+                                    fictional schedules and the
+                                    current time. It is not connected
+                                    to any real airline, airport or
+                                    aircraft tracking system.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="status-faq-item">
+
+                            <summary>
+
+                                Which time zone is displayed?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down">
+                                    </use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="status-faq-answer">
+
+                                <p>
+                                    Departure times are displayed
+                                    in the local time of the
+                                    departure airport. Arrival
+                                    times are displayed in the
+                                    local time of the destination
+                                    airport.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="status-faq-item">
+
+                            <summary>
+
+                                Can I check the status of a connecting flight?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down">
+                                    </use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="status-faq-answer">
+
+                                <p>
+                                    Yes. Each flight segment has
+                                    its own flight number and
+                                    scheduled departure date.
+                                    Search for each segment
+                                    individually to view its status.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="status-faq-item">
+
+                            <summary>
+
+                                Why can I not find my flight?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down">
+                                    </use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="status-faq-answer">
+
+                                <p>
+                                    Check that you have entered the
+                                    correct flight number and local
+                                    departure date. Some flights
+                                    operate only on selected days
+                                    of the week.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="status-faq-item">
+
+                            <summary>
+
+                                Can I check in from this page?
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#chevron-down">
+                                    </use>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="status-faq-answer">
+
+                                <p>
+                                    You can access our online
+                                    check-in page when your flight
+                                    reaches its check-in window.
+                                    You will need a valid
+                                    demonstration booking reference
+                                    and passenger name.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             08. SUPPORT BANNER
+             ====================================== -->
+
+        <section class="section section-dark">
+
+            <div class="container">
+
+                <div class="status-support-banner">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            EVERY STEP OF THE WAY
+                        </span>
+
+                        <h2>Need assistance with your flight?</h2>
+
+                        <p>
+                            Explore our Help and Support centre
+                            for information about reservations,
+                            check-in and your upcoming journey.
+                        </p>
+
+                    </div>
+
+                    <a href="help.html"
+                       class="btn btn-white btn-lg">
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#headphones">
+                            </use>
+
+                        </svg>
+
+                        Help and Support
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             09. FLIGHT RESULT TEMPLATE
+             ====================================== -->
+
+        <template id="status-flight-template">
+
+            <article class="status-flight-card">
+
+
+                <!-- CARD HEADER -->
+
+                <div class="status-flight-card-header">
+
+                    <div class="status-flight-identity">
+
+                        <img src="assets/logos/logo-symbol.svg"
+                             alt=""
+                             width="48"
+                             height="48">
+
+                        <div>
+
+                            <span class="eyebrow">
+                                VELORA AIRWAYS
+                            </span>
+
+                            <h3 data-field="flight-number">
+                                —
+                            </h3>
+
+                            <p data-field="aircraft">
+                                —
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="status-flight-badge-area">
+
+                        <span class="flight-status-badge"
+                              data-field="status"
+                              data-status="scheduled">
+
+                            Scheduled
+
+                        </span>
+
+                        <small>Simulated status</small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DEPARTURE AND ARRIVAL -->
+
+                <div class="status-flight-route">
+
+                    <div class="status-flight-point">
+
+                        <span class="status-point-label">
+                            DEPARTURE
+                        </span>
+
+                        <strong data-field="departure-time">
+                            —
+                        </strong>
+
+                        <span class="status-airport-code"
+                              data-field="origin">
+                            —
+                        </span>
+
+                        <span data-field="origin-city">
+                            —
+                        </span>
+
+                        <small data-field="departure-date">
+                            —
+                        </small>
+
+                        <small data-field="origin-airport">
+                            —
+                        </small>
+
+                    </div>
+
+
+                    <div class="status-flight-path">
+
+                        <span data-field="duration">
+                            —
+                        </span>
+
+                        <div class="status-flight-path-line">
+
+                            <span></span>
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#plane">
+                                </use>
+
+                            </svg>
+
+                            <span></span>
+
+                        </div>
+
+                        <small>Non-stop flight</small>
+
+                    </div>
+
+
+                    <div class="status-flight-point">
+
+                        <span class="status-point-label">
+                            ARRIVAL
+                        </span>
+
+                        <strong data-field="arrival-time">
+                            —
+                        </strong>
+
+                        <span class="status-airport-code"
+                              data-field="destination">
+                            —
+                        </span>
+
+                        <span data-field="destination-city">
+                            —
+                        </span>
+
+                        <small data-field="arrival-date">
+                            —
+                        </small>
+
+                        <small data-field="destination-airport">
+                            —
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FLIGHT PROGRESS -->
+
+                <div class="status-flight-progress">
+
+                    <div class="status-flight-progress-heading">
+
+                        <span data-field="progress-label">
+                            Scheduled flight
+                        </span>
+
+                        <strong data-field="progress-percent">
+                            0%
+                        </strong>
+
+                    </div>
+
+                    <div class="status-progress-track"
+                         role="progressbar"
+                         aria-label="Simulated flight progress"
+                         aria-valuemin="0"
+                         aria-valuemax="100"
+                         aria-valuenow="0">
+
+                        <div class="status-progress-fill"
+                             data-field="progress-fill">
+
+                            <svg class="icon"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#plane">
+                                </use>
+
+                            </svg>
+
+                        </div>
+
+                    </div>
+
+                    <div class="status-progress-endpoints">
+
+                        <span data-field="progress-origin">
+                            —
+                        </span>
+
+                        <span data-field="progress-destination">
+                            —
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- OPERATIONAL INFORMATION -->
+
+                <div class="status-flight-information">
+
+                    <div>
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#map-pin">
+                            </use>
+
+                        </svg>
+
+                        <div>
+
+                            <span>Terminal</span>
+
+                            <strong data-field="terminal">
+                                —
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div>
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#ticket">
+                            </use>
+
+                        </svg>
+
+                        <div>
+
+                            <span>Gate</span>
+
+                            <strong data-field="gate">
+                                TBA
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div>
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#clock">
+                            </use>
+
+                        </svg>
+
+                        <div>
+
+                            <span>Scheduled boarding</span>
+
+                            <strong data-field="boarding-time">
+                                —
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div>
+
+                        <svg class="icon"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#plane">
+                            </use>
+
+                        </svg>
+
+                        <div>
+
+                            <span>Aircraft</span>
+
+                            <strong data-field="aircraft-short">
+                                —
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STATUS MESSAGE -->
+
+                <div class="status-flight-message">
+
+                    <svg class="icon"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#info">
+                        </use>
+
+                    </svg>
+
+                    <p data-field="status-message">
+                        —
+                    </p>
+
+                </div>
+
+
+                <!-- EXPANDABLE FLIGHT DETAILS -->
+
+                <div class="status-flight-card-footer">
+
+                    <button type="button"
+                            class="btn btn-ghost status-details-toggle"
+                            data-action="toggle-details"
+                            aria-expanded="false">
+
+                        <span data-field="details-button-label">
+                            View flight details
+                        </span>
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+
+                            <use href="assets/icons/icons.svg#chevron-down">
+                            </use>
+
+                        </svg>
+
+                    </button>
+
+
+                    <div class="status-flight-actions">
+
+                        <a href="check-in.html"
+                           class="btn btn-primary btn-sm"
+                           data-action="check-in"
+                           hidden>
+
+                            Check in online
+
+                        </a>
+
+                        <a href="manage-booking.html"
+                           class="btn btn-outline btn-sm">
+
+                            Manage booking
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- EXPANDED DETAILS PANEL -->
+
+                <div class="status-expanded-details"
+                     data-field="details-panel"
+                     hidden>
+
+                    <div class="status-expanded-grid">
+
+                        <div class="status-expanded-aircraft">
+
+                            <img data-field="aircraft-image"
+                                 alt=""
+                                 loading="lazy"
+                                 hidden>
+
+                            <div>
+
+                                <span class="eyebrow">
+                                    YOUR AIRCRAFT
+                                </span>
+
+                                <h4 data-field="aircraft-name">
+                                    —
+                                </h4>
+
+                                <p>
+                                    Discover the aircraft
+                                    operating this scheduled
+                                    Velora Airways flight.
+                                </p>
+
+                                <a href="fleet.html"
+                                   class="text-link"
+                                   data-action="aircraft-link">
+
+                                    Explore aircraft
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="status-expanded-information">
+
+                            <h4>Flight information</h4>
+
+                            <dl>
+
+                                <div>
+
+                                    <dt>Flight number</dt>
+
+                                    <dd data-field="detail-flight">
+                                        —
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Distance</dt>
+
+                                    <dd data-field="distance">
+                                        —
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Flight duration</dt>
+
+                                    <dd data-field="detail-duration">
+                                        —
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Available cabin classes</dt>
+
+                                    <dd data-field="cabins">
+                                        —
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>In-flight meal</dt>
+
+                                    <dd data-field="meal">
+                                        —
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Departure time zone</dt>
+
+                                    <dd data-field="departure-timezone">
+                                        —
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Arrival time zone</dt>
+
+                                    <dd data-field="arrival-timezone">
+                                        —
+                                    </dd>
+
+                                </div>
+
+                            </dl>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- FLIGHT TIMELINE -->
+
+                    <div class="status-expanded-timeline">
+
+                        <h4>Scheduled flight timeline</h4>
+
+                        <ol class="status-timeline-list">
+
+                            <li data-stage="check-in-open">
+
+                                <span class="status-timeline-marker">
+                                </span>
+
+                                <div>
+
+                                    <strong>Check-in opens</strong>
+
+                                    <span data-field="check-in-opening">
+                                        —
+                                    </span>
+
+                                </div>
+
+                            </li>
+
+
+                            <li data-stage="check-in-closed">
+
+                                <span class="status-timeline-marker">
+                                </span>
+
+                                <div>
+
+                                    <strong>Check-in closes</strong>
+
+                                    <span data-field="check-in-closing">
+                                        —
+                                    </span>
+
+                                </div>
+
+                            </li>
+
+
+                            <li data-stage="boarding">
+
+                                <span class="status-timeline-marker">
+                                </span>
+
+                                <div>
+
+                                    <strong>Scheduled boarding</strong>
+
+                                    <span data-field="timeline-boarding">
+                                        —
+                                    </span>
+
+                                </div>
+
+                            </li>
+
+
+                            <li data-stage="departure">
+
+                                <span class="status-timeline-marker">
+                                </span>
+
+                                <div>
+
+                                    <strong>Scheduled departure</strong>
+
+                                    <span data-field="timeline-departure">
+                                        —
+                                    </span>
+
+                                </div>
+
+                            </li>
+
+
+                            <li data-stage="arrival">
+
+                                <span class="status-timeline-marker">
+                                </span>
+
+                                <div>
+
+                                    <strong>Scheduled arrival</strong>
+
+                                    <span data-field="timeline-arrival">
+                                        —
+                                    </span>
+
+                                </div>
+
+                            </li>
+
+                        </ol>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </template>
+
+
+        <!-- ACCESSIBLE STATUS ANNOUNCEMENTS -->
+
+        <div id="status-announcement"
+             class="sr-only"
+             role="status"
+             aria-live="polite"
+             aria-atomic="true">
+        </div>
+
+
+    </main>
+
+
+    <!-- ==========================================
+         SITE FOOTER
+         ========================================== -->
+
+    <footer id="site-footer">
+
+        <div class="container">
+
+            <p>
+                &copy; 2026 Velora Airways.
+                Fictional airline for academic purposes.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <noscript>
+
+        <div class="container">
+
+            <div class="alert alert-warning">
+
+                <p>
+                    JavaScript is required to search and
+                    display demonstration flight statuses.
+                    Please enable JavaScript in your browser.
+                </p>
+
+            </div>
+
+        </div>
+
+    </noscript>
+
+</body>
+
+</html>

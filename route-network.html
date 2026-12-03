@@ -1,0 +1,1560 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore the Velora Airways global route network, connecting Kuala Lumpur to 40 destinations across seven regions.">
+
+    <meta name="theme-color" content="#102D65">
+
+    <title>Route Network | Velora Airways</title>
+
+    <link rel="icon" type="image/svg+xml"
+          href="assets/logos/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/route-network.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/route-network.js" defer></script>
+
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <header id="site-header"></header>
+
+    <main id="main-content">
+
+        <!-- 01. ROUTE NETWORK HERO -->
+
+        <section class="network-hero">
+
+            <div class="network-hero-decoration"
+                 aria-hidden="true"></div>
+
+            <div class="container network-hero-content">
+
+                <nav class="breadcrumb network-breadcrumb"
+                     aria-label="Breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <a href="destinations.html">Explore</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <span aria-current="page">
+                        Route Network
+                    </span>
+
+                </nav>
+
+                <div class="network-hero-layout">
+
+                    <div class="network-hero-copy">
+
+                        <span class="eyebrow">
+                            CONNECTING YOU TO THE WORLD
+                        </span>
+
+                        <h1>
+                            One hub.<br>
+                            Endless possibilities.
+                        </h1>
+
+                        <p>
+
+                            Discover our growing global network,
+                            connecting Malaysia to extraordinary
+                            destinations across Asia, the Middle East,
+                            Oceania and Europe.
+
+                        </p>
+
+                        <a href="#interactive-network"
+                           class="btn btn-white btn-lg">
+
+                            Explore our network
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </a>
+
+                    </div>
+
+                    <div class="network-hero-graphic"
+                         aria-hidden="true">
+
+                        <div class="network-orbit network-orbit-outer"></div>
+
+                        <div class="network-orbit network-orbit-middle"></div>
+
+                        <div class="network-orbit network-orbit-inner"></div>
+
+                        <div class="network-orbit-point network-orbit-point-one"></div>
+
+                        <div class="network-orbit-point network-orbit-point-two"></div>
+
+                        <div class="network-orbit-point network-orbit-point-three"></div>
+
+                        <div class="network-orbit-point network-orbit-point-four"></div>
+
+                        <div class="network-orbit-point network-orbit-point-five"></div>
+
+                        <div class="network-orbit-point network-orbit-point-six"></div>
+
+                        <div class="network-orbit-centre">
+
+                            <svg class="icon">
+                                <use href="assets/icons/icons.svg#globe"></use>
+                            </svg>
+
+                            <strong>KUL</strong>
+
+                            <span>OUR GLOBAL HUB</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 02. NETWORK STATISTICS -->
+
+        <section class="network-statistics"
+                 aria-label="Network statistics">
+
+            <div class="container">
+
+                <div class="network-statistics-grid">
+
+                    <div class="network-statistic">
+
+                        <svg class="icon icon-lg" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#map-pin"></use>
+                        </svg>
+
+                        <div>
+
+                            <strong id="network-total-destinations">
+                                40
+                            </strong>
+
+                            <span>Destinations</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="network-statistic">
+
+                        <svg class="icon icon-lg" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#globe"></use>
+                        </svg>
+
+                        <div>
+
+                            <strong id="network-total-regions">
+                                7
+                            </strong>
+
+                            <span>Global regions</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="network-statistic">
+
+                        <svg class="icon icon-lg" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#plane-takeoff"></use>
+                        </svg>
+
+                        <div>
+
+                            <strong id="network-weekly-departures">
+                                —
+                            </strong>
+
+                            <span>Weekly departures from KUL</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="network-statistic">
+
+                        <svg class="icon icon-lg" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#plane"></use>
+                        </svg>
+
+                        <div>
+
+                            <strong id="network-total-aircraft">
+                                48
+                            </strong>
+
+                            <span>Modern aircraft</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 03. INTERACTIVE ROUTE MAP -->
+
+        <section id="interactive-network"
+                 class="section section-white"
+                 aria-labelledby="network-map-title">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        YOUR WORLD, CONNECTED
+                    </span>
+
+                    <h2 id="network-map-title">
+                        Explore our global network
+                    </h2>
+
+                    <p>
+
+                        Select a region or an airport on the map
+                        to discover where Velora Airways can take you.
+
+                    </p>
+
+                </div>
+
+
+                <!-- REGIONAL FILTERS -->
+
+                <div id="network-region-filters"
+                     class="network-region-filters"
+                     role="group"
+                     aria-label="Filter route network by region">
+
+                    <button type="button"
+                            class="network-filter is-active"
+                            data-region="all"
+                            aria-pressed="true">
+
+                        All destinations
+
+                    </button>
+
+                    <button type="button"
+                            class="network-filter"
+                            data-region="Domestic"
+                            aria-pressed="false">
+
+                        Malaysia
+
+                    </button>
+
+                    <button type="button"
+                            class="network-filter"
+                            data-region="Southeast Asia"
+                            aria-pressed="false">
+
+                        Southeast Asia
+
+                    </button>
+
+                    <button type="button"
+                            class="network-filter"
+                            data-region="East Asia"
+                            aria-pressed="false">
+
+                        East Asia
+
+                    </button>
+
+                    <button type="button"
+                            class="network-filter"
+                            data-region="South Asia"
+                            aria-pressed="false">
+
+                        South Asia
+
+                    </button>
+
+                    <button type="button"
+                            class="network-filter"
+                            data-region="Middle East"
+                            aria-pressed="false">
+
+                        Middle East
+
+                    </button>
+
+                    <button type="button"
+                            class="network-filter"
+                            data-region="Oceania"
+                            aria-pressed="false">
+
+                        Oceania
+
+                    </button>
+
+                    <button type="button"
+                            class="network-filter"
+                            data-region="Europe"
+                            aria-pressed="false">
+
+                        Europe
+
+                    </button>
+
+                </div>
+
+
+                <!-- MAP LOADING STATE -->
+
+                <div id="network-loading"
+                     class="network-loading"
+                     role="status">
+
+                    <span class="network-spinner"
+                          aria-hidden="true"></span>
+
+                    <h3>Preparing our global network</h3>
+
+                    <p>Loading destinations and flight routes...</p>
+
+                </div>
+
+
+                <!-- MAP ERROR STATE -->
+
+                <div id="network-error"
+                     class="alert alert-error"
+                     role="alert"
+                     hidden>
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#info"></use>
+                    </svg>
+
+                    <div>
+
+                        <strong>Unable to load the route network</strong>
+
+                        <p id="network-error-message">
+
+                            Please try again.
+
+                        </p>
+
+                        <button id="network-retry"
+                                type="button"
+                                class="btn btn-outline btn-sm">
+
+                            Try again
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- INTERACTIVE MAP INTERFACE -->
+
+                <div id="network-map-interface"
+                     class="network-map-interface"
+                     hidden>
+
+                    <div class="network-map-layout">
+
+                        <div class="network-map-panel">
+
+                            <!-- MAP TOOLBAR -->
+
+                            <div class="network-map-toolbar">
+
+                                <div>
+
+                                    <h3>Velora Airways Route Map</h3>
+
+                                    <p id="network-map-count"
+                                       role="status">
+
+                                        Showing all destinations
+
+                                    </p>
+
+                                </div>
+
+                                <div class="network-map-toolbar-actions">
+
+                                    <button id="network-toggle-routes"
+                                            type="button"
+                                            class="network-map-toggle"
+                                            aria-pressed="true">
+
+                                        <svg class="icon icon-sm"
+                                             aria-hidden="true">
+                                            <use href="assets/icons/icons.svg#plane"></use>
+                                        </svg>
+
+                                        <span>Routes</span>
+
+                                    </button>
+
+                                    <button id="network-toggle-labels"
+                                            type="button"
+                                            class="network-map-toggle"
+                                            aria-pressed="true">
+
+                                        <svg class="icon icon-sm"
+                                             aria-hidden="true">
+                                            <use href="assets/icons/icons.svg#map-pin"></use>
+                                        </svg>
+
+                                        <span>Labels</span>
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- SVG MAP VIEWPORT -->
+
+                            <div id="network-map-viewport"
+                                 class="network-map-viewport">
+
+                                <svg id="network-map"
+                                     xmlns="http://www.w3.org/2000/svg"
+                                     viewBox="0 0 1200 600"
+                                     preserveAspectRatio="xMidYMid meet"
+                                     role="group"
+                                     aria-labelledby="network-svg-title network-svg-description">
+
+                                    <title id="network-svg-title">
+
+                                        Velora Airways interactive world map
+
+                                    </title>
+
+                                    <desc id="network-svg-description">
+
+                                        A world map showing flight routes
+                                        from Kuala Lumpur to destinations
+                                        across seven regions. Select an
+                                        airport marker to view its details.
+
+                                    </desc>
+
+                                    <defs>
+
+                                        <pattern id="network-map-grid"
+                                                 width="100"
+                                                 height="100"
+                                                 patternUnits="userSpaceOnUse">
+
+                                            <path d="M 100 0 L 0 0 0 100"
+                                                  fill="none"
+                                                  stroke="#C8D8E8"
+                                                  stroke-width="0.7"/>
+
+                                        </pattern>
+
+                                    </defs>
+
+                                    <rect width="1200"
+                                          height="600"
+                                          fill="#E8F0F8"/>
+
+                                    <g id="network-map-transform">
+
+                                        <rect width="1200"
+                                              height="600"
+                                              fill="url(#network-map-grid)"/>
+
+                                        <image id="network-world-map"
+                                               href="assets/maps/world.svg"
+                                               x="0"
+                                               y="0"
+                                               width="1200"
+                                               height="600"
+                                               preserveAspectRatio="none"
+                                               aria-hidden="true"/>
+
+                                        <g id="network-route-layer"
+                                           aria-hidden="true"></g>
+
+                                        <g id="network-marker-layer"></g>
+
+                                        <g id="network-label-layer"
+                                           aria-hidden="true"></g>
+
+                                    </g>
+
+                                </svg>
+
+
+                                <!-- ZOOM CONTROLS -->
+
+                                <div class="network-map-controls"
+                                     role="group"
+                                     aria-label="Map zoom controls">
+
+                                    <button id="network-zoom-in"
+                                            type="button"
+                                            aria-label="Zoom in"
+                                            title="Zoom in">
+
+                                        <span aria-hidden="true">+</span>
+
+                                    </button>
+
+                                    <button id="network-zoom-out"
+                                            type="button"
+                                            aria-label="Zoom out"
+                                            title="Zoom out">
+
+                                        <span aria-hidden="true">−</span>
+
+                                    </button>
+
+                                    <button id="network-reset-map"
+                                            type="button"
+                                            aria-label="Reset map view"
+                                            title="Reset map view">
+
+                                        <svg class="icon"
+                                             aria-hidden="true">
+                                            <use href="assets/icons/icons.svg#globe"></use>
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                                <div id="network-zoom-level"
+                                     class="network-zoom-level">
+
+                                    100%
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- MAP LEGEND -->
+
+                            <div class="network-map-legend">
+
+                                <div class="network-legend-item">
+
+                                    <span class="network-legend-hub"></span>
+
+                                    <span>Primary hub</span>
+
+                                </div>
+
+                                <div class="network-legend-item">
+
+                                    <span class="network-legend-airport"></span>
+
+                                    <span>Destination</span>
+
+                                </div>
+
+                                <div class="network-legend-item">
+
+                                    <span class="network-legend-route"></span>
+
+                                    <span>Flight route</span>
+
+                                </div>
+
+                                <div class="network-legend-item">
+
+                                    <span class="network-legend-selected"></span>
+
+                                    <span>Selected destination</span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="network-map-instructions">
+
+                                <svg class="icon icon-sm"
+                                     aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#info"></use>
+                                </svg>
+
+                                <p>
+
+                                    Select an airport marker to view its
+                                    details. Use the zoom controls and
+                                    drag the map to explore different areas.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- DESTINATION INFORMATION PANEL -->
+
+                        <aside class="network-destination-panel"
+                               aria-label="Selected airport information">
+
+                            <!-- DEFAULT HUB INFORMATION -->
+
+                            <div id="network-hub-panel">
+
+                                <div class="network-panel-visual">
+
+                                    <span class="network-panel-badge">
+                                        PRIMARY HUB
+                                    </span>
+
+                                    <svg class="icon"
+                                         aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#plane"></use>
+                                    </svg>
+
+                                    <strong>KUL</strong>
+
+                                </div>
+
+                                <div class="network-panel-content">
+
+                                    <span class="eyebrow">
+                                        THE HEART OF OUR NETWORK
+                                    </span>
+
+                                    <h3>Kuala Lumpur</h3>
+
+                                    <p class="network-panel-country">
+                                        Malaysia
+                                    </p>
+
+                                    <p>
+
+                                        Kuala Lumpur International Airport
+                                        is the primary operating hub of
+                                        Velora Airways, connecting travellers
+                                        to destinations across seven regions.
+
+                                    </p>
+
+                                    <div class="network-hub-summary">
+
+                                        <div>
+
+                                            <span>Airport</span>
+
+                                            <strong>
+                                                Kuala Lumpur International Airport
+                                            </strong>
+
+                                        </div>
+
+                                        <div>
+
+                                            <span>Airport code</span>
+
+                                            <strong>KUL</strong>
+
+                                        </div>
+
+                                        <div>
+
+                                            <span>Direct destinations</span>
+
+                                            <strong id="network-hub-destinations">
+                                                40
+                                            </strong>
+
+                                        </div>
+
+                                    </div>
+
+                                    <a href="destinations.html"
+                                       class="btn btn-primary btn-block">
+
+                                        Explore destinations
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- SELECTED DESTINATION INFORMATION -->
+
+                            <div id="network-selected-panel"
+                                 hidden>
+
+                                <div class="network-panel-visual">
+
+                                    <img id="network-selected-image"
+                                         alt=""
+                                         hidden>
+
+                                    <div class="network-panel-image-overlay"></div>
+
+                                    <span id="network-selected-region"
+                                          class="network-panel-badge"></span>
+
+                                    <svg id="network-selected-plane"
+                                         class="icon"
+                                         aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#plane"></use>
+                                    </svg>
+
+                                    <strong id="network-selected-code"></strong>
+
+                                </div>
+
+                                <div class="network-panel-content">
+
+                                    <span class="eyebrow">
+                                        DISCOVER YOUR DESTINATION
+                                    </span>
+
+                                    <h3 id="network-selected-city"></h3>
+
+                                    <p id="network-selected-country"
+                                       class="network-panel-country"></p>
+
+                                    <p id="network-selected-airport"></p>
+
+                                    <div class="network-selected-route">
+
+                                        <strong>KUL</strong>
+
+                                        <svg class="icon"
+                                             aria-hidden="true">
+                                            <use href="assets/icons/icons.svg#plane"></use>
+                                        </svg>
+
+                                        <strong id="network-selected-route-code"></strong>
+
+                                    </div>
+
+                                    <dl class="network-selected-facts">
+
+                                        <div>
+
+                                            <dt>Flight duration</dt>
+
+                                            <dd id="network-selected-duration"></dd>
+
+                                        </div>
+
+                                        <div>
+
+                                            <dt>Weekly departures</dt>
+
+                                            <dd id="network-selected-frequency"></dd>
+
+                                        </div>
+
+                                        <div>
+
+                                            <dt>Distance</dt>
+
+                                            <dd id="network-selected-distance"></dd>
+
+                                        </div>
+
+                                        <div>
+
+                                            <dt>Aircraft</dt>
+
+                                            <dd id="network-selected-aircraft"></dd>
+
+                                        </div>
+
+                                    </dl>
+
+                                    <div class="network-selected-fare">
+
+                                        <span>One-way fares from</span>
+
+                                        <strong id="network-selected-price"></strong>
+
+                                        <small>Economy · Essential</small>
+
+                                    </div>
+
+                                    <div class="network-panel-actions">
+
+                                        <a id="network-selected-book"
+                                           href="book.html"
+                                           class="btn btn-primary btn-block">
+
+                                            Book this route
+
+                                        </a>
+
+                                        <a id="network-selected-explore"
+                                           href="destinations.html"
+                                           class="btn btn-outline btn-block">
+
+                                            Explore destination
+
+                                        </a>
+
+                                        <button id="network-clear-selection"
+                                                type="button"
+                                                class="btn btn-ghost btn-block">
+
+                                            Return to hub
+
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </aside>
+
+                    </div>
+
+
+                    <!-- MAP DISCLAIMER -->
+
+                    <div class="network-map-disclaimer">
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#info"></use>
+                        </svg>
+
+                        <p>
+
+                            This interactive map represents the fictional
+                            Velora Airways route network. Route lines are
+                            illustrative and do not represent actual flight
+                            paths or navigational information.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 04. REGIONAL NETWORK OVERVIEW -->
+
+        <section class="section section-light"
+                 aria-labelledby="network-regions-title">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        EXPLORE WITHOUT BOUNDARIES
+                    </span>
+
+                    <h2 id="network-regions-title">
+                        Our network by region
+                    </h2>
+
+                    <p>
+
+                        From domestic journeys across Malaysia to
+                        long-haul adventures around the world,
+                        discover the reach of our network.
+
+                    </p>
+
+                </div>
+
+                <div id="network-region-grid"
+                     class="network-region-grid">
+
+                    <p class="text-muted">
+                        Loading regional network information...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 05. ROUTE DIRECTORY -->
+
+        <section id="network-directory"
+                 class="section section-white"
+                 aria-labelledby="network-directory-title">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        FIND YOUR NEXT JOURNEY
+                    </span>
+
+                    <h2 id="network-directory-title">
+                        Complete route directory
+                    </h2>
+
+                    <p>
+
+                        Browse our scheduled nonstop routes
+                        departing from Kuala Lumpur.
+
+                    </p>
+
+                </div>
+
+                <div class="network-directory-toolbar">
+
+                    <div class="network-directory-search">
+
+                        <label for="network-search"
+                               class="form-label">
+
+                            Search destinations
+
+                        </label>
+
+                        <div class="network-search-field">
+
+                            <svg class="icon"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#search"></use>
+                            </svg>
+
+                            <input type="search"
+                                   id="network-search"
+                                   class="form-control"
+                                   placeholder="City, country or airport code">
+
+                        </div>
+
+                    </div>
+
+                    <div class="network-directory-region">
+
+                        <label for="network-directory-filter"
+                               class="form-label">
+
+                            Region
+
+                        </label>
+
+                        <select id="network-directory-filter"
+                                class="form-control">
+
+                            <option value="all">
+                                All regions
+                            </option>
+
+                            <option value="Domestic">
+                                Malaysia
+                            </option>
+
+                            <option value="Southeast Asia">
+                                Southeast Asia
+                            </option>
+
+                            <option value="East Asia">
+                                East Asia
+                            </option>
+
+                            <option value="South Asia">
+                                South Asia
+                            </option>
+
+                            <option value="Middle East">
+                                Middle East
+                            </option>
+
+                            <option value="Oceania">
+                                Oceania
+                            </option>
+
+                            <option value="Europe">
+                                Europe
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="network-directory-sort">
+
+                        <label for="network-directory-sort"
+                               class="form-label">
+
+                            Sort by
+
+                        </label>
+
+                        <select id="network-directory-sort"
+                                class="form-control">
+
+                            <option value="region">
+                                Region
+                            </option>
+
+                            <option value="city">
+                                Destination A–Z
+                            </option>
+
+                            <option value="duration">
+                                Shortest flight
+                            </option>
+
+                            <option value="frequency">
+                                Most frequent
+                            </option>
+
+                            <option value="price">
+                                Lowest fare
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <div class="network-directory-results">
+
+                    <p id="network-directory-count"
+                       role="status">
+
+                        Loading routes...
+
+                    </p>
+
+                    <button id="network-directory-reset"
+                            type="button"
+                            class="btn btn-ghost btn-sm"
+                            hidden>
+
+                        Clear filters
+
+                    </button>
+
+                </div>
+
+                <div id="network-table-wrapper"
+                     class="table-wrapper network-table-wrapper"
+                     tabindex="0"
+                     role="region"
+                     aria-label="Flight route directory">
+
+                    <table class="table network-route-table">
+
+                        <caption class="sr-only">
+
+                            Velora Airways scheduled nonstop routes
+                            from Kuala Lumpur
+
+                        </caption>
+
+                        <thead>
+
+                            <tr>
+
+                                <th scope="col">Destination</th>
+
+                                <th scope="col">Region</th>
+
+                                <th scope="col">Duration</th>
+
+                                <th scope="col">Flights / week</th>
+
+                                <th scope="col">From (MYR)</th>
+
+                                <th scope="col">Explore</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="network-route-table-body"></tbody>
+
+                    </table>
+
+                </div>
+
+                <div id="network-directory-empty"
+                     class="network-directory-empty"
+                     hidden>
+
+                    <svg class="icon icon-xl"
+                         aria-hidden="true">
+                        <use href="assets/icons/icons.svg#search"></use>
+                    </svg>
+
+                    <h3>No matching routes</h3>
+
+                    <p>
+
+                        Try another destination, airport code
+                        or regional filter.
+
+                    </p>
+
+                    <button id="network-empty-reset"
+                            type="button"
+                            class="btn btn-primary">
+
+                        View all routes
+
+                    </button>
+
+                </div>
+
+                <div class="network-directory-pagination">
+
+                    <button id="network-directory-load-more"
+                            type="button"
+                            class="btn btn-outline btn-lg"
+                            hidden>
+
+                        Show more routes
+
+                    </button>
+
+                </div>
+
+                <p class="network-directory-note">
+
+                    All schedules and fares are illustrative and
+                    form part of the Velora Airways educational
+                    booking simulation. Starting fares are based
+                    on one-way Economy Essential journeys from KUL.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- 06. PRIMARY OPERATING HUB -->
+
+        <section class="section section-light">
+
+            <div class="container">
+
+                <div class="network-hub-feature">
+
+                    <div class="network-hub-feature-image">
+
+                        <img src="assets/images/corporate/headquarters.webp"
+                             alt="Illustrative airport terminal architecture"
+                             loading="lazy">
+
+                        <div class="network-hub-feature-image-overlay"></div>
+
+                        <div class="network-hub-feature-code">
+
+                            <strong>KUL</strong>
+
+                            <span>KUALA LUMPUR, MALAYSIA</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="network-hub-feature-content">
+
+                        <span class="eyebrow">
+                            OUR HOME, YOUR GATEWAY
+                        </span>
+
+                        <h2>
+                            Connecting the world through Malaysia
+                        </h2>
+
+                        <p>
+
+                            Our Kuala Lumpur hub sits at the heart of
+                            the Velora Airways network, bringing together
+                            domestic, regional and international services
+                            through a central gateway.
+
+                        </p>
+
+                        <p>
+
+                            From short journeys across Southeast Asia
+                            to long-haul services connecting Europe
+                            and Oceania, our network is designed to
+                            bring extraordinary destinations closer.
+
+                        </p>
+
+                        <div class="network-hub-feature-benefits">
+
+                            <div>
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#check-circle"></use>
+                                </svg>
+
+                                Domestic and international connections
+
+                            </div>
+
+                            <div>
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#check-circle"></use>
+                                </svg>
+
+                                Premium lounge experiences
+
+                            </div>
+
+                            <div>
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#check-circle"></use>
+                                </svg>
+
+                                Seamless journey planning
+
+                            </div>
+
+                        </div>
+
+                        <a href="lounge.html"
+                           class="btn btn-primary">
+
+                            Discover the Velora Lounge
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 07. FLEET AND NETWORK -->
+
+        <section class="section section-white">
+
+            <div class="container">
+
+                <div class="network-fleet-feature">
+
+                    <div class="network-fleet-feature-content">
+
+                        <span class="eyebrow">
+                            DESIGNED FOR EVERY JOURNEY
+                        </span>
+
+                        <h2>
+                            A modern fleet for a connected world
+                        </h2>
+
+                        <p>
+
+                            Our diverse fleet of narrow-body and
+                            wide-body aircraft supports our domestic,
+                            regional and long-haul network.
+
+                        </p>
+
+                        <p>
+
+                            Discover the aircraft that make every
+                            Velora Airways journey possible, from
+                            efficient regional services to our
+                            flagship Airbus A350-1000.
+
+                        </p>
+
+                        <a href="fleet.html"
+                           class="btn btn-outline">
+
+                            Explore our fleet
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </a>
+
+                    </div>
+
+                    <div class="network-fleet-feature-image">
+
+                        <img src="assets/images/aircraft/a350-1000.webp"
+                             alt="Illustrative Airbus A350-1000 aircraft"
+                             loading="lazy">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 08. FINAL BOOKING CTA -->
+
+        <section class="network-booking-cta">
+
+            <div class="container">
+
+                <div class="network-booking-cta-inner">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            EVERY JOURNEY, ELEVATED
+                        </span>
+
+                        <h2>
+                            The world is waiting for you.
+                        </h2>
+
+                        <p>
+
+                            Find your next extraordinary destination
+                            and begin your journey with Velora Airways.
+
+                        </p>
+
+                    </div>
+
+                    <div class="network-booking-cta-actions">
+
+                        <a href="book.html"
+                           class="btn btn-white btn-lg">
+
+                            Book a flight
+
+                            <svg class="icon"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </a>
+
+                        <a href="destinations.html"
+                           class="btn network-cta-secondary btn-lg">
+
+                            Explore destinations
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- 09. REGIONAL NETWORK CARD TEMPLATE -->
+
+    <template id="network-region-template">
+
+        <article class="network-region-card">
+
+            <div class="network-region-card-top">
+
+                <svg class="icon icon-lg"
+                     aria-hidden="true">
+                    <use href="assets/icons/icons.svg#globe"></use>
+                </svg>
+
+                <span data-field="region-number"
+                      class="network-region-number"></span>
+
+            </div>
+
+            <h3 data-field="region"></h3>
+
+            <p data-field="description"></p>
+
+            <div class="network-region-card-stats">
+
+                <div>
+
+                    <strong data-field="destinations"></strong>
+
+                    <span>Destinations</span>
+
+                </div>
+
+                <div>
+
+                    <strong data-field="frequency"></strong>
+
+                    <span>Weekly departures</span>
+
+                </div>
+
+            </div>
+
+            <p data-field="cities"
+               class="network-region-cities"></p>
+
+            <button data-field="map-button"
+                    type="button"
+                    class="btn btn-outline btn-block">
+
+                Explore region
+
+                <svg class="icon icon-sm"
+                     aria-hidden="true">
+                    <use href="assets/icons/icons.svg#arrow-right"></use>
+                </svg>
+
+            </button>
+
+        </article>
+
+    </template>
+
+
+    <!-- 10. ROUTE DIRECTORY ROW TEMPLATE -->
+
+    <template id="network-route-row-template">
+
+        <tr>
+
+            <td>
+
+                <div class="network-table-destination">
+
+                    <span data-field="code"
+                          class="network-table-airport-code"></span>
+
+                    <div>
+
+                        <strong data-field="city"></strong>
+
+                        <small data-field="country"></small>
+
+                    </div>
+
+                </div>
+
+            </td>
+
+            <td data-field="region"></td>
+
+            <td data-field="duration"></td>
+
+            <td data-field="frequency"></td>
+
+            <td>
+
+                <strong data-field="price"
+                        class="network-table-price"></strong>
+
+            </td>
+
+            <td>
+
+                <div class="network-table-actions">
+
+                    <button data-field="map-button"
+                            type="button"
+                            class="network-table-map-button"
+                            title="Show destination on map">
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#map-pin"></use>
+                        </svg>
+
+                        <span>Map</span>
+
+                    </button>
+
+                    <a data-field="explore-link"
+                       href="destinations.html"
+                       class="network-table-explore-link">
+
+                        Details
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </td>
+
+        </tr>
+
+    </template>
+
+    <footer id="site-footer"></footer>
+
+</body>
+</html>

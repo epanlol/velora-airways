@@ -1,0 +1,1961 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Review your Velora Airways flights, passenger details, seat assignments and additional services before confirming your booking.">
+
+    <title>Review Booking | Velora Airways</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assets/logos/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link rel="stylesheet" href="css/booking-pages.css">
+    <link rel="stylesheet" href="css/flight-results.css">
+    <link rel="stylesheet" href="css/passenger-details.css">
+    <link rel="stylesheet" href="css/booking-summary.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/flight-engine.js" defer></script>
+    <script src="js/seat-engine.js" defer></script>
+    <script src="js/booking-summary.js" defer></script>
+
+</head>
+
+<body class="booking-summary-page">
+
+<a href="#main-content" class="skip-link">
+    Skip to main content
+</a>
+
+
+<!-- SHARED HEADER -->
+
+<header id="site-header">
+
+    <nav class="fallback-navigation"
+         aria-label="Main navigation">
+
+        <a href="index.html">Velora Airways</a>
+        <a href="book.html">Book a flight</a>
+        <a href="help.html">Help &amp; Support</a>
+
+    </nav>
+
+</header>
+
+
+<main id="main-content" tabindex="-1">
+
+
+    <!-- BOOKING PROGRESS -->
+
+    <section class="booking-progress-section">
+
+        <div class="container">
+
+            <nav aria-label="Booking progress">
+
+                <ol class="booking-progress">
+
+                    <li class="progress-step is-complete">
+
+                        <span class="progress-number">
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#check-circle"></use>
+
+                            </svg>
+
+                        </span>
+
+                        <span class="progress-label">
+                            Select flights
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step is-complete">
+
+                        <span class="progress-number">
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#check-circle"></use>
+
+                            </svg>
+
+                        </span>
+
+                        <span class="progress-label">
+                            Passenger details
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step is-complete">
+
+                        <span class="progress-number">
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#check-circle"></use>
+
+                            </svg>
+
+                        </span>
+
+                        <span class="progress-label">
+                            Seats &amp; extras
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step is-current"
+                        aria-current="step">
+
+                        <span class="progress-number">4</span>
+
+                        <span class="progress-label">
+                            Review booking
+                        </span>
+
+                    </li>
+
+                    <li class="progress-step">
+
+                        <span class="progress-number">5</span>
+
+                        <span class="progress-label">
+                            Confirmation
+                        </span>
+
+                    </li>
+
+                </ol>
+
+            </nav>
+
+        </div>
+
+    </section>
+
+
+    <!-- JOURNEY BANNER -->
+
+    <section class="results-journey-banner">
+
+        <div class="container results-journey-inner">
+
+            <div class="results-journey-content">
+
+                <span class="results-eyebrow">
+                    YOUR JOURNEY AWAITS
+                </span>
+
+                <h1 id="journey-title">
+                    Review your booking
+                </h1>
+
+                <div class="journey-meta">
+
+                    <span id="journey-dates"></span>
+
+                    <span class="journey-meta-separator"
+                          aria-hidden="true">
+                        &bull;
+                    </span>
+
+                    <span id="journey-passengers"></span>
+
+                    <span class="journey-meta-separator"
+                          aria-hidden="true">
+                        &bull;
+                    </span>
+
+                    <span id="journey-cabin"></span>
+
+                </div>
+
+            </div>
+
+            <a href="seat-selection.html"
+               class="btn btn-white">
+
+                Edit seats &amp; extras
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+
+    <section class="summary-main-section">
+
+        <div class="container">
+
+
+            <!-- LOADING STATE -->
+
+            <div id="summary-loading"
+                 class="results-state"
+                 role="status"
+                 aria-live="polite">
+
+                <div class="results-spinner"
+                     aria-hidden="true">
+                </div>
+
+                <h2>Preparing your booking summary</h2>
+
+                <p>
+                    Please wait while we retrieve
+                    your journey information.
+                </p>
+
+            </div>
+
+
+            <!-- ERROR STATE -->
+
+            <div id="summary-error"
+                 class="results-state results-error-state"
+                 role="alert"
+                 hidden>
+
+                <svg class="icon icon-xl"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#info"></use>
+
+                </svg>
+
+                <h2>Unable to retrieve your booking</h2>
+
+                <p id="summary-error-message"></p>
+
+                <a href="seat-selection.html"
+                   class="btn btn-primary">
+
+                    Return to seats &amp; extras
+
+                </a>
+
+                <a href="book.html"
+                   class="btn btn-outline">
+
+                    Start a new booking
+
+                </a>
+
+            </div>
+
+
+            <!-- BOOKING SUMMARY INTERFACE -->
+
+            <div id="summary-interface" hidden>
+
+                <div class="summary-page-heading">
+
+                    <span class="eyebrow">
+                        STEP 4 OF 5
+                    </span>
+
+                    <h2>One step closer to your destination</h2>
+
+                    <p>
+                        Review your journey carefully before
+                        confirming your booking.
+                    </p>
+
+                </div>
+
+
+                <!-- SIMULATION NOTICE -->
+
+                <div class="passenger-demo-notice">
+
+                    <svg class="icon icon-lg"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#shield-check"></use>
+
+                    </svg>
+
+                    <div>
+
+                        <strong>
+                            Academic booking simulation
+                        </strong>
+
+                        <p>
+                            Velora Airways is a fictional airline.
+                            No real payment will be collected,
+                            no actual reservation will be made
+                            and no valid flight ticket will be issued.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="summary-booking-layout">
+
+
+                    <!-- MAIN REVIEW CONTENT -->
+
+                    <div class="summary-booking-content">
+
+
+                        <!-- FLIGHT DETAILS -->
+
+                        <section class="summary-card">
+
+                            <div class="summary-card-header">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#plane"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <h3>Your flights</h3>
+
+                                    <p>
+                                        Review your selected itinerary.
+                                    </p>
+
+                                </div>
+
+                                <a id="edit-flights"
+                                   href="book.html"
+                                   class="summary-edit-link">
+
+                                    Edit flights
+
+                                </a>
+
+                            </div>
+
+                            <div class="summary-card-body">
+
+                                <div id="outbound-flight-summary"
+                                     class="summary-flight-journey">
+
+                                    <!-- Generated by JavaScript -->
+
+                                </div>
+
+                                <div id="inbound-flight-summary"
+                                     class="summary-flight-journey"
+                                     hidden>
+
+                                    <!-- Generated by JavaScript -->
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- PASSENGER DETAILS -->
+
+                        <section class="summary-card">
+
+                            <div class="summary-card-header">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#users"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <h3>Passenger details</h3>
+
+                                    <p>
+                                        Confirm the information
+                                        for each traveller.
+                                    </p>
+
+                                </div>
+
+                                <a href="passenger-details.html"
+                                   class="summary-edit-link">
+
+                                    Edit details
+
+                                </a>
+
+                            </div>
+
+                            <div class="summary-card-body">
+
+                                <div id="summary-passenger-list"
+                                     class="summary-passenger-list">
+
+                                    <!-- Generated by JavaScript -->
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- CONTACT INFORMATION -->
+
+                        <section class="summary-card">
+
+                            <div class="summary-card-header">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#mail"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <h3>Contact information</h3>
+
+                                    <p>
+                                        Your booking contact details.
+                                    </p>
+
+                                </div>
+
+                                <a href="passenger-details.html"
+                                   class="summary-edit-link">
+
+                                    Edit contact
+
+                                </a>
+
+                            </div>
+
+                            <div class="summary-card-body">
+
+                                <dl class="summary-contact-grid">
+
+                                    <div>
+
+                                        <dt>Email address</dt>
+
+                                        <dd id="summary-contact-email">
+                                            &mdash;
+                                        </dd>
+
+                                    </div>
+
+                                    <div>
+
+                                        <dt>Phone number</dt>
+
+                                        <dd id="summary-contact-phone">
+                                            &mdash;
+                                        </dd>
+
+                                    </div>
+
+                                </dl>
+
+                                <div class="summary-information-note">
+
+                                    <svg class="icon"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#info"></use>
+
+                                    </svg>
+
+                                    <p>
+                                        This demonstration does not
+                                        send confirmation emails
+                                        or SMS notifications.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- SEAT ASSIGNMENTS -->
+
+                        <section class="summary-card">
+
+                            <div class="summary-card-header">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#armchair"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <h3>Seat assignments</h3>
+
+                                    <p>
+                                        Your selected and automatically
+                                        assigned seats.
+                                    </p>
+
+                                </div>
+
+                                <a href="seat-selection.html"
+                                   class="summary-edit-link">
+
+                                    Edit seats
+
+                                </a>
+
+                            </div>
+
+                            <div class="summary-card-body">
+
+                                <div id="summary-seat-list"
+                                     class="summary-seat-list">
+
+                                    <!-- Generated by JavaScript -->
+
+                                </div>
+
+                                <p class="form-hint">
+                                    All seat assignments are simulated
+                                    and do not represent actual
+                                    aircraft reservations.
+                                </p>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- ADDITIONAL SERVICES -->
+
+                        <section class="summary-card">
+
+                            <div class="summary-card-header">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#luggage"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <h3>Additional services</h3>
+
+                                    <p>
+                                        Personalised services
+                                        for your journey.
+                                    </p>
+
+                                </div>
+
+                                <a href="seat-selection.html"
+                                   class="summary-edit-link">
+
+                                    Edit services
+
+                                </a>
+
+                            </div>
+
+                            <div class="summary-card-body">
+
+                                <div id="summary-extras-list"
+                                     class="summary-extras-list">
+
+                                    <!-- Generated by JavaScript -->
+
+                                </div>
+
+                                <div id="summary-no-extras"
+                                     class="summary-empty-state"
+                                     hidden>
+
+                                    <svg class="icon icon-lg"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#check-circle"></use>
+
+                                    </svg>
+
+                                    <div>
+
+                                        <strong>
+                                            No optional services selected
+                                        </strong>
+
+                                        <p>
+                                            Your included fare benefits
+                                            remain available.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- FARE CONDITIONS -->
+
+                        <section class="summary-card">
+
+                            <div class="summary-card-header">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#ticket"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <h3>Fare conditions</h3>
+
+                                    <p>
+                                        Understand the benefits and
+                                        conditions of your selected fares.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="summary-card-body">
+
+                                <div id="summary-fare-conditions"
+                                     class="summary-fare-conditions">
+
+                                    <!-- Generated by JavaScript -->
+
+                                </div>
+
+                                <div class="summary-information-note">
+
+                                    <svg class="icon"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#info"></use>
+
+                                    </svg>
+
+                                    <p>
+                                        Changes are subject to availability
+                                        and applicable fare differences.
+                                        All fare conditions are fictional
+                                        and intended for demonstration.
+                                    </p>
+
+                                </div>
+
+                                <a href="fare-types.html"
+                                   class="text-link">
+
+                                    View all fare packages
+
+                                </a>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- SIMULATED PAYMENT -->
+
+                        <section class="summary-card">
+
+                            <div class="summary-card-header">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#wallet"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <h3>Payment information</h3>
+
+                                    <p>
+                                        Complete your demonstration booking.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="summary-card-body">
+
+                                <div class="summary-payment-method">
+
+                                    <div class="summary-payment-icon">
+
+                                        <svg class="icon icon-xl"
+                                             aria-hidden="true">
+
+                                            <use href="assets/icons/icons.svg#shield-check"></use>
+
+                                        </svg>
+
+                                    </div>
+
+                                    <div class="summary-payment-content">
+
+                                        <span class="eyebrow">
+                                            DEMONSTRATION ONLY
+                                        </span>
+
+                                        <h4>Simulated payment</h4>
+
+                                        <p>
+                                            No credit card, debit card
+                                            or banking information
+                                            is required.
+                                        </p>
+
+                                    </div>
+
+                                    <span class="badge badge-success">
+                                        No real charge
+                                    </span>
+
+                                </div>
+
+                                <div class="summary-payment-total">
+
+                                    <div>
+
+                                        <span>
+                                            Simulated booking amount
+                                        </span>
+
+                                        <strong id="payment-total">
+                                            MYR 0.00
+                                        </strong>
+
+                                    </div>
+
+                                    <div>
+
+                                        <span>
+                                            Actual amount charged
+                                        </span>
+
+                                        <strong class="summary-zero-charge">
+                                            MYR 0.00
+                                        </strong>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- BOOKING ACKNOWLEDGEMENTS -->
+
+                        <section class="summary-card">
+
+                            <div class="summary-card-header">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#check-circle"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <h3>Before you confirm</h3>
+
+                                    <p>
+                                        Please review and acknowledge
+                                        the following statements.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="summary-card-body">
+
+                                <form id="booking-confirmation-form"
+                                      novalidate>
+
+                                    <div class="summary-acknowledgements">
+
+                                        <label class="passenger-checkbox">
+
+                                            <input type="checkbox"
+                                                   id="review-confirmed"
+                                                   name="reviewConfirmed"
+                                                   required>
+
+                                            <span>
+
+                                                I have reviewed my flight
+                                                selections, passenger
+                                                details, seats and
+                                                additional services.
+
+                                            </span>
+
+                                        </label>
+
+                                        <label class="passenger-checkbox">
+
+                                            <input type="checkbox"
+                                                   id="terms-confirmed"
+                                                   name="termsConfirmed"
+                                                   required>
+
+                                            <span>
+
+                                                I acknowledge the fictional
+
+                                                <a href="terms.html"
+                                                   target="_blank"
+                                                   rel="noopener noreferrer">
+
+                                                    Terms and Conditions
+
+                                                </a>
+
+                                                and
+
+                                                <a href="conditions.html"
+                                                   target="_blank"
+                                                   rel="noopener noreferrer">
+
+                                                    Conditions of Carriage
+
+                                                </a>.
+
+                                            </span>
+
+                                        </label>
+
+                                        <label class="passenger-checkbox">
+
+                                            <input type="checkbox"
+                                                   id="privacy-confirmed"
+                                                   name="privacyConfirmed"
+                                                   required>
+
+                                            <span>
+
+                                                I understand that demonstration
+                                                booking information may be
+                                                stored in this browser,
+                                                as explained in the
+
+                                                <a href="privacy.html"
+                                                   target="_blank"
+                                                   rel="noopener noreferrer">
+
+                                                    Privacy Policy
+
+                                                </a>.
+
+                                            </span>
+
+                                        </label>
+
+                                        <label class="passenger-checkbox">
+
+                                            <input type="checkbox"
+                                                   id="demo-confirmed"
+                                                   name="demoConfirmed"
+                                                   required>
+
+                                            <span>
+
+                                                I understand that this is
+                                                an academic simulation,
+                                                no real payment will be
+                                                collected and no actual
+                                                airline ticket will be issued.
+
+                                            </span>
+
+                                        </label>
+
+                                    </div>
+
+                                    <p id="summary-acknowledgement-error"
+                                       class="form-error"
+                                       role="alert"
+                                       hidden>
+
+                                        Please acknowledge all statements
+                                        before confirming your booking.
+
+                                    </p>
+
+                                    <div id="summary-form-error"
+                                         class="alert alert-error"
+                                         role="alert"
+                                         tabindex="-1"
+                                         hidden>
+                                    </div>
+
+                                    <div class="summary-confirmation-actions">
+
+                                        <button type="submit"
+                                                id="confirm-booking"
+                                                class="btn btn-primary btn-lg">
+
+                                            Confirm simulated booking
+
+                                            <svg class="icon"
+                                                 aria-hidden="true">
+
+                                                <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                                            </svg>
+
+                                        </button>
+
+                                        <p class="form-hint">
+
+                                            No actual payment will be
+                                            processed when you continue.
+
+                                        </p>
+
+                                    </div>
+
+                                </form>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- BACK NAVIGATION -->
+
+                        <div class="summary-back-navigation">
+
+                            <a href="seat-selection.html"
+                               class="btn btn-outline">
+
+                                &larr; Back to seats &amp; extras
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- BOOKING PRICE SIDEBAR -->
+
+                    <aside class="summary-booking-sidebar"
+                           aria-label="Booking price summary">
+
+                        <div class="passenger-summary-card">
+
+                            <div class="passenger-summary-heading">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#ticket"></use>
+
+                                </svg>
+
+                                <h3>Booking total</h3>
+
+                            </div>
+
+
+                            <!-- JOURNEY OVERVIEW -->
+
+                            <div class="summary-sidebar-overview">
+
+                                <span class="eyebrow">
+                                    YOUR JOURNEY
+                                </span>
+
+                                <div class="summary-sidebar-route">
+
+                                    <strong id="sidebar-origin">
+                                        &mdash;
+                                    </strong>
+
+                                    <svg class="icon icon-lg"
+                                         aria-hidden="true">
+
+                                        <use href="assets/icons/icons.svg#plane"></use>
+
+                                    </svg>
+
+                                    <strong id="sidebar-destination">
+                                        &mdash;
+                                    </strong>
+
+                                </div>
+
+                                <p id="sidebar-trip-type"></p>
+
+                                <p id="sidebar-passenger-count"></p>
+
+                                <p id="sidebar-cabin"></p>
+
+                            </div>
+
+
+                            <!-- FLIGHT FARE BREAKDOWN -->
+
+                            <div class="passenger-price-breakdown">
+
+                                <h4>Flight fares</h4>
+
+                                <div class="passenger-price-row">
+
+                                    <span>Outbound flight</span>
+
+                                    <strong id="summary-outbound-price">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div id="summary-inbound-price-row"
+                                     class="passenger-price-row"
+                                     hidden>
+
+                                    <span>Return flight</span>
+
+                                    <strong id="summary-inbound-price">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row summary-subtotal-row">
+
+                                    <span>Flight subtotal</span>
+
+                                    <strong id="summary-base-fare">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- ADDITIONAL SERVICE BREAKDOWN -->
+
+                            <div class="passenger-price-breakdown">
+
+                                <h4>Seats &amp; extras</h4>
+
+                                <div class="passenger-price-row">
+
+                                    <span>Seat selection</span>
+
+                                    <strong id="summary-seat-fees">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row">
+
+                                    <span>Extra baggage</span>
+
+                                    <strong id="summary-baggage-fees">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row">
+
+                                    <span>Meal preferences</span>
+
+                                    <strong id="summary-meal-fees">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row">
+
+                                    <span>In-flight Wi-Fi</span>
+
+                                    <strong id="summary-wifi-fees">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                                <div class="passenger-price-row summary-subtotal-row">
+
+                                    <span>Additional services subtotal</span>
+
+                                    <strong id="summary-additional-total">
+                                        MYR 0.00
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- TAX INFORMATION -->
+
+                            <div class="summary-tax-information">
+
+                                <div class="passenger-price-row">
+
+                                    <span>Taxes and fees</span>
+
+                                    <strong>Included</strong>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- FINAL TOTAL -->
+
+                            <div class="passenger-summary-total">
+
+                                <span>Total for all passengers</span>
+
+                                <strong id="summary-final-total">
+                                    MYR 0.00
+                                </strong>
+
+                                <small>
+                                    All prices are simulated
+                                    and displayed in Malaysian Ringgit.
+                                </small>
+
+                            </div>
+
+                            <div class="summary-no-charge">
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#shield-check"></use>
+
+                                </svg>
+
+                                <span>
+                                    No real payment required
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- BOOKING BENEFITS -->
+
+                        <div class="summary-benefits-card">
+
+                            <h3>Travel with confidence</h3>
+
+                            <div class="summary-benefit-item">
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#check-circle"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <strong>Transparent pricing</strong>
+
+                                    <p>
+                                        Review all selected services
+                                        before confirmation.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="summary-benefit-item">
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#ticket"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <strong>Booking reference</strong>
+
+                                    <p>
+                                        Receive a simulated reference
+                                        after confirmation.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="summary-benefit-item">
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+
+                                    <use href="assets/icons/icons.svg#headphones"></use>
+
+                                </svg>
+
+                                <div>
+
+                                    <strong>Help &amp; Support</strong>
+
+                                    <p>
+                                        Explore our travel information
+                                        and frequently asked questions.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- SUPPORT CARD -->
+
+                        <div class="passenger-support-card">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+
+                                <use href="assets/icons/icons.svg#headphones"></use>
+
+                            </svg>
+
+                            <h3>Need assistance?</h3>
+
+                            <p>
+                                Find helpful information before
+                                completing your booking.
+                            </p>
+
+                            <a href="help.html"
+                               class="text-link">
+
+                                Visit Help &amp; Support
+
+                            </a>
+
+                            <a href="faq.html"
+                               class="text-link">
+
+                                Frequently asked questions
+
+                            </a>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STICKY BOOKING BAR -->
+
+    <section id="summary-booking-bar"
+             class="booking-selection-bar"
+             aria-label="Final booking total"
+             hidden>
+
+        <div class="container booking-selection-inner">
+
+            <div class="booking-selection-information">
+
+                <span class="booking-selection-status">
+                    Ready to confirm your journey
+                </span>
+
+                <span id="summary-booking-description"
+                      class="booking-selection-description">
+
+                    Review your booking details
+
+                </span>
+
+            </div>
+
+            <div class="booking-selection-price">
+
+                <span>Total for all passengers</span>
+
+                <strong id="summary-sticky-total">
+                    MYR 0.00
+                </strong>
+
+                <small>No real payment required</small>
+
+            </div>
+
+            <button type="submit"
+                    id="sticky-confirm-booking"
+                    form="booking-confirmation-form"
+                    class="btn btn-primary btn-lg">
+
+                Confirm booking
+
+                <svg class="icon"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#arrow-right"></use>
+
+                </svg>
+
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- JOURNEY TEMPLATE -->
+
+<template id="summary-journey-template">
+
+    <article class="summary-journey-content">
+
+        <div class="summary-journey-heading">
+
+            <div>
+
+                <span class="eyebrow"
+                      data-field="direction">
+                </span>
+
+                <h4 data-field="route"></h4>
+
+                <p data-field="date"></p>
+
+            </div>
+
+            <span class="summary-fare-badge"
+                  data-field="fare">
+            </span>
+
+        </div>
+
+        <div class="summary-journey-overview">
+
+            <div class="summary-journey-airport">
+
+                <strong data-field="departure-time"></strong>
+
+                <span data-field="origin"></span>
+
+                <small data-field="origin-city"></small>
+
+            </div>
+
+            <div class="summary-journey-duration">
+
+                <span data-field="duration"></span>
+
+                <div class="summary-flight-line">
+
+                    <svg class="icon"
+                         aria-hidden="true">
+
+                        <use href="assets/icons/icons.svg#plane"></use>
+
+                    </svg>
+
+                </div>
+
+                <small data-field="stops"></small>
+
+            </div>
+
+            <div class="summary-journey-airport">
+
+                <strong data-field="arrival-time"></strong>
+
+                <span data-field="destination"></span>
+
+                <small data-field="destination-city"></small>
+
+            </div>
+
+        </div>
+
+        <div class="summary-journey-meta">
+
+            <span data-field="arrival-date"></span>
+
+            <span data-field="cabin"></span>
+
+            <span data-field="flight-numbers"></span>
+
+        </div>
+
+        <div class="summary-journey-segments"
+             data-field="segments">
+
+            <!-- Generated flight segments -->
+
+        </div>
+
+        <div class="summary-journey-footer">
+
+            <div>
+
+                <svg class="icon"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#luggage"></use>
+
+                </svg>
+
+                <span data-field="baggage"></span>
+
+            </div>
+
+            <strong data-field="price"></strong>
+
+        </div>
+
+    </article>
+
+</template>
+
+
+<!-- FLIGHT SEGMENT TEMPLATE -->
+
+<template id="summary-segment-template">
+
+    <article class="summary-segment">
+
+        <div class="summary-segment-heading">
+
+            <div>
+
+                <strong data-field="flight-number"></strong>
+
+                <span data-field="aircraft"></span>
+
+            </div>
+
+            <span data-field="duration"></span>
+
+        </div>
+
+        <div class="summary-segment-timeline">
+
+            <div class="summary-segment-point">
+
+                <span class="summary-timeline-dot"
+                      aria-hidden="true">
+                </span>
+
+                <div class="summary-segment-time">
+
+                    <strong data-field="departure-time"></strong>
+
+                    <small data-field="departure-date"></small>
+
+                </div>
+
+                <div class="summary-segment-location">
+
+                    <strong data-field="origin"></strong>
+
+                    <span data-field="origin-airport"></span>
+
+                    <small data-field="terminal"></small>
+
+                </div>
+
+            </div>
+
+            <div class="summary-segment-point">
+
+                <span class="summary-timeline-dot"
+                      aria-hidden="true">
+                </span>
+
+                <div class="summary-segment-time">
+
+                    <strong data-field="arrival-time"></strong>
+
+                    <small data-field="arrival-date"></small>
+
+                </div>
+
+                <div class="summary-segment-location">
+
+                    <strong data-field="destination"></strong>
+
+                    <span data-field="destination-airport"></span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="summary-segment-benefits">
+
+            <span data-field="cabin"></span>
+
+            <span data-field="meal"></span>
+
+        </div>
+
+    </article>
+
+</template>
+
+
+<!-- CONNECTION TEMPLATE -->
+
+<template id="summary-connection-template">
+
+    <div class="summary-connection">
+
+        <svg class="icon"
+             aria-hidden="true">
+
+            <use href="assets/icons/icons.svg#clock"></use>
+
+        </svg>
+
+        <div>
+
+            <strong data-field="location"></strong>
+
+            <p data-field="duration"></p>
+
+        </div>
+
+    </div>
+
+</template>
+
+
+<!-- PASSENGER TEMPLATE -->
+
+<template id="summary-passenger-template">
+
+    <article class="summary-passenger">
+
+        <div class="summary-passenger-heading">
+
+            <div class="summary-passenger-avatar">
+
+                <svg class="icon icon-lg"
+                     aria-hidden="true">
+
+                    <use href="assets/icons/icons.svg#user"></use>
+
+                </svg>
+
+            </div>
+
+            <div>
+
+                <span class="eyebrow"
+                      data-field="passenger-number">
+                </span>
+
+                <h4 data-field="name"></h4>
+
+                <p data-field="type"></p>
+
+            </div>
+
+        </div>
+
+        <dl class="summary-passenger-details">
+
+            <div>
+
+                <dt>Nationality</dt>
+
+                <dd data-field="nationality"></dd>
+
+            </div>
+
+            <div>
+
+                <dt>Date of birth</dt>
+
+                <dd data-field="date-of-birth"></dd>
+
+            </div>
+
+            <div>
+
+                <dt>Velora Horizon membership</dt>
+
+                <dd data-field="membership"></dd>
+
+            </div>
+
+            <div>
+
+                <dt>Special assistance</dt>
+
+                <dd data-field="assistance"></dd>
+
+            </div>
+
+        </dl>
+
+    </article>
+
+</template>
+
+
+<!-- SEAT ASSIGNMENT TEMPLATE -->
+
+<template id="summary-seat-template">
+
+    <article class="summary-seat-item">
+
+        <div class="summary-seat-icon">
+
+            <svg class="icon icon-lg"
+                 aria-hidden="true">
+
+                <use href="assets/icons/icons.svg#armchair"></use>
+
+            </svg>
+
+        </div>
+
+        <div class="summary-seat-information">
+
+            <strong data-field="passenger"></strong>
+
+            <span data-field="flight"></span>
+
+            <small data-field="assignment"></small>
+
+        </div>
+
+        <div class="summary-seat-value">
+
+            <span>Seat</span>
+
+            <strong data-field="seat"></strong>
+
+        </div>
+
+        <div class="summary-seat-price">
+
+            <span>Seat fee</span>
+
+            <strong data-field="price"></strong>
+
+        </div>
+
+    </article>
+
+</template>
+
+
+<!-- ADDITIONAL SERVICE TEMPLATE -->
+
+<template id="summary-extra-template">
+
+    <article class="summary-extra-item">
+
+        <div class="summary-extra-icon"
+             data-field="icon">
+
+            <!-- Generated service icon -->
+
+        </div>
+
+        <div class="summary-extra-information">
+
+            <strong data-field="service"></strong>
+
+            <span data-field="passenger"></span>
+
+            <small data-field="flight"></small>
+
+        </div>
+
+        <strong class="summary-extra-price"
+                data-field="price">
+        </strong>
+
+    </article>
+
+</template>
+
+
+<!-- FARE CONDITIONS TEMPLATE -->
+
+<template id="summary-fare-template">
+
+    <article class="summary-fare-item">
+
+        <div class="summary-fare-heading">
+
+            <div>
+
+                <span class="eyebrow"
+                      data-field="direction">
+                </span>
+
+                <h4 data-field="name"></h4>
+
+            </div>
+
+            <svg class="icon icon-lg"
+                 aria-hidden="true">
+
+                <use href="assets/icons/icons.svg#ticket"></use>
+
+            </svg>
+
+        </div>
+
+        <dl class="summary-fare-benefits">
+
+            <div>
+
+                <dt>Checked baggage</dt>
+
+                <dd data-field="checked-baggage"></dd>
+
+            </div>
+
+            <div>
+
+                <dt>Cabin baggage</dt>
+
+                <dd data-field="cabin-baggage"></dd>
+
+            </div>
+
+            <div>
+
+                <dt>Standard seat selection</dt>
+
+                <dd data-field="standard-seat"></dd>
+
+            </div>
+
+            <div>
+
+                <dt>Preferred seat selection</dt>
+
+                <dd data-field="preferred-seat"></dd>
+
+            </div>
+
+            <div>
+
+                <dt>Flight changes</dt>
+
+                <dd data-field="changes"></dd>
+
+            </div>
+
+            <div>
+
+                <dt>Refund eligibility</dt>
+
+                <dd data-field="refund"></dd>
+
+            </div>
+
+            <div>
+
+                <dt>Priority boarding</dt>
+
+                <dd data-field="priority"></dd>
+
+            </div>
+
+            <div>
+
+                <dt>Lounge access</dt>
+
+                <dd data-field="lounge"></dd>
+
+            </div>
+
+            <div>
+
+                <dt>Horizon points earning</dt>
+
+                <dd data-field="points"></dd>
+
+            </div>
+
+        </dl>
+
+    </article>
+
+</template>
+
+
+<!-- FINAL CONFIRMATION DIALOG -->
+
+<dialog id="booking-confirmation-dialog"
+        class="summary-confirmation-dialog"
+        aria-labelledby="confirmation-dialog-title">
+
+    <div class="summary-dialog-content">
+
+        <div class="summary-dialog-icon">
+
+            <svg class="icon icon-xl"
+                 aria-hidden="true">
+
+                <use href="assets/icons/icons.svg#check-circle"></use>
+
+            </svg>
+
+        </div>
+
+        <span class="eyebrow">
+            YOUR JOURNEY AWAITS
+        </span>
+
+        <h2 id="confirmation-dialog-title">
+            Confirm your booking?
+        </h2>
+
+        <p>
+            You are about to complete your simulated
+            Velora Airways reservation.
+        </p>
+
+        <div class="summary-dialog-price">
+
+            <span>Simulated booking total</span>
+
+            <strong id="confirmation-dialog-total">
+                MYR 0.00
+            </strong>
+
+            <small>No actual payment will be collected.</small>
+
+        </div>
+
+        <p>
+            A demonstration booking reference will be
+            generated and saved in this browser.
+        </p>
+
+        <div id="confirmation-dialog-error"
+             class="alert alert-error"
+             role="alert"
+             hidden>
+        </div>
+
+        <div class="summary-dialog-actions">
+
+            <button type="button"
+                    id="cancel-confirmation"
+                    class="btn btn-outline">
+
+                Continue reviewing
+
+            </button>
+
+            <button type="button"
+                    id="complete-booking"
+                    class="btn btn-primary">
+
+                Confirm booking
+
+            </button>
+
+        </div>
+
+    </div>
+
+</dialog>
+
+
+<!-- SHARED FOOTER -->
+
+<footer id="site-footer">
+
+    <p>
+        Velora Airways — Every Journey, Elevated.
+    </p>
+
+    <p>
+        Fictional airline created for academic purposes.
+    </p>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,2244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Estimate your Horizon Points with the Velora Horizon Points Calculator. Discover how your cabin, fare and membership tier influence your rewards.">
+
+    <meta name="theme-color" content="#102D65">
+
+    <title>Points Calculator | Velora Horizon | Velora Airways</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="assets/logos/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/experience.css">
+    <link rel="stylesheet" href="css/horizon.css">
+    <link rel="stylesheet" href="css/points-calculator.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/horizon.js" defer></script>
+    <script src="js/points-calculator.js" defer></script>
+
+</head>
+
+<body data-horizon="points-calculator">
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <header id="site-header"></header>
+
+    <main id="main-content">
+
+
+        <!-- ============================================
+             HERO SECTION
+             ============================================ -->
+
+        <section class="points-hero">
+
+            <div class="container points-hero-inner">
+
+                <nav class="breadcrumb horizon-breadcrumb"
+                     aria-label="Breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <a href="horizon.html">Velora Horizon</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <span aria-current="page">
+                        Points Calculator
+                    </span>
+
+                </nav>
+
+                <div class="points-hero-layout">
+
+                    <div class="points-hero-content">
+
+                        <span class="points-hero-label">
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#star"></use>
+                            </svg>
+
+                            VELORA HORIZON
+
+                        </span>
+
+                        <h1>
+                            Every journey.<br>
+                            More possibilities.
+                        </h1>
+
+                        <p>
+                            Discover how far your next journey
+                            could take you. Estimate your Horizon
+                            Points and explore the rewards waiting
+                            beyond your destination.
+                        </p>
+
+                        <div class="points-hero-actions">
+
+                            <a href="#calculator"
+                               class="btn horizon-btn-gold">
+
+                                Calculate my points
+
+                                <svg class="icon icon-sm"
+                                     aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#arrow-right"></use>
+                                </svg>
+
+                            </a>
+
+                            <a href="membership-tiers.html"
+                               class="btn horizon-btn-transparent">
+
+                                Explore membership tiers
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="points-hero-visual"
+                         aria-hidden="true">
+
+                        <div class="points-hero-card">
+
+                            <div class="points-hero-card-brand">
+
+                                <img src="assets/logos/logo-white.svg"
+                                     alt="">
+
+                                <span>HORIZON</span>
+
+                            </div>
+
+                            <svg class="icon points-hero-card-icon">
+                                <use href="assets/icons/icons.svg#star"></use>
+                            </svg>
+
+                            <span class="points-hero-card-label">
+                                YOUR JOURNEY. YOUR REWARDS.
+                            </span>
+
+                            <strong>More with every mile.</strong>
+
+                            <span class="points-hero-card-caption">
+                                Every Journey, Elevated.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             HORIZON NAVIGATION
+             ============================================ -->
+
+        <nav class="horizon-navigation"
+             aria-label="Velora Horizon navigation">
+
+            <div class="container horizon-navigation-inner">
+
+                <a href="horizon.html"
+                   class="horizon-navigation-link">
+                    Overview
+                </a>
+
+                <a href="membership-tiers.html"
+                   class="horizon-navigation-link">
+                    Membership tiers
+                </a>
+
+                <a href="rewards.html"
+                   class="horizon-navigation-link">
+                    Rewards &amp; benefits
+                </a>
+
+                <a href="points-calculator.html"
+                   class="horizon-navigation-link is-active"
+                   aria-current="page">
+                    Points calculator
+                </a>
+
+                <a href="dashboard.html"
+                   class="horizon-navigation-link">
+                    My Horizon
+                </a>
+
+            </div>
+
+        </nav>
+
+
+        <!-- ============================================
+             INTRODUCTION
+             ============================================ -->
+
+        <section class="section section-white">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        MAKE EVERY JOURNEY COUNT
+                    </span>
+
+                    <h2>Understand your earning potential</h2>
+
+                    <p>
+                        Your Horizon Points depend on your
+                        eligible fare, travel cabin, fare package
+                        and membership tier.
+                    </p>
+
+                </div>
+
+                <div class="points-factors-grid">
+
+                    <article class="points-factor-card">
+
+                        <div class="points-factor-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#wallet"></use>
+                            </svg>
+
+                        </div>
+
+                        <span class="points-factor-number">
+                            01
+                        </span>
+
+                        <h3>Eligible fare</h3>
+
+                        <p>
+                            Start with the eligible flight fare
+                            paid in Malaysian Ringgit.
+                        </p>
+
+                        <strong id="points-base-rate">
+                            1 point per MYR
+                        </strong>
+
+                    </article>
+
+                    <article class="points-factor-card">
+
+                        <div class="points-factor-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#armchair"></use>
+                            </svg>
+
+                        </div>
+
+                        <span class="points-factor-number">
+                            02
+                        </span>
+
+                        <h3>Travel cabin</h3>
+
+                        <p>
+                            Premium cabins offer enhanced
+                            earning multipliers.
+                        </p>
+
+                        <strong>Up to 2×</strong>
+
+                    </article>
+
+                    <article class="points-factor-card">
+
+                        <div class="points-factor-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#ticket"></use>
+                            </svg>
+
+                        </div>
+
+                        <span class="points-factor-number">
+                            03
+                        </span>
+
+                        <h3>Fare package</h3>
+
+                        <p>
+                            Your Essential, Comfort or Flex fare
+                            determines your package multiplier.
+                        </p>
+
+                        <strong>Up to 1.5×</strong>
+
+                    </article>
+
+                    <article class="points-factor-card">
+
+                        <div class="points-factor-icon">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#award"></use>
+                            </svg>
+
+                        </div>
+
+                        <span class="points-factor-number">
+                            04
+                        </span>
+
+                        <h3>Membership tier</h3>
+
+                        <p>
+                            Unlock greater earning potential
+                            as your membership progresses.
+                        </p>
+
+                        <strong>Up to 2×</strong>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             MEMBER ACCOUNT PANEL
+             ============================================ -->
+
+        <section class="section-compact section-light"
+                 id="points-member-section"
+                 hidden>
+
+            <div class="container">
+
+                <div class="points-member-panel">
+
+                    <div class="points-member-icon">
+
+                        <svg class="icon icon-xl"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#user"></use>
+                        </svg>
+
+                    </div>
+
+                    <div class="points-member-copy">
+
+                        <span class="eyebrow">
+                            YOUR HORIZON MEMBERSHIP
+                        </span>
+
+                        <h2 id="points-member-greeting">
+                            Welcome back
+                        </h2>
+
+                        <p>
+                            Use your current membership tier
+                            to personalise your points estimate.
+                        </p>
+
+                    </div>
+
+                    <div class="points-member-stat">
+
+                        <span>MEMBERSHIP TIER</span>
+
+                        <strong id="points-member-tier">
+                            Horizon Blue
+                        </strong>
+
+                    </div>
+
+                    <div class="points-member-stat">
+
+                        <span>AVAILABLE POINTS</span>
+
+                        <strong id="points-member-balance">
+                            0
+                        </strong>
+
+                    </div>
+
+                    <button type="button"
+                            class="btn btn-outline"
+                            id="points-use-member-tier">
+
+                        Use my tier
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             POINTS CALCULATOR
+             ============================================ -->
+
+        <section class="section section-light"
+                 id="calculator">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        PLAN YOUR REWARDS
+                    </span>
+
+                    <h2>Calculate your Horizon Points</h2>
+
+                    <p>
+                        Enter your journey details to receive
+                        an estimated points calculation.
+                    </p>
+
+                </div>
+
+                <div id="points-loading"
+                     class="experience-loading"
+                     role="status">
+
+                    <span class="experience-spinner"
+                          aria-hidden="true"></span>
+
+                    <p>Loading points calculator...</p>
+
+                </div>
+
+                <div id="points-error"
+                     class="alert alert-error"
+                     role="alert"
+                     hidden>
+
+                    <p>
+                        We could not load the points
+                        configuration. Please try again.
+                    </p>
+
+                    <button type="button"
+                            class="btn btn-outline btn-sm"
+                            id="points-retry">
+
+                        Try again
+
+                    </button>
+
+                </div>
+
+                <div class="points-calculator-layout"
+                     id="points-calculator-interface"
+                     hidden>
+
+
+                    <!-- CALCULATOR FORM -->
+
+                    <div class="points-form-card">
+
+                        <div class="points-panel-heading">
+
+                            <div class="points-panel-icon">
+
+                                <svg class="icon icon-lg"
+                                     aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#ticket"></use>
+                                </svg>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Your journey details</h3>
+
+                                <p>
+                                    Customise your points estimate.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <form id="points-calculator-form"
+                              novalidate>
+
+                            <div class="form-group">
+
+                                <label for="points-fare"
+                                       class="form-label">
+
+                                    Eligible fare per journey
+
+                                    <span class="required">*</span>
+
+                                </label>
+
+                                <div class="points-currency-input">
+
+                                    <span>MYR</span>
+
+                                    <input type="number"
+                                           id="points-fare"
+                                           name="fare"
+                                           class="form-control"
+                                           min="1"
+                                           max="100000"
+                                           step="0.01"
+                                           value="1000"
+                                           required
+                                           aria-describedby="points-fare-hint">
+
+                                </div>
+
+                                <p class="form-hint"
+                                   id="points-fare-hint">
+
+                                    Enter the eligible flight fare,
+                                    excluding separately purchased
+                                    travel extras.
+
+                                </p>
+
+                            </div>
+
+                            <div class="points-form-row">
+
+                                <div class="form-group">
+
+                                    <label for="points-cabin"
+                                           class="form-label">
+
+                                        Travel cabin
+
+                                    </label>
+
+                                    <select id="points-cabin"
+                                            name="cabin"
+                                            class="form-control">
+
+                                        <option value="economy">
+                                            Economy
+                                        </option>
+
+                                        <option value="premium-economy">
+                                            Premium Economy
+                                        </option>
+
+                                        <option value="business">
+                                            Business
+                                        </option>
+
+                                        <option value="first">
+                                            First Class
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="form-group">
+
+                                    <label for="points-package"
+                                           class="form-label">
+
+                                        Fare package
+
+                                    </label>
+
+                                    <select id="points-package"
+                                            name="package"
+                                            class="form-control">
+
+                                        <option value="essential">
+                                            Essential
+                                        </option>
+
+                                        <option value="comfort"
+                                                selected>
+                                            Comfort
+                                        </option>
+
+                                        <option value="flex">
+                                            Flex
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="points-tier"
+                                       class="form-label">
+
+                                    Membership tier
+
+                                </label>
+
+                                <select id="points-tier"
+                                        name="tier"
+                                        class="form-control">
+
+                                    <option value="blue">
+                                        Horizon Blue
+                                    </option>
+
+                                    <option value="silver">
+                                        Horizon Silver
+                                    </option>
+
+                                    <option value="gold">
+                                        Horizon Gold
+                                    </option>
+
+                                    <option value="platinum">
+                                        Horizon Platinum
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="points-journeys"
+                                       class="form-label">
+
+                                    Number of journeys
+
+                                </label>
+
+                                <input type="number"
+                                       id="points-journeys"
+                                       name="journeys"
+                                       class="form-control"
+                                       min="1"
+                                       max="100"
+                                       step="1"
+                                       value="1"
+                                       required
+                                       aria-describedby="points-journeys-hint">
+
+                                <p class="form-hint"
+                                   id="points-journeys-hint">
+
+                                    Estimate between 1 and 100
+                                    journeys with identical fares,
+                                    cabins and membership conditions.
+
+                                </p>
+
+                            </div>
+
+                            <div class="points-form-notice">
+
+                                <svg class="icon"
+                                     aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#info"></use>
+                                </svg>
+
+                                <p>
+                                    Points are estimated per
+                                    journey and rounded down
+                                    before calculating the total.
+                                </p>
+
+                            </div>
+
+                            <div id="points-validation-error"
+                                 class="alert alert-error"
+                                 role="alert"
+                                 hidden>
+                            </div>
+
+                            <div class="points-form-actions">
+
+                                <button type="submit"
+                                        class="btn btn-primary">
+
+                                    Calculate points
+
+                                    <svg class="icon icon-sm"
+                                         aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#arrow-right"></use>
+                                    </svg>
+
+                                </button>
+
+                                <button type="reset"
+                                        class="btn btn-outline">
+
+                                    Reset
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+
+                    <!-- CALCULATION RESULTS -->
+
+                    <div class="points-results-card"
+                         id="points-results">
+
+                        <div class="points-result-header">
+
+                            <span class="points-result-label">
+                                YOUR ESTIMATED REWARDS
+                            </span>
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#star"></use>
+                            </svg>
+
+                            <strong id="points-result-total"
+                                    aria-live="polite">
+
+                                0
+
+                            </strong>
+
+                            <span class="points-result-unit">
+                                Horizon Points
+                            </span>
+
+                            <p id="points-result-description">
+                                Based on your selected journey.
+                            </p>
+
+                        </div>
+
+                        <div class="points-result-content">
+
+                            <h3>Calculation breakdown</h3>
+
+                            <dl class="points-breakdown">
+
+                                <div>
+
+                                    <dt>Eligible fare per journey</dt>
+
+                                    <dd id="points-result-fare">
+                                        MYR 0.00
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Base earning rate</dt>
+
+                                    <dd id="points-result-base">
+                                        1 point / MYR
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Cabin multiplier</dt>
+
+                                    <dd id="points-result-cabin">
+                                        1×
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Fare package multiplier</dt>
+
+                                    <dd id="points-result-package">
+                                        1×
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Membership multiplier</dt>
+
+                                    <dd id="points-result-tier">
+                                        1×
+                                    </dd>
+
+                                </div>
+
+                                <div class="points-breakdown-highlight">
+
+                                    <dt>Points per journey</dt>
+
+                                    <dd id="points-result-per-journey">
+                                        0
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Number of journeys</dt>
+
+                                    <dd id="points-result-journeys">
+                                        1
+                                    </dd>
+
+                                </div>
+
+                                <div class="points-breakdown-total">
+
+                                    <dt>Total estimated points</dt>
+
+                                    <dd id="points-result-final">
+                                        0
+                                    </dd>
+
+                                </div>
+
+                            </dl>
+
+                            <div class="points-formula-box">
+
+                                <span>CALCULATION FORMULA</span>
+
+                                <p id="points-result-formula">
+                                    Fare × Base rate × Cabin ×
+                                    Package × Tier
+                                </p>
+
+                            </div>
+
+                            <div class="points-result-actions">
+
+                                <button type="button"
+                                        class="btn btn-outline btn-block"
+                                        id="points-copy-result">
+
+                                    Copy calculation
+
+                                </button>
+
+                                <button type="button"
+                                        class="btn btn-outline btn-block"
+                                        id="points-print-result">
+
+                                    <svg class="icon icon-sm"
+                                         aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#download"></use>
+                                    </svg>
+
+                                    Print estimate
+
+                                </button>
+
+                            </div>
+
+                            <p id="points-action-status"
+                               class="points-action-status"
+                               role="status"
+                               aria-live="polite">
+                            </p>
+
+                            <p class="points-result-disclaimer">
+
+                                This calculation is an estimate.
+                                No points will be credited to
+                                your account.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             MEMBERSHIP TIER COMPARISON
+             ============================================ -->
+
+        <section class="section section-white"
+                 id="tier-comparison">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        UNLOCK MORE POSSIBILITIES
+                    </span>
+
+                    <h2>See how your tier makes a difference</h2>
+
+                    <p>
+                        Compare your estimated earnings across
+                        all four Horizon membership tiers using
+                        the same journey details.
+                    </p>
+
+                </div>
+
+                <div class="points-comparison-panel"
+                     id="points-comparison-panel"
+                     hidden>
+
+                    <div class="points-comparison-context">
+
+                        <svg class="icon"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#info"></use>
+                        </svg>
+
+                        <p id="points-comparison-description">
+                            Based on your current calculation.
+                        </p>
+
+                    </div>
+
+                    <div class="points-comparison-grid">
+
+                        <article class="points-tier-comparison"
+                                 data-tier="blue">
+
+                            <div class="points-tier-heading">
+
+                                <span class="horizon-tier-badge"
+                                      data-tier="blue">
+
+                                    Horizon Blue
+
+                                </span>
+
+                                <span data-comparison-multiplier="blue">
+                                    1×
+                                </span>
+
+                            </div>
+
+                            <strong data-comparison-points="blue">
+                                0
+                            </strong>
+
+                            <span>Estimated Horizon Points</span>
+
+                            <div class="points-comparison-track">
+
+                                <div class="points-comparison-fill"
+                                     data-comparison-bar="blue">
+                                </div>
+
+                            </div>
+
+                            <p data-comparison-difference="blue">
+                                Base membership earnings
+                            </p>
+
+                        </article>
+
+                        <article class="points-tier-comparison"
+                                 data-tier="silver">
+
+                            <div class="points-tier-heading">
+
+                                <span class="horizon-tier-badge"
+                                      data-tier="silver">
+
+                                    Horizon Silver
+
+                                </span>
+
+                                <span data-comparison-multiplier="silver">
+                                    1.25×
+                                </span>
+
+                            </div>
+
+                            <strong data-comparison-points="silver">
+                                0
+                            </strong>
+
+                            <span>Estimated Horizon Points</span>
+
+                            <div class="points-comparison-track">
+
+                                <div class="points-comparison-fill"
+                                     data-comparison-bar="silver">
+                                </div>
+
+                            </div>
+
+                            <p data-comparison-difference="silver">
+                                Enhanced membership earnings
+                            </p>
+
+                        </article>
+
+                        <article class="points-tier-comparison"
+                                 data-tier="gold">
+
+                            <div class="points-tier-heading">
+
+                                <span class="horizon-tier-badge"
+                                      data-tier="gold">
+
+                                    Horizon Gold
+
+                                </span>
+
+                                <span data-comparison-multiplier="gold">
+                                    1.5×
+                                </span>
+
+                            </div>
+
+                            <strong data-comparison-points="gold">
+                                0
+                            </strong>
+
+                            <span>Estimated Horizon Points</span>
+
+                            <div class="points-comparison-track">
+
+                                <div class="points-comparison-fill"
+                                     data-comparison-bar="gold">
+                                </div>
+
+                            </div>
+
+                            <p data-comparison-difference="gold">
+                                Premium membership earnings
+                            </p>
+
+                        </article>
+
+                        <article class="points-tier-comparison"
+                                 data-tier="platinum">
+
+                            <div class="points-tier-heading">
+
+                                <span class="horizon-tier-badge"
+                                      data-tier="platinum">
+
+                                    Horizon Platinum
+
+                                </span>
+
+                                <span data-comparison-multiplier="platinum">
+                                    2×
+                                </span>
+
+                            </div>
+
+                            <strong data-comparison-points="platinum">
+                                0
+                            </strong>
+
+                            <span>Estimated Horizon Points</span>
+
+                            <div class="points-comparison-track">
+
+                                <div class="points-comparison-fill"
+                                     data-comparison-bar="platinum">
+                                </div>
+
+                            </div>
+
+                            <p data-comparison-difference="platinum">
+                                Highest membership earnings
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="points-comparison-footer">
+
+                        <p>
+                            Discover the benefits and qualification
+                            requirements of each membership tier.
+                        </p>
+
+                        <a href="membership-tiers.html"
+                           class="btn btn-outline">
+
+                            Compare membership tiers
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             EARNING MULTIPLIERS
+             ============================================ -->
+
+        <section class="section section-light"
+                 id="earning-rates">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        KNOW YOUR EARNING RATES
+                    </span>
+
+                    <h2>Horizon Points multipliers</h2>
+
+                    <p>
+                        Understand how different travel choices
+                        influence your estimated points.
+                    </p>
+
+                </div>
+
+                <div class="points-rates-grid">
+
+                    <article class="points-rates-card">
+
+                        <div class="points-rates-heading">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#armchair"></use>
+                            </svg>
+
+                            <h3>Travel cabin</h3>
+
+                        </div>
+
+                        <dl class="points-rates-list">
+
+                            <div>
+
+                                <dt>Economy</dt>
+
+                                <dd data-cabin-multiplier="economy">
+                                    1×
+                                </dd>
+
+                            </div>
+
+                            <div>
+
+                                <dt>Premium Economy</dt>
+
+                                <dd data-cabin-multiplier="premium-economy">
+                                    1.25×
+                                </dd>
+
+                            </div>
+
+                            <div>
+
+                                <dt>Business</dt>
+
+                                <dd data-cabin-multiplier="business">
+                                    1.5×
+                                </dd>
+
+                            </div>
+
+                            <div>
+
+                                <dt>First Class</dt>
+
+                                <dd data-cabin-multiplier="first">
+                                    2×
+                                </dd>
+
+                            </div>
+
+                        </dl>
+
+                        <a href="economy.html"
+                           class="text-link">
+
+                            Explore our cabins
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </a>
+
+                    </article>
+
+                    <article class="points-rates-card">
+
+                        <div class="points-rates-heading">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#ticket"></use>
+                            </svg>
+
+                            <h3>Fare package</h3>
+
+                        </div>
+
+                        <dl class="points-rates-list">
+
+                            <div>
+
+                                <dt>Essential</dt>
+
+                                <dd data-package-multiplier="essential">
+                                    0.75×
+                                </dd>
+
+                            </div>
+
+                            <div>
+
+                                <dt>Comfort</dt>
+
+                                <dd data-package-multiplier="comfort">
+                                    1×
+                                </dd>
+
+                            </div>
+
+                            <div>
+
+                                <dt>Flex</dt>
+
+                                <dd data-package-multiplier="flex">
+                                    1.5×
+                                </dd>
+
+                            </div>
+
+                        </dl>
+
+                        <a href="fare-types.html"
+                           class="text-link">
+
+                            Compare fare packages
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </a>
+
+                    </article>
+
+                    <article class="points-rates-card">
+
+                        <div class="points-rates-heading">
+
+                            <svg class="icon icon-lg"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#award"></use>
+                            </svg>
+
+                            <h3>Membership tier</h3>
+
+                        </div>
+
+                        <dl class="points-rates-list">
+
+                            <div>
+
+                                <dt>Horizon Blue</dt>
+
+                                <dd data-tier-multiplier="blue">
+                                    1×
+                                </dd>
+
+                            </div>
+
+                            <div>
+
+                                <dt>Horizon Silver</dt>
+
+                                <dd data-tier-multiplier="silver">
+                                    1.25×
+                                </dd>
+
+                            </div>
+
+                            <div>
+
+                                <dt>Horizon Gold</dt>
+
+                                <dd data-tier-multiplier="gold">
+                                    1.5×
+                                </dd>
+
+                            </div>
+
+                            <div>
+
+                                <dt>Horizon Platinum</dt>
+
+                                <dd data-tier-multiplier="platinum">
+                                    2×
+                                </dd>
+
+                            </div>
+
+                        </dl>
+
+                        <a href="membership-tiers.html"
+                           class="text-link">
+
+                            Discover membership benefits
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <div class="horizon-information-box">
+
+                    <svg class="icon"
+                         aria-hidden="true">
+                        <use href="assets/icons/icons.svg#info"></use>
+                    </svg>
+
+                    <div>
+
+                        <h3>How multipliers work</h3>
+
+                        <p>
+                            All applicable multipliers are
+                            multiplied together rather than added.
+                            The final points amount for each
+                            journey is rounded down to the
+                            nearest whole point.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             CALCULATION EXAMPLES
+             ============================================ -->
+
+        <section class="section section-white">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        EXPLORE THE POSSIBILITIES
+                    </span>
+
+                    <h2>Try an example journey</h2>
+
+                    <p>
+                        Select a sample travel scenario to
+                        automatically populate the calculator.
+                    </p>
+
+                </div>
+
+                <div class="points-examples-grid">
+
+                    <article class="points-example-card">
+
+                        <div class="points-example-image">
+
+                            <img src="assets/images/cabins/economy.webp"
+                                 alt="Economy cabin seating"
+                                 loading="lazy">
+
+                            <span>EVERYDAY TRAVEL</span>
+
+                        </div>
+
+                        <div class="points-example-content">
+
+                            <h3>A comfortable getaway</h3>
+
+                            <dl>
+
+                                <div>
+                                    <dt>Eligible fare</dt>
+                                    <dd>MYR 500</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Cabin</dt>
+                                    <dd>Economy</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Package</dt>
+                                    <dd>Comfort</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Membership</dt>
+                                    <dd>Blue</dd>
+                                </div>
+
+                            </dl>
+
+                            <div class="points-example-total">
+
+                                <strong data-example-points="economy">
+                                    500
+                                </strong>
+
+                                <span>Estimated points</span>
+
+                            </div>
+
+                            <button type="button"
+                                    class="btn btn-outline btn-block"
+                                    data-points-example="economy"
+                                    data-fare="500"
+                                    data-cabin="economy"
+                                    data-package="comfort"
+                                    data-tier="blue"
+                                    data-journeys="1">
+
+                                Try this example
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <article class="points-example-card">
+
+                        <div class="points-example-image">
+
+                            <img src="assets/images/cabins/business.webp"
+                                 alt="Business Class seating"
+                                 loading="lazy">
+
+                            <span>PREMIUM JOURNEY</span>
+
+                        </div>
+
+                        <div class="points-example-content">
+
+                            <h3>An elevated experience</h3>
+
+                            <dl>
+
+                                <div>
+                                    <dt>Eligible fare</dt>
+                                    <dd>MYR 2,500</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Cabin</dt>
+                                    <dd>Business</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Package</dt>
+                                    <dd>Flex</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Membership</dt>
+                                    <dd>Gold</dd>
+                                </div>
+
+                            </dl>
+
+                            <div class="points-example-total">
+
+                                <strong data-example-points="business">
+                                    8,437
+                                </strong>
+
+                                <span>Estimated points</span>
+
+                            </div>
+
+                            <button type="button"
+                                    class="btn btn-outline btn-block"
+                                    data-points-example="business"
+                                    data-fare="2500"
+                                    data-cabin="business"
+                                    data-package="flex"
+                                    data-tier="gold"
+                                    data-journeys="1">
+
+                                Try this example
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <article class="points-example-card">
+
+                        <div class="points-example-image">
+
+                            <img src="assets/images/cabins/first-class.webp"
+                                 alt="Luxury First Class seating"
+                                 loading="lazy">
+
+                            <span>BEYOND EXCEPTIONAL</span>
+
+                        </div>
+
+                        <div class="points-example-content">
+
+                            <h3>The ultimate journey</h3>
+
+                            <dl>
+
+                                <div>
+                                    <dt>Eligible fare</dt>
+                                    <dd>MYR 8,000</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Cabin</dt>
+                                    <dd>First Class</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Package</dt>
+                                    <dd>Flex</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Membership</dt>
+                                    <dd>Platinum</dd>
+                                </div>
+
+                            </dl>
+
+                            <div class="points-example-total">
+
+                                <strong data-example-points="first">
+                                    48,000
+                                </strong>
+
+                                <span>Estimated points</span>
+
+                            </div>
+
+                            <button type="button"
+                                    class="btn btn-outline btn-block"
+                                    data-points-example="first"
+                                    data-fare="8000"
+                                    data-cabin="first"
+                                    data-package="flex"
+                                    data-tier="platinum"
+                                    data-journeys="1">
+
+                                Try this example
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p class="horizon-section-note">
+
+                    Sample fares are illustrative amounts
+                    and do not represent live flight prices.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             REWARD POTENTIAL
+             ============================================ -->
+
+        <section class="section section-light"
+                 id="reward-potential">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="eyebrow">
+                        FROM POINTS TO POSSIBILITIES
+                    </span>
+
+                    <h2>What could your points unlock?</h2>
+
+                    <p>
+                        Explore rewards that match your
+                        estimated points from the calculator.
+                    </p>
+
+                </div>
+
+                <div class="points-rewards-summary">
+
+                    <div>
+
+                        <span>YOUR ESTIMATED POINTS</span>
+
+                        <strong id="points-reward-estimate">
+                            0
+                        </strong>
+
+                    </div>
+
+                    <div>
+
+                        <span>REWARDS WITHIN ESTIMATE</span>
+
+                        <strong id="points-reward-count">
+                            0
+                        </strong>
+
+                    </div>
+
+                    <a href="rewards.html"
+                       class="btn btn-outline">
+
+                        View all rewards
+
+                    </a>
+
+                </div>
+
+                <div id="points-rewards-loading"
+                     class="experience-loading"
+                     role="status">
+
+                    <span class="experience-spinner"
+                          aria-hidden="true"></span>
+
+                    <p>Loading available rewards...</p>
+
+                </div>
+
+                <div id="points-rewards-error"
+                     class="alert alert-error"
+                     hidden>
+
+                    <p>
+                        The rewards catalogue is temporarily
+                        unavailable.
+                    </p>
+
+                    <button type="button"
+                            class="btn btn-outline btn-sm"
+                            id="points-rewards-retry">
+
+                        Try again
+
+                    </button>
+
+                </div>
+
+                <div id="points-rewards-grid"
+                     class="points-rewards-grid"
+                     hidden>
+                </div>
+
+                <div id="points-rewards-empty"
+                     class="horizon-empty-state"
+                     hidden>
+
+                    <svg class="icon icon-xl"
+                         aria-hidden="true">
+                        <use href="assets/icons/icons.svg#gift"></use>
+                    </svg>
+
+                    <h3>Your next reward awaits</h3>
+
+                    <p id="points-rewards-empty-message">
+
+                        Increase your estimated points to
+                        explore more reward possibilities.
+
+                    </p>
+
+                    <a href="rewards.html"
+                       class="btn btn-outline">
+
+                        Explore the rewards catalogue
+
+                    </a>
+
+                </div>
+
+                <p class="horizon-section-note">
+
+                    Reward suggestions are based only on your
+                    calculated estimate, not your actual
+                    available account balance. Estimated points
+                    cannot be redeemed.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             POINTS AND TIER POINTS
+             ============================================ -->
+
+        <section class="section section-white">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        UNDERSTANDING YOUR MEMBERSHIP
+                    </span>
+
+                    <h2>Two ways to make progress</h2>
+
+                    <p>
+                        Horizon Points and Tier Points serve
+                        different purposes within your membership.
+                    </p>
+
+                </div>
+
+                <div class="points-types-grid">
+
+                    <article class="points-type-card">
+
+                        <div class="points-type-icon">
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#gift"></use>
+                            </svg>
+
+                        </div>
+
+                        <span class="eyebrow">
+                            REDEEMABLE REWARDS
+                        </span>
+
+                        <h3>Horizon Points</h3>
+
+                        <p>
+                            Horizon Points represent your
+                            available rewards balance. Use
+                            credited points to explore
+                            demonstration flight rewards,
+                            upgrades and travel extras.
+                        </p>
+
+                        <ul class="points-type-list">
+
+                            <li>
+                                Earn through eligible simulated
+                                travel activity.
+                            </li>
+
+                            <li>
+                                Redeem for fictional rewards.
+                            </li>
+
+                            <li>
+                                Your available balance decreases
+                                when you redeem a reward.
+                            </li>
+
+                        </ul>
+
+                        <a href="rewards.html"
+                           class="btn btn-outline">
+
+                            Explore rewards
+
+                        </a>
+
+                    </article>
+
+                    <article class="points-type-card">
+
+                        <div class="points-type-icon">
+
+                            <svg class="icon icon-xl"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#award"></use>
+                            </svg>
+
+                        </div>
+
+                        <span class="eyebrow">
+                            MEMBERSHIP PROGRESSION
+                        </span>
+
+                        <h3>Tier Points</h3>
+
+                        <p>
+                            Tier Points represent your progress
+                            towards higher membership levels
+                            and enhanced Horizon benefits.
+                        </p>
+
+                        <ul class="points-type-list">
+
+                            <li>
+                                Track membership qualification.
+                            </li>
+
+                            <li>
+                                Progress towards Silver, Gold
+                                and Platinum.
+                            </li>
+
+                            <li>
+                                Reward redemption does not
+                                reduce your Tier Points.
+                            </li>
+
+                        </ul>
+
+                        <a href="membership-tiers.html"
+                           class="btn btn-outline">
+
+                            Explore membership tiers
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             FREQUENTLY ASKED QUESTIONS
+             ============================================ -->
+
+        <section class="section section-light">
+
+            <div class="container container-narrow">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        WE ARE HERE TO HELP
+                    </span>
+
+                    <h2>Frequently asked questions</h2>
+
+                    <p>
+                        Everything you need to know about
+                        estimating your Horizon Points.
+                    </p>
+
+                </div>
+
+                <div class="experience-faq-list"
+                     id="points-faq">
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            How are Horizon Points calculated?
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                Your eligible fare is multiplied
+                                by the base earning rate, cabin
+                                multiplier, fare package multiplier
+                                and membership tier multiplier.
+                                The result is rounded down to
+                                a whole number for each journey.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Does using the calculator earn points?
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                No. The calculator provides
+                                estimates only. It does not
+                                credit points, change your
+                                membership balance or create
+                                any travel activity.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Which fare amount should I enter?
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                Enter the eligible flight fare
+                                for one passenger and one journey
+                                in Malaysian Ringgit. Exclude
+                                separately purchased baggage,
+                                seating and connectivity services.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Can I calculate points for several journeys?
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                Yes. You can estimate up to
+                                100 identical journeys. For
+                                journeys with different fares,
+                                cabins or packages, calculate
+                                each journey separately.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Why do premium cabins earn more points?
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                Premium Economy, Business and
+                                First Class feature enhanced
+                                cabin multipliers, reflecting
+                                the additional value of premium
+                                travel within the fictional
+                                Horizon programme.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Do higher membership tiers earn more?
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                Yes. Silver, Gold and Platinum
+                                members receive progressively
+                                higher membership multipliers.
+                                Use the tier comparison above
+                                to explore the differences.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Does redemption affect my membership tier?
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                No. Redeeming a reward reduces
+                                your available Horizon Points
+                                but does not reduce your Tier
+                                Points or membership tier.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Can I redeem my estimated points?
+
+                            <svg class="icon icon-sm"
+                                 aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                No. Only available points stored
+                                in your demonstration membership
+                                account can be used for simulated
+                                redemption. Calculator estimates
+                                are not redeemable balances.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             DEMONSTRATION DISCLAIMER
+             ============================================ -->
+
+        <section class="section-compact section-white">
+
+            <div class="container">
+
+                <div class="horizon-disclaimer">
+
+                    <svg class="icon icon-lg"
+                         aria-hidden="true">
+                        <use href="assets/icons/icons.svg#shield-check"></use>
+                    </svg>
+
+                    <div>
+
+                        <h3>About this calculator</h3>
+
+                        <p>
+                            Velora Airways and Velora Horizon
+                            are fictional services developed
+                            for an educational website project.
+                            All calculations, membership
+                            benefits and rewards are simulated
+                            and have no monetary value.
+                        </p>
+
+                        <a href="disclaimer.html"
+                           class="text-link">
+
+                            Read our website disclaimer
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================================
+             MEMBERSHIP CALL TO ACTION
+             ============================================ -->
+
+        <section class="horizon-join-cta">
+
+            <div class="container horizon-join-cta-inner">
+
+                <div class="horizon-join-cta-content">
+
+                    <span class="eyebrow">
+                        YOUR JOURNEY STARTS HERE
+                    </span>
+
+                    <h2>Make every journey more rewarding.</h2>
+
+                    <p>
+                        Join Velora Horizon and discover a
+                        world of possibilities beyond your
+                        destination.
+                    </p>
+
+                </div>
+
+                <div class="horizon-join-cta-actions">
+
+                    <a href="register.html"
+                       class="btn horizon-btn-gold"
+                       data-horizon-join>
+
+                        Join Horizon
+
+                        <svg class="icon icon-sm"
+                             aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </a>
+
+                    <a href="login.html"
+                       class="btn horizon-btn-transparent">
+
+                        Sign in
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="site-footer"></footer>
+
+</body>
+
+</html>

@@ -1,0 +1,2862 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manage your Velora Horizon membership, points, rewards and personal profile.">
+    <meta name="theme-color" content="#102D65">
+
+    <title>My Horizon | Velora Airways</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/logos/favicon.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/experience.css">
+    <link rel="stylesheet" href="css/horizon.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/components.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/horizon.js" defer></script>
+    <script src="js/membership-tiers.js" defer></script>
+    <script src="js/register.js" defer></script>
+    <script src="js/dashboard.js" defer></script>
+
+</head>
+
+<body data-horizon="dashboard">
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <header id="site-header"></header>
+
+    <main id="main-content">
+
+
+        <!-- =============================================
+             01. DASHBOARD HERO
+             ============================================= -->
+
+        <section class="dashboard-hero">
+
+            <div class="container dashboard-hero-inner">
+
+                <nav class="breadcrumb horizon-breadcrumb"
+                     aria-label="Breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <a href="horizon.html">Velora Horizon</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <span aria-current="page">My Horizon</span>
+
+                </nav>
+
+                <div class="dashboard-hero-layout">
+
+                    <div class="dashboard-hero-copy">
+
+                        <span class="dashboard-hero-label">
+                            YOUR PERSONAL MEMBERSHIP SPACE
+                        </span>
+
+                        <h1 id="dashboard-greeting">
+                            Welcome to My Horizon.
+                        </h1>
+
+                        <p id="dashboard-hero-description">
+                            Your journeys, your rewards and your
+                            possibilities, all in one place.
+                        </p>
+
+                    </div>
+
+                    <div class="dashboard-hero-actions"
+                         id="dashboard-hero-actions"
+                         hidden>
+
+                        <span class="dashboard-member-status">
+
+                            <svg class="icon icon-sm" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#check-circle"></use>
+                            </svg>
+
+                            Active member
+
+                        </span>
+
+                        <button type="button"
+                                class="btn horizon-btn-transparent"
+                                data-dashboard-signout>
+
+                            Sign out
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             02. HORIZON NAVIGATION
+             ============================================= -->
+
+        <nav class="horizon-navigation"
+             aria-label="Velora Horizon navigation">
+
+            <div class="container horizon-navigation-inner">
+
+                <a href="horizon.html"
+                   class="horizon-navigation-link">
+                    Overview
+                </a>
+
+                <a href="membership-tiers.html"
+                   class="horizon-navigation-link">
+                    Membership tiers
+                </a>
+
+                <a href="rewards.html"
+                   class="horizon-navigation-link">
+                    Rewards &amp; benefits
+                </a>
+
+                <a href="points-calculator.html"
+                   class="horizon-navigation-link">
+                    Points calculator
+                </a>
+
+                <a href="dashboard.html"
+                   class="horizon-navigation-link is-active"
+                   aria-current="page">
+                    My Horizon
+                </a>
+
+            </div>
+
+        </nav>
+
+
+        <!-- =============================================
+             03. LOADING STATE
+             ============================================= -->
+
+        <section class="section section-light"
+                 id="dashboard-loading">
+
+            <div class="container">
+
+                <div class="experience-loading"
+                     role="status">
+
+                    <div class="experience-spinner"
+                         aria-hidden="true"></div>
+
+                    <h2>Preparing your Horizon dashboard</h2>
+
+                    <p>
+                        Retrieving your demonstration membership.
+                    </p>
+
+                </div>
+
+                <noscript>
+
+                    <div class="alert alert-warning">
+
+                        JavaScript is required to access
+                        your Horizon membership dashboard.
+
+                    </div>
+
+                </noscript>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             04. SIGN-IN REQUIRED
+             ============================================= -->
+
+        <section class="section section-light"
+                 id="dashboard-guest"
+                 hidden>
+
+            <div class="container">
+
+                <div class="dashboard-guest-card">
+
+                    <div class="dashboard-guest-icon">
+
+                        <svg class="icon icon-xl" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#user"></use>
+                        </svg>
+
+                    </div>
+
+                    <span class="eyebrow">
+                        YOUR JOURNEY AWAITS
+                    </span>
+
+                    <h2>Sign in to access My Horizon</h2>
+
+                    <p>
+                        Discover your personalised membership dashboard,
+                        manage your Horizon Points and explore
+                        rewarding travel experiences.
+                    </p>
+
+                    <div class="dashboard-guest-actions">
+
+                        <a href="login.html?return=dashboard.html"
+                           class="btn btn-primary btn-lg">
+
+                            Sign in to My Horizon
+
+                        </a>
+
+                        <a href="register.html"
+                           class="btn btn-outline btn-lg">
+
+                            Create a free account
+
+                        </a>
+
+                    </div>
+
+                    <p class="dashboard-guest-note">
+                        Use fictional demonstration credentials only.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             05. ERROR STATE
+             ============================================= -->
+
+        <section class="section section-light"
+                 id="dashboard-error"
+                 hidden>
+
+            <div class="container-narrow">
+
+                <div class="alert alert-error"
+                     role="alert">
+
+                    <h2>Unable to load your dashboard</h2>
+
+                    <p id="dashboard-error-message">
+                        Your membership information could not be loaded.
+                    </p>
+
+                    <button type="button"
+                            class="btn btn-primary"
+                            id="dashboard-retry">
+
+                        Try again
+
+                    </button>
+
+                    <a href="login.html"
+                       class="btn btn-outline">
+
+                        Return to sign in
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             06. MEMBER DASHBOARD
+             ============================================= -->
+
+        <section class="section section-light dashboard-section"
+                 id="dashboard-member"
+                 hidden>
+
+            <div class="container dashboard-layout">
+
+
+                <!-- SIDEBAR -->
+
+                <aside class="dashboard-sidebar">
+
+                    <div class="dashboard-sidebar-profile">
+
+                        <div class="dashboard-avatar"
+                             id="dashboard-avatar"
+                             aria-hidden="true">
+
+                            VH
+
+                        </div>
+
+                        <div class="dashboard-sidebar-identity">
+
+                            <strong id="dashboard-sidebar-name">
+                                Horizon Member
+                            </strong>
+
+                            <span id="dashboard-sidebar-number">
+                                VH00000000
+                            </span>
+
+                            <span class="horizon-tier-badge"
+                                  id="dashboard-sidebar-tier"
+                                  data-tier="blue">
+
+                                Blue member
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <nav class="dashboard-menu"
+                         aria-label="Membership dashboard"
+                         role="tablist"
+                         aria-orientation="vertical">
+
+                        <button type="button"
+                                class="dashboard-menu-item is-active"
+                                id="dashboard-tab-overview"
+                                data-dashboard-tab="overview"
+                                role="tab"
+                                aria-selected="true"
+                                aria-controls="dashboard-panel-overview">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#house"></use>
+                            </svg>
+
+                            Overview
+
+                        </button>
+
+                        <button type="button"
+                                class="dashboard-menu-item"
+                                id="dashboard-tab-activity"
+                                data-dashboard-tab="activity"
+                                role="tab"
+                                aria-selected="false"
+                                aria-controls="dashboard-panel-activity"
+                                tabindex="-1">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#wallet"></use>
+                            </svg>
+
+                            Points activity
+
+                        </button>
+
+                        <button type="button"
+                                class="dashboard-menu-item"
+                                id="dashboard-tab-rewards"
+                                data-dashboard-tab="rewards"
+                                role="tab"
+                                aria-selected="false"
+                                aria-controls="dashboard-panel-rewards"
+                                tabindex="-1">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#gift"></use>
+                            </svg>
+
+                            My rewards
+
+                        </button>
+
+                        <button type="button"
+                                class="dashboard-menu-item"
+                                id="dashboard-tab-journeys"
+                                data-dashboard-tab="journeys"
+                                role="tab"
+                                aria-selected="false"
+                                aria-controls="dashboard-panel-journeys"
+                                tabindex="-1">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#plane"></use>
+                            </svg>
+
+                            My journeys
+
+                        </button>
+
+                        <button type="button"
+                                class="dashboard-menu-item"
+                                id="dashboard-tab-profile"
+                                data-dashboard-tab="profile"
+                                role="tab"
+                                aria-selected="false"
+                                aria-controls="dashboard-panel-profile"
+                                tabindex="-1">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#user"></use>
+                            </svg>
+
+                            My profile
+
+                        </button>
+
+                    </nav>
+
+                    <div class="dashboard-sidebar-links">
+
+                        <a href="membership-tiers.html">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#award"></use>
+                            </svg>
+
+                            Membership benefits
+
+                        </a>
+
+                        <a href="help.html">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#headphones"></use>
+                            </svg>
+
+                            Help &amp; support
+
+                        </a>
+
+                        <button type="button"
+                                data-dashboard-signout>
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#arrow-right"></use>
+                            </svg>
+
+                            Sign out
+
+                        </button>
+
+                    </div>
+
+                    <div class="dashboard-sidebar-note">
+
+                        <svg class="icon icon-sm" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#info"></use>
+                        </svg>
+
+                        <p>
+                            Educational demonstration account.
+                            No real membership benefits.
+                        </p>
+
+                    </div>
+
+                </aside>
+
+
+                <!-- MAIN DASHBOARD CONTENT -->
+
+                <div class="dashboard-content">
+
+                    <div class="dashboard-notification"
+                         id="dashboard-notification"
+                         role="status"
+                         hidden>
+
+                        <p id="dashboard-notification-message"></p>
+
+                        <button type="button"
+                                id="dashboard-notification-close"
+                                aria-label="Dismiss notification">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#x"></use>
+                            </svg>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- =================================
+                         PANEL 1: OVERVIEW
+                         ================================= -->
+
+                    <section class="dashboard-panel"
+                             id="dashboard-panel-overview"
+                             role="tabpanel"
+                             aria-labelledby="dashboard-tab-overview"
+                             tabindex="0">
+
+                        <div class="dashboard-panel-heading">
+
+                            <div>
+
+                                <span class="eyebrow">
+                                    YOUR MEMBERSHIP AT A GLANCE
+                                </span>
+
+                                <h2>Membership overview</h2>
+
+                                <p>
+                                    Discover where your Horizon
+                                    journey can take you.
+                                </p>
+
+                            </div>
+
+                            <button type="button"
+                                    class="btn btn-outline btn-sm"
+                                    id="dashboard-refresh">
+
+                                Refresh dashboard
+
+                            </button>
+
+                        </div>
+
+
+                        <!-- DIGITAL MEMBERSHIP CARD -->
+
+                        <div class="dashboard-membership-layout">
+
+                            <div class="dashboard-membership-card"
+                                 id="dashboard-membership-card"
+                                 data-tier="blue">
+
+                                <div class="dashboard-card-brand">
+
+                                    <img src="assets/logos/logo-white.svg"
+                                         alt="Velora Airways">
+
+                                    <span>HORIZON</span>
+
+                                </div>
+
+                                <div class="dashboard-card-symbol">
+
+                                    <svg class="icon icon-xl" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#award"></use>
+                                    </svg>
+
+                                </div>
+
+                                <div class="dashboard-card-number">
+
+                                    <small>MEMBERSHIP NUMBER</small>
+
+                                    <strong id="dashboard-card-number">
+                                        VH00000000
+                                    </strong>
+
+                                </div>
+
+                                <div class="dashboard-card-bottom">
+
+                                    <div>
+
+                                        <small>MEMBER NAME</small>
+
+                                        <strong id="dashboard-card-name">
+                                            HORIZON MEMBER
+                                        </strong>
+
+                                    </div>
+
+                                    <strong id="dashboard-card-tier">
+                                        BLUE
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+                            <div class="dashboard-membership-details">
+
+                                <span class="eyebrow">
+                                    DIGITAL MEMBERSHIP
+                                </span>
+
+                                <h3 id="dashboard-tier-title">
+                                    Horizon Blue
+                                </h3>
+
+                                <p id="dashboard-tier-description">
+                                    Your rewarding journey starts here.
+                                </p>
+
+                                <dl class="dashboard-detail-list">
+
+                                    <div>
+
+                                        <dt>Member since</dt>
+
+                                        <dd id="dashboard-member-since">
+                                            —
+                                        </dd>
+
+                                    </div>
+
+                                    <div>
+
+                                        <dt>Membership status</dt>
+
+                                        <dd class="dashboard-active-status">
+                                            Active
+                                        </dd>
+
+                                    </div>
+
+                                    <div>
+
+                                        <dt>Points earning multiplier</dt>
+
+                                        <dd id="dashboard-tier-multiplier">
+                                            1×
+                                        </dd>
+
+                                    </div>
+
+                                </dl>
+
+                                <div class="dashboard-card-actions">
+
+                                    <button type="button"
+                                            class="btn btn-outline btn-sm"
+                                            id="dashboard-copy-number">
+
+                                        Copy membership number
+
+                                    </button>
+
+                                    <button type="button"
+                                            class="btn btn-outline btn-sm"
+                                            id="dashboard-print-card">
+
+                                        Print card
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- POINTS STATISTICS -->
+
+                        <div class="dashboard-stat-grid">
+
+                            <article class="dashboard-stat-card">
+
+                                <div class="dashboard-stat-icon">
+
+                                    <svg class="icon icon-lg" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#wallet"></use>
+                                    </svg>
+
+                                </div>
+
+                                <span>Available Horizon Points</span>
+
+                                <strong id="dashboard-available-points">
+                                    0
+                                </strong>
+
+                                <p>Available to redeem</p>
+
+                                <a href="rewards.html"
+                                   class="text-link">
+
+                                    Explore rewards
+
+                                </a>
+
+                            </article>
+
+                            <article class="dashboard-stat-card">
+
+                                <div class="dashboard-stat-icon is-gold">
+
+                                    <svg class="icon icon-lg" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#award"></use>
+                                    </svg>
+
+                                </div>
+
+                                <span>Lifetime Tier Points</span>
+
+                                <strong id="dashboard-tier-points">
+                                    0
+                                </strong>
+
+                                <p>Towards membership progression</p>
+
+                                <a href="membership-tiers.html"
+                                   class="text-link">
+
+                                    Explore membership tiers
+
+                                </a>
+
+                            </article>
+
+                            <article class="dashboard-stat-card">
+
+                                <div class="dashboard-stat-icon">
+
+                                    <svg class="icon icon-lg" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#gift"></use>
+                                    </svg>
+
+                                </div>
+
+                                <span>Rewards redeemed</span>
+
+                                <strong id="dashboard-reward-count">
+                                    0
+                                </strong>
+
+                                <p>Your rewarding experiences</p>
+
+                                <button type="button"
+                                        class="dashboard-text-button"
+                                        data-dashboard-open="rewards">
+
+                                    View my rewards
+
+                                </button>
+
+                            </article>
+
+                        </div>
+
+
+                        <!-- MEMBERSHIP PROGRESSION -->
+
+                        <article class="dashboard-content-card">
+
+                            <div class="dashboard-card-heading">
+
+                                <div>
+
+                                    <span class="eyebrow">
+                                        YOUR NEXT MILESTONE
+                                    </span>
+
+                                    <h3>Membership progression</h3>
+
+                                </div>
+
+                                <svg class="icon icon-lg" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#award"></use>
+                                </svg>
+
+                            </div>
+
+                            <div class="dashboard-progress-summary">
+
+                                <div>
+
+                                    <span>Current membership</span>
+
+                                    <strong id="dashboard-current-tier">
+                                        Blue
+                                    </strong>
+
+                                </div>
+
+                                <div>
+
+                                    <span>Next milestone</span>
+
+                                    <strong id="dashboard-next-tier">
+                                        Silver
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+                            <div class="horizon-progress-track"
+                                 id="dashboard-progress-track"
+                                 role="progressbar"
+                                 aria-label="Progress towards next membership tier"
+                                 aria-valuemin="0"
+                                 aria-valuemax="100"
+                                 aria-valuenow="0">
+
+                                <div class="horizon-progress-fill"
+                                     id="dashboard-progress-fill"></div>
+
+                            </div>
+
+                            <div class="horizon-progress-labels">
+
+                                <span id="dashboard-progress-start">
+                                    0 Tier Points
+                                </span>
+
+                                <span id="dashboard-progress-target">
+                                    10,000 Tier Points
+                                </span>
+
+                            </div>
+
+                            <p class="dashboard-progress-message"
+                               id="dashboard-progress-message">
+
+                                Earn Tier Points to unlock
+                                your next membership milestone.
+
+                            </p>
+
+                            <div class="dashboard-tier-journey">
+
+                                <div data-dashboard-tier="blue"
+                                     class="dashboard-tier-step is-current">
+
+                                    <span class="dashboard-tier-dot"></span>
+
+                                    <strong>Blue</strong>
+
+                                    <small>0</small>
+
+                                </div>
+
+                                <div data-dashboard-tier="silver"
+                                     class="dashboard-tier-step">
+
+                                    <span class="dashboard-tier-dot"></span>
+
+                                    <strong>Silver</strong>
+
+                                    <small>10,000</small>
+
+                                </div>
+
+                                <div data-dashboard-tier="gold"
+                                     class="dashboard-tier-step">
+
+                                    <span class="dashboard-tier-dot"></span>
+
+                                    <strong>Gold</strong>
+
+                                    <small>25,000</small>
+
+                                </div>
+
+                                <div data-dashboard-tier="platinum"
+                                     class="dashboard-tier-step">
+
+                                    <span class="dashboard-tier-dot"></span>
+
+                                    <strong>Platinum</strong>
+
+                                    <small>50,000</small>
+
+                                </div>
+
+                            </div>
+
+                            <a href="membership-tiers.html"
+                               class="btn btn-outline">
+
+                                View membership benefits
+
+                            </a>
+
+                        </article>
+
+
+                        <!-- QUICK ACTIONS -->
+
+                        <article class="dashboard-content-card">
+
+                            <div class="dashboard-card-heading">
+
+                                <div>
+
+                                    <span class="eyebrow">
+                                        MAKE EVERY JOURNEY COUNT
+                                    </span>
+
+                                    <h3>Quick actions</h3>
+
+                                </div>
+
+                            </div>
+
+                            <div class="dashboard-quick-grid">
+
+                                <a href="book.html"
+                                   class="dashboard-quick-card">
+
+                                    <svg class="icon icon-lg" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#plane"></use>
+                                    </svg>
+
+                                    <strong>Book a flight</strong>
+
+                                    <span>Plan your next journey</span>
+
+                                </a>
+
+                                <a href="rewards.html"
+                                   class="dashboard-quick-card">
+
+                                    <svg class="icon icon-lg" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#gift"></use>
+                                    </svg>
+
+                                    <strong>Redeem points</strong>
+
+                                    <span>Discover your rewards</span>
+
+                                </a>
+
+                                <a href="points-calculator.html"
+                                   class="dashboard-quick-card">
+
+                                    <svg class="icon icon-lg" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#wallet"></use>
+                                    </svg>
+
+                                    <strong>Calculate points</strong>
+
+                                    <span>Estimate future earnings</span>
+
+                                </a>
+
+                                <button type="button"
+                                        class="dashboard-quick-card"
+                                        data-dashboard-open="journeys">
+
+                                    <svg class="icon icon-lg" aria-hidden="true">
+                                        <use href="assets/icons/icons.svg#ticket"></use>
+                                    </svg>
+
+                                    <strong>Claim flight points</strong>
+
+                                    <span>Review eligible journeys</span>
+
+                                </button>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- RECENT ACTIVITY -->
+
+                        <article class="dashboard-content-card">
+
+                            <div class="dashboard-card-heading">
+
+                                <div>
+
+                                    <span class="eyebrow">
+                                        YOUR MEMBERSHIP JOURNEY
+                                    </span>
+
+                                    <h3>Recent activity</h3>
+
+                                </div>
+
+                                <button type="button"
+                                        class="dashboard-text-button"
+                                        data-dashboard-open="activity">
+
+                                    View all activity
+
+                                </button>
+
+                            </div>
+
+                            <div id="dashboard-recent-activity"
+                                 class="dashboard-activity-list"></div>
+
+                            <div class="dashboard-empty-state"
+                                 id="dashboard-recent-empty"
+                                 hidden>
+
+                                <svg class="icon icon-xl" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#clock"></use>
+                                </svg>
+
+                                <h4>Your journey is just beginning</h4>
+
+                                <p>
+                                    Your points activity will appear here
+                                    as you earn and redeem Horizon Points.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </section>
+
+
+                    <!-- =================================
+                         PANEL 2: POINTS ACTIVITY
+                         ================================= -->
+
+                    <section class="dashboard-panel"
+                             id="dashboard-panel-activity"
+                             role="tabpanel"
+                             aria-labelledby="dashboard-tab-activity"
+                             tabindex="0"
+                             hidden>
+
+                        <div class="dashboard-panel-heading">
+
+                            <div>
+
+                                <span class="eyebrow">
+                                    EVERY POINT TELLS A STORY
+                                </span>
+
+                                <h2>Points activity</h2>
+
+                                <p>
+                                    Review your Horizon Points
+                                    earnings and redemptions.
+                                </p>
+
+                            </div>
+
+                            <button type="button"
+                                    class="btn btn-outline btn-sm"
+                                    id="dashboard-export-activity">
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#download"></use>
+                                </svg>
+
+                                Export activity
+
+                            </button>
+
+                        </div>
+
+                        <div class="dashboard-balance-banner">
+
+                            <div>
+
+                                <span>Available Horizon Points</span>
+
+                                <strong id="dashboard-activity-balance">
+                                    0
+                                </strong>
+
+                            </div>
+
+                            <a href="rewards.html"
+                               class="btn horizon-btn-gold">
+
+                                Explore rewards
+
+                            </a>
+
+                        </div>
+
+                        <article class="dashboard-content-card">
+
+                            <div class="dashboard-card-heading">
+
+                                <h3>Transaction history</h3>
+
+                            </div>
+
+                            <div class="dashboard-filter-toolbar">
+
+                                <div class="form-group">
+
+                                    <label for="dashboard-activity-filter"
+                                           class="form-label">
+
+                                        Transaction type
+
+                                    </label>
+
+                                    <select id="dashboard-activity-filter"
+                                            class="form-control">
+
+                                        <option value="all">
+                                            All transactions
+                                        </option>
+
+                                        <option value="earned">
+                                            Points earned
+                                        </option>
+
+                                        <option value="redeemed">
+                                            Points redeemed
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="form-group">
+
+                                    <label for="dashboard-activity-sort"
+                                           class="form-label">
+
+                                        Sort by
+
+                                    </label>
+
+                                    <select id="dashboard-activity-sort"
+                                            class="form-control">
+
+                                        <option value="newest">
+                                            Newest first
+                                        </option>
+
+                                        <option value="oldest">
+                                            Oldest first
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                            <p class="dashboard-result-count"
+                               id="dashboard-activity-count"
+                               aria-live="polite"></p>
+
+                            <div class="table-wrapper dashboard-table-wrapper"
+                                 id="dashboard-activity-table-wrapper"
+                                 hidden>
+
+                                <table class="table dashboard-table">
+
+                                    <thead>
+
+                                        <tr>
+
+                                            <th scope="col">Date</th>
+
+                                            <th scope="col">Description</th>
+
+                                            <th scope="col">Type</th>
+
+                                            <th scope="col">Horizon Points</th>
+
+                                            <th scope="col">Tier Points</th>
+
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody id="dashboard-activity-table"></tbody>
+
+                                </table>
+
+                            </div>
+
+                            <div class="dashboard-empty-state"
+                                 id="dashboard-activity-empty"
+                                 hidden>
+
+                                <svg class="icon icon-xl" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#wallet"></use>
+                                </svg>
+
+                                <h3>No matching transactions</h3>
+
+                                <p>
+                                    Eligible flight earnings and reward
+                                    redemptions will appear here.
+                                </p>
+
+                                <a href="points-calculator.html"
+                                   class="btn btn-outline">
+
+                                    Calculate future points
+
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                        <div class="horizon-information-box">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#info"></use>
+                            </svg>
+
+                            <div>
+
+                                <h3>Two types of points</h3>
+
+                                <p>
+                                    Horizon Points can be redeemed for
+                                    demonstration rewards. Tier Points
+                                    determine membership progression and
+                                    are not deducted when rewards are redeemed.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- =================================
+                         PANEL 3: MY REWARDS
+                         ================================= -->
+
+                    <section class="dashboard-panel"
+                             id="dashboard-panel-rewards"
+                             role="tabpanel"
+                             aria-labelledby="dashboard-tab-rewards"
+                             tabindex="0"
+                             hidden>
+
+                        <div class="dashboard-panel-heading">
+
+                            <div>
+
+                                <span class="eyebrow">
+                                    YOUR REWARDING EXPERIENCES
+                                </span>
+
+                                <h2>My rewards</h2>
+
+                                <p>
+                                    View your redeemed Horizon
+                                    demonstration reward vouchers.
+                                </p>
+
+                            </div>
+
+                            <a href="rewards.html"
+                               class="btn btn-primary">
+
+                                Discover rewards
+
+                            </a>
+
+                        </div>
+
+                        <div class="dashboard-reward-summary">
+
+                            <article class="dashboard-stat-card">
+
+                                <span>Total rewards redeemed</span>
+
+                                <strong id="dashboard-total-rewards">
+                                    0
+                                </strong>
+
+                            </article>
+
+                            <article class="dashboard-stat-card">
+
+                                <span>Total Horizon Points redeemed</span>
+
+                                <strong id="dashboard-total-redeemed">
+                                    0
+                                </strong>
+
+                            </article>
+
+                        </div>
+
+                        <article class="dashboard-content-card">
+
+                            <div class="dashboard-card-heading">
+
+                                <h3>Your reward vouchers</h3>
+
+                            </div>
+
+                            <div class="dashboard-filter-toolbar">
+
+                                <div class="form-group">
+
+                                    <label for="dashboard-reward-filter"
+                                           class="form-label">
+
+                                        Reward category
+
+                                    </label>
+
+                                    <select id="dashboard-reward-filter"
+                                            class="form-control">
+
+                                        <option value="all">
+                                            All rewards
+                                        </option>
+
+                                        <option value="flights">
+                                            Flight rewards
+                                        </option>
+
+                                        <option value="upgrades">
+                                            Cabin upgrades
+                                        </option>
+
+                                        <option value="extras">
+                                            Travel extras
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                            <div class="dashboard-reward-grid"
+                                 id="dashboard-reward-list"></div>
+
+                            <div class="dashboard-empty-state"
+                                 id="dashboard-reward-empty"
+                                 hidden>
+
+                                <svg class="icon icon-xl" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#gift"></use>
+                                </svg>
+
+                                <h3>No rewards to display</h3>
+
+                                <p>
+                                    Discover flight rewards, cabin upgrades
+                                    and travel extras in the Horizon catalogue.
+                                </p>
+
+                                <a href="rewards.html"
+                                   class="btn btn-primary">
+
+                                    Explore Horizon Rewards
+
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                        <div class="horizon-information-box is-gold">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#info"></use>
+                            </svg>
+
+                            <div>
+
+                                <h3>Demonstration reward vouchers</h3>
+
+                                <p>
+                                    These vouchers are educational records.
+                                    They cannot be used to purchase flights,
+                                    upgrade bookings or obtain real services.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- =================================
+                         PANEL 4: MY JOURNEYS
+                         ================================= -->
+
+                    <section class="dashboard-panel"
+                             id="dashboard-panel-journeys"
+                             role="tabpanel"
+                             aria-labelledby="dashboard-tab-journeys"
+                             tabindex="0"
+                             hidden>
+
+                        <div class="dashboard-panel-heading">
+
+                            <div>
+
+                                <span class="eyebrow">
+                                    YOUR TRAVEL EXPERIENCES
+                                </span>
+
+                                <h2>My journeys</h2>
+
+                                <p>
+                                    Review your linked demonstration
+                                    bookings and eligible flight earnings.
+                                </p>
+
+                            </div>
+
+                            <a href="book.html"
+                               class="btn btn-primary">
+
+                                Book a flight
+
+                            </a>
+
+                        </div>
+
+                        <div class="dashboard-journey-summary">
+
+                            <article class="dashboard-stat-card">
+
+                                <span>Linked bookings</span>
+
+                                <strong id="dashboard-booking-count">
+                                    0
+                                </strong>
+
+                            </article>
+
+                            <article class="dashboard-stat-card">
+
+                                <span>Eligible unclaimed flights</span>
+
+                                <strong id="dashboard-eligible-count">
+                                    0
+                                </strong>
+
+                            </article>
+
+                            <article class="dashboard-stat-card">
+
+                                <span>Flights credited</span>
+
+                                <strong id="dashboard-credited-count">
+                                    0
+                                </strong>
+
+                            </article>
+
+                        </div>
+
+
+                        <!-- POINTS CLAIM FORM -->
+
+                        <article class="dashboard-content-card">
+
+                            <div class="dashboard-card-heading">
+
+                                <div>
+
+                                    <span class="eyebrow">
+                                        MISSING FLIGHT POINTS
+                                    </span>
+
+                                    <h3>Claim your flight points</h3>
+
+                                </div>
+
+                                <svg class="icon icon-lg" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#ticket"></use>
+                                </svg>
+
+                            </div>
+
+                            <p>
+                                Enter your demonstration booking reference
+                                to check whether completed flights associated
+                                with your membership are eligible for points.
+                            </p>
+
+                            <form id="dashboard-claim-form"
+                                  novalidate>
+
+                                <div class="horizon-form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="dashboard-claim-reference"
+                                               class="form-label">
+
+                                            Booking reference
+
+                                            <span class="required">*</span>
+
+                                        </label>
+
+                                        <input type="text"
+                                               class="form-control"
+                                               id="dashboard-claim-reference"
+                                               name="reference"
+                                               maxlength="6"
+                                               placeholder="ABC123"
+                                               autocapitalize="characters"
+                                               spellcheck="false"
+                                               required>
+
+                                        <p class="form-hint">
+                                            Six-character booking reference.
+                                        </p>
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="dashboard-claim-surname"
+                                               class="form-label">
+
+                                            Passenger surname
+
+                                            <span class="required">*</span>
+
+                                        </label>
+
+                                        <input type="text"
+                                               class="form-control"
+                                               id="dashboard-claim-surname"
+                                               name="surname"
+                                               maxlength="100"
+                                               placeholder="Enter passenger surname"
+                                               required>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="alert alert-error"
+                                     id="dashboard-claim-error"
+                                     role="alert"
+                                     hidden></div>
+
+                                <button type="submit"
+                                        class="btn btn-primary"
+                                        id="dashboard-claim-search">
+
+                                    Check flight eligibility
+
+                                </button>
+
+                            </form>
+
+                            <div class="dashboard-claim-result"
+                                 id="dashboard-claim-result"
+                                 aria-live="polite"
+                                 hidden>
+
+                                <h4>Flight eligibility results</h4>
+
+                                <div id="dashboard-claim-flights"></div>
+
+                                <div class="dashboard-claim-total"
+                                     id="dashboard-claim-total"
+                                     hidden>
+
+                                    <div>
+
+                                        <span>Estimated Horizon Points</span>
+
+                                        <strong id="dashboard-claim-points">
+                                            0
+                                        </strong>
+
+                                    </div>
+
+                                    <div>
+
+                                        <span>Estimated Tier Points</span>
+
+                                        <strong id="dashboard-claim-tier-points">
+                                            0
+                                        </strong>
+
+                                    </div>
+
+                                </div>
+
+                                <button type="button"
+                                        class="btn btn-primary"
+                                        id="dashboard-claim-confirm"
+                                        hidden>
+
+                                    Claim eligible points
+
+                                </button>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- LINKED BOOKINGS -->
+
+                        <article class="dashboard-content-card">
+
+                            <div class="dashboard-card-heading">
+
+                                <h3>Your linked bookings</h3>
+
+                            </div>
+
+                            <div class="dashboard-filter-toolbar">
+
+                                <div class="form-group">
+
+                                    <label for="dashboard-journey-filter"
+                                           class="form-label">
+
+                                        Booking status
+
+                                    </label>
+
+                                    <select id="dashboard-journey-filter"
+                                            class="form-control">
+
+                                        <option value="all">
+                                            All bookings
+                                        </option>
+
+                                        <option value="upcoming">
+                                            Upcoming journeys
+                                        </option>
+
+                                        <option value="completed">
+                                            Completed journeys
+                                        </option>
+
+                                        <option value="cancelled">
+                                            Cancelled bookings
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                            <div id="dashboard-journey-list"
+                                 class="dashboard-journey-list"></div>
+
+                            <div class="dashboard-empty-state"
+                                 id="dashboard-journey-empty"
+                                 hidden>
+
+                                <svg class="icon icon-xl" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#plane"></use>
+                                </svg>
+
+                                <h3>No matching journeys</h3>
+
+                                <p>
+                                    Enter your Horizon membership number
+                                    when completing passenger details
+                                    to associate eligible demonstration
+                                    bookings with your account.
+                                </p>
+
+                                <a href="book.html"
+                                   class="btn btn-primary">
+
+                                    Plan your next journey
+
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                        <div class="horizon-information-box">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#info"></use>
+                            </svg>
+
+                            <div>
+
+                                <h3>Flight points eligibility</h3>
+
+                                <p>
+                                    Points are available for eligible
+                                    confirmed demonstration flights after
+                                    their scheduled arrival. The passenger
+                                    must be associated with your membership.
+                                    Cancelled flights and previously credited
+                                    flight segments are not eligible.
+                                </p>
+
+                                <p>
+                                    Additional baggage, seat selection,
+                                    Wi-Fi and other extras do not earn points.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- =================================
+                         PANEL 5: MY PROFILE
+                         ================================= -->
+
+                    <section class="dashboard-panel"
+                             id="dashboard-panel-profile"
+                             role="tabpanel"
+                             aria-labelledby="dashboard-tab-profile"
+                             tabindex="0"
+                             hidden>
+
+                        <div class="dashboard-panel-heading">
+
+                            <div>
+
+                                <span class="eyebrow">
+                                    YOUR PERSONAL MEMBERSHIP
+                                </span>
+
+                                <h2>My profile</h2>
+
+                                <p>
+                                    Review and manage your
+                                    demonstration account details.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <article class="dashboard-content-card">
+
+                            <div class="dashboard-card-heading">
+
+                                <h3>Membership information</h3>
+
+                            </div>
+
+                            <dl class="dashboard-profile-details">
+
+                                <div>
+
+                                    <dt>Membership number</dt>
+
+                                    <dd id="dashboard-profile-number">
+                                        —
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Full name</dt>
+
+                                    <dd id="dashboard-profile-name">
+                                        —
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Membership tier</dt>
+
+                                    <dd id="dashboard-profile-tier">
+                                        —
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Member since</dt>
+
+                                    <dd id="dashboard-profile-created">
+                                        —
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Last sign-in</dt>
+
+                                    <dd id="dashboard-profile-last-login">
+                                        —
+                                    </dd>
+
+                                </div>
+
+                                <div>
+
+                                    <dt>Account status</dt>
+
+                                    <dd>Active demonstration account</dd>
+
+                                </div>
+
+                            </dl>
+
+                            <p class="dashboard-form-note">
+                                Your membership number and registered
+                                name cannot be changed through this dashboard.
+                            </p>
+
+                        </article>
+
+
+                        <!-- CONTACT DETAILS -->
+
+                        <article class="dashboard-content-card">
+
+                            <div class="dashboard-card-heading">
+
+                                <h3>Contact details</h3>
+
+                            </div>
+
+                            <form id="dashboard-profile-form"
+                                  autocomplete="off"
+                                  novalidate>
+
+                                <div class="form-group">
+
+                                    <label for="dashboard-profile-email"
+                                           class="form-label">
+
+                                        Fictional email address
+
+                                        <span class="required">*</span>
+
+                                    </label>
+
+                                    <input type="email"
+                                           class="form-control"
+                                           id="dashboard-profile-email"
+                                           name="email"
+                                           maxlength="254"
+                                           required>
+
+                                </div>
+
+                                <div class="horizon-form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="dashboard-profile-country-code"
+                                               class="form-label">
+
+                                            Country calling code
+
+                                        </label>
+
+                                        <input type="tel"
+                                               class="form-control"
+                                               id="dashboard-profile-country-code"
+                                               name="countryCode"
+                                               maxlength="5"
+                                               placeholder="+60">
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="dashboard-profile-phone"
+                                               class="form-label">
+
+                                            Demonstration phone number
+
+                                        </label>
+
+                                        <input type="tel"
+                                               class="form-control"
+                                               id="dashboard-profile-phone"
+                                               name="phone"
+                                               maxlength="20"
+                                               placeholder="123456789">
+
+                                    </div>
+
+                                </div>
+
+                                <label class="dashboard-checkbox">
+
+                                    <input type="checkbox"
+                                           id="dashboard-profile-marketing"
+                                           name="marketing">
+
+                                    <span>
+                                        Save my preference to receive
+                                        fictional Horizon news and offers.
+                                    </span>
+
+                                </label>
+
+                                <p class="dashboard-form-note">
+                                    Preferences are stored locally.
+                                    No actual emails or messages are sent.
+                                </p>
+
+                                <div class="alert alert-error"
+                                     id="dashboard-profile-error"
+                                     role="alert"
+                                     hidden></div>
+
+                                <div class="dashboard-form-actions">
+
+                                    <button type="submit"
+                                            class="btn btn-primary"
+                                            id="dashboard-profile-save">
+
+                                        Save changes
+
+                                    </button>
+
+                                    <button type="button"
+                                            class="btn btn-outline"
+                                            id="dashboard-profile-reset">
+
+                                        Discard changes
+
+                                    </button>
+
+                                </div>
+
+                            </form>
+
+                        </article>
+
+
+                        <!-- PASSWORD MANAGEMENT -->
+
+                        <article class="dashboard-content-card">
+
+                            <div class="dashboard-card-heading">
+
+                                <div>
+
+                                    <h3>Change demonstration password</h3>
+
+                                    <p>
+                                        Update the password associated
+                                        with your local account.
+                                    </p>
+
+                                </div>
+
+                                <svg class="icon icon-lg" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#shield-check"></use>
+                                </svg>
+
+                            </div>
+
+                            <form id="dashboard-password-form"
+                                  autocomplete="off"
+                                  novalidate>
+
+                                <div class="form-group">
+
+                                    <label for="dashboard-current-password"
+                                           class="form-label">
+
+                                        Current password
+
+                                        <span class="required">*</span>
+
+                                    </label>
+
+                                    <input type="password"
+                                           class="form-control"
+                                           id="dashboard-current-password"
+                                           name="currentPassword"
+                                           maxlength="128"
+                                           required>
+
+                                </div>
+
+                                <div class="horizon-form-row">
+
+                                    <div class="form-group">
+
+                                        <label for="dashboard-new-password"
+                                               class="form-label">
+
+                                            New password
+
+                                            <span class="required">*</span>
+
+                                        </label>
+
+                                        <input type="password"
+                                               class="form-control"
+                                               id="dashboard-new-password"
+                                               name="newPassword"
+                                               minlength="8"
+                                               maxlength="128"
+                                               required>
+
+                                    </div>
+
+                                    <div class="form-group">
+
+                                        <label for="dashboard-confirm-password"
+                                               class="form-label">
+
+                                            Confirm new password
+
+                                            <span class="required">*</span>
+
+                                        </label>
+
+                                        <input type="password"
+                                               class="form-control"
+                                               id="dashboard-confirm-password"
+                                               name="confirmPassword"
+                                               minlength="8"
+                                               maxlength="128"
+                                               required>
+
+                                    </div>
+
+                                </div>
+
+                                <p class="form-hint">
+                                    Your new password must meet the
+                                    demonstration registration requirements.
+                                    Never reuse a real account password.
+                                </p>
+
+                                <label class="dashboard-checkbox">
+
+                                    <input type="checkbox"
+                                           id="dashboard-show-passwords">
+
+                                    <span>Show passwords</span>
+
+                                </label>
+
+                                <div class="alert alert-error"
+                                     id="dashboard-password-error"
+                                     role="alert"
+                                     hidden></div>
+
+                                <button type="submit"
+                                        class="btn btn-primary"
+                                        id="dashboard-password-save">
+
+                                    Update password
+
+                                </button>
+
+                            </form>
+
+                        </article>
+
+
+                        <!-- ACCOUNT DATA -->
+
+                        <article class="dashboard-content-card">
+
+                            <div class="dashboard-card-heading">
+
+                                <h3>Your account data</h3>
+
+                            </div>
+
+                            <p>
+                                Your membership information is stored
+                                in this browser. You may download a
+                                demonstration membership summary.
+                                Passwords and credential hashes are
+                                excluded from the exported summary.
+                            </p>
+
+                            <button type="button"
+                                    class="btn btn-outline"
+                                    id="dashboard-export-profile">
+
+                                <svg class="icon icon-sm" aria-hidden="true">
+                                    <use href="assets/icons/icons.svg#download"></use>
+                                </svg>
+
+                                Download membership summary
+
+                            </button>
+
+                        </article>
+
+
+                        <!-- SESSION MANAGEMENT -->
+
+                        <article class="dashboard-content-card">
+
+                            <div class="dashboard-card-heading">
+
+                                <h3>Account session</h3>
+
+                            </div>
+
+                            <p>
+                                Signing out ends your current browser
+                                session without removing your membership,
+                                points or redeemed rewards.
+                            </p>
+
+                            <button type="button"
+                                    class="btn btn-outline"
+                                    data-dashboard-signout>
+
+                                Sign out of My Horizon
+
+                            </button>
+
+                        </article>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             07. REWARD DETAILS DIALOG
+             ============================================= -->
+
+        <dialog class="dashboard-dialog"
+                id="dashboard-reward-dialog"
+                aria-labelledby="dashboard-reward-dialog-title">
+
+            <div class="dashboard-dialog-header">
+
+                <div class="dashboard-dialog-icon">
+
+                    <svg class="icon icon-lg" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#gift"></use>
+                    </svg>
+
+                </div>
+
+                <button type="button"
+                        class="dashboard-dialog-close"
+                        data-dashboard-close="dashboard-reward-dialog"
+                        aria-label="Close reward details">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#x"></use>
+                    </svg>
+
+                </button>
+
+            </div>
+
+            <span class="eyebrow">
+                HORIZON REWARD VOUCHER
+            </span>
+
+            <h2 id="dashboard-reward-dialog-title">
+                Reward details
+            </h2>
+
+            <div class="dashboard-voucher-code">
+
+                <span>Demonstration voucher reference</span>
+
+                <strong id="dashboard-voucher-reference">
+                    —
+                </strong>
+
+            </div>
+
+            <dl class="dashboard-detail-list">
+
+                <div>
+
+                    <dt>Reward category</dt>
+
+                    <dd id="dashboard-voucher-category">
+                        —
+                    </dd>
+
+                </div>
+
+                <div>
+
+                    <dt>Points redeemed</dt>
+
+                    <dd id="dashboard-voucher-points">
+                        —
+                    </dd>
+
+                </div>
+
+                <div>
+
+                    <dt>Redemption date</dt>
+
+                    <dd id="dashboard-voucher-date">
+                        —
+                    </dd>
+
+                </div>
+
+                <div>
+
+                    <dt>Membership number</dt>
+
+                    <dd id="dashboard-voucher-member">
+                        —
+                    </dd>
+
+                </div>
+
+            </dl>
+
+            <div class="horizon-information-box">
+
+                <svg class="icon" aria-hidden="true">
+                    <use href="assets/icons/icons.svg#info"></use>
+                </svg>
+
+                <div>
+
+                    <h3>Not valid for travel</h3>
+
+                    <p>
+                        This voucher has no monetary value
+                        and cannot be used for real services.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="dashboard-dialog-actions">
+
+                <button type="button"
+                        class="btn btn-primary btn-block"
+                        id="dashboard-download-voucher">
+
+                    Download voucher
+
+                </button>
+
+                <button type="button"
+                        class="btn btn-outline btn-block"
+                        data-dashboard-close="dashboard-reward-dialog">
+
+                    Close
+
+                </button>
+
+            </div>
+
+        </dialog>
+
+
+        <!-- =============================================
+             08. POINTS CLAIM CONFIRMATION
+             ============================================= -->
+
+        <dialog class="dashboard-dialog"
+                id="dashboard-claim-dialog"
+                aria-labelledby="dashboard-claim-dialog-title">
+
+            <div class="dashboard-dialog-header">
+
+                <div class="dashboard-dialog-icon">
+
+                    <svg class="icon icon-lg" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#wallet"></use>
+                    </svg>
+
+                </div>
+
+                <button type="button"
+                        class="dashboard-dialog-close"
+                        data-dashboard-close="dashboard-claim-dialog"
+                        aria-label="Close points confirmation">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#x"></use>
+                    </svg>
+
+                </button>
+
+            </div>
+
+            <h2 id="dashboard-claim-dialog-title">
+                Confirm your points claim
+            </h2>
+
+            <p>
+                Eligible flight activity will be recorded
+                in your demonstration membership account.
+            </p>
+
+            <dl class="dashboard-detail-list">
+
+                <div>
+
+                    <dt>Horizon Points to earn</dt>
+
+                    <dd id="dashboard-confirm-horizon-points">
+                        0
+                    </dd>
+
+                </div>
+
+                <div>
+
+                    <dt>Tier Points to earn</dt>
+
+                    <dd id="dashboard-confirm-tier-points">
+                        0
+                    </dd>
+
+                </div>
+
+            </dl>
+
+            <p class="dashboard-form-note">
+                Flight eligibility will be checked again before
+                points are credited. Each eligible passenger
+                flight segment may only be credited once.
+            </p>
+
+            <div class="alert alert-error"
+                 id="dashboard-claim-dialog-error"
+                 role="alert"
+                 hidden></div>
+
+            <div class="dashboard-dialog-actions">
+
+                <button type="button"
+                        class="btn btn-primary btn-block"
+                        id="dashboard-finalise-claim">
+
+                    Confirm points claim
+
+                </button>
+
+                <button type="button"
+                        class="btn btn-outline btn-block"
+                        data-dashboard-close="dashboard-claim-dialog">
+
+                    Cancel
+
+                </button>
+
+            </div>
+
+        </dialog>
+
+
+        <!-- =============================================
+             09. SIGN-OUT CONFIRMATION
+             ============================================= -->
+
+        <dialog class="dashboard-dialog"
+                id="dashboard-signout-dialog"
+                aria-labelledby="dashboard-signout-title">
+
+            <div class="dashboard-dialog-header">
+
+                <div class="dashboard-dialog-icon">
+
+                    <svg class="icon icon-lg" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#user"></use>
+                    </svg>
+
+                </div>
+
+                <button type="button"
+                        class="dashboard-dialog-close"
+                        data-dashboard-close="dashboard-signout-dialog"
+                        aria-label="Close sign-out confirmation">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#x"></use>
+                    </svg>
+
+                </button>
+
+            </div>
+
+            <h2 id="dashboard-signout-title">
+                Sign out of My Horizon?
+            </h2>
+
+            <p>
+                Your membership, points and rewards will remain
+                stored in this browser. You can sign in again
+                using your demonstration credentials.
+            </p>
+
+            <div class="dashboard-dialog-actions">
+
+                <button type="button"
+                        class="btn btn-primary btn-block"
+                        id="dashboard-confirm-signout">
+
+                    Sign out
+
+                </button>
+
+                <button type="button"
+                        class="btn btn-outline btn-block"
+                        data-dashboard-close="dashboard-signout-dialog">
+
+                    Stay signed in
+
+                </button>
+
+            </div>
+
+        </dialog>
+
+
+        <!-- =============================================
+             10. MEMBERSHIP SUPPORT
+             ============================================= -->
+
+        <section class="section section-white">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        WE ARE HERE TO HELP
+                    </span>
+
+                    <h2>Make the most of your membership</h2>
+
+                    <p>
+                        Discover helpful information and
+                        explore more rewarding possibilities.
+                    </p>
+
+                </div>
+
+                <div class="dashboard-support-grid">
+
+                    <a href="membership-tiers.html"
+                       class="dashboard-support-card">
+
+                        <div class="dashboard-support-icon">
+
+                            <svg class="icon icon-lg" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#award"></use>
+                            </svg>
+
+                        </div>
+
+                        <h3>Membership benefits</h3>
+
+                        <p>
+                            Discover the privileges available
+                            across all four Horizon tiers.
+                        </p>
+
+                        <span class="text-link">
+                            Explore membership tiers
+                        </span>
+
+                    </a>
+
+                    <a href="points-calculator.html"
+                       class="dashboard-support-card">
+
+                        <div class="dashboard-support-icon">
+
+                            <svg class="icon icon-lg" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#wallet"></use>
+                            </svg>
+
+                        </div>
+
+                        <h3>Plan your points</h3>
+
+                        <p>
+                            Estimate your potential earnings
+                            before booking your next journey.
+                        </p>
+
+                        <span class="text-link">
+                            Calculate points
+                        </span>
+
+                    </a>
+
+                    <a href="help.html"
+                       class="dashboard-support-card">
+
+                        <div class="dashboard-support-icon">
+
+                            <svg class="icon icon-lg" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#headphones"></use>
+                            </svg>
+
+                        </div>
+
+                        <h3>Membership assistance</h3>
+
+                        <p>
+                            Find answers to frequently asked
+                            questions about your membership.
+                        </p>
+
+                        <span class="text-link">
+                            Get assistance
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             11. FREQUENTLY ASKED QUESTIONS
+             ============================================= -->
+
+        <section class="section section-light">
+
+            <div class="container-narrow">
+
+                <div class="section-heading centered">
+
+                    <span class="eyebrow">
+                        MY HORIZON ASSISTANCE
+                    </span>
+
+                    <h2>Frequently asked questions</h2>
+
+                </div>
+
+                <div class="experience-faq-list"
+                     id="dashboard-faq">
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            What is the difference between Horizon Points
+                            and Tier Points?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                Horizon Points are redeemable points
+                                that can be exchanged for demonstration
+                                rewards. Tier Points are accumulated
+                                to determine your membership tier.
+                            </p>
+
+                            <p>
+                                Redeeming Horizon Points does not
+                                reduce your Tier Points.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            When can I claim points for a flight?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                You can claim points after the scheduled
+                                arrival of an eligible confirmed
+                                demonstration flight associated with
+                                your membership number.
+                            </p>
+
+                            <p>
+                                Each eligible passenger flight segment
+                                can only be credited once.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            How do I progress to a higher membership tier?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                Silver membership requires 10,000
+                                Tier Points, Gold requires 25,000
+                                and Platinum requires 50,000.
+                            </p>
+
+                            <p>
+                                Your demonstration membership tier
+                                progresses when the applicable
+                                lifetime threshold is reached.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Do my points expire?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                Horizon Points and Tier Points do not
+                                expire under this fictional programme.
+                                However, clearing browser storage may
+                                remove your locally stored account data.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Can I access my membership on another device?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                No. This demonstration stores membership
+                                information locally in your browser.
+                                There is no central database or
+                                cross-device synchronisation.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                    <details class="experience-faq">
+
+                        <summary>
+
+                            Can I use my membership card at an airport?
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="assets/icons/icons.svg#chevron-down"></use>
+                            </svg>
+
+                        </summary>
+
+                        <div class="experience-faq-answer">
+
+                            <p>
+                                No. Your digital membership card
+                                and reward vouchers are fictional
+                                educational demonstration records.
+                                They do not provide access to real
+                                airline services or airport facilities.
+                            </p>
+
+                        </div>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             12. EDUCATIONAL DISCLAIMER
+             ============================================= -->
+
+        <section class="section-compact section-white">
+
+            <div class="container">
+
+                <div class="horizon-disclaimer">
+
+                    <svg class="icon icon-lg" aria-hidden="true">
+                        <use href="assets/icons/icons.svg#info"></use>
+                    </svg>
+
+                    <div>
+
+                        <h3>Educational demonstration</h3>
+
+                        <p>
+                            Velora Airways and Velora Horizon are fictional.
+                            Membership accounts, flight points, digital cards
+                            and reward vouchers are provided solely for
+                            educational web development purposes.
+                            No real transactions, travel benefits or
+                            production-grade authentication are provided.
+                        </p>
+
+                        <a href="privacy.html"
+                           class="text-link">
+
+                            Privacy Policy
+
+                        </a>
+
+                        <span aria-hidden="true"> · </span>
+
+                        <a href="terms.html"
+                           class="text-link">
+
+                            Terms of Use
+
+                        </a>
+
+                        <span aria-hidden="true"> · </span>
+
+                        <a href="disclaimer.html"
+                           class="text-link">
+
+                            Website disclaimer
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             13. BOOKING CALL TO ACTION
+             ============================================= -->
+
+        <section class="horizon-join-cta">
+
+            <div class="container horizon-join-cta-inner">
+
+                <div class="horizon-join-cta-content">
+
+                    <span class="eyebrow">
+                        YOUR NEXT JOURNEY AWAITS
+                    </span>
+
+                    <h2>More journeys. More possibilities.</h2>
+
+                    <p>
+                        Explore our destination network and
+                        discover where your next journey
+                        with Velora Airways could take you.
+                    </p>
+
+                </div>
+
+                <div class="horizon-join-cta-actions">
+
+                    <a href="book.html"
+                       class="btn horizon-btn-gold btn-lg">
+
+                        Book your next flight
+
+                        <svg class="icon icon-sm" aria-hidden="true">
+                            <use href="assets/icons/icons.svg#arrow-right"></use>
+                        </svg>
+
+                    </a>
+
+                    <a href="destinations.html"
+                       class="btn horizon-btn-transparent btn-lg">
+
+                        Explore destinations
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="site-footer"></footer>
+
+</body>
+
+</html>
