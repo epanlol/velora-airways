@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 105 85"
+     role="img"
+     aria-labelledby="symbol-title symbol-desc">
+
+    <title id="symbol-title">Velora Airways Symbol</title>
+
+    <desc id="symbol-desc">
+        The Ascending V brand symbol of Velora Airways.
+    </desc>
+
+    <!-- Royal Navy Base -->
+    <path d="M18 15 L38 15 L55 45 L89 5 L63 65 L47 65Z"
+          fill="#102D65"/>
+
+    <!-- Royal Blue Wing -->
+    <path d="M55 45 L89 5 L70 43 L63 65Z"
+          fill="#2459A6"/>
+
+    <!-- Platinum Accent -->
+    <path d="M18 15 L38 15 L45 27 L25 27Z"
+          fill="#BFC8D4"/>
+
+</svg>

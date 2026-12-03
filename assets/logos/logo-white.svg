@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 360 85"
+     role="img"
+     aria-labelledby="logo-title logo-desc">
+
+    <title id="logo-title">Velora Airways</title>
+
+    <desc id="logo-desc">
+        Velora Airways white corporate logo
+        for dark backgrounds.
+    </desc>
+
+    <!-- Ascending V Symbol -->
+    <path d="M18 15 L38 15 L55 45 L89 5 L63 65 L47 65Z"
+          fill="#FFFFFF"/>
+
+    <path d="M55 45 L89 5 L70 43 L63 65Z"
+          fill="#BFC8D4"/>
+
+    <path d="M18 15 L38 15 L45 27 L25 27Z"
+          fill="#7FA6E0"/>
+
+    <!-- VELORA Wordmark -->
+    <text x="110"
+          y="43"
+          font-family="Arial, sans-serif"
+          font-size="36"
+          font-weight="700"
+          letter-spacing="5"
+          fill="#FFFFFF">VELORA</text>
+
+    <!-- AIRWAYS Wordmark -->
+    <text x="113"
+          y="65"
+          font-family="Arial, sans-serif"
+          font-size="13"
+          letter-spacing="8"
+          fill="#BFC8D4">AIRWAYS</text>
+
+</svg>
