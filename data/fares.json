@@ -1,0 +1,268 @@
+
+{
+    "airline": "Velora Airways",
+    "currency": "MYR",
+    "simulation": true,
+    "pricing": {
+        "baseFareType": "one-way",
+        "baseCabin": "economy",
+        "basePackage": "essential",
+        "taxesIncluded": true,
+        "decimalPlaces": 2,
+        "connectingFareMethod": "sum-segments",
+        "returnFareMethod": "sum-itineraries",
+        "maximumPassengers": 9
+    },
+    "cabinClasses": {
+        "economy": {
+            "name": "Economy Class",
+            "multiplier": 1.00,
+            "cabinBaggageKg": 7,
+            "checkedBaggageKg": 25,
+            "priorityCheckIn": false,
+            "priorityBoarding": false,
+            "loungeAccess": false,
+            "mealIncluded": true,
+            "standardSeatFee": 25,
+            "preferredSeatFee": 60
+        },
+        "premium-economy": {
+            "name": "Premium Economy",
+            "multiplier": 1.65,
+            "cabinBaggageKg": 10,
+            "checkedBaggageKg": 35,
+            "priorityCheckIn": true,
+            "priorityBoarding": true,
+            "loungeAccess": false,
+            "mealIncluded": true,
+            "standardSeatFee": 40,
+            "preferredSeatFee": 90
+        },
+        "business": {
+            "name": "Business Class",
+            "multiplier": 3.20,
+            "cabinBaggageKg": 14,
+            "checkedBaggageKg": 40,
+            "priorityCheckIn": true,
+            "priorityBoarding": true,
+            "loungeAccess": true,
+            "mealIncluded": true,
+            "standardSeatFee": 60,
+            "preferredSeatFee": 120
+        },
+        "first": {
+            "name": "First Class",
+            "multiplier": 6.50,
+            "cabinBaggageKg": 14,
+            "checkedBaggageKg": 50,
+            "priorityCheckIn": true,
+            "priorityBoarding": true,
+            "loungeAccess": true,
+            "mealIncluded": true,
+            "standardSeatFee": 0,
+            "preferredSeatFee": 0
+        }
+    },
+    "farePackages": {
+        "essential": {
+            "name": "Essential",
+            "description": "Everything you need for a comfortable journey.",
+            "multiplier": 1.00,
+            "additionalBaggageKg": 0,
+            "standardSeatIncluded": false,
+            "preferredSeatIncluded": false,
+            "changesAllowed": true,
+            "changeFeeMultiplier": 1.00,
+            "refundable": false,
+            "refundFeeMultiplier": null,
+            "pointsMultiplier": 0.75
+        },
+        "comfort": {
+            "name": "Comfort",
+            "description": "More flexibility, convenience and comfort.",
+            "multiplier": 1.15,
+            "additionalBaggageKg": 5,
+            "standardSeatIncluded": true,
+            "preferredSeatIncluded": false,
+            "changesAllowed": true,
+            "changeFeeMultiplier": 0.50,
+            "refundable": true,
+            "refundFeeMultiplier": 1.00,
+            "pointsMultiplier": 1.00
+        },
+        "flex": {
+            "name": "Flex",
+            "description": "Travel with greater freedom and peace of mind.",
+            "multiplier": 1.35,
+            "additionalBaggageKg": 10,
+            "standardSeatIncluded": true,
+            "preferredSeatIncluded": true,
+            "changesAllowed": true,
+            "changeFeeMultiplier": 0.00,
+            "refundable": true,
+            "refundFeeMultiplier": 0.00,
+            "pointsMultiplier": 1.50
+        }
+    },
+    "routeFares": {
+        "KCH": 159.50,
+        "SBW": 179.50,
+        "MYY": 199.50,
+        "BTU": 189.50,
+        "BKI": 219.50,
+        "SDK": 249.50,
+        "PEN": 89.50,
+        "LGK": 109.50,
+
+        "SIN": 149.50,
+        "BKK": 249.50,
+        "HKT": 199.50,
+        "CGK": 229.50,
+        "DPS": 299.50,
+        "MNL": 349.50,
+        "HAN": 329.50,
+        "SGN": 249.50,
+
+        "NRT": 649.50,
+        "KIX": 599.50,
+        "ICN": 599.50,
+        "PEK": 549.50,
+        "PVG": 499.50,
+        "CAN": 399.50,
+        "HKG": 349.50,
+        "TPE": 449.50,
+
+        "DEL": 499.50,
+        "BOM": 479.50,
+        "MAA": 349.50,
+        "MLE": 449.50,
+
+        "DXB": 899.50,
+        "DOH": 849.50,
+        "JED": 999.50,
+        "IST": 1099.50,
+
+        "SYD": 949.50,
+        "MEL": 899.50,
+        "PER": 549.50,
+        "AKL": 1299.50,
+
+        "LHR": 1449.50,
+        "CDG": 1399.50,
+        "FRA": 1349.50,
+        "AMS": 1399.50
+    },
+    "regionalFees": {
+        "Domestic": {
+            "changeFee": 80,
+            "refundFee": 100,
+            "extraBaggagePer5Kg": 50
+        },
+        "Southeast Asia": {
+            "changeFee": 120,
+            "refundFee": 150,
+            "extraBaggagePer5Kg": 80
+        },
+        "East Asia": {
+            "changeFee": 200,
+            "refundFee": 250,
+            "extraBaggagePer5Kg": 120
+        },
+        "South Asia": {
+            "changeFee": 180,
+            "refundFee": 220,
+            "extraBaggagePer5Kg": 100
+        },
+        "Middle East": {
+            "changeFee": 250,
+            "refundFee": 300,
+            "extraBaggagePer5Kg": 150
+        },
+        "Oceania": {
+            "changeFee": 300,
+            "refundFee": 350,
+            "extraBaggagePer5Kg": 180
+        },
+        "Europe": {
+            "changeFee": 350,
+            "refundFee": 450,
+            "extraBaggagePer5Kg": 200
+        }
+    },
+    "additionalServices": {
+        "extraBaggage": {
+            "availableKg": [0, 5, 10, 15, 20],
+            "pricingMethod": "regional"
+        },
+        "specialMeals": [
+            {
+                "id": "standard",
+                "name": "Standard Meal",
+                "price": 0
+            },
+            {
+                "id": "vegetarian",
+                "name": "Vegetarian Meal",
+                "price": 0
+            },
+            {
+                "id": "vegan",
+                "name": "Vegan Meal",
+                "price": 0
+            },
+            {
+                "id": "halal",
+                "name": "Halal Meal",
+                "price": 0
+            },
+            {
+                "id": "child",
+                "name": "Child Meal",
+                "price": 0
+            },
+            {
+                "id": "diabetic",
+                "name": "Diabetic Meal",
+                "price": 0
+            },
+            {
+                "id": "gluten-free",
+                "name": "Gluten-Free Meal",
+                "price": 0
+            }
+        ],
+        "wifi": [
+            {
+                "id": "messaging",
+                "name": "Messaging Pass",
+                "price": 15
+            },
+            {
+                "id": "standard",
+                "name": "Standard Internet",
+                "price": 45
+            },
+            {
+                "id": "premium",
+                "name": "Premium Internet",
+                "price": 85
+            }
+        ]
+    },
+    "loyalty": {
+        "programName": "Velora Horizon",
+        "pointsPerMYR": 1,
+        "cabinBonus": {
+            "economy": 1.00,
+            "premium-economy": 1.25,
+            "business": 1.50,
+            "first": 2.00
+        },
+        "tierBonus": {
+            "blue": 1.00,
+            "silver": 1.25,
+            "gold": 1.50,
+            "platinum": 2.00
+        }
+    }
+}

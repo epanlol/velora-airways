@@ -1,0 +1,1108 @@
+
+{
+    "airline": "Velora Airways",
+    "version": 1,
+    "simulation": true,
+    "categories": [
+        {
+            "id": "booking",
+            "name": "Bookings & Reservations",
+            "icon": "ticket",
+            "description": "Find answers about flight reservations, booking references and managing your journey.",
+            "questions": [
+                {
+                    "id": "booking-01",
+                    "question": "How do I book a flight?",
+                    "answer": [
+                        "Visit the Book a Flight page and select your departure airport, destination, travel dates, number of passengers and preferred cabin class.",
+                        "Choose an available flight and fare package, enter fictional passenger information, select your seats and review your booking before completing the simulated confirmation."
+                    ],
+                    "keywords": ["book", "flight", "reservation", "ticket", "purchase"],
+                    "links": [
+                        {
+                            "label": "Book a flight",
+                            "url": "book.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "booking-02",
+                    "question": "How can I retrieve my booking?",
+                    "answer": [
+                        "Visit Manage Booking and enter your six-character booking reference together with the surname of a passenger included in the reservation.",
+                        "Your booking must be retrieved using the same browser and website origin where it was originally created."
+                    ],
+                    "keywords": ["manage", "retrieve", "booking", "reference", "pnr"],
+                    "links": [
+                        {
+                            "label": "Manage booking",
+                            "url": "manage-booking.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "booking-03",
+                    "question": "Where can I find my booking reference?",
+                    "answer": [
+                        "Your six-character booking reference is displayed on the booking confirmation page after you complete a demonstration reservation.",
+                        "You can copy the reference, print your confirmation or download a text copy for future reference."
+                    ],
+                    "keywords": ["reference", "pnr", "confirmation", "booking number"],
+                    "links": [
+                        {
+                            "label": "Manage booking",
+                            "url": "manage-booking.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "booking-04",
+                    "question": "Can I change my flight or travel dates?",
+                    "answer": [
+                        "Our fictional fare packages include different flight change conditions. Essential fares have standard change fees, Comfort fares have reduced change fees and Flex fares have no change fees.",
+                        "However, direct flight and date modifications are not implemented in the current demonstration booking system. Fare differences would also apply under the simulated policy."
+                    ],
+                    "keywords": ["change", "modify", "reschedule", "date", "flight"],
+                    "links": [
+                        {
+                            "label": "Compare fare conditions",
+                            "url": "fare-types.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "booking-05",
+                    "question": "Can I cancel my booking?",
+                    "answer": [
+                        "Eligible demonstration bookings can be cancelled through Manage Booking.",
+                        "Cancellation is subject to the selected fare conditions. Bookings containing departed flights or completed passenger check-in records cannot be cancelled through the demonstration system.",
+                        "Review the simulated refund breakdown before confirming cancellation."
+                    ],
+                    "keywords": ["cancel", "cancellation", "refund", "booking"],
+                    "links": [
+                        {
+                            "label": "Manage booking",
+                            "url": "manage-booking.html"
+                        },
+                        {
+                            "label": "Fare types",
+                            "url": "fare-types.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "booking-06",
+                    "question": "How many passengers can I include in one booking?",
+                    "answer": [
+                        "The demonstration booking system supports a maximum of nine passengers per reservation.",
+                        "The current passenger booking workflow supports passengers aged 12 years and above. Dedicated infant and child booking functionality is not implemented."
+                    ],
+                    "keywords": ["passengers", "group", "maximum", "nine", "children"],
+                    "links": [
+                        {
+                            "label": "Book a flight",
+                            "url": "book.html"
+                        },
+                        {
+                            "label": "Travelling with children",
+                            "url": "children.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "booking-07",
+                    "question": "Can I select my seat during booking?",
+                    "answer": [
+                        "Yes. The booking process includes an interactive seat map based on the aircraft assigned to each flight segment.",
+                        "Seat selection charges depend on your cabin class, fare package and selected seat type. Passengers without a selected seat can receive an automatically assigned demonstration seat."
+                    ],
+                    "keywords": ["seat", "seat map", "window", "aisle", "selection"],
+                    "links": [
+                        {
+                            "label": "Compare fare packages",
+                            "url": "fare-types.html"
+                        },
+                        {
+                            "label": "Explore our fleet",
+                            "url": "fleet.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "booking-08",
+                    "question": "Will I receive an email confirmation?",
+                    "answer": [
+                        "No. The website does not send actual confirmation emails or SMS messages.",
+                        "Your simulated booking confirmation is displayed directly on the website. You can print or download a copy for demonstration purposes."
+                    ],
+                    "keywords": ["email", "sms", "confirmation", "notification", "receipt"],
+                    "links": [
+                        {
+                            "label": "Website disclaimer",
+                            "url": "disclaimer.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "booking-09",
+                    "question": "Why can't I find my booking on another device?",
+                    "answer": [
+                        "Demonstration bookings are stored locally in your browser rather than on a central reservation server.",
+                        "Bookings are not synchronised between browsers, devices or different website origins. Clearing browser storage may also permanently remove your demonstration records."
+                    ],
+                    "keywords": ["missing", "device", "browser", "storage", "booking not found"],
+                    "links": [
+                        {
+                            "label": "Privacy policy",
+                            "url": "privacy.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "booking-10",
+                    "question": "Can I update my booking contact information?",
+                    "answer": [
+                        "Yes. Retrieve your eligible reservation through Manage Booking to update its demonstration email address and telephone number.",
+                        "Passenger name changes, flight changes and direct seat modifications are not supported by the current Manage Booking workflow."
+                    ],
+                    "keywords": ["contact", "update", "email", "phone", "passenger details"],
+                    "links": [
+                        {
+                            "label": "Manage booking",
+                            "url": "manage-booking.html"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "fares",
+            "name": "Fares & Refunds",
+            "icon": "wallet",
+            "description": "Understand fare packages, included benefits, simulated charges and refund conditions.",
+            "questions": [
+                {
+                    "id": "fares-01",
+                    "question": "What fare packages are available?",
+                    "answer": [
+                        "Velora Airways offers three fictional fare packages: Essential, Comfort and Flex.",
+                        "Essential provides core travel benefits, Comfort offers additional flexibility and baggage allowance, while Flex provides the most flexible conditions and highest included baggage allowance."
+                    ],
+                    "keywords": ["fare", "essential", "comfort", "flex", "package"],
+                    "links": [
+                        {
+                            "label": "Compare fare packages",
+                            "url": "fare-types.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "fares-02",
+                    "question": "Are taxes included in the displayed fares?",
+                    "answer": [
+                        "Yes. The displayed demonstration flight fares include simulated taxes and applicable base fare charges.",
+                        "Optional seat selection, additional baggage and connectivity packages may increase the final simulated booking total."
+                    ],
+                    "keywords": ["tax", "taxes", "price", "charges", "fees"],
+                    "links": [
+                        {
+                            "label": "Search flights",
+                            "url": "book.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "fares-03",
+                    "question": "Are Essential fares refundable?",
+                    "answer": [
+                        "Essential fares are non-refundable under the fictional Velora Airways fare conditions.",
+                        "An eligible booking may still be cancelled, but its Essential fare amount will not qualify for a simulated refund."
+                    ],
+                    "keywords": ["essential", "refund", "non-refundable", "cancel"],
+                    "links": [
+                        {
+                            "label": "View fare conditions",
+                            "url": "fare-types.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "fares-04",
+                    "question": "Are Comfort fares refundable?",
+                    "answer": [
+                        "Comfort fares are refundable subject to the applicable simulated cancellation fee.",
+                        "Refund fees depend on the geographical region of each flight segment. The demonstration system calculates the applicable deductions when an eligible booking is cancelled."
+                    ],
+                    "keywords": ["comfort", "refund", "cancellation", "fee"],
+                    "links": [
+                        {
+                            "label": "Compare fare conditions",
+                            "url": "fare-types.html"
+                        },
+                        {
+                            "label": "Manage booking",
+                            "url": "manage-booking.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "fares-05",
+                    "question": "What are the benefits of choosing a Flex fare?",
+                    "answer": [
+                        "Flex fares include an additional 10 kg of checked baggage above the Essential allowance, complimentary preferred seat selection where available and the highest fare-package points multiplier.",
+                        "Eligible Flex fares are refundable without a simulated cancellation fee. Flight changes have no change fee under the fictional policy, although fare differences would apply.",
+                        "Direct flight modifications are not currently implemented."
+                    ],
+                    "keywords": ["flex", "flexibility", "refund", "preferred seat", "baggage"],
+                    "links": [
+                        {
+                            "label": "Explore Flex fares",
+                            "url": "fare-types.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "fares-06",
+                    "question": "Will I be charged real money when I make a booking?",
+                    "answer": [
+                        "No. All prices, booking totals and payment confirmations are simulated.",
+                        "The website does not connect to a payment gateway, collect payment card information or process actual financial transactions."
+                    ],
+                    "keywords": ["payment", "money", "credit card", "charge", "bank"],
+                    "links": [
+                        {
+                            "label": "Website disclaimer",
+                            "url": "disclaimer.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "fares-07",
+                    "question": "Are additional services refundable?",
+                    "answer": [
+                        "Optional paid services, including seat selection, additional baggage and connectivity packages, are non-refundable under the current demonstration cancellation policy.",
+                        "Any eligible fare refund is calculated separately from these additional service charges."
+                    ],
+                    "keywords": ["extras", "additional services", "refund", "seat fee", "wifi"],
+                    "links": [
+                        {
+                            "label": "Manage booking",
+                            "url": "manage-booking.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "fares-08",
+                    "question": "Which currency is used for flight prices?",
+                    "answer": [
+                        "All demonstration flight fares and optional service charges are displayed in Malaysian Ringgit, identified by the currency code MYR.",
+                        "Actual currency conversion and foreign currency payments are not supported."
+                    ],
+                    "keywords": ["currency", "myr", "ringgit", "price", "exchange"],
+                    "links": [
+                        {
+                            "label": "Search flights",
+                            "url": "book.html"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "baggage",
+            "name": "Baggage",
+            "icon": "luggage",
+            "description": "Explore cabin baggage, checked baggage, additional allowances and baggage restrictions.",
+            "questions": [
+                {
+                    "id": "baggage-01",
+                    "question": "What is my cabin baggage allowance?",
+                    "answer": [
+                        "Economy passengers receive a cabin baggage allowance of 7 kg, while Premium Economy passengers receive 10 kg.",
+                        "Business and First Class passengers receive a total cabin baggage allowance of 14 kg.",
+                        "These allowances apply to the fictional Velora Airways travel policy."
+                    ],
+                    "keywords": ["cabin baggage", "carry-on", "hand luggage", "weight", "kg"],
+                    "links": [
+                        {
+                            "label": "Cabin baggage information",
+                            "url": "baggage.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "baggage-02",
+                    "question": "What is my checked baggage allowance?",
+                    "answer": [
+                        "Essential fares include 25 kg in Economy, 35 kg in Premium Economy, 40 kg in Business and 50 kg in First Class.",
+                        "Comfort fares include an additional 5 kg, while Flex fares include an additional 10 kg above the Essential allowance.",
+                        "Use the baggage calculator to determine your total allowance."
+                    ],
+                    "keywords": ["checked baggage", "allowance", "suitcase", "weight", "kg"],
+                    "links": [
+                        {
+                            "label": "Calculate baggage allowance",
+                            "url": "baggage.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "baggage-03",
+                    "question": "What are the cabin baggage size limits?",
+                    "answer": [
+                        "The fictional cabin baggage dimensions are 56 cm by 36 cm by 23 cm, including handles, wheels and external pockets.",
+                        "Actual airline baggage restrictions may differ. Always check the operating airline's official policy before travelling."
+                    ],
+                    "keywords": ["dimensions", "size", "cabin baggage", "carry-on", "measurements"],
+                    "links": [
+                        {
+                            "label": "View baggage information",
+                            "url": "baggage.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "baggage-04",
+                    "question": "What is the maximum weight of one checked bag?",
+                    "answer": [
+                        "Under the fictional Velora Airways policy, an individual checked bag must not exceed 32 kg.",
+                        "The combined length, width and height of a standard checked bag must not exceed 158 cm. A higher total baggage allowance does not increase the maximum weight permitted for an individual bag."
+                    ],
+                    "keywords": ["32 kg", "158 cm", "maximum", "checked bag", "oversized"],
+                    "links": [
+                        {
+                            "label": "Checked baggage information",
+                            "url": "baggage.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "baggage-05",
+                    "question": "Can I purchase additional baggage?",
+                    "answer": [
+                        "Yes. The demonstration booking process offers additional checked baggage in increments of 5 kg, up to an additional 20 kg per passenger per flight segment.",
+                        "Simulated charges depend on the geographical region of the flight."
+                    ],
+                    "keywords": ["extra baggage", "additional", "purchase", "excess", "overweight"],
+                    "links": [
+                        {
+                            "label": "Additional baggage information",
+                            "url": "baggage.html"
+                        },
+                        {
+                            "label": "Book a flight",
+                            "url": "book.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "baggage-06",
+                    "question": "Can passengers combine their baggage allowances?",
+                    "answer": [
+                        "Baggage pooling is not supported under the current fictional Velora Airways policy.",
+                        "Each passenger must comply with their own baggage allowance and the maximum permitted weight and dimensions for individual bags."
+                    ],
+                    "keywords": ["pooling", "combine", "share", "family", "baggage allowance"],
+                    "links": [
+                        {
+                            "label": "Baggage information",
+                            "url": "baggage.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "baggage-07",
+                    "question": "Can I carry power banks and electronic devices?",
+                    "answer": [
+                        "Portable power banks and spare lithium batteries generally need to be carried in cabin baggage rather than checked baggage.",
+                        "Battery capacity, quantity and usage restrictions vary according to aviation regulations and the operating airline. Consult official airline and aviation authority guidance before actual travel."
+                    ],
+                    "keywords": ["power bank", "battery", "lithium", "electronics", "restricted items"],
+                    "links": [
+                        {
+                            "label": "Baggage restrictions",
+                            "url": "baggage.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "baggage-08",
+                    "question": "How do I report lost or damaged baggage?",
+                    "answer": [
+                        "You can explore the demonstration customer enquiry form for baggage-related assistance.",
+                        "Velora Airways cannot investigate actual baggage incidents or process compensation claims. For real travel, contact the operating airline or its baggage services representative."
+                    ],
+                    "keywords": ["lost baggage", "damaged", "missing luggage", "claim", "compensation"],
+                    "links": [
+                        {
+                            "label": "Contact customer support",
+                            "url": "contact.html"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "check-in",
+            "name": "Check-in & Boarding",
+            "icon": "qr-code",
+            "description": "Find information about online check-in, airport arrival, boarding passes and flight status.",
+            "questions": [
+                {
+                    "id": "checkin-01",
+                    "question": "When does online check-in open?",
+                    "answer": [
+                        "Online check-in opens 48 hours before the scheduled departure of each eligible flight segment.",
+                        "Passengers can retrieve their reservation using their booking reference and surname."
+                    ],
+                    "keywords": ["check-in", "checkin", "online", "48 hours", "opening"],
+                    "links": [
+                        {
+                            "label": "Check in online",
+                            "url": "check-in.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkin-02",
+                    "question": "When does online check-in close?",
+                    "answer": [
+                        "Online check-in closes 60 minutes before the scheduled departure of the selected flight segment.",
+                        "The demonstration system determines eligibility using the simulated flight schedule and current time."
+                    ],
+                    "keywords": ["check-in", "closing", "deadline", "60 minutes", "one hour"],
+                    "links": [
+                        {
+                            "label": "Check-in information",
+                            "url": "check-in-info.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkin-03",
+                    "question": "How do I check in online?",
+                    "answer": [
+                        "Visit Online Check-in and enter your booking reference and passenger surname.",
+                        "Select an eligible flight segment and passengers, review the required declarations and confirm the demonstration check-in.",
+                        "A simulated boarding pass will be generated for each successfully checked-in passenger."
+                    ],
+                    "keywords": ["check in", "online check-in", "boarding pass", "passenger"],
+                    "links": [
+                        {
+                            "label": "Online check-in",
+                            "url": "check-in.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkin-04",
+                    "question": "How early should I arrive at the airport?",
+                    "answer": [
+                        "The fictional Velora Airways guidance recommends arriving at least two hours before domestic departures and three hours before international departures.",
+                        "Passengers requiring additional assistance should allow at least 30 extra minutes. Actual airport and airline requirements must be checked separately."
+                    ],
+                    "keywords": ["airport", "arrival", "early", "domestic", "international"],
+                    "links": [
+                        {
+                            "label": "Airport and check-in information",
+                            "url": "check-in-info.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkin-05",
+                    "question": "Can I print my boarding pass?",
+                    "answer": [
+                        "Yes. After completing an eligible demonstration check-in, you can view and print your simulated boarding pass.",
+                        "All generated boarding passes are marked as demonstration documents and are not valid for airport access or actual travel."
+                    ],
+                    "keywords": ["print", "boarding pass", "document", "ticket"],
+                    "links": [
+                        {
+                            "label": "Access boarding passes",
+                            "url": "check-in.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkin-06",
+                    "question": "When does boarding begin?",
+                    "answer": [
+                        "The demonstration boarding schedule begins 40 minutes before the scheduled departure time.",
+                        "Boarding groups are assigned according to cabin class and, for Economy passengers, the assigned seat row."
+                    ],
+                    "keywords": ["boarding", "boarding group", "40 minutes", "departure"],
+                    "links": [
+                        {
+                            "label": "Boarding information",
+                            "url": "check-in-info.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkin-07",
+                    "question": "How can I check my flight status?",
+                    "answer": [
+                        "Visit Flight Status and search using a Velora Airways flight number or an available flight route and date.",
+                        "The displayed flight status is calculated from the fictional flight schedule. It is not connected to live aircraft tracking or airport information systems."
+                    ],
+                    "keywords": ["flight status", "tracking", "delay", "departure", "arrival"],
+                    "links": [
+                        {
+                            "label": "Check flight status",
+                            "url": "flight-status.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "checkin-08",
+                    "question": "Why am I unable to check in online?",
+                    "answer": [
+                        "Online check-in may be unavailable if the check-in window has not opened, the deadline has passed, the booking has been cancelled or the passenger does not have the required eligible booking and seat assignment.",
+                        "Check that your booking reference and surname are correct and that you are using the browser where the reservation was created."
+                    ],
+                    "keywords": ["unable", "check-in error", "not eligible", "failed", "problem"],
+                    "links": [
+                        {
+                            "label": "Online check-in",
+                            "url": "check-in.html"
+                        },
+                        {
+                            "label": "Manage booking",
+                            "url": "manage-booking.html"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "travel",
+            "name": "Travel & Special Assistance",
+            "icon": "globe",
+            "description": "Prepare for your journey with general travel, accessibility, family and medical information.",
+            "questions": [
+                {
+                    "id": "travel-01",
+                    "question": "Do I need a passport or visa for international travel?",
+                    "answer": [
+                        "International travellers generally require a valid passport and may require a visa or other entry authorisation.",
+                        "Requirements depend on nationality, destination, transit countries and travel purpose. Consult official immigration authorities before actual travel."
+                    ],
+                    "keywords": ["passport", "visa", "immigration", "international", "documents"],
+                    "links": [
+                        {
+                            "label": "Travel requirements",
+                            "url": "travel-requirements.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel-02",
+                    "question": "How can I request wheelchair assistance?",
+                    "answer": [
+                        "Explore the Accessibility page to learn about different mobility assistance categories and use the demonstration assistance planner.",
+                        "Our fictional policy recommends arranging assistance at least 48 hours before departure. The website cannot submit an actual wheelchair assistance request to an airline."
+                    ],
+                    "keywords": ["wheelchair", "mobility", "accessibility", "disability", "assistance"],
+                    "links": [
+                        {
+                            "label": "Accessibility and assistance",
+                            "url": "accessibility.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel-03",
+                    "question": "Can children travel without an accompanying adult?",
+                    "answer": [
+                        "Under the fictional policy, children below five years must travel with an eligible accompanying adult.",
+                        "Children aged five to eleven travelling alone require approved unaccompanied minor arrangements. Assistance may be requested for young travellers aged twelve to seventeen.",
+                        "The website does not process actual unaccompanied minor reservations or approvals."
+                    ],
+                    "keywords": ["children", "minor", "unaccompanied", "child", "alone"],
+                    "links": [
+                        {
+                            "label": "Travelling with children",
+                            "url": "children.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel-04",
+                    "question": "Can I book a ticket for an infant?",
+                    "answer": [
+                        "The current demonstration booking workflow does not support infant bookings or dedicated infant fares.",
+                        "General information about travelling with infants and preparing for family journeys is available on the Travelling with Children page."
+                    ],
+                    "keywords": ["infant", "baby", "child fare", "family", "bassinet"],
+                    "links": [
+                        {
+                            "label": "Family travel information",
+                            "url": "children.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel-05",
+                    "question": "Can I travel with a medical condition?",
+                    "answer": [
+                        "Travel suitability depends on the individual medical condition, treatment requirements and airline policies.",
+                        "Consult a qualified healthcare professional and the operating airline before actual travel. Our Medical Assistance page provides general educational information and a demonstration planning tool, not medical clearance."
+                    ],
+                    "keywords": ["medical", "health", "condition", "clearance", "fitness to fly"],
+                    "links": [
+                        {
+                            "label": "Medical assistance",
+                            "url": "medical.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel-06",
+                    "question": "Can I bring medication on board?",
+                    "answer": [
+                        "Medication requirements depend on the medicine, destination regulations and airport security procedures.",
+                        "Travellers should consult their healthcare professional and relevant authorities regarding necessary documentation, storage and transport requirements."
+                    ],
+                    "keywords": ["medication", "medicine", "prescription", "medical", "health"],
+                    "links": [
+                        {
+                            "label": "Medical travel information",
+                            "url": "medical.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel-07",
+                    "question": "Can I travel with my pet?",
+                    "answer": [
+                        "The Pets page provides general information about fictional pet transport arrangements, carrier preparation and destination requirements.",
+                        "The demonstration website does not accept actual pet reservations, confirm animal transport eligibility or issue permits."
+                    ],
+                    "keywords": ["pet", "dog", "cat", "animal", "carrier"],
+                    "links": [
+                        {
+                            "label": "Travelling with pets",
+                            "url": "pets.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "travel-08",
+                    "question": "Can I request a special meal?",
+                    "answer": [
+                        "The demonstration booking process includes complimentary special meal options such as vegetarian, vegan, halal, child, diabetic and gluten-free meals.",
+                        "These selections are simulated and do not represent actual catering arrangements or guarantees concerning allergens."
+                    ],
+                    "keywords": ["special meal", "dietary", "halal", "vegetarian", "allergy"],
+                    "links": [
+                        {
+                            "label": "Inflight dining",
+                            "url": "dining.html"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "experience",
+            "name": "Inflight Experience",
+            "icon": "armchair",
+            "description": "Discover cabin classes, dining, entertainment, connectivity and premium airport experiences.",
+            "questions": [
+                {
+                    "id": "experience-01",
+                    "question": "What cabin classes does Velora Airways offer?",
+                    "answer": [
+                        "Velora Airways offers four fictional cabin classes: Economy, Premium Economy, Business and First Class.",
+                        "Cabin availability depends on the aircraft assigned to each flight. First Class is exclusively available on the Airbus A350-1000 in our simulated fleet."
+                    ],
+                    "keywords": ["cabin", "economy", "premium economy", "business", "first class"],
+                    "links": [
+                        {
+                            "label": "Economy Class",
+                            "url": "economy.html"
+                        },
+                        {
+                            "label": "Premium Economy",
+                            "url": "premium-economy.html"
+                        },
+                        {
+                            "label": "Business Class",
+                            "url": "business.html"
+                        },
+                        {
+                            "label": "First Class",
+                            "url": "first-class.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "experience-02",
+                    "question": "Are meals included in all cabin classes?",
+                    "answer": [
+                        "Yes. Complimentary inflight dining is included across all four fictional cabin classes.",
+                        "Meal presentation, menu variety and service style differ according to cabin class and flight service."
+                    ],
+                    "keywords": ["meal", "food", "dining", "complimentary", "menu"],
+                    "links": [
+                        {
+                            "label": "Explore inflight dining",
+                            "url": "dining.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "experience-03",
+                    "question": "Is Wi-Fi available on board?",
+                    "answer": [
+                        "The fictional Velora Airways connectivity service includes Messaging, Standard and Premium Wi-Fi packages.",
+                        "The simulated prices are MYR 15, MYR 45 and MYR 85 respectively. Availability and performance are illustrative, and no actual internet service is provided."
+                    ],
+                    "keywords": ["wifi", "wi-fi", "internet", "connectivity", "messaging"],
+                    "links": [
+                        {
+                            "label": "Onboard connectivity",
+                            "url": "connectivity.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "experience-04",
+                    "question": "What inflight entertainment is available?",
+                    "answer": [
+                        "Our demonstration entertainment catalogue includes fictional movies, television programmes, music and other entertainment categories.",
+                        "Visitors can browse and filter the catalogue. Actual media streaming or entertainment playback is not provided."
+                    ],
+                    "keywords": ["entertainment", "movies", "music", "television", "screen"],
+                    "links": [
+                        {
+                            "label": "Explore entertainment",
+                            "url": "entertainment.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "experience-05",
+                    "question": "Who can access the Velora Lounge?",
+                    "answer": [
+                        "Complimentary access to the fictional Velora Lounge is available to eligible Business and First Class passengers, as well as Gold and Platinum Horizon members.",
+                        "Passengers must have an eligible same-day international departure or onward international connection on Velora Airways from Kuala Lumpur International Airport.",
+                        "Use the lounge eligibility checker to review the applicable conditions."
+                    ],
+                    "keywords": ["lounge", "access", "business", "first class", "gold", "platinum"],
+                    "links": [
+                        {
+                            "label": "Check lounge eligibility",
+                            "url": "lounge.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "experience-06",
+                    "question": "Where is the Velora Lounge located?",
+                    "answer": [
+                        "The fictional Velora Lounge is located in the international departure area of Kuala Lumpur International Airport Terminal 1.",
+                        "It is described as operating 24 hours a day within the simulated airline experience. No actual Velora Lounge exists at the airport."
+                    ],
+                    "keywords": ["lounge", "location", "klia", "terminal", "opening hours"],
+                    "links": [
+                        {
+                            "label": "Explore Velora Lounge",
+                            "url": "lounge.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "experience-07",
+                    "question": "Which aircraft are operated by Velora Airways?",
+                    "answer": [
+                        "Our fictional fleet consists of 48 aircraft across six aircraft types.",
+                        "The fleet includes the Boeing 737 MAX 8, Airbus A321neo, Airbus A330-900neo, Boeing 787-9 Dreamliner, Boeing 777-300ER and Airbus A350-1000."
+                    ],
+                    "keywords": ["aircraft", "fleet", "airbus", "boeing", "airplane"],
+                    "links": [
+                        {
+                            "label": "Explore our fleet",
+                            "url": "fleet.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "experience-08",
+                    "question": "Which passengers receive priority boarding?",
+                    "answer": [
+                        "Premium Economy, Business and First Class passengers receive priority boarding under the fictional cabin benefits.",
+                        "Eligible Horizon membership benefits may also include priority services. Actual boarding group assignments in the demonstration check-in system are based on cabin class and Economy seat rows."
+                    ],
+                    "keywords": ["priority", "boarding", "premium", "business", "membership"],
+                    "links": [
+                        {
+                            "label": "Compare fare benefits",
+                            "url": "fare-types.html"
+                        },
+                        {
+                            "label": "Membership tiers",
+                            "url": "membership-tiers.html"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "membership",
+            "name": "Velora Horizon",
+            "icon": "award",
+            "description": "Learn about Horizon membership, earning points, tier qualification and demonstration rewards.",
+            "questions": [
+                {
+                    "id": "membership-01",
+                    "question": "What is Velora Horizon?",
+                    "answer": [
+                        "Velora Horizon is the fictional frequent flyer programme of Velora Airways.",
+                        "Members can explore simulated points earning, membership tiers, reward vouchers and journey activity through a locally stored demonstration account."
+                    ],
+                    "keywords": ["horizon", "membership", "loyalty", "frequent flyer", "programme"],
+                    "links": [
+                        {
+                            "label": "Discover Velora Horizon",
+                            "url": "horizon.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "membership-02",
+                    "question": "Is Velora Horizon membership free?",
+                    "answer": [
+                        "Yes. Creating a demonstration Velora Horizon membership is free.",
+                        "New members begin at the Blue membership tier. Please use fictional information and a unique demonstration password when registering."
+                    ],
+                    "keywords": ["free", "join", "register", "membership", "account"],
+                    "links": [
+                        {
+                            "label": "Join Velora Horizon",
+                            "url": "register.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "membership-03",
+                    "question": "How do I earn Horizon Points?",
+                    "answer": [
+                        "Horizon Points are calculated using an eligible simulated flight fare, a base earning rate of one point per MYR, and the applicable cabin, fare-package and membership-tier multipliers.",
+                        "Optional service charges are excluded from eligible flight fare earnings. Points can be claimed for qualifying completed demonstration journeys through the membership dashboard."
+                    ],
+                    "keywords": ["earn", "points", "miles", "multiplier", "flight fare"],
+                    "links": [
+                        {
+                            "label": "Calculate Horizon Points",
+                            "url": "points-calculator.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "membership-04",
+                    "question": "What membership tiers are available?",
+                    "answer": [
+                        "Velora Horizon includes four membership tiers: Blue, Silver, Gold and Platinum.",
+                        "Blue is the starting tier. Silver requires 10,000 Tier Points, Gold requires 25,000 Tier Points and Platinum requires 50,000 Tier Points.",
+                        "Each tier provides different fictional membership benefits."
+                    ],
+                    "keywords": ["tier", "blue", "silver", "gold", "platinum", "qualification"],
+                    "links": [
+                        {
+                            "label": "Compare membership tiers",
+                            "url": "membership-tiers.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "membership-05",
+                    "question": "What is the difference between Horizon Points and Tier Points?",
+                    "answer": [
+                        "Horizon Points are redeemable points used for demonstration rewards.",
+                        "Tier Points measure membership qualification progress and are calculated without the membership-tier earning multiplier.",
+                        "Redeeming Horizon Points does not reduce accumulated Tier Points or automatically lower your membership tier."
+                    ],
+                    "keywords": ["horizon points", "tier points", "difference", "qualification", "redeem"],
+                    "links": [
+                        {
+                            "label": "Membership tier information",
+                            "url": "membership-tiers.html"
+                        },
+                        {
+                            "label": "Points calculator",
+                            "url": "points-calculator.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "membership-06",
+                    "question": "How can I claim points for a completed flight?",
+                    "answer": [
+                        "Sign in to your Velora Horizon account and access the journeys section of your membership dashboard.",
+                        "Eligible claims require a confirmed demonstration booking, a completed scheduled flight segment and a passenger associated with your membership account.",
+                        "Points cannot be claimed twice for the same eligible passenger and flight segment."
+                    ],
+                    "keywords": ["claim", "missing points", "completed flight", "journey", "activity"],
+                    "links": [
+                        {
+                            "label": "Membership dashboard",
+                            "url": "dashboard.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "membership-07",
+                    "question": "How can I redeem my Horizon Points?",
+                    "answer": [
+                        "Visit the Rewards page and sign in to your demonstration membership account.",
+                        "Eligible members with sufficient available Horizon Points can redeem fictional reward vouchers. These vouchers have no monetary value and cannot be used for actual flights or services."
+                    ],
+                    "keywords": ["redeem", "rewards", "voucher", "points", "redemption"],
+                    "links": [
+                        {
+                            "label": "Explore Horizon rewards",
+                            "url": "rewards.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "membership-08",
+                    "question": "What should I do if I cannot access my Horizon account?",
+                    "answer": [
+                        "Check that you are using the correct demonstration membership number or email address and password.",
+                        "Membership accounts are stored locally in the browser where they were registered. They are not synchronised across devices.",
+                        "A real customer service password recovery system is not available."
+                    ],
+                    "keywords": ["login", "password", "forgot", "account", "sign in", "recovery"],
+                    "links": [
+                        {
+                            "label": "Sign in to Horizon",
+                            "url": "login.html"
+                        },
+                        {
+                            "label": "Privacy policy",
+                            "url": "privacy.html"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "general",
+            "name": "General Information",
+            "icon": "info",
+            "description": "Understand Velora Airways, its academic purpose, customer support and website privacy.",
+            "questions": [
+                {
+                    "id": "general-01",
+                    "question": "Is Velora Airways a real airline?",
+                    "answer": [
+                        "No. Velora Airways is a fictional commercial airline created for an academic website development project.",
+                        "Its flight schedules, fleet, corporate information, reservations, fares, membership programme and customer services are simulated for educational purposes."
+                    ],
+                    "keywords": ["real", "fictional", "airline", "academic", "simulation"],
+                    "links": [
+                        {
+                            "label": "About Velora Airways",
+                            "url": "about.html"
+                        },
+                        {
+                            "label": "Website disclaimer",
+                            "url": "disclaimer.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "general-02",
+                    "question": "Where is Velora Airways based?",
+                    "answer": [
+                        "Within its fictional corporate profile, Velora Airways is headquartered in Kuala Lumpur, Malaysia, with Kuala Lumpur International Airport as its primary hub.",
+                        "Its simulated route network connects 40 destinations across seven geographical regions, excluding the Kuala Lumpur hub."
+                    ],
+                    "keywords": ["headquarters", "hub", "malaysia", "kuala lumpur", "destinations"],
+                    "links": [
+                        {
+                            "label": "About our airline",
+                            "url": "about.html"
+                        },
+                        {
+                            "label": "Route network",
+                            "url": "route-network.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "general-03",
+                    "question": "How can I contact customer support?",
+                    "answer": [
+                        "Visit the Contact Us page to explore the demonstration customer enquiry form.",
+                        "The website does not operate an actual airline customer service centre. Demonstration enquiries are not sent to a real support team."
+                    ],
+                    "keywords": ["contact", "support", "customer service", "enquiry", "help"],
+                    "links": [
+                        {
+                            "label": "Contact us",
+                            "url": "contact.html"
+                        },
+                        {
+                            "label": "Help Centre",
+                            "url": "help.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "general-04",
+                    "question": "How can I provide feedback about the website?",
+                    "answer": [
+                        "Visit the Feedback page to explore the demonstration feedback submission process.",
+                        "You can provide fictional feedback concerning website usability, simulated airline services and the overall demonstration experience."
+                    ],
+                    "keywords": ["feedback", "suggestion", "complaint", "review", "compliment"],
+                    "links": [
+                        {
+                            "label": "Share your feedback",
+                            "url": "feedback.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "general-05",
+                    "question": "How is my information stored?",
+                    "answer": [
+                        "The demonstration website uses browser-based storage to maintain booking records, membership accounts and selected website preferences.",
+                        "These records are not synchronised through a central airline database. Clearing the website's browser storage may remove saved demonstration information.",
+                        "Please do not enter genuine sensitive personal information or reuse passwords from real accounts."
+                    ],
+                    "keywords": ["privacy", "data", "storage", "localstorage", "security", "information"],
+                    "links": [
+                        {
+                            "label": "Privacy policy",
+                            "url": "privacy.html"
+                        }
+                    ]
+                },
+                {
+                    "id": "general-06",
+                    "question": "Can I use a Velora Airways ticket or boarding pass for actual travel?",
+                    "answer": [
+                        "No. All tickets, booking confirmations, boarding passes and reward vouchers generated by this website are demonstration documents.",
+                        "They have no commercial or travel validity and cannot be used for airport access, flight boarding, financial transactions or actual airline services."
+                    ],
+                    "keywords": ["ticket", "boarding pass", "validity", "actual travel", "disclaimer"],
+                    "links": [
+                        {
+                            "label": "Website disclaimer",
+                            "url": "disclaimer.html"
+                        },
+                        {
+                            "label": "Terms of use",
+                            "url": "terms.html"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

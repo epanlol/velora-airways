@@ -1,0 +1,3516 @@
+[
+    {
+        "flightNumber": "VL101",
+        "pairedFlightNumber": "VL102",
+        "origin": "KUL",
+        "destination": "KCH",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "06:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 110,
+        "distanceKm": 970,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL102",
+        "pairedFlightNumber": "VL101",
+        "origin": "KCH",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 110,
+        "distanceKm": 970,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL101",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL103",
+        "pairedFlightNumber": "VL104",
+        "origin": "KUL",
+        "destination": "KCH",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "10:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 110,
+        "distanceKm": 970,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL104",
+        "pairedFlightNumber": "VL103",
+        "origin": "KCH",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 110,
+        "distanceKm": 970,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL103",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL105",
+        "pairedFlightNumber": "VL106",
+        "origin": "KUL",
+        "destination": "KCH",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "15:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 110,
+        "distanceKm": 970,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL106",
+        "pairedFlightNumber": "VL105",
+        "origin": "KCH",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 110,
+        "distanceKm": 970,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL105",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL107",
+        "pairedFlightNumber": "VL108",
+        "origin": "KUL",
+        "destination": "KCH",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "20:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 110,
+        "distanceKm": 970,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL108",
+        "pairedFlightNumber": "VL107",
+        "origin": "KCH",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 110,
+        "distanceKm": 970,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL107",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL111",
+        "pairedFlightNumber": "VL112",
+        "origin": "KUL",
+        "destination": "SBW",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "07:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 120,
+        "distanceKm": 1143,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL112",
+        "pairedFlightNumber": "VL111",
+        "origin": "SBW",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 120,
+        "distanceKm": 1143,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL111",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL113",
+        "pairedFlightNumber": "VL114",
+        "origin": "KUL",
+        "destination": "SBW",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "16:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 120,
+        "distanceKm": 1143,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL114",
+        "pairedFlightNumber": "VL113",
+        "origin": "SBW",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 120,
+        "distanceKm": 1143,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL113",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL121",
+        "pairedFlightNumber": "VL122",
+        "origin": "KUL",
+        "destination": "MYY",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "08:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 140,
+        "distanceKm": 1374,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL122",
+        "pairedFlightNumber": "VL121",
+        "origin": "MYY",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 140,
+        "distanceKm": 1374,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL121",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL123",
+        "pairedFlightNumber": "VL124",
+        "origin": "KUL",
+        "destination": "MYY",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "17:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 140,
+        "distanceKm": 1374,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL124",
+        "pairedFlightNumber": "VL123",
+        "origin": "MYY",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 140,
+        "distanceKm": 1374,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL123",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL131",
+        "pairedFlightNumber": "VL132",
+        "origin": "KUL",
+        "destination": "BTU",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "09:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 130,
+        "distanceKm": 1257,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL132",
+        "pairedFlightNumber": "VL131",
+        "origin": "BTU",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 130,
+        "distanceKm": 1257,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL131",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL141",
+        "pairedFlightNumber": "VL142",
+        "origin": "KUL",
+        "destination": "BKI",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "06:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 160,
+        "distanceKm": 1629,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL142",
+        "pairedFlightNumber": "VL141",
+        "origin": "BKI",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 160,
+        "distanceKm": 1629,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL141",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL143",
+        "pairedFlightNumber": "VL144",
+        "origin": "KUL",
+        "destination": "BKI",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "10:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 160,
+        "distanceKm": 1629,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL144",
+        "pairedFlightNumber": "VL143",
+        "origin": "BKI",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 160,
+        "distanceKm": 1629,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL143",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL145",
+        "pairedFlightNumber": "VL146",
+        "origin": "KUL",
+        "destination": "BKI",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "14:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 160,
+        "distanceKm": 1629,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL146",
+        "pairedFlightNumber": "VL145",
+        "origin": "BKI",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 160,
+        "distanceKm": 1629,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL145",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL147",
+        "pairedFlightNumber": "VL148",
+        "origin": "KUL",
+        "destination": "BKI",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "19:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 160,
+        "distanceKm": 1629,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL148",
+        "pairedFlightNumber": "VL147",
+        "origin": "BKI",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 160,
+        "distanceKm": 1629,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL147",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL151",
+        "pairedFlightNumber": "VL152",
+        "origin": "KUL",
+        "destination": "SDK",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "08:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuching",
+        "durationMinutes": 175,
+        "distanceKm": 1846,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL152",
+        "pairedFlightNumber": "VL151",
+        "origin": "SDK",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuching",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 175,
+        "distanceKm": 1846,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL151",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL161",
+        "pairedFlightNumber": "VL162",
+        "origin": "KUL",
+        "destination": "PEN",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "07:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 60,
+        "distanceKm": 325,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL162",
+        "pairedFlightNumber": "VL161",
+        "origin": "PEN",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 60,
+        "distanceKm": 325,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL161",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL163",
+        "pairedFlightNumber": "VL164",
+        "origin": "KUL",
+        "destination": "PEN",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "11:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 60,
+        "distanceKm": 325,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL164",
+        "pairedFlightNumber": "VL163",
+        "origin": "PEN",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 60,
+        "distanceKm": 325,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL163",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL165",
+        "pairedFlightNumber": "VL166",
+        "origin": "KUL",
+        "destination": "PEN",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "15:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 60,
+        "distanceKm": 325,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL166",
+        "pairedFlightNumber": "VL165",
+        "origin": "PEN",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 60,
+        "distanceKm": 325,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL165",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL167",
+        "pairedFlightNumber": "VL168",
+        "origin": "KUL",
+        "destination": "PEN",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "19:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 60,
+        "distanceKm": 325,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL168",
+        "pairedFlightNumber": "VL167",
+        "origin": "PEN",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 60,
+        "distanceKm": 325,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL167",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL171",
+        "pairedFlightNumber": "VL172",
+        "origin": "KUL",
+        "destination": "LGK",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "09:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 65,
+        "distanceKm": 455,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL172",
+        "pairedFlightNumber": "VL171",
+        "origin": "LGK",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 65,
+        "distanceKm": 455,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL171",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL173",
+        "pairedFlightNumber": "VL174",
+        "origin": "KUL",
+        "destination": "LGK",
+        "region": "Domestic",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "16:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 65,
+        "distanceKm": 455,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL174",
+        "pairedFlightNumber": "VL173",
+        "origin": "LGK",
+        "destination": "KUL",
+        "region": "Domestic",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 65,
+        "distanceKm": 455,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL173",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL201",
+        "pairedFlightNumber": "VL202",
+        "origin": "KUL",
+        "destination": "SIN",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "07:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Singapore",
+        "durationMinutes": 65,
+        "distanceKm": 296,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL202",
+        "pairedFlightNumber": "VL201",
+        "origin": "SIN",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Singapore",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 65,
+        "distanceKm": 296,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL201",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL203",
+        "pairedFlightNumber": "VL204",
+        "origin": "KUL",
+        "destination": "SIN",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "12:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Singapore",
+        "durationMinutes": 65,
+        "distanceKm": 296,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL204",
+        "pairedFlightNumber": "VL203",
+        "origin": "SIN",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Singapore",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 65,
+        "distanceKm": 296,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL203",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL205",
+        "pairedFlightNumber": "VL206",
+        "origin": "KUL",
+        "destination": "SIN",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "18:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Singapore",
+        "durationMinutes": 65,
+        "distanceKm": 296,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL206",
+        "pairedFlightNumber": "VL205",
+        "origin": "SIN",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Singapore",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 65,
+        "distanceKm": 296,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL205",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL211",
+        "pairedFlightNumber": "VL212",
+        "origin": "KUL",
+        "destination": "BKK",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "09:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Bangkok",
+        "durationMinutes": 130,
+        "distanceKm": 1222,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL212",
+        "pairedFlightNumber": "VL211",
+        "origin": "BKK",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Bangkok",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 130,
+        "distanceKm": 1222,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL211",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL213",
+        "pairedFlightNumber": "VL214",
+        "origin": "KUL",
+        "destination": "BKK",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "17:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Bangkok",
+        "durationMinutes": 130,
+        "distanceKm": 1222,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL214",
+        "pairedFlightNumber": "VL213",
+        "origin": "BKK",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Bangkok",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 130,
+        "distanceKm": 1222,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL213",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL221",
+        "pairedFlightNumber": "VL222",
+        "origin": "KUL",
+        "destination": "HKT",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "10:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Bangkok",
+        "durationMinutes": 90,
+        "distanceKm": 705,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL222",
+        "pairedFlightNumber": "VL221",
+        "origin": "HKT",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Bangkok",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 90,
+        "distanceKm": 705,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL221",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL231",
+        "pairedFlightNumber": "VL232",
+        "origin": "KUL",
+        "destination": "CGK",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "08:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Jakarta",
+        "durationMinutes": 125,
+        "distanceKm": 1129,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL232",
+        "pairedFlightNumber": "VL231",
+        "origin": "CGK",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Jakarta",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 125,
+        "distanceKm": 1129,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL231",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL233",
+        "pairedFlightNumber": "VL234",
+        "origin": "KUL",
+        "destination": "CGK",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "16:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Jakarta",
+        "durationMinutes": 125,
+        "distanceKm": 1129,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL234",
+        "pairedFlightNumber": "VL233",
+        "origin": "CGK",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Jakarta",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 125,
+        "distanceKm": 1129,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL233",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL241",
+        "pairedFlightNumber": "VL242",
+        "origin": "KUL",
+        "destination": "DPS",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "09:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Makassar",
+        "durationMinutes": 185,
+        "distanceKm": 1964,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL242",
+        "pairedFlightNumber": "VL241",
+        "origin": "DPS",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Makassar",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 185,
+        "distanceKm": 1964,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL241",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL243",
+        "pairedFlightNumber": "VL244",
+        "origin": "KUL",
+        "destination": "DPS",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "18:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Makassar",
+        "durationMinutes": 185,
+        "distanceKm": 1964,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL244",
+        "pairedFlightNumber": "VL243",
+        "origin": "DPS",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Makassar",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 185,
+        "distanceKm": 1964,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL243",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL251",
+        "pairedFlightNumber": "VL252",
+        "origin": "KUL",
+        "destination": "MNL",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "10:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Manila",
+        "durationMinutes": 240,
+        "distanceKm": 2490,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL252",
+        "pairedFlightNumber": "VL251",
+        "origin": "MNL",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Manila",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 240,
+        "distanceKm": 2490,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL251",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL261",
+        "pairedFlightNumber": "VL262",
+        "origin": "KUL",
+        "destination": "HAN",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "08:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Ho_Chi_Minh",
+        "durationMinutes": 205,
+        "distanceKm": 2102,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL262",
+        "pairedFlightNumber": "VL261",
+        "origin": "HAN",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Ho_Chi_Minh",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 205,
+        "distanceKm": 2102,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL261",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL271",
+        "pairedFlightNumber": "VL272",
+        "origin": "KUL",
+        "destination": "SGN",
+        "region": "Southeast Asia",
+        "direction": "outbound",
+        "aircraftId": "b737-max8",
+        "departureTime": "14:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Ho_Chi_Minh",
+        "durationMinutes": 125,
+        "distanceKm": 1050,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL272",
+        "pairedFlightNumber": "VL271",
+        "origin": "SGN",
+        "destination": "KUL",
+        "region": "Southeast Asia",
+        "direction": "inbound",
+        "aircraftId": "b737-max8",
+        "departureTime": null,
+        "departureTimezone": "Asia/Ho_Chi_Minh",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 125,
+        "distanceKm": 1050,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL271",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 166,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL301",
+        "pairedFlightNumber": "VL302",
+        "origin": "KUL",
+        "destination": "NRT",
+        "region": "East Asia",
+        "direction": "outbound",
+        "aircraftId": "a350-1000",
+        "departureTime": "12:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Tokyo",
+        "durationMinutes": 430,
+        "distanceKm": 5410,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "first",
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 358,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL302",
+        "pairedFlightNumber": "VL301",
+        "origin": "NRT",
+        "destination": "KUL",
+        "region": "East Asia",
+        "direction": "inbound",
+        "aircraftId": "a350-1000",
+        "departureTime": null,
+        "departureTimezone": "Asia/Tokyo",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 470,
+        "distanceKm": 5410,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL301",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "first",
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 358,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL303",
+        "pairedFlightNumber": "VL304",
+        "origin": "KUL",
+        "destination": "NRT",
+        "region": "East Asia",
+        "direction": "outbound",
+        "aircraftId": "b787-9",
+        "departureTime": "23:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Tokyo",
+        "durationMinutes": 430,
+        "distanceKm": 5410,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 274,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL304",
+        "pairedFlightNumber": "VL303",
+        "origin": "NRT",
+        "destination": "KUL",
+        "region": "East Asia",
+        "direction": "inbound",
+        "aircraftId": "b787-9",
+        "departureTime": null,
+        "departureTimezone": "Asia/Tokyo",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 470,
+        "distanceKm": 5410,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL303",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 274,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL311",
+        "pairedFlightNumber": "VL312",
+        "origin": "KUL",
+        "destination": "KIX",
+        "region": "East Asia",
+        "direction": "outbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": "22:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Tokyo",
+        "durationMinutes": 400,
+        "distanceKm": 4943,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL312",
+        "pairedFlightNumber": "VL311",
+        "origin": "KIX",
+        "destination": "KUL",
+        "region": "East Asia",
+        "direction": "inbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Tokyo",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 430,
+        "distanceKm": 4943,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL311",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL321",
+        "pairedFlightNumber": "VL322",
+        "origin": "KUL",
+        "destination": "ICN",
+        "region": "East Asia",
+        "direction": "outbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": "09:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Seoul",
+        "durationMinutes": 390,
+        "distanceKm": 4611,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL322",
+        "pairedFlightNumber": "VL321",
+        "origin": "ICN",
+        "destination": "KUL",
+        "region": "East Asia",
+        "direction": "inbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Seoul",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 410,
+        "distanceKm": 4611,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL321",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL323",
+        "pairedFlightNumber": "VL324",
+        "origin": "KUL",
+        "destination": "ICN",
+        "region": "East Asia",
+        "direction": "outbound",
+        "aircraftId": "b787-9",
+        "departureTime": "23:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Seoul",
+        "durationMinutes": 390,
+        "distanceKm": 4611,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 274,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL324",
+        "pairedFlightNumber": "VL323",
+        "origin": "ICN",
+        "destination": "KUL",
+        "region": "East Asia",
+        "direction": "inbound",
+        "aircraftId": "b787-9",
+        "departureTime": null,
+        "departureTimezone": "Asia/Seoul",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 410,
+        "distanceKm": 4611,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL323",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 274,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL331",
+        "pairedFlightNumber": "VL332",
+        "origin": "KUL",
+        "destination": "PEK",
+        "region": "East Asia",
+        "direction": "outbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": "18:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Shanghai",
+        "durationMinutes": 385,
+        "distanceKm": 4414,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL332",
+        "pairedFlightNumber": "VL331",
+        "origin": "PEK",
+        "destination": "KUL",
+        "region": "East Asia",
+        "direction": "inbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Shanghai",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 400,
+        "distanceKm": 4414,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL331",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL341",
+        "pairedFlightNumber": "VL342",
+        "origin": "KUL",
+        "destination": "PVG",
+        "region": "East Asia",
+        "direction": "outbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": "10:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Shanghai",
+        "durationMinutes": 335,
+        "distanceKm": 3797,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL342",
+        "pairedFlightNumber": "VL341",
+        "origin": "PVG",
+        "destination": "KUL",
+        "region": "East Asia",
+        "direction": "inbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Shanghai",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 355,
+        "distanceKm": 3797,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL341",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL351",
+        "pairedFlightNumber": "VL352",
+        "origin": "KUL",
+        "destination": "CAN",
+        "region": "East Asia",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "08:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Shanghai",
+        "durationMinutes": 250,
+        "distanceKm": 2613,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL352",
+        "pairedFlightNumber": "VL351",
+        "origin": "CAN",
+        "destination": "KUL",
+        "region": "East Asia",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Shanghai",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 260,
+        "distanceKm": 2613,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL351",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL361",
+        "pairedFlightNumber": "VL362",
+        "origin": "KUL",
+        "destination": "HKG",
+        "region": "East Asia",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "10:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Hong_Kong",
+        "durationMinutes": 240,
+        "distanceKm": 2543,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL362",
+        "pairedFlightNumber": "VL361",
+        "origin": "HKG",
+        "destination": "KUL",
+        "region": "East Asia",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Hong_Kong",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 250,
+        "distanceKm": 2543,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL361",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL363",
+        "pairedFlightNumber": "VL364",
+        "origin": "KUL",
+        "destination": "HKG",
+        "region": "East Asia",
+        "direction": "outbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": "19:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Hong_Kong",
+        "durationMinutes": 240,
+        "distanceKm": 2543,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL364",
+        "pairedFlightNumber": "VL363",
+        "origin": "HKG",
+        "destination": "KUL",
+        "region": "East Asia",
+        "direction": "inbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Hong_Kong",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 250,
+        "distanceKm": 2543,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL363",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL371",
+        "pairedFlightNumber": "VL372",
+        "origin": "KUL",
+        "destination": "TPE",
+        "region": "East Asia",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "14:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Taipei",
+        "durationMinutes": 285,
+        "distanceKm": 3246,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL372",
+        "pairedFlightNumber": "VL371",
+        "origin": "TPE",
+        "destination": "KUL",
+        "region": "East Asia",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Taipei",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 300,
+        "distanceKm": 3246,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL371",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL401",
+        "pairedFlightNumber": "VL402",
+        "origin": "KUL",
+        "destination": "DEL",
+        "region": "South Asia",
+        "direction": "outbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": "18:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kolkata",
+        "durationMinutes": 340,
+        "distanceKm": 3876,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL402",
+        "pairedFlightNumber": "VL401",
+        "origin": "DEL",
+        "destination": "KUL",
+        "region": "South Asia",
+        "direction": "inbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kolkata",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 330,
+        "distanceKm": 3876,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL401",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL411",
+        "pairedFlightNumber": "VL412",
+        "origin": "KUL",
+        "destination": "BOM",
+        "region": "South Asia",
+        "direction": "outbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": "19:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kolkata",
+        "durationMinutes": 325,
+        "distanceKm": 3625,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL412",
+        "pairedFlightNumber": "VL411",
+        "origin": "BOM",
+        "destination": "KUL",
+        "region": "South Asia",
+        "direction": "inbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kolkata",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 315,
+        "distanceKm": 3625,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL411",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL421",
+        "pairedFlightNumber": "VL422",
+        "origin": "KUL",
+        "destination": "MAA",
+        "region": "South Asia",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "08:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Kolkata",
+        "durationMinutes": 235,
+        "distanceKm": 2629,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL422",
+        "pairedFlightNumber": "VL421",
+        "origin": "MAA",
+        "destination": "KUL",
+        "region": "South Asia",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Kolkata",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 240,
+        "distanceKm": 2629,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL421",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL431",
+        "pairedFlightNumber": "VL432",
+        "origin": "KUL",
+        "destination": "MLE",
+        "region": "South Asia",
+        "direction": "outbound",
+        "aircraftId": "a321neo",
+        "departureTime": "10:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Indian/Maldives",
+        "durationMinutes": 260,
+        "distanceKm": 3132,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL432",
+        "pairedFlightNumber": "VL431",
+        "origin": "MLE",
+        "destination": "KUL",
+        "region": "South Asia",
+        "direction": "inbound",
+        "aircraftId": "a321neo",
+        "departureTime": null,
+        "departureTimezone": "Indian/Maldives",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 270,
+        "distanceKm": 3132,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL431",
+            "turnaroundMinutes": 45
+        },
+        "availableCabins": [
+            "business",
+            "economy"
+        ],
+        "totalSeats": 200,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL501",
+        "pairedFlightNumber": "VL502",
+        "origin": "KUL",
+        "destination": "DXB",
+        "region": "Middle East",
+        "direction": "outbound",
+        "aircraftId": "b777-300er",
+        "departureTime": "10:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Dubai",
+        "durationMinutes": 430,
+        "distanceKm": 5549,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 350,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL502",
+        "pairedFlightNumber": "VL501",
+        "origin": "DXB",
+        "destination": "KUL",
+        "region": "Middle East",
+        "direction": "inbound",
+        "aircraftId": "b777-300er",
+        "departureTime": null,
+        "departureTimezone": "Asia/Dubai",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 415,
+        "distanceKm": 5549,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL501",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 350,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL511",
+        "pairedFlightNumber": "VL512",
+        "origin": "KUL",
+        "destination": "DOH",
+        "region": "Middle East",
+        "direction": "outbound",
+        "aircraftId": "b787-9",
+        "departureTime": "20:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Qatar",
+        "durationMinutes": 460,
+        "distanceKm": 5909,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 274,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL512",
+        "pairedFlightNumber": "VL511",
+        "origin": "DOH",
+        "destination": "KUL",
+        "region": "Middle East",
+        "direction": "inbound",
+        "aircraftId": "b787-9",
+        "departureTime": null,
+        "departureTimezone": "Asia/Qatar",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 440,
+        "distanceKm": 5909,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL511",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 274,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL521",
+        "pairedFlightNumber": "VL522",
+        "origin": "KUL",
+        "destination": "JED",
+        "region": "Middle East",
+        "direction": "outbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": "15:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Asia/Riyadh",
+        "durationMinutes": 540,
+        "distanceKm": 7066,
+        "operatingDays": [
+            1,
+            3,
+            5,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL522",
+        "pairedFlightNumber": "VL521",
+        "origin": "JED",
+        "destination": "KUL",
+        "region": "Middle East",
+        "direction": "inbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": null,
+        "departureTimezone": "Asia/Riyadh",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 510,
+        "distanceKm": 7066,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL521",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL531",
+        "pairedFlightNumber": "VL532",
+        "origin": "KUL",
+        "destination": "IST",
+        "region": "Middle East",
+        "direction": "outbound",
+        "aircraftId": "b787-9",
+        "departureTime": "23:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Europe/Istanbul",
+        "durationMinutes": 660,
+        "distanceKm": 8387,
+        "operatingDays": [
+            1,
+            3,
+            5,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 274,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL532",
+        "pairedFlightNumber": "VL531",
+        "origin": "IST",
+        "destination": "KUL",
+        "region": "Middle East",
+        "direction": "inbound",
+        "aircraftId": "b787-9",
+        "departureTime": null,
+        "departureTimezone": "Europe/Istanbul",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 620,
+        "distanceKm": 8387,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL531",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 274,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL601",
+        "pairedFlightNumber": "VL602",
+        "origin": "KUL",
+        "destination": "SYD",
+        "region": "Oceania",
+        "direction": "outbound",
+        "aircraftId": "a350-1000",
+        "departureTime": "22:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Australia/Sydney",
+        "durationMinutes": 490,
+        "distanceKm": 6585,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "first",
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 358,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL602",
+        "pairedFlightNumber": "VL601",
+        "origin": "SYD",
+        "destination": "KUL",
+        "region": "Oceania",
+        "direction": "inbound",
+        "aircraftId": "a350-1000",
+        "departureTime": null,
+        "departureTimezone": "Australia/Sydney",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 525,
+        "distanceKm": 6585,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL601",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "first",
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 358,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL611",
+        "pairedFlightNumber": "VL612",
+        "origin": "KUL",
+        "destination": "MEL",
+        "region": "Oceania",
+        "direction": "outbound",
+        "aircraftId": "b787-9",
+        "departureTime": "21:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Australia/Melbourne",
+        "durationMinutes": 475,
+        "distanceKm": 6315,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 274,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL612",
+        "pairedFlightNumber": "VL611",
+        "origin": "MEL",
+        "destination": "KUL",
+        "region": "Oceania",
+        "direction": "inbound",
+        "aircraftId": "b787-9",
+        "departureTime": null,
+        "departureTimezone": "Australia/Melbourne",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 510,
+        "distanceKm": 6315,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL611",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 274,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL621",
+        "pairedFlightNumber": "VL622",
+        "origin": "KUL",
+        "destination": "PER",
+        "region": "Oceania",
+        "direction": "outbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": "09:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Australia/Perth",
+        "durationMinutes": 345,
+        "distanceKm": 4140,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL622",
+        "pairedFlightNumber": "VL621",
+        "origin": "PER",
+        "destination": "KUL",
+        "region": "Oceania",
+        "direction": "inbound",
+        "aircraftId": "a330-900neo",
+        "departureTime": null,
+        "departureTimezone": "Australia/Perth",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 350,
+        "distanceKm": 4140,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL621",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 284,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL631",
+        "pairedFlightNumber": "VL632",
+        "origin": "KUL",
+        "destination": "AKL",
+        "region": "Oceania",
+        "direction": "outbound",
+        "aircraftId": "a350-1000",
+        "departureTime": "21:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Pacific/Auckland",
+        "durationMinutes": 630,
+        "distanceKm": 8703,
+        "operatingDays": [
+            2,
+            4,
+            6
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "first",
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 358,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL632",
+        "pairedFlightNumber": "VL631",
+        "origin": "AKL",
+        "destination": "KUL",
+        "region": "Oceania",
+        "direction": "inbound",
+        "aircraftId": "a350-1000",
+        "departureTime": null,
+        "departureTimezone": "Pacific/Auckland",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 660,
+        "distanceKm": 8703,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL631",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "first",
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 358,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL701",
+        "pairedFlightNumber": "VL702",
+        "origin": "KUL",
+        "destination": "LHR",
+        "region": "Europe",
+        "direction": "outbound",
+        "aircraftId": "a350-1000",
+        "departureTime": "23:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Europe/London",
+        "durationMinutes": 810,
+        "distanceKm": 10605,
+        "operatingDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "first",
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 358,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL702",
+        "pairedFlightNumber": "VL701",
+        "origin": "LHR",
+        "destination": "KUL",
+        "region": "Europe",
+        "direction": "inbound",
+        "aircraftId": "a350-1000",
+        "departureTime": null,
+        "departureTimezone": "Europe/London",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 780,
+        "distanceKm": 10605,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL701",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "first",
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 358,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL711",
+        "pairedFlightNumber": "VL712",
+        "origin": "KUL",
+        "destination": "CDG",
+        "region": "Europe",
+        "direction": "outbound",
+        "aircraftId": "b777-300er",
+        "departureTime": "23:00",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Europe/Paris",
+        "durationMinutes": 795,
+        "distanceKm": 10442,
+        "operatingDays": [
+            1,
+            3,
+            5,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 350,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL712",
+        "pairedFlightNumber": "VL711",
+        "origin": "CDG",
+        "destination": "KUL",
+        "region": "Europe",
+        "direction": "inbound",
+        "aircraftId": "b777-300er",
+        "departureTime": null,
+        "departureTimezone": "Europe/Paris",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 765,
+        "distanceKm": 10442,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL711",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 350,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL721",
+        "pairedFlightNumber": "VL722",
+        "origin": "KUL",
+        "destination": "FRA",
+        "region": "Europe",
+        "direction": "outbound",
+        "aircraftId": "b787-9",
+        "departureTime": "22:30",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Europe/Berlin",
+        "durationMinutes": 780,
+        "distanceKm": 9998,
+        "operatingDays": [
+            2,
+            4,
+            6
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 274,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL722",
+        "pairedFlightNumber": "VL721",
+        "origin": "FRA",
+        "destination": "KUL",
+        "region": "Europe",
+        "direction": "inbound",
+        "aircraftId": "b787-9",
+        "departureTime": null,
+        "departureTimezone": "Europe/Berlin",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 750,
+        "distanceKm": 9998,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL721",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 274,
+        "terminal": null,
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL731",
+        "pairedFlightNumber": "VL732",
+        "origin": "KUL",
+        "destination": "AMS",
+        "region": "Europe",
+        "direction": "outbound",
+        "aircraftId": "a350-1000",
+        "departureTime": "23:45",
+        "departureTimezone": "Asia/Kuala_Lumpur",
+        "arrivalTimezone": "Europe/Amsterdam",
+        "durationMinutes": 795,
+        "distanceKm": 10237,
+        "operatingDays": [
+            1,
+            3,
+            5,
+            7
+        ],
+        "scheduleType": "fixed",
+        "availableCabins": [
+            "first",
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 358,
+        "terminal": "Terminal 1",
+        "mealIncluded": true
+    },
+    {
+        "flightNumber": "VL732",
+        "pairedFlightNumber": "VL731",
+        "origin": "AMS",
+        "destination": "KUL",
+        "region": "Europe",
+        "direction": "inbound",
+        "aircraftId": "a350-1000",
+        "departureTime": null,
+        "departureTimezone": "Europe/Amsterdam",
+        "arrivalTimezone": "Asia/Kuala_Lumpur",
+        "durationMinutes": 765,
+        "distanceKm": 10237,
+        "operatingDays": null,
+        "scheduleType": "paired-return",
+        "departureRule": {
+            "afterFlight": "VL731",
+            "turnaroundMinutes": 120
+        },
+        "availableCabins": [
+            "first",
+            "business",
+            "premium-economy",
+            "economy"
+        ],
+        "totalSeats": 358,
+        "terminal": null,
+        "mealIncluded": true
+    }
+]

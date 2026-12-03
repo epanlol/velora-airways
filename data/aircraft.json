@@ -1,0 +1,282 @@
+
+[
+    {
+        "id": "b737-max8",
+        "manufacturer": "Boeing",
+        "model": "737 MAX 8",
+        "name": "Boeing 737 MAX 8",
+        "icao": "B38M",
+        "fleetCount": 14,
+        "aircraftType": "narrow-body",
+        "engines": "CFM International LEAP-1B",
+        "rangeKm": 6570,
+        "cruiseSpeedKmh": 839,
+        "totalSeats": 166,
+        "flagship": false,
+        "image": "assets/images/aircraft/b737-max8.webp",
+        "description": "A modern and efficient aircraft serving domestic and regional destinations across the Velora Airways network.",
+        "cabins": [
+            {
+                "id": "business",
+                "name": "Business Class",
+                "seats": 16,
+                "layout": "2-2",
+                "seatGroups": ["AC", "DF"],
+                "startRow": 1,
+                "endRow": 4,
+                "seatType": "recliner"
+            },
+            {
+                "id": "economy",
+                "name": "Economy Class",
+                "seats": 150,
+                "layout": "3-3",
+                "seatGroups": ["ABC", "DEF"],
+                "startRow": 10,
+                "endRow": 34,
+                "seatType": "standard"
+            }
+        ]
+    },
+    {
+        "id": "a321neo",
+        "manufacturer": "Airbus",
+        "model": "A321neo",
+        "name": "Airbus A321neo",
+        "icao": "A21N",
+        "fleetCount": 10,
+        "aircraftType": "narrow-body",
+        "engines": "CFM International LEAP-1A",
+        "rangeKm": 7400,
+        "cruiseSpeedKmh": 833,
+        "totalSeats": 200,
+        "flagship": false,
+        "image": "assets/images/aircraft/a321neo.webp",
+        "description": "Designed for high-demand domestic and regional services, offering enhanced passenger comfort and modern cabin facilities.",
+        "cabins": [
+            {
+                "id": "business",
+                "name": "Business Class",
+                "seats": 20,
+                "layout": "2-2",
+                "seatGroups": ["AC", "DF"],
+                "startRow": 1,
+                "endRow": 5,
+                "seatType": "recliner"
+            },
+            {
+                "id": "economy",
+                "name": "Economy Class",
+                "seats": 180,
+                "layout": "3-3",
+                "seatGroups": ["ABC", "DEF"],
+                "startRow": 10,
+                "endRow": 39,
+                "seatType": "standard"
+            }
+        ]
+    },
+    {
+        "id": "a330-900neo",
+        "manufacturer": "Airbus",
+        "model": "A330-900neo",
+        "name": "Airbus A330-900neo",
+        "icao": "A339",
+        "fleetCount": 8,
+        "aircraftType": "wide-body",
+        "engines": "Rolls-Royce Trent 7000",
+        "rangeKm": 13334,
+        "cruiseSpeedKmh": 871,
+        "totalSeats": 284,
+        "flagship": false,
+        "image": "assets/images/aircraft/a330-900neo.webp",
+        "description": "A versatile wide-body aircraft offering three cabin classes on medium and long-haul international journeys.",
+        "cabins": [
+            {
+                "id": "business",
+                "name": "Business Class",
+                "seats": 32,
+                "layout": "1-2-1",
+                "seatGroups": ["A", "DG", "K"],
+                "startRow": 1,
+                "endRow": 8,
+                "seatType": "lie-flat"
+            },
+            {
+                "id": "premium-economy",
+                "name": "Premium Economy",
+                "seats": 28,
+                "layout": "2-3-2",
+                "seatGroups": ["AC", "DEG", "HK"],
+                "startRow": 10,
+                "endRow": 13,
+                "seatType": "premium-recliner"
+            },
+            {
+                "id": "economy",
+                "name": "Economy Class",
+                "seats": 224,
+                "layout": "2-4-2",
+                "seatGroups": ["AC", "DEFG", "HK"],
+                "startRow": 20,
+                "endRow": 47,
+                "seatType": "standard"
+            }
+        ]
+    },
+    {
+        "id": "b787-9",
+        "manufacturer": "Boeing",
+        "model": "787-9 Dreamliner",
+        "name": "Boeing 787-9 Dreamliner",
+        "icao": "B789",
+        "fleetCount": 6,
+        "aircraftType": "wide-body",
+        "engines": "General Electric GEnx-1B",
+        "rangeKm": 14010,
+        "cruiseSpeedKmh": 903,
+        "totalSeats": 274,
+        "flagship": false,
+        "image": "assets/images/aircraft/b787-9.webp",
+        "description": "A next-generation long-haul aircraft featuring spacious cabins, large windows and modern passenger amenities.",
+        "cabins": [
+            {
+                "id": "business",
+                "name": "Business Class",
+                "seats": 30,
+                "layout": "1-2-1",
+                "seatGroups": ["A", "DG", "K"],
+                "startRow": 1,
+                "endRow": 8,
+                "excludedSeats": ["8D", "8G"],
+                "seatType": "lie-flat"
+            },
+            {
+                "id": "premium-economy",
+                "name": "Premium Economy",
+                "seats": 28,
+                "layout": "2-3-2",
+                "seatGroups": ["AC", "DEG", "HK"],
+                "startRow": 10,
+                "endRow": 13,
+                "seatType": "premium-recliner"
+            },
+            {
+                "id": "economy",
+                "name": "Economy Class",
+                "seats": 216,
+                "layout": "3-3-3",
+                "seatGroups": ["ABC", "DEG", "HJK"],
+                "startRow": 20,
+                "endRow": 43,
+                "seatType": "standard"
+            }
+        ]
+    },
+    {
+        "id": "b777-300er",
+        "manufacturer": "Boeing",
+        "model": "777-300ER",
+        "name": "Boeing 777-300ER",
+        "icao": "B77W",
+        "fleetCount": 4,
+        "aircraftType": "wide-body",
+        "engines": "General Electric GE90-115B",
+        "rangeKm": 13650,
+        "cruiseSpeedKmh": 892,
+        "totalSeats": 350,
+        "flagship": false,
+        "image": "assets/images/aircraft/b777-300er.webp",
+        "description": "A high-capacity long-haul aircraft connecting Kuala Lumpur with major international destinations.",
+        "cabins": [
+            {
+                "id": "business",
+                "name": "Business Class",
+                "seats": 48,
+                "layout": "1-2-1",
+                "seatGroups": ["A", "DG", "K"],
+                "startRow": 1,
+                "endRow": 12,
+                "seatType": "lie-flat"
+            },
+            {
+                "id": "premium-economy",
+                "name": "Premium Economy",
+                "seats": 32,
+                "layout": "2-4-2",
+                "seatGroups": ["AC", "DEFG", "HK"],
+                "startRow": 15,
+                "endRow": 18,
+                "seatType": "premium-recliner"
+            },
+            {
+                "id": "economy",
+                "name": "Economy Class",
+                "seats": 270,
+                "layout": "3-4-3",
+                "seatGroups": ["ABC", "DEFG", "HJK"],
+                "startRow": 25,
+                "endRow": 51,
+                "seatType": "standard"
+            }
+        ]
+    },
+    {
+        "id": "a350-1000",
+        "manufacturer": "Airbus",
+        "model": "A350-1000",
+        "name": "Airbus A350-1000",
+        "icao": "A35K",
+        "fleetCount": 6,
+        "aircraftType": "wide-body",
+        "engines": "Rolls-Royce Trent XWB-97",
+        "rangeKm": 16100,
+        "cruiseSpeedKmh": 903,
+        "totalSeats": 358,
+        "flagship": true,
+        "image": "assets/images/aircraft/a350-1000.webp",
+        "description": "The flagship of Velora Airways, featuring four distinctive cabin classes and our exclusive First Class private suites.",
+        "cabins": [
+            {
+                "id": "first",
+                "name": "First Class",
+                "seats": 8,
+                "layout": "1-2-1",
+                "seatGroups": ["A", "DG", "K"],
+                "startRow": 1,
+                "endRow": 2,
+                "seatType": "private-suite"
+            },
+            {
+                "id": "business",
+                "name": "Business Class",
+                "seats": 48,
+                "layout": "1-2-1",
+                "seatGroups": ["A", "DG", "K"],
+                "startRow": 5,
+                "endRow": 16,
+                "seatType": "lie-flat"
+            },
+            {
+                "id": "premium-economy",
+                "name": "Premium Economy",
+                "seats": 32,
+                "layout": "2-4-2",
+                "seatGroups": ["AC", "DEFG", "HK"],
+                "startRow": 20,
+                "endRow": 23,
+                "seatType": "premium-recliner"
+            },
+            {
+                "id": "economy",
+                "name": "Economy Class",
+                "seats": 270,
+                "layout": "3-3-3",
+                "seatGroups": ["ABC", "DEG", "HJK"],
+                "startRow": 30,
+                "endRow": 59,
+                "seatType": "standard"
+            }
+        ]
+    }
+]

@@ -1,0 +1,1123 @@
+
+{
+    "KCH": {
+        "tagline": "Discover the cultural heart of Sarawak.",
+        "introduction": "Nestled along the Sarawak River, Kuching welcomes visitors with its rich cultural heritage, natural beauty and distinctive local cuisine.",
+        "description": [
+            "Explore historic streets, traditional markets and the scenic waterfront while experiencing the warmth of Sarawakian hospitality.",
+            "Beyond the city, discover tropical rainforests, remarkable wildlife and the diverse traditions of Borneo."
+        ],
+        "currency": "MYR — Malaysian Ringgit",
+        "language": "Malay, English",
+        "bestTime": "April to September generally offers drier conditions for outdoor activities and nature excursions.",
+        "highlights": [
+            {
+                "category": "City and heritage",
+                "title": "Kuching Waterfront",
+                "description": "Enjoy riverside walks, historic architecture and views of the Darul Hana Bridge."
+            },
+            {
+                "category": "Nature and wildlife",
+                "title": "Semenggoh Wildlife Centre",
+                "description": "Discover orangutan conservation efforts and observe wildlife in a natural forest setting."
+            },
+            {
+                "category": "Culture",
+                "title": "Sarawak Cultural Village",
+                "description": "Experience the traditional architecture, music and customs of Sarawak's diverse communities."
+            }
+        ]
+    },
+    "SBW": {
+        "tagline": "Experience authentic riverside life in central Sarawak.",
+        "introduction": "Situated beside the mighty Rajang River, Sibu offers a distinctive blend of Chinese heritage, riverside traditions and local flavours.",
+        "description": [
+            "Discover bustling markets, historic temples and a welcoming community shaped by generations of river trade.",
+            "Sibu also serves as a gateway to the cultural and natural attractions of central Sarawak."
+        ],
+        "currency": "MYR — Malaysian Ringgit",
+        "language": "Malay, English, Mandarin",
+        "bestTime": "April to September is generally suitable for sightseeing and outdoor exploration.",
+        "highlights": [
+            {
+                "category": "Food and shopping",
+                "title": "Sibu Central Market",
+                "description": "Explore a lively marketplace filled with fresh produce, local delicacies and traditional ingredients."
+            },
+            {
+                "category": "Heritage",
+                "title": "Tua Pek Kong Temple",
+                "description": "Discover a historic Chinese temple overlooking the Rajang River."
+            },
+            {
+                "category": "Local cuisine",
+                "title": "Sibu Food Trail",
+                "description": "Sample local favourites including kampua noodles, kompia and traditional Foochow dishes."
+            }
+        ]
+    },
+    "MYY": {
+        "tagline": "Where coastal adventures meet the wonders of Borneo.",
+        "introduction": "Miri combines a relaxed coastal atmosphere with extraordinary natural attractions and a fascinating petroleum heritage.",
+        "description": [
+            "Enjoy scenic beaches, local restaurants and panoramic views of the city from Canada Hill.",
+            "The surrounding region offers opportunities to explore caves, rainforests and protected natural landscapes."
+        ],
+        "currency": "MYR — Malaysian Ringgit",
+        "language": "Malay, English",
+        "bestTime": "March to September generally provides favourable conditions for outdoor activities.",
+        "highlights": [
+            {
+                "category": "Nature",
+                "title": "Niah National Park",
+                "description": "Explore remarkable limestone caves and discover the area's significant archaeological heritage."
+            },
+            {
+                "category": "Heritage",
+                "title": "Canada Hill",
+                "description": "Discover Miri's petroleum history and enjoy elevated views of the city."
+            },
+            {
+                "category": "Relaxation",
+                "title": "Tanjong Lobang Beach",
+                "description": "Unwind beside the South China Sea and enjoy beautiful coastal sunsets."
+            }
+        ]
+    },
+    "BTU": {
+        "tagline": "Discover a quieter side of coastal Sarawak.",
+        "introduction": "Bintulu offers a refreshing combination of coastal scenery, local culture and tropical natural attractions.",
+        "description": [
+            "Experience the city's seafood restaurants, traditional markets and peaceful recreational spaces.",
+            "Nearby natural areas provide opportunities to discover Sarawak's coastal forests and diverse wildlife."
+        ],
+        "currency": "MYR — Malaysian Ringgit",
+        "language": "Malay, English",
+        "bestTime": "April to September is generally favourable for outdoor exploration.",
+        "highlights": [
+            {
+                "category": "Nature",
+                "title": "Similajau National Park",
+                "description": "Discover coastal forests, sandy beaches and scenic walking trails."
+            },
+            {
+                "category": "Relaxation",
+                "title": "Tanjung Batu Beach",
+                "description": "Enjoy a peaceful seaside walk and views of the South China Sea."
+            },
+            {
+                "category": "Local culture",
+                "title": "Bintulu Tamu Market",
+                "description": "Browse local produce, traditional food and regional specialties."
+            }
+        ]
+    },
+    "BKI": {
+        "tagline": "Adventure begins beneath the mountains of Sabah.",
+        "introduction": "Kota Kinabalu is a vibrant coastal city surrounded by tropical islands, spectacular mountains and rich cultural traditions.",
+        "description": [
+            "Discover colourful markets, beautiful sunsets and a diverse culinary scene in Sabah's capital.",
+            "From island adventures to mountain landscapes, the surrounding region offers unforgettable experiences for nature lovers."
+        ],
+        "currency": "MYR — Malaysian Ringgit",
+        "language": "Malay, English",
+        "bestTime": "February to April often offers relatively dry conditions for sightseeing and island activities.",
+        "highlights": [
+            {
+                "category": "Nature",
+                "title": "Kinabalu Park",
+                "description": "Discover mountain scenery and remarkable biodiversity in this UNESCO World Heritage Site."
+            },
+            {
+                "category": "Island adventure",
+                "title": "Tunku Abdul Rahman Marine Park",
+                "description": "Explore tropical islands, clear waters and colourful marine environments."
+            },
+            {
+                "category": "Relaxation",
+                "title": "Tanjung Aru Beach",
+                "description": "Experience one of Kota Kinabalu's most popular sunset locations."
+            }
+        ]
+    },
+    "SDK": {
+        "tagline": "Encounter the extraordinary wildlife of Sabah.",
+        "introduction": "Sandakan is a gateway to some of Borneo's most remarkable wildlife experiences and conservation areas.",
+        "description": [
+            "Discover the city's historical heritage, coastal scenery and fresh seafood.",
+            "Venture beyond the city to experience rainforest environments and learn about the conservation of endangered species."
+        ],
+        "currency": "MYR — Malaysian Ringgit",
+        "language": "Malay, English",
+        "bestTime": "March to October is generally suitable for wildlife excursions, although tropical rainfall is possible throughout the year.",
+        "highlights": [
+            {
+                "category": "Wildlife",
+                "title": "Sepilok Orangutan Rehabilitation Centre",
+                "description": "Learn about orangutan rehabilitation and conservation in a protected forest environment."
+            },
+            {
+                "category": "Nature",
+                "title": "Rainforest Discovery Centre",
+                "description": "Explore rainforest trails and canopy walkways surrounded by tropical biodiversity."
+            },
+            {
+                "category": "Conservation",
+                "title": "Bornean Sun Bear Conservation Centre",
+                "description": "Discover conservation efforts supporting the world's smallest bear species."
+            }
+        ]
+    },
+    "PEN": {
+        "tagline": "A remarkable journey through heritage and flavour.",
+        "introduction": "Penang is celebrated for its historic architecture, vibrant street art and extraordinary culinary traditions.",
+        "description": [
+            "Wander through George Town's heritage streets, where diverse cultures have shaped a distinctive urban landscape.",
+            "From bustling food markets to peaceful hilltop retreats, Penang offers a memorable combination of culture and relaxation."
+        ],
+        "currency": "MYR — Malaysian Ringgit",
+        "language": "Malay, English, Mandarin",
+        "bestTime": "December to February generally offers favourable weather for sightseeing.",
+        "highlights": [
+            {
+                "category": "Heritage",
+                "title": "George Town",
+                "description": "Explore UNESCO-listed heritage streets, historic buildings and colourful street art."
+            },
+            {
+                "category": "Nature",
+                "title": "Penang Hill",
+                "description": "Enjoy cooler temperatures, forest trails and panoramic island views."
+            },
+            {
+                "category": "Food",
+                "title": "Penang Street Food",
+                "description": "Discover local favourites including char kway teow, asam laksa and nasi kandar."
+            }
+        ]
+    },
+    "LGK": {
+        "tagline": "Escape to Malaysia's enchanting tropical islands.",
+        "introduction": "Langkawi offers pristine beaches, lush landscapes and a relaxed island atmosphere surrounded by the Andaman Sea.",
+        "description": [
+            "Discover dramatic limestone formations, tropical forests and beautiful coastal scenery.",
+            "Whether seeking adventure or peaceful relaxation, Langkawi provides an ideal island escape."
+        ],
+        "currency": "MYR — Malaysian Ringgit",
+        "language": "Malay, English",
+        "bestTime": "December to March is generally the drier season and popular for beach holidays.",
+        "highlights": [
+            {
+                "category": "Adventure",
+                "title": "Langkawi Sky Bridge",
+                "description": "Experience spectacular mountain and island views from an elevated pedestrian bridge."
+            },
+            {
+                "category": "Nature",
+                "title": "Kilim Karst Geoforest Park",
+                "description": "Explore mangrove forests, limestone landscapes and waterways."
+            },
+            {
+                "category": "Relaxation",
+                "title": "Pantai Cenang",
+                "description": "Enjoy sandy beaches, seaside dining and a lively holiday atmosphere."
+            }
+        ]
+    },
+    "SIN": {
+        "tagline": "Discover a city where innovation meets imagination.",
+        "introduction": "Singapore combines futuristic architecture, multicultural neighbourhoods and beautifully designed green spaces.",
+        "description": [
+            "Explore iconic waterfront landmarks, world-class attractions and an exceptional public transport network.",
+            "Discover the city's diverse culinary heritage through traditional hawker centres and contemporary dining experiences."
+        ],
+        "currency": "SGD — Singapore Dollar",
+        "language": "English, Malay, Mandarin, Tamil",
+        "bestTime": "February to April often offers relatively favourable weather, although Singapore is a year-round destination.",
+        "highlights": [
+            {
+                "category": "Landmarks",
+                "title": "Marina Bay",
+                "description": "Discover Singapore's iconic waterfront skyline and contemporary architecture."
+            },
+            {
+                "category": "Nature",
+                "title": "Gardens by the Bay",
+                "description": "Explore futuristic gardens, impressive conservatories and the famous Supertrees."
+            },
+            {
+                "category": "Entertainment",
+                "title": "Sentosa Island",
+                "description": "Enjoy beaches, family attractions and a variety of leisure experiences."
+            }
+        ]
+    },
+    "BKK": {
+        "tagline": "Immerse yourself in Thailand's vibrant capital.",
+        "introduction": "Bangkok is a dynamic city where ornate temples, lively markets and contemporary urban experiences come together.",
+        "description": [
+            "Discover historic palaces, riverside neighbourhoods and a celebrated street food culture.",
+            "From traditional markets to modern shopping districts, Bangkok offers experiences for every kind of traveller."
+        ],
+        "currency": "THB — Thai Baht",
+        "language": "Thai",
+        "bestTime": "November to February generally offers cooler and drier conditions.",
+        "highlights": [
+            {
+                "category": "Heritage",
+                "title": "Grand Palace",
+                "description": "Discover magnificent architecture and Thailand's royal and cultural heritage."
+            },
+            {
+                "category": "Culture",
+                "title": "Wat Arun",
+                "description": "Admire the distinctive riverside Temple of Dawn."
+            },
+            {
+                "category": "Shopping",
+                "title": "Chatuchak Weekend Market",
+                "description": "Explore an extensive marketplace offering clothing, crafts and local food."
+            }
+        ]
+    },
+    "HKT": {
+        "tagline": "Your tropical escape to Thailand's island paradise.",
+        "introduction": "Phuket is renowned for its beautiful beaches, turquoise waters and colourful cultural heritage.",
+        "description": [
+            "Enjoy relaxing coastal retreats, lively seaside neighbourhoods and traditional Thai hospitality.",
+            "Discover historic streets and explore the remarkable islands and marine landscapes surrounding Phuket."
+        ],
+        "currency": "THB — Thai Baht",
+        "language": "Thai",
+        "bestTime": "November to April is generally favourable for beach holidays and marine activities.",
+        "highlights": [
+            {
+                "category": "Relaxation",
+                "title": "Kata Beach",
+                "description": "Enjoy sandy shores, tropical scenery and a relaxed coastal atmosphere."
+            },
+            {
+                "category": "Heritage",
+                "title": "Phuket Old Town",
+                "description": "Explore colourful Sino-Portuguese architecture, cafes and historic streets."
+            },
+            {
+                "category": "Nature",
+                "title": "Phang Nga Bay",
+                "description": "Discover dramatic limestone formations and scenic marine landscapes."
+            }
+        ]
+    },
+    "CGK": {
+        "tagline": "Discover the energy and diversity of Indonesia.",
+        "introduction": "Jakarta is a bustling metropolis shaped by Indonesia's diverse cultures, history and modern development.",
+        "description": [
+            "Explore historic districts, impressive monuments and contemporary shopping destinations.",
+            "Experience Indonesia's culinary diversity through traditional restaurants, markets and neighbourhood food stalls."
+        ],
+        "currency": "IDR — Indonesian Rupiah",
+        "language": "Indonesian",
+        "bestTime": "June to September generally offers drier weather for city exploration.",
+        "highlights": [
+            {
+                "category": "Landmarks",
+                "title": "National Monument",
+                "description": "Discover an important symbol of Indonesian independence and national identity."
+            },
+            {
+                "category": "Heritage",
+                "title": "Kota Tua",
+                "description": "Explore historic architecture, museums and Jakarta's old town atmosphere."
+            },
+            {
+                "category": "Culture",
+                "title": "Taman Mini Indonesia Indah",
+                "description": "Discover the architecture and cultural traditions of Indonesia's diverse regions."
+            }
+        ]
+    },
+    "DPS": {
+        "tagline": "Discover the island of endless inspiration.",
+        "introduction": "Bali offers a captivating combination of tropical landscapes, spiritual traditions and distinctive artistic heritage.",
+        "description": [
+            "Discover terraced rice fields, coastal temples and welcoming communities shaped by Balinese culture.",
+            "From peaceful wellness retreats to adventurous outdoor experiences, Bali offers something for every traveller."
+        ],
+        "currency": "IDR — Indonesian Rupiah",
+        "language": "Indonesian, Balinese",
+        "bestTime": "April to October is generally the drier season and popular for outdoor activities.",
+        "highlights": [
+            {
+                "category": "Culture",
+                "title": "Ubud",
+                "description": "Discover traditional arts, local markets, rice terraces and cultural experiences."
+            },
+            {
+                "category": "Heritage",
+                "title": "Tanah Lot",
+                "description": "Admire an iconic coastal temple surrounded by dramatic ocean scenery."
+            },
+            {
+                "category": "Relaxation",
+                "title": "Nusa Dua",
+                "description": "Enjoy beautiful beaches and a peaceful resort atmosphere."
+            }
+        ]
+    },
+    "MNL": {
+        "tagline": "Experience the warmth of Filipino hospitality.",
+        "introduction": "Manila is a lively metropolitan destination combining historic architecture, contemporary attractions and a rich cultural identity.",
+        "description": [
+            "Explore centuries of history through historic districts, churches and museums.",
+            "Discover a welcoming food culture, modern shopping centres and vibrant neighbourhoods across the metropolitan area."
+        ],
+        "currency": "PHP — Philippine Peso",
+        "language": "Filipino, English",
+        "bestTime": "December to February generally offers cooler and drier weather.",
+        "highlights": [
+            {
+                "category": "Heritage",
+                "title": "Intramuros",
+                "description": "Explore the historic walled city and discover Manila's colonial heritage."
+            },
+            {
+                "category": "Culture",
+                "title": "National Museum Complex",
+                "description": "Discover Filipino art, history and cultural collections."
+            },
+            {
+                "category": "City experiences",
+                "title": "Manila Bay",
+                "description": "Enjoy waterfront scenery and memorable evening sunsets."
+            }
+        ]
+    },
+    "HAN": {
+        "tagline": "Discover the timeless charm of northern Vietnam.",
+        "introduction": "Hanoi blends centuries of history with lively neighbourhoods, elegant architecture and distinctive Vietnamese cuisine.",
+        "description": [
+            "Explore narrow streets, peaceful lakes and traditional markets in Vietnam's historic capital.",
+            "The city offers a fascinating introduction to northern Vietnamese culture and serves as a gateway to surrounding natural attractions."
+        ],
+        "currency": "VND — Vietnamese Dong",
+        "language": "Vietnamese",
+        "bestTime": "March to April and October to November generally offer comfortable sightseeing conditions.",
+        "highlights": [
+            {
+                "category": "Heritage",
+                "title": "Hanoi Old Quarter",
+                "description": "Explore historic streets, traditional shops and authentic local cuisine."
+            },
+            {
+                "category": "Relaxation",
+                "title": "Hoan Kiem Lake",
+                "description": "Enjoy a peaceful walk around one of Hanoi's most recognisable landmarks."
+            },
+            {
+                "category": "Culture",
+                "title": "Temple of Literature",
+                "description": "Discover traditional Vietnamese architecture and the country's educational heritage."
+            }
+        ]
+    },
+    "SGN": {
+        "tagline": "Experience Vietnam's dynamic southern metropolis.",
+        "introduction": "Ho Chi Minh City combines historic landmarks, energetic streets and an exciting contemporary lifestyle.",
+        "description": [
+            "Discover architectural heritage, lively markets and a diverse culinary scene.",
+            "The city provides an engaging starting point for exploring southern Vietnam and its surrounding landscapes."
+        ],
+        "currency": "VND — Vietnamese Dong",
+        "language": "Vietnamese",
+        "bestTime": "December to April is generally the drier season.",
+        "highlights": [
+            {
+                "category": "Shopping",
+                "title": "Ben Thanh Market",
+                "description": "Browse traditional products, souvenirs and local food in a historic marketplace."
+            },
+            {
+                "category": "Heritage",
+                "title": "Independence Palace",
+                "description": "Explore an important landmark in Vietnam's modern history."
+            },
+            {
+                "category": "City experiences",
+                "title": "Nguyen Hue Walking Street",
+                "description": "Experience the city's lively public spaces, cafes and evening atmosphere."
+            }
+        ]
+    },
+    "NRT": {
+        "tagline": "Where timeless traditions meet extraordinary innovation.",
+        "introduction": "Tokyo is a captivating metropolis where historic temples, futuristic architecture and world-renowned cuisine exist side by side.",
+        "description": [
+            "Discover vibrant neighbourhoods, peaceful gardens and remarkable shopping experiences in Japan's capital.",
+            "From traditional cultural experiences to contemporary entertainment, Tokyo offers an extraordinary journey through Japanese life."
+        ],
+        "currency": "JPY — Japanese Yen",
+        "language": "Japanese",
+        "bestTime": "March to May and September to November are popular for cherry blossoms, autumn colours and comfortable temperatures.",
+        "highlights": [
+            {
+                "category": "Culture",
+                "title": "Senso-ji Temple",
+                "description": "Explore Tokyo's historic Asakusa district and one of its most famous Buddhist temples."
+            },
+            {
+                "category": "City experiences",
+                "title": "Shibuya",
+                "description": "Experience the energy of Tokyo through iconic streets, shopping and contemporary culture."
+            },
+            {
+                "category": "Landmarks",
+                "title": "Tokyo Skytree",
+                "description": "Enjoy panoramic views across one of the world's largest metropolitan areas."
+            }
+        ]
+    },
+    "KIX": {
+        "tagline": "Discover Japan's welcoming culinary capital.",
+        "introduction": "Osaka is renowned for its lively entertainment districts, distinctive cuisine and friendly atmosphere.",
+        "description": [
+            "Explore historic landmarks and colourful neighbourhoods filled with restaurants, shops and entertainment.",
+            "Osaka also offers convenient access to the cultural attractions of Japan's Kansai region."
+        ],
+        "currency": "JPY — Japanese Yen",
+        "language": "Japanese",
+        "bestTime": "March to May and October to November generally offer pleasant sightseeing weather.",
+        "highlights": [
+            {
+                "category": "Food",
+                "title": "Dotonbori",
+                "description": "Discover illuminated streets and local favourites including takoyaki and okonomiyaki."
+            },
+            {
+                "category": "Heritage",
+                "title": "Osaka Castle",
+                "description": "Explore a prominent historical landmark surrounded by spacious parklands."
+            },
+            {
+                "category": "Entertainment",
+                "title": "Universal Studios Japan",
+                "description": "Enjoy themed attractions and entertainment experiences for visitors of all ages."
+            }
+        ]
+    },
+    "ICN": {
+        "tagline": "Discover the perfect harmony of heritage and modern culture.",
+        "introduction": "Seoul is a vibrant destination where royal palaces, contemporary design and global popular culture come together.",
+        "description": [
+            "Discover historic neighbourhoods, exciting shopping districts and traditional Korean cuisine.",
+            "Explore mountain landscapes, riverside parks and the dynamic cultural experiences that define South Korea's capital."
+        ],
+        "currency": "KRW — South Korean Won",
+        "language": "Korean",
+        "bestTime": "April to May and September to October are popular for comfortable temperatures and seasonal scenery.",
+        "highlights": [
+            {
+                "category": "Heritage",
+                "title": "Gyeongbokgung Palace",
+                "description": "Discover traditional Korean architecture and the heritage of the Joseon dynasty."
+            },
+            {
+                "category": "Shopping",
+                "title": "Myeongdong",
+                "description": "Explore lively shopping streets, Korean beauty products and popular street food."
+            },
+            {
+                "category": "Landmarks",
+                "title": "N Seoul Tower",
+                "description": "Enjoy elevated views of Seoul from the scenic surroundings of Namsan."
+            }
+        ]
+    },
+    "PEK": {
+        "tagline": "Journey through centuries of Chinese history.",
+        "introduction": "Beijing offers an extraordinary collection of imperial landmarks, traditional neighbourhoods and contemporary architecture.",
+        "description": [
+            "Explore historic palaces, expansive public spaces and cultural treasures shaped by centuries of Chinese history.",
+            "Discover traditional cuisine and experience the modern energy of China's capital."
+        ],
+        "currency": "CNY — Chinese Yuan",
+        "language": "Mandarin Chinese",
+        "bestTime": "April to May and September to October generally offer comfortable sightseeing temperatures.",
+        "highlights": [
+            {
+                "category": "Heritage",
+                "title": "Forbidden City",
+                "description": "Discover the historic imperial palace complex and its remarkable architectural heritage."
+            },
+            {
+                "category": "Landmarks",
+                "title": "Great Wall of China",
+                "description": "Visit sections of this extraordinary historical structure in the surrounding region."
+            },
+            {
+                "category": "Culture",
+                "title": "Temple of Heaven",
+                "description": "Explore historic ceremonial architecture surrounded by peaceful parklands."
+            }
+        ]
+    },
+    "PVG": {
+        "tagline": "Experience China's spectacular modern skyline.",
+        "introduction": "Shanghai combines impressive skyscrapers, historic waterfront architecture and a sophisticated urban lifestyle.",
+        "description": [
+            "Discover the contrast between traditional gardens and the futuristic skyline of Pudong.",
+            "Explore fashionable neighbourhoods, diverse restaurants and cultural attractions in one of China's most dynamic cities."
+        ],
+        "currency": "CNY — Chinese Yuan",
+        "language": "Mandarin Chinese, Shanghainese",
+        "bestTime": "March to May and September to November generally offer pleasant temperatures.",
+        "highlights": [
+            {
+                "category": "Landmarks",
+                "title": "The Bund",
+                "description": "Enjoy historic waterfront architecture and spectacular views across the Huangpu River."
+            },
+            {
+                "category": "Culture",
+                "title": "Yu Garden",
+                "description": "Discover traditional Chinese garden design and historic architecture."
+            },
+            {
+                "category": "City experiences",
+                "title": "Shanghai Tower",
+                "description": "Experience panoramic views of Shanghai's remarkable metropolitan skyline."
+            }
+        ]
+    },
+    "CAN": {
+        "tagline": "Discover the heritage and flavours of southern China.",
+        "introduction": "Guangzhou is a historic trading city celebrated for Cantonese cuisine, cultural heritage and modern architecture.",
+        "description": [
+            "Explore traditional neighbourhoods, riverside attractions and distinctive architectural landmarks.",
+            "Experience the city's renowned culinary traditions, from dim sum restaurants to bustling local markets."
+        ],
+        "currency": "CNY — Chinese Yuan",
+        "language": "Mandarin Chinese, Cantonese",
+        "bestTime": "October to December generally offers comfortable temperatures and lower rainfall.",
+        "highlights": [
+            {
+                "category": "Landmarks",
+                "title": "Canton Tower",
+                "description": "Admire Guangzhou's distinctive skyline from one of its most recognisable landmarks."
+            },
+            {
+                "category": "Heritage",
+                "title": "Chen Clan Ancestral Hall",
+                "description": "Discover traditional Cantonese architecture and intricate decorative craftsmanship."
+            },
+            {
+                "category": "Food",
+                "title": "Cantonese Dining",
+                "description": "Experience authentic dim sum and the region's celebrated culinary traditions."
+            }
+        ]
+    },
+    "HKG": {
+        "tagline": "Discover a spectacular city between mountains and sea.",
+        "introduction": "Hong Kong offers dramatic harbour views, lively urban neighbourhoods and remarkable cultural diversity.",
+        "description": [
+            "Explore iconic skyscrapers, traditional markets and a celebrated culinary scene.",
+            "Beyond the city streets, discover scenic hiking trails, islands and peaceful natural landscapes."
+        ],
+        "currency": "HKD — Hong Kong Dollar",
+        "language": "Cantonese, English",
+        "bestTime": "October to December generally offers comfortable temperatures and relatively dry weather.",
+        "highlights": [
+            {
+                "category": "Landmarks",
+                "title": "Victoria Peak",
+                "description": "Enjoy panoramic views of Victoria Harbour and Hong Kong's iconic skyline."
+            },
+            {
+                "category": "City experiences",
+                "title": "Tsim Sha Tsui",
+                "description": "Discover waterfront promenades, shopping districts and spectacular harbour scenery."
+            },
+            {
+                "category": "Culture",
+                "title": "Ngong Ping",
+                "description": "Explore mountain scenery and cultural landmarks on Lantau Island."
+            }
+        ]
+    },
+    "TPE": {
+        "tagline": "Discover Taiwan's extraordinary blend of culture and nature.",
+        "introduction": "Taipei is a welcoming city known for its lively night markets, historic temples and dramatic mountain surroundings.",
+        "description": [
+            "Discover contemporary architecture, traditional neighbourhoods and an exceptional street food culture.",
+            "Explore nearby hot springs, scenic mountain trails and cultural attractions beyond the city centre."
+        ],
+        "currency": "TWD — New Taiwan Dollar",
+        "language": "Mandarin Chinese",
+        "bestTime": "March to May and October to November generally offer comfortable sightseeing conditions.",
+        "highlights": [
+            {
+                "category": "Landmarks",
+                "title": "Taipei 101",
+                "description": "Enjoy impressive city views from Taiwan's iconic skyscraper."
+            },
+            {
+                "category": "Food",
+                "title": "Shilin Night Market",
+                "description": "Discover Taiwanese street food, local products and lively evening entertainment."
+            },
+            {
+                "category": "Nature",
+                "title": "Beitou",
+                "description": "Explore hot spring culture and peaceful natural surroundings."
+            }
+        ]
+    },
+    "DEL": {
+        "tagline": "Discover the extraordinary heritage of India's capital.",
+        "introduction": "New Delhi offers a remarkable journey through India's history, architecture and diverse cultural traditions.",
+        "description": [
+            "Explore grand monuments, historic districts and colourful markets reflecting centuries of heritage.",
+            "Experience India's diverse culinary traditions and the contemporary energy of its capital region."
+        ],
+        "currency": "INR — Indian Rupee",
+        "language": "Hindi, English",
+        "bestTime": "October to March generally offers cooler conditions, although air quality can be poor during parts of this period.",
+        "highlights": [
+            {
+                "category": "Heritage",
+                "title": "Humayun's Tomb",
+                "description": "Discover magnificent Mughal architecture and beautifully arranged gardens."
+            },
+            {
+                "category": "Landmarks",
+                "title": "India Gate",
+                "description": "Explore one of New Delhi's most recognisable monuments and surrounding public spaces."
+            },
+            {
+                "category": "Culture",
+                "title": "Chandni Chowk",
+                "description": "Experience historic market streets, traditional shops and distinctive local cuisine."
+            }
+        ]
+    },
+    "BOM": {
+        "tagline": "Experience the unforgettable energy of Mumbai.",
+        "introduction": "Mumbai is a dynamic coastal metropolis celebrated for its film industry, historic architecture and vibrant street life.",
+        "description": [
+            "Discover waterfront landmarks, colourful neighbourhoods and the city's diverse culinary traditions.",
+            "Experience a remarkable blend of historical heritage and contemporary Indian culture."
+        ],
+        "currency": "INR — Indian Rupee",
+        "language": "Marathi, Hindi, English",
+        "bestTime": "November to February generally offers cooler and drier conditions.",
+        "highlights": [
+            {
+                "category": "Landmarks",
+                "title": "Gateway of India",
+                "description": "Discover Mumbai's iconic waterfront monument overlooking the Arabian Sea."
+            },
+            {
+                "category": "Relaxation",
+                "title": "Marine Drive",
+                "description": "Enjoy a scenic coastal promenade and views of the city's waterfront."
+            },
+            {
+                "category": "Heritage",
+                "title": "Elephanta Caves",
+                "description": "Explore historic rock-cut temples on an island in Mumbai Harbour."
+            }
+        ]
+    },
+    "MAA": {
+        "tagline": "Discover the cultural treasures of southern India.",
+        "introduction": "Chennai offers a distinctive introduction to Tamil culture, historic temples and the coastal landscapes of southern India.",
+        "description": [
+            "Discover traditional music, colourful architecture and the region's renowned culinary heritage.",
+            "Explore historic neighbourhoods and enjoy the relaxed atmosphere of the city's expansive coastline."
+        ],
+        "currency": "INR — Indian Rupee",
+        "language": "Tamil, English",
+        "bestTime": "January to February generally offers relatively comfortable temperatures and drier conditions.",
+        "highlights": [
+            {
+                "category": "Culture",
+                "title": "Kapaleeshwarar Temple",
+                "description": "Admire traditional Dravidian temple architecture in the historic Mylapore district."
+            },
+            {
+                "category": "Relaxation",
+                "title": "Marina Beach",
+                "description": "Experience Chennai's expansive urban coastline and lively public spaces."
+            },
+            {
+                "category": "Heritage",
+                "title": "Mahabalipuram",
+                "description": "Discover remarkable historic stone monuments and coastal temples south of Chennai."
+            }
+        ]
+    },
+    "MLE": {
+        "tagline": "Escape to a world of turquoise waters and island tranquillity.",
+        "introduction": "The Maldives offers extraordinary tropical scenery, crystal-clear waters and unforgettable island experiences.",
+        "description": [
+            "Discover coral reefs, beautiful lagoons and peaceful island retreats across the Indian Ocean.",
+            "Explore the local culture of Male before continuing to surrounding islands and resort destinations."
+        ],
+        "currency": "MVR — Maldivian Rufiyaa",
+        "language": "Dhivehi",
+        "bestTime": "December to April generally offers drier conditions and favourable beach weather.",
+        "highlights": [
+            {
+                "category": "Marine adventure",
+                "title": "Coral Reef Experiences",
+                "description": "Discover colourful marine environments through responsible snorkelling and diving."
+            },
+            {
+                "category": "Relaxation",
+                "title": "Island Retreats",
+                "description": "Enjoy white-sand beaches, peaceful lagoons and tropical ocean scenery."
+            },
+            {
+                "category": "Culture",
+                "title": "Male City",
+                "description": "Explore local markets, historic landmarks and the cultural heritage of the Maldivian capital."
+            }
+        ]
+    },
+    "DXB": {
+        "tagline": "Discover a destination beyond the extraordinary.",
+        "introduction": "Dubai combines ambitious architecture, luxurious experiences and the rich cultural traditions of the Arabian Peninsula.",
+        "description": [
+            "Explore spectacular skylines, modern attractions and distinctive waterfront neighbourhoods.",
+            "Discover traditional souks, desert landscapes and experiences that reflect the region's cultural heritage."
+        ],
+        "currency": "AED — UAE Dirham",
+        "language": "Arabic, English widely used",
+        "bestTime": "November to March generally offers cooler temperatures for outdoor sightseeing.",
+        "highlights": [
+            {
+                "category": "Landmarks",
+                "title": "Burj Khalifa",
+                "description": "Discover Dubai's iconic skyscraper and enjoy extraordinary panoramic city views."
+            },
+            {
+                "category": "Adventure",
+                "title": "Arabian Desert",
+                "description": "Experience dramatic sand dunes and the natural beauty of desert landscapes."
+            },
+            {
+                "category": "Heritage",
+                "title": "Al Fahidi Historical Neighbourhood",
+                "description": "Explore traditional architecture and discover Dubai's cultural heritage."
+            }
+        ]
+    },
+    "DOH": {
+        "tagline": "Discover Arabian heritage through a modern perspective.",
+        "introduction": "Doha offers an elegant combination of contemporary architecture, cultural institutions and traditional Arabian experiences.",
+        "description": [
+            "Discover impressive museums, scenic waterfronts and vibrant traditional markets.",
+            "Experience Qatar's hospitality through local cuisine, cultural attractions and distinctive desert landscapes."
+        ],
+        "currency": "QAR — Qatari Riyal",
+        "language": "Arabic, English widely used",
+        "bestTime": "November to March generally provides comfortable temperatures for outdoor activities.",
+        "highlights": [
+            {
+                "category": "Culture",
+                "title": "Museum of Islamic Art",
+                "description": "Discover remarkable artistic collections within a distinctive waterfront museum."
+            },
+            {
+                "category": "Shopping",
+                "title": "Souq Waqif",
+                "description": "Explore traditional market streets, local restaurants and regional craftsmanship."
+            },
+            {
+                "category": "City experiences",
+                "title": "Doha Corniche",
+                "description": "Enjoy waterfront walks and panoramic views of the city's modern skyline."
+            }
+        ]
+    },
+    "JED": {
+        "tagline": "Discover the historic gateway to the Red Sea.",
+        "introduction": "Jeddah combines centuries of trading heritage with contemporary waterfront attractions and distinctive Arabian culture.",
+        "description": [
+            "Explore historic architecture, traditional markets and the city's diverse culinary traditions.",
+            "Discover scenic coastal spaces and the remarkable natural environments of the Red Sea."
+        ],
+        "currency": "SAR — Saudi Riyal",
+        "language": "Arabic",
+        "bestTime": "November to March generally offers more comfortable temperatures for sightseeing.",
+        "highlights": [
+            {
+                "category": "Heritage",
+                "title": "Historic Al-Balad",
+                "description": "Explore UNESCO-listed historic streets and traditional coral-stone architecture."
+            },
+            {
+                "category": "Relaxation",
+                "title": "Jeddah Corniche",
+                "description": "Enjoy landscaped waterfront spaces and scenic views of the Red Sea."
+            },
+            {
+                "category": "Landmarks",
+                "title": "King Fahd's Fountain",
+                "description": "Discover one of Jeddah's most recognisable waterfront landmarks."
+            }
+        ]
+    },
+    "IST": {
+        "tagline": "Discover the remarkable city connecting two continents.",
+        "introduction": "Istanbul offers an extraordinary blend of European and Asian influences, historic architecture and vibrant cultural traditions.",
+        "description": [
+            "Explore magnificent religious landmarks, historic markets and neighbourhoods overlooking the Bosphorus.",
+            "Discover Turkish cuisine, traditional craftsmanship and the contemporary energy of this remarkable city."
+        ],
+        "currency": "TRY — Turkish Lira",
+        "language": "Turkish",
+        "bestTime": "April to May and September to October generally offer pleasant sightseeing conditions.",
+        "highlights": [
+            {
+                "category": "Heritage",
+                "title": "Hagia Sophia",
+                "description": "Discover a remarkable architectural landmark reflecting centuries of Istanbul's history."
+            },
+            {
+                "category": "Shopping",
+                "title": "Grand Bazaar",
+                "description": "Explore historic covered market streets filled with traditional goods and craftsmanship."
+            },
+            {
+                "category": "Scenic experiences",
+                "title": "Bosphorus",
+                "description": "Enjoy scenic waterfront views across the strait connecting Europe and Asia."
+            }
+        ]
+    },
+    "SYD": {
+        "tagline": "Discover Australia's spectacular harbour city.",
+        "introduction": "Sydney combines world-famous landmarks, beautiful beaches and a relaxed coastal lifestyle.",
+        "description": [
+            "Explore vibrant waterfront neighbourhoods, contemporary cultural attractions and exceptional dining experiences.",
+            "Discover scenic coastal walks, natural landscapes and the distinctive outdoor lifestyle of Australia's largest metropolitan areas."
+        ],
+        "currency": "AUD — Australian Dollar",
+        "language": "English",
+        "bestTime": "September to November and March to May generally offer mild temperatures and comfortable sightseeing conditions.",
+        "highlights": [
+            {
+                "category": "Landmarks",
+                "title": "Sydney Opera House",
+                "description": "Discover Australia's iconic architectural landmark overlooking Sydney Harbour."
+            },
+            {
+                "category": "Relaxation",
+                "title": "Bondi Beach",
+                "description": "Enjoy coastal scenery, sandy beaches and the famous Bondi to Coogee walk."
+            },
+            {
+                "category": "Nature",
+                "title": "Blue Mountains",
+                "description": "Explore dramatic mountain landscapes, forest trails and scenic viewpoints beyond Sydney."
+            }
+        ]
+    },
+    "MEL": {
+        "tagline": "Discover Australia's creative and cultural spirit.",
+        "introduction": "Melbourne is celebrated for its artistic laneways, diverse dining experiences and distinctive cultural atmosphere.",
+        "description": [
+            "Explore galleries, historic markets and neighbourhoods filled with independent cafes and creative spaces.",
+            "Discover the natural beauty of Victoria through scenic excursions beyond the city."
+        ],
+        "currency": "AUD — Australian Dollar",
+        "language": "English",
+        "bestTime": "March to May and September to November generally offer comfortable temperatures.",
+        "highlights": [
+            {
+                "category": "Culture",
+                "title": "Melbourne Laneways",
+                "description": "Discover street art, independent cafes and hidden creative spaces."
+            },
+            {
+                "category": "Food and shopping",
+                "title": "Queen Victoria Market",
+                "description": "Explore historic market halls, fresh produce and diverse culinary experiences."
+            },
+            {
+                "category": "Nature",
+                "title": "Great Ocean Road",
+                "description": "Discover dramatic coastal scenery and remarkable natural formations on a regional excursion."
+            }
+        ]
+    },
+    "PER": {
+        "tagline": "Discover the natural beauty of Western Australia.",
+        "introduction": "Perth combines a sunny coastal lifestyle with expansive green spaces and beautiful natural attractions.",
+        "description": [
+            "Explore riverside neighbourhoods, contemporary restaurants and scenic public parks.",
+            "Discover nearby beaches, historic port towns and island landscapes along Australia's western coastline."
+        ],
+        "currency": "AUD — Australian Dollar",
+        "language": "English",
+        "bestTime": "September to November and March to May generally offer pleasant outdoor conditions.",
+        "highlights": [
+            {
+                "category": "Nature",
+                "title": "Kings Park",
+                "description": "Enjoy botanical gardens, native plants and panoramic views of Perth."
+            },
+            {
+                "category": "Island adventure",
+                "title": "Rottnest Island",
+                "description": "Discover beautiful beaches, cycling routes and the island's famous quokkas."
+            },
+            {
+                "category": "Heritage",
+                "title": "Fremantle",
+                "description": "Explore historic port architecture, lively markets and waterfront dining."
+            }
+        ]
+    },
+    "AKL": {
+        "tagline": "Discover New Zealand's remarkable city of sails.",
+        "introduction": "Auckland offers a captivating combination of volcanic landscapes, beautiful harbours and multicultural urban experiences.",
+        "description": [
+            "Discover waterfront neighbourhoods, cultural attractions and panoramic viewpoints.",
+            "Explore nearby islands, beaches and natural landscapes that showcase New Zealand's extraordinary outdoor heritage."
+        ],
+        "currency": "NZD — New Zealand Dollar",
+        "language": "English, Maori",
+        "bestTime": "December to March is popular for warmer weather and outdoor activities.",
+        "highlights": [
+            {
+                "category": "Landmarks",
+                "title": "Sky Tower",
+                "description": "Enjoy panoramic views of Auckland's skyline, harbours and surrounding landscapes."
+            },
+            {
+                "category": "Nature",
+                "title": "Mount Eden",
+                "description": "Discover a volcanic landscape and elevated views across the city."
+            },
+            {
+                "category": "Island escape",
+                "title": "Waiheke Island",
+                "description": "Explore coastal scenery, beaches and relaxed island communities."
+            }
+        ]
+    },
+    "LHR": {
+        "tagline": "Experience a timeless city with endless possibilities.",
+        "introduction": "London combines centuries of history with world-class cultural institutions, iconic landmarks and a dynamic contemporary lifestyle.",
+        "description": [
+            "Discover historic streets, royal heritage and remarkable architecture along the River Thames.",
+            "Explore diverse neighbourhoods, internationally renowned museums and an exceptional range of dining and entertainment experiences."
+        ],
+        "currency": "GBP — British Pound",
+        "language": "English",
+        "bestTime": "May to September is popular for longer daylight hours and generally warmer temperatures.",
+        "highlights": [
+            {
+                "category": "Landmarks",
+                "title": "Westminster",
+                "description": "Discover Big Ben, the Houses of Parliament and the historic surroundings of Westminster Abbey."
+            },
+            {
+                "category": "Culture",
+                "title": "British Museum",
+                "description": "Explore extensive collections reflecting human history, art and culture."
+            },
+            {
+                "category": "Heritage",
+                "title": "Tower of London",
+                "description": "Discover centuries of royal history within one of London's most famous historic landmarks."
+            }
+        ]
+    },
+    "CDG": {
+        "tagline": "Discover the timeless elegance of the City of Light.",
+        "introduction": "Paris is celebrated for its remarkable architecture, artistic heritage, refined cuisine and romantic atmosphere.",
+        "description": [
+            "Explore elegant boulevards, historic neighbourhoods and internationally renowned cultural institutions.",
+            "Discover charming cafes, scenic riverside walks and the distinctive lifestyle of the French capital."
+        ],
+        "currency": "EUR — Euro",
+        "language": "French",
+        "bestTime": "April to June and September to October generally offer pleasant sightseeing conditions.",
+        "highlights": [
+            {
+                "category": "Landmarks",
+                "title": "Eiffel Tower",
+                "description": "Discover one of the world's most recognisable landmarks and enjoy panoramic views of Paris."
+            },
+            {
+                "category": "Art and culture",
+                "title": "Louvre Museum",
+                "description": "Explore remarkable artistic collections within a historic palace complex."
+            },
+            {
+                "category": "City experiences",
+                "title": "Montmartre",
+                "description": "Discover artistic heritage, charming streets and scenic hilltop views."
+            }
+        ]
+    },
+    "FRA": {
+        "tagline": "Discover Germany's dynamic gateway to Europe.",
+        "introduction": "Frankfurt combines a striking modern skyline with historic architecture and a rich cultural heritage.",
+        "description": [
+            "Explore traditional public squares, riverside museums and contemporary shopping districts.",
+            "Discover the city's culinary traditions and enjoy convenient access to the surrounding Rhine-Main region."
+        ],
+        "currency": "EUR — Euro",
+        "language": "German",
+        "bestTime": "May to September generally offers warmer temperatures for outdoor exploration.",
+        "highlights": [
+            {
+                "category": "Heritage",
+                "title": "Romerberg",
+                "description": "Explore Frankfurt's historic central square and traditional architectural surroundings."
+            },
+            {
+                "category": "Landmarks",
+                "title": "Main Tower",
+                "description": "Enjoy elevated views of Frankfurt's distinctive modern skyline."
+            },
+            {
+                "category": "Culture",
+                "title": "Museumsufer",
+                "description": "Discover museums and cultural institutions along the banks of the River Main."
+            }
+        ]
+    },
+    "AMS": {
+        "tagline": "Discover a city of canals, creativity and timeless charm.",
+        "introduction": "Amsterdam offers picturesque waterways, historic architecture and an extraordinary artistic heritage.",
+        "description": [
+            "Explore charming neighbourhoods, canal-side streets and welcoming public spaces.",
+            "Discover renowned museums, traditional markets and the distinctive cycling culture of the Dutch capital."
+        ],
+        "currency": "EUR — Euro",
+        "language": "Dutch",
+        "bestTime": "April to May is popular for spring flowers, while June to September offers warmer sightseeing conditions.",
+        "highlights": [
+            {
+                "category": "Scenic experiences",
+                "title": "Amsterdam Canal Ring",
+                "description": "Explore historic waterways, picturesque bridges and distinctive canal houses."
+            },
+            {
+                "category": "Art and culture",
+                "title": "Rijksmuseum",
+                "description": "Discover remarkable collections of Dutch art and historical objects."
+            },
+            {
+                "category": "Heritage",
+                "title": "Anne Frank House",
+                "description": "Learn about an important and deeply moving chapter of twentieth-century history."
+            }
+        ]
+    }
+}

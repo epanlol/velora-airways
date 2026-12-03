@@ -1,0 +1,971 @@
+
+{
+    "airline": "Velora Airways",
+    "version": 1,
+    "simulation": true,
+    "categories": {
+        "corporate": "Corporate",
+        "network": "Network",
+        "fleet": "Fleet",
+        "experience": "Experience",
+        "sustainability": "Sustainability",
+        "horizon": "Velora Horizon"
+    },
+    "articles": [
+        {
+            "id": "2026-network-and-premium-expansion",
+            "title": "Velora Airways enters a new chapter of network and premium travel expansion",
+            "category": "corporate",
+            "date": "2026-11-18",
+            "featured": true,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/hero/hero-01.webp",
+            "imageAlt": "Commercial aircraft against a sunset sky",
+            "description": "Velora Airways strengthens its position as a Malaysian full-service airline with a network of 40 destinations, a fleet of 48 aircraft and four distinctive cabin classes.",
+            "readingTime": 3,
+            "tags": [
+                "Corporate strategy",
+                "Network expansion",
+                "Premium travel",
+                "2026"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Airways marks a new chapter in its development as the airline continues to strengthen its international network and enhance the passenger experience across its four cabin classes.",
+                        "Operating from its primary hub at Kuala Lumpur International Airport, the airline connects 40 destinations across Malaysia, Southeast Asia, East Asia, South Asia, the Middle East, Oceania and Europe."
+                    ]
+                },
+                {
+                    "heading": "A diverse and modern fleet",
+                    "paragraphs": [
+                        "The airline operates a fleet of 48 aircraft across six aircraft types, supporting a combination of domestic, regional and long-haul services.",
+                        "Its fleet strategy combines narrow-body aircraft for regional connectivity with wide-body aircraft designed to support international travel and premium cabin experiences."
+                    ]
+                },
+                {
+                    "heading": "Four ways to experience Velora",
+                    "paragraphs": [
+                        "Passengers can choose from Economy, Premium Economy, Business and First Class, subject to aircraft configuration and route availability.",
+                        "The Airbus A350-1000 serves as the airline's flagship aircraft and is the only aircraft type in the Velora fleet offering all four cabin classes."
+                    ]
+                },
+                {
+                    "heading": "Looking ahead",
+                    "paragraphs": [
+                        "Velora Airways remains focused on responsible growth, digital innovation, operational reliability and genuine Malaysian hospitality.",
+                        "These priorities reflect the airline's brand promise: Every Journey, Elevated."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "About Velora Airways",
+                    "url": "about.html"
+                },
+                {
+                    "label": "Explore our route network",
+                    "url": "route-network.html"
+                },
+                {
+                    "label": "Discover our fleet",
+                    "url": "fleet.html"
+                }
+            ]
+        },
+        {
+            "id": "2026-a350-flagship-experience",
+            "title": "Airbus A350-1000 takes centre stage as the Velora Airways flagship",
+            "category": "fleet",
+            "date": "2026-10-22",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/aircraft/a350-1000.webp",
+            "imageAlt": "Airbus A350-1000 commercial aircraft",
+            "description": "The Airbus A350-1000 brings together all four Velora Airways cabin classes, including the airline's exclusive First Class experience.",
+            "readingTime": 2,
+            "tags": [
+                "Airbus",
+                "A350-1000",
+                "Flagship",
+                "First Class"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Airways highlights the Airbus A350-1000 as the flagship of its international fleet, combining long-haul capability with a distinctive premium travel experience.",
+                        "The airline's six Airbus A350-1000 aircraft support selected international services within its global route network."
+                    ]
+                },
+                {
+                    "heading": "A complete cabin experience",
+                    "paragraphs": [
+                        "The aircraft features Economy, Premium Economy, Business and First Class, making it the most comprehensive cabin configuration in the Velora Airways fleet.",
+                        "First Class is exclusively available on selected Airbus A350-1000 services, offering an elevated level of comfort and personalised hospitality."
+                    ]
+                },
+                {
+                    "heading": "Supporting international connectivity",
+                    "paragraphs": [
+                        "The flagship aircraft complements the airline's wider fleet of Airbus and Boeing aircraft, allowing Velora Airways to match aircraft capabilities with different route requirements."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore the Airbus A350-1000",
+                    "url": "aircraft.html?id=a350-1000"
+                },
+                {
+                    "label": "Discover First Class",
+                    "url": "first-class.html"
+                }
+            ]
+        },
+        {
+            "id": "2026-japan-travel-connectivity",
+            "title": "Discover Japan with Velora Airways services to Tokyo and Osaka",
+            "category": "network",
+            "date": "2026-09-15",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/destinations/tokyo.webp",
+            "imageAlt": "Scenic Japanese destination",
+            "description": "Velora Airways showcases its Japanese network, connecting Kuala Lumpur with two of the country's most popular destinations.",
+            "readingTime": 2,
+            "tags": [
+                "Japan",
+                "Tokyo",
+                "Osaka",
+                "East Asia"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Airways continues to promote travel between Malaysia and Japan through its services connecting Kuala Lumpur with Tokyo Narita and Osaka Kansai.",
+                        "The two destinations offer travellers a combination of cultural experiences, modern city attractions, traditional cuisine and scenic landscapes."
+                    ]
+                },
+                {
+                    "heading": "Two distinctive destinations",
+                    "paragraphs": [
+                        "Tokyo brings together modern architecture, historic neighbourhoods, shopping districts and a diverse culinary scene.",
+                        "Osaka provides a gateway to the Kansai region, including nearby cultural destinations such as Kyoto and Nara."
+                    ]
+                },
+                {
+                    "heading": "Planning your journey",
+                    "paragraphs": [
+                        "Passengers can explore destination information, available cabin classes and scheduled services through the Velora Airways website. Aircraft and cabin availability depend on the selected flight."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore Tokyo",
+                    "url": "destination.html?code=NRT"
+                },
+                {
+                    "label": "Explore Osaka",
+                    "url": "destination.html?code=KIX"
+                },
+                {
+                    "label": "Search flights",
+                    "url": "book.html"
+                }
+            ]
+        },
+        {
+            "id": "2026-premium-economy-experience",
+            "title": "Premium Economy offers a little more extraordinary",
+            "category": "experience",
+            "date": "2026-08-20",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/cabins/premium-economy.webp",
+            "imageAlt": "Illustrative Premium Economy aircraft cabin",
+            "description": "Discover the additional comfort, enhanced baggage allowance and priority boarding benefits available through Velora Airways Premium Economy.",
+            "readingTime": 2,
+            "tags": [
+                "Premium Economy",
+                "Cabin experience",
+                "Passenger comfort"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Airways highlights Premium Economy as an attractive option for travellers seeking additional comfort while maintaining flexibility in their travel budget.",
+                        "The cabin is available on selected Airbus A330-900neo, Airbus A350-1000, Boeing 787-9 and Boeing 777-300ER services."
+                    ]
+                },
+                {
+                    "heading": "Additional comfort and convenience",
+                    "paragraphs": [
+                        "Premium Economy passengers benefit from an enhanced cabin experience, priority boarding, included meals and a cabin baggage allowance of 10 kilograms.",
+                        "Checked baggage allowances range from 35 to 45 kilograms depending on the selected Essential, Comfort or Flex fare package."
+                    ]
+                },
+                {
+                    "heading": "Choose the fare that suits your journey",
+                    "paragraphs": [
+                        "Passengers can compare fare packages before booking to understand baggage allowances, seat selection benefits and ticket flexibility."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore Premium Economy",
+                    "url": "premium-economy.html"
+                },
+                {
+                    "label": "Compare fare packages",
+                    "url": "fare-types.html?cabin=premium-economy"
+                }
+            ]
+        },
+        {
+            "id": "2026-responsible-aviation-priorities",
+            "title": "Velora Airways outlines its responsible aviation priorities",
+            "category": "sustainability",
+            "date": "2026-07-09",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/corporate/sustainability.webp",
+            "imageAlt": "Illustrative sustainable aviation environment",
+            "description": "Fleet efficiency, responsible resource management and operational improvements remain central to the airline's sustainability approach.",
+            "readingTime": 2,
+            "tags": [
+                "Sustainability",
+                "Environment",
+                "Efficiency",
+                "Responsible travel"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Airways recognises the importance of balancing aviation connectivity with environmental and social responsibility.",
+                        "The airline's sustainability framework focuses on practical improvements across fleet planning, resource management, passenger services and corporate operations."
+                    ]
+                },
+                {
+                    "heading": "Improving operational efficiency",
+                    "paragraphs": [
+                        "Modern aircraft technology, appropriate aircraft allocation and efficient operational planning form important elements of the airline's approach.",
+                        "The airline also encourages responsible consumption and thoughtful resource management throughout the passenger journey."
+                    ]
+                },
+                {
+                    "heading": "A continuing commitment",
+                    "paragraphs": [
+                        "Sustainability is presented as an ongoing responsibility rather than a completed achievement. The airline's academic sustainability framework does not represent independently verified environmental performance."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Our sustainability approach",
+                    "url": "sustainability.html"
+                },
+                {
+                    "label": "Explore our fleet",
+                    "url": "fleet.html"
+                }
+            ]
+        },
+        {
+            "id": "2026-horizon-membership-benefits",
+            "title": "Velora Horizon brings greater recognition to frequent travellers",
+            "category": "horizon",
+            "date": "2026-06-16",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/services/lounge.webp",
+            "imageAlt": "Illustrative premium airport lounge",
+            "description": "The Velora Horizon loyalty programme recognises passenger loyalty through four membership tiers, points and selected travel benefits.",
+            "readingTime": 3,
+            "tags": [
+                "Velora Horizon",
+                "Loyalty",
+                "Membership",
+                "Rewards"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Horizon provides a structured loyalty experience designed to recognise passengers as they continue their journeys with Velora Airways.",
+                        "The programme features four membership tiers: Blue, Silver, Gold and Platinum."
+                    ]
+                },
+                {
+                    "heading": "Recognising every milestone",
+                    "paragraphs": [
+                        "Members progress through the programme by accumulating eligible Tier Points. Silver membership begins at 10,000 Tier Points, Gold at 25,000 and Platinum at 50,000.",
+                        "Redeemable Horizon Points are tracked separately, allowing members to explore rewards without reducing their accumulated Tier Points."
+                    ]
+                },
+                {
+                    "heading": "More rewarding journeys",
+                    "paragraphs": [
+                        "Eligible Gold and Platinum members can enjoy access to the Velora Lounge when travelling on qualifying international departures from Kuala Lumpur.",
+                        "Members can also explore the online points calculator, digital membership dashboard and demonstration rewards catalogue."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Discover Velora Horizon",
+                    "url": "horizon.html"
+                },
+                {
+                    "label": "Compare membership tiers",
+                    "url": "membership-tiers.html"
+                },
+                {
+                    "label": "Calculate your points",
+                    "url": "points-calculator.html"
+                }
+            ]
+        },
+        {
+            "id": "2026-european-network",
+            "title": "Connecting Malaysia with four major European gateways",
+            "category": "network",
+            "date": "2026-05-12",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/destinations/london.webp",
+            "imageAlt": "London city skyline and historic architecture",
+            "description": "Velora Airways highlights its European network, connecting Kuala Lumpur with London, Paris, Frankfurt and Amsterdam.",
+            "readingTime": 2,
+            "tags": [
+                "Europe",
+                "London",
+                "Paris",
+                "Frankfurt",
+                "Amsterdam"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Airways connects Malaysia with four major European destinations as part of its international long-haul network.",
+                        "The airline's European gateways include London Heathrow, Paris Charles de Gaulle, Frankfurt and Amsterdam Schiphol."
+                    ]
+                },
+                {
+                    "heading": "Connecting business and leisure travellers",
+                    "paragraphs": [
+                        "The European network supports a variety of travel purposes, including holidays, business trips, education and visits to family and friends.",
+                        "Passengers travelling from selected Malaysian and regional destinations can explore connecting itineraries through Kuala Lumpur."
+                    ]
+                },
+                {
+                    "heading": "Explore available travel options",
+                    "paragraphs": [
+                        "Cabin classes and aircraft types vary by route and scheduled service. Passengers can compare available options through the airline's flight search interface."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore European destinations",
+                    "url": "destinations.html?region=Europe"
+                },
+                {
+                    "label": "View the route network",
+                    "url": "route-network.html"
+                }
+            ]
+        },
+        {
+            "id": "2026-people-behind-every-journey",
+            "title": "Celebrating the people behind every Velora Airways journey",
+            "category": "corporate",
+            "date": "2026-04-23",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/corporate/cabin-crew.webp",
+            "imageAlt": "Illustrative airline cabin crew team",
+            "description": "Velora Airways recognises the importance of teamwork, professionalism and hospitality across its flight, cabin and ground operations.",
+            "readingTime": 2,
+            "tags": [
+                "People",
+                "Cabin crew",
+                "Teamwork",
+                "Hospitality"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Every passenger journey depends on the combined efforts of teams working across multiple areas of airline operations.",
+                        "Velora Airways recognises the importance of flight crews, cabin crews, ground personnel, engineering teams and corporate support functions."
+                    ]
+                },
+                {
+                    "heading": "A shared service philosophy",
+                    "paragraphs": [
+                        "Safety, professionalism, genuine hospitality and service excellence form the foundation of the airline's organisational values.",
+                        "Each department contributes to a coordinated passenger experience, from initial flight planning to arrival at the final destination."
+                    ]
+                },
+                {
+                    "heading": "Building the next generation",
+                    "paragraphs": [
+                        "The airline's career information introduces students and prospective aviation professionals to the different functions that support a full-service commercial airline."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore career opportunities",
+                    "url": "careers.html"
+                },
+                {
+                    "label": "Meet our leadership team",
+                    "url": "leadership.html"
+                }
+            ]
+        },
+        {
+            "id": "2026-connected-above-the-clouds",
+            "title": "Stay connected above the clouds with Velora Airways",
+            "category": "experience",
+            "date": "2026-03-10",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/services/connectivity.webp",
+            "imageAlt": "Illustrative passenger using an electronic device onboard",
+            "description": "Velora Airways introduces passengers to its three onboard connectivity packages, designed around different digital travel needs.",
+            "readingTime": 2,
+            "tags": [
+                "Wi-Fi",
+                "Connectivity",
+                "Digital services",
+                "Inflight experience"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Airways provides a choice of onboard connectivity packages on eligible services, allowing passengers to select an option suited to their digital requirements."
+                    ]
+                },
+                {
+                    "heading": "Three connectivity options",
+                    "paragraphs": [
+                        "The Messaging package is priced at MYR 15, the Standard package at MYR 45 and the Premium package at MYR 85.",
+                        "These packages are designed to accommodate different requirements, from simple messaging to more extensive internet use."
+                    ]
+                },
+                {
+                    "heading": "Plan before departure",
+                    "paragraphs": [
+                        "Passengers can explore package information and use the connectivity recommendation tool before selecting available services during the demonstration booking process.",
+                        "Actual connectivity performance would depend on aircraft equipment, coverage and operational conditions. No real internet access is purchased through this website."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore onboard connectivity",
+                    "url": "connectivity.html"
+                },
+                {
+                    "label": "Discover inflight entertainment",
+                    "url": "entertainment.html"
+                }
+            ]
+        },
+        {
+            "id": "2026-malaysian-domestic-connectivity",
+            "title": "Strengthening connections across Malaysia",
+            "category": "network",
+            "date": "2026-02-05",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/aircraft/b737-max8.webp",
+            "imageAlt": "Boeing 737 MAX 8 commercial aircraft",
+            "description": "Eight domestic destinations form an important part of the Velora Airways network, connecting Peninsular Malaysia, Sarawak and Sabah.",
+            "readingTime": 2,
+            "tags": [
+                "Malaysia",
+                "Sarawak",
+                "Sabah",
+                "Domestic travel"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Domestic connectivity remains an important element of the Velora Airways network, supporting travel between Kuala Lumpur and destinations across Malaysia."
+                    ]
+                },
+                {
+                    "heading": "Connecting East and West Malaysia",
+                    "paragraphs": [
+                        "The airline's domestic destinations include Kuching, Sibu, Miri and Bintulu in Sarawak, together with Kota Kinabalu and Sandakan in Sabah.",
+                        "Penang and Langkawi complete the eight domestic destinations served from the airline's Kuala Lumpur hub."
+                    ]
+                },
+                {
+                    "heading": "A gateway to international travel",
+                    "paragraphs": [
+                        "The domestic network also supports connecting journeys through Kuala Lumpur, allowing passengers to explore selected international destinations using a single simulated itinerary."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore domestic destinations",
+                    "url": "destinations.html?region=Domestic"
+                },
+                {
+                    "label": "Explore Kuching",
+                    "url": "destination.html?code=KCH"
+                },
+                {
+                    "label": "Search domestic flights",
+                    "url": "book.html"
+                }
+            ]
+        },
+        {
+            "id": "2025-lounge-experience",
+            "title": "Discover a more relaxing departure at the Velora Lounge",
+            "category": "experience",
+            "date": "2025-11-24",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/services/lounge.webp",
+            "imageAlt": "Illustrative airport lounge seating area",
+            "description": "The Velora Lounge brings together relaxation, refreshments and dedicated facilities for eligible international passengers departing Kuala Lumpur.",
+            "readingTime": 2,
+            "tags": [
+                "Lounge",
+                "Business Class",
+                "First Class",
+                "KLIA"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "The Velora Lounge represents the airline's premium ground experience at Kuala Lumpur International Airport Terminal 1.",
+                        "Designed around comfort and convenience, the lounge concept provides dedicated spaces for relaxation, refreshments and preparation before departure."
+                    ]
+                },
+                {
+                    "heading": "Eligibility and access",
+                    "paragraphs": [
+                        "Complimentary access is available to eligible Business and First Class passengers, as well as qualifying Velora Horizon Gold and Platinum members.",
+                        "Passengers must be travelling on a qualifying same-day international departure or onward international connection operated by Velora Airways from Kuala Lumpur."
+                    ]
+                },
+                {
+                    "heading": "Check before travelling",
+                    "paragraphs": [
+                        "The online lounge eligibility checker allows passengers to explore the applicable access conditions. Domestic-only journeys and arrival-only visits are not included in the demonstration lounge policy."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore the Velora Lounge",
+                    "url": "lounge.html"
+                },
+                {
+                    "label": "Discover Business Class",
+                    "url": "business.html"
+                }
+            ]
+        },
+        {
+            "id": "2025-dreamliner-fleet",
+            "title": "Boeing 787-9 Dreamliner supports Velora Airways long-haul connectivity",
+            "category": "fleet",
+            "date": "2025-10-08",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/aircraft/b787-9.webp",
+            "imageAlt": "Boeing 787-9 Dreamliner aircraft",
+            "description": "The Boeing 787-9 plays an important role in the airline's wide-body fleet, supporting international services and three cabin classes.",
+            "readingTime": 2,
+            "tags": [
+                "Boeing",
+                "787-9",
+                "Dreamliner",
+                "Long-haul"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "The Boeing 787-9 Dreamliner forms an important part of the Velora Airways international fleet, complementing other wide-body aircraft used across the airline's network."
+                    ]
+                },
+                {
+                    "heading": "Three distinctive cabin classes",
+                    "paragraphs": [
+                        "Velora Airways operates six Boeing 787-9 aircraft configured with Economy, Premium Economy and Business Class.",
+                        "The three-class configuration provides passengers with a choice of travel experiences across selected international routes."
+                    ]
+                },
+                {
+                    "heading": "A complementary fleet strategy",
+                    "paragraphs": [
+                        "The Dreamliner supports the airline's wider approach to matching aircraft capabilities with route demand, journey duration and passenger requirements."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore the Boeing 787-9",
+                    "url": "aircraft.html?id=b787-9"
+                },
+                {
+                    "label": "View the complete fleet",
+                    "url": "fleet.html"
+                }
+            ]
+        },
+        {
+            "id": "2025-resource-management",
+            "title": "Supporting more responsible resource management across airline operations",
+            "category": "sustainability",
+            "date": "2025-08-14",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/corporate/ground-operations.webp",
+            "imageAlt": "Illustrative airport ground operations",
+            "description": "Velora Airways highlights responsible resource use, operational planning and waste reduction as elements of its sustainability framework.",
+            "readingTime": 2,
+            "tags": [
+                "Resource management",
+                "Waste reduction",
+                "Ground operations"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Responsible resource management is an important consideration across the different activities that support commercial aviation.",
+                        "Velora Airways incorporates resource awareness into its fictional operational and sustainability framework."
+                    ]
+                },
+                {
+                    "heading": "Practical operational considerations",
+                    "paragraphs": [
+                        "The framework encourages appropriate catering planning, responsible use of onboard materials and consideration of waste management throughout the passenger journey.",
+                        "Ground operations and corporate departments also contribute through thoughtful resource allocation and digital alternatives to paper-based processes."
+                    ]
+                },
+                {
+                    "heading": "Transparency and responsibility",
+                    "paragraphs": [
+                        "The airline does not claim independently verified waste reductions or environmental achievements. These priorities illustrate how sustainability considerations can be incorporated into an airline business model."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Read about sustainability",
+                    "url": "sustainability.html"
+                },
+                {
+                    "label": "Explore our corporate values",
+                    "url": "about.html"
+                }
+            ]
+        },
+        {
+            "id": "2025-oceania-connectivity",
+            "title": "Exploring Australia and New Zealand with Velora Airways",
+            "category": "network",
+            "date": "2025-06-19",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/destinations/sydney.webp",
+            "imageAlt": "Sydney Harbour and city landmarks",
+            "description": "The airline's Oceania network connects Kuala Lumpur with Sydney, Melbourne, Perth and Auckland.",
+            "readingTime": 2,
+            "tags": [
+                "Oceania",
+                "Australia",
+                "New Zealand",
+                "Sydney",
+                "Auckland"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Airways connects Malaysia with four destinations across Australia and New Zealand through its Oceania network."
+                    ]
+                },
+                {
+                    "heading": "Four gateways to Oceania",
+                    "paragraphs": [
+                        "Sydney offers iconic landmarks and coastal experiences, while Melbourne is known for its cultural attractions, food and creative communities.",
+                        "Perth provides access to Western Australia's natural landscapes, while Auckland connects travellers with the diverse experiences of New Zealand."
+                    ]
+                },
+                {
+                    "heading": "Prepare for your international journey",
+                    "paragraphs": [
+                        "Passengers should review applicable passport, visa, entry and biosecurity requirements before travelling. The Velora Airways travel information pages provide general guidance rather than official immigration decisions."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore Sydney",
+                    "url": "destination.html?code=SYD"
+                },
+                {
+                    "label": "Explore Auckland",
+                    "url": "destination.html?code=AKL"
+                },
+                {
+                    "label": "Travel requirements",
+                    "url": "travel-requirements.html"
+                }
+            ]
+        },
+        {
+            "id": "2025-horizon-points-calculator",
+            "title": "Plan more rewarding journeys with the Horizon points calculator",
+            "category": "horizon",
+            "date": "2025-04-07",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/hero/hero-03.webp",
+            "imageAlt": "Illustrative premium aircraft seating",
+            "description": "An interactive points calculator helps Velora Horizon members estimate the rewards associated with different fares, cabins and membership tiers.",
+            "readingTime": 2,
+            "tags": [
+                "Horizon Points",
+                "Calculator",
+                "Rewards",
+                "Membership"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Horizon introduces an interactive points calculator designed to help members understand the relationship between eligible fares and potential loyalty rewards."
+                    ]
+                },
+                {
+                    "heading": "Understand your earning potential",
+                    "paragraphs": [
+                        "The calculator uses the eligible fare amount, selected cabin class, fare package and membership tier to estimate redeemable Horizon Points.",
+                        "Different cabin classes, fare packages and membership tiers apply different earning multipliers."
+                    ]
+                },
+                {
+                    "heading": "From estimates to completed journeys",
+                    "paragraphs": [
+                        "Estimated points do not represent an immediate account credit. Eligible completed demonstration journeys can be claimed through the member dashboard, subject to the programme's simulated conditions."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Use the points calculator",
+                    "url": "points-calculator.html"
+                },
+                {
+                    "label": "Explore membership benefits",
+                    "url": "membership-tiers.html"
+                }
+            ]
+        },
+        {
+            "id": "2024-digital-transformation",
+            "title": "Velora Airways embraces a new era of digital passenger services",
+            "category": "corporate",
+            "date": "2024-11-12",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/corporate/headquarters.webp",
+            "imageAlt": "Illustrative corporate headquarters building",
+            "description": "The airline's digital transformation strategy brings flight search, booking management, online check-in and loyalty services into a connected online experience.",
+            "readingTime": 3,
+            "tags": [
+                "Digital transformation",
+                "Online booking",
+                "Technology",
+                "Passenger services"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Airways identifies digital transformation as a major milestone in its corporate development, reflecting the growing importance of accessible and convenient online passenger services."
+                    ]
+                },
+                {
+                    "heading": "A connected passenger journey",
+                    "paragraphs": [
+                        "The airline's digital service concept brings together flight search, fare comparison, passenger information, seat selection and booking confirmation.",
+                        "Passengers can also explore booking management, online check-in and scheduled flight status information through a unified website experience."
+                    ]
+                },
+                {
+                    "heading": "Supporting informed travel decisions",
+                    "paragraphs": [
+                        "Interactive destination information, baggage calculators, aircraft information and travel guidance help passengers understand their available options before departure."
+                    ]
+                },
+                {
+                    "heading": "Digital services for education",
+                    "paragraphs": [
+                        "The Velora Airways website demonstrates these functions using client-side technologies and fictional airline data. It does not connect to real airline reservation, payment or operational systems."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore flight booking",
+                    "url": "book.html"
+                },
+                {
+                    "label": "Manage a demonstration booking",
+                    "url": "manage-booking.html"
+                },
+                {
+                    "label": "Explore our history",
+                    "url": "history.html"
+                }
+            ]
+        },
+        {
+            "id": "2024-modern-narrowbody-fleet",
+            "title": "Modern narrow-body aircraft support regional connectivity",
+            "category": "fleet",
+            "date": "2024-07-18",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/aircraft/a321neo.webp",
+            "imageAlt": "Airbus A321neo commercial aircraft",
+            "description": "The Airbus A321neo and Boeing 737 MAX 8 form the foundation of the airline's narrow-body operations.",
+            "readingTime": 2,
+            "tags": [
+                "A321neo",
+                "737 MAX 8",
+                "Regional fleet",
+                "Narrow-body"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Airways highlights the importance of narrow-body aircraft in supporting domestic and regional connectivity throughout its network."
+                    ]
+                },
+                {
+                    "heading": "Two complementary aircraft types",
+                    "paragraphs": [
+                        "The airline's established fleet configuration includes 10 Airbus A321neo aircraft and 14 Boeing 737 MAX 8 aircraft.",
+                        "Both aircraft types offer Economy and Business Class, providing a consistent choice of cabin experiences across eligible regional services."
+                    ]
+                },
+                {
+                    "heading": "Supporting a balanced network",
+                    "paragraphs": [
+                        "Narrow-body operations complement the airline's wide-body services, supporting a balanced fleet strategy across short-haul, medium-haul and long-haul markets."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore the Airbus A321neo",
+                    "url": "aircraft.html?id=a321neo"
+                },
+                {
+                    "label": "Explore the Boeing 737 MAX 8",
+                    "url": "aircraft.html?id=b737-max8"
+                }
+            ]
+        },
+        {
+            "id": "2024-digital-resource-efficiency",
+            "title": "Digital passenger services support a more thoughtful approach to resource use",
+            "category": "sustainability",
+            "date": "2024-03-21",
+            "featured": false,
+            "author": "Velora Airways Corporate Communications",
+            "location": "Kuala Lumpur, Malaysia",
+            "image": "assets/images/corporate/sustainability.webp",
+            "imageAlt": "Illustrative aviation sustainability environment",
+            "description": "Digital booking confirmations, online travel information and electronic boarding pass concepts form part of the airline's responsible resource management approach.",
+            "readingTime": 2,
+            "tags": [
+                "Digital services",
+                "Paper reduction",
+                "Sustainability",
+                "Innovation"
+            ],
+            "content": [
+                {
+                    "heading": "",
+                    "paragraphs": [
+                        "Velora Airways explores the role of digital passenger services in supporting convenient travel and more thoughtful resource management."
+                    ]
+                },
+                {
+                    "heading": "Digital alternatives",
+                    "paragraphs": [
+                        "Electronic booking confirmations, online travel information and digital boarding pass concepts provide alternatives to selected paper-based processes.",
+                        "The airline's digital service framework also allows passengers to retrieve relevant information through their own devices."
+                    ]
+                },
+                {
+                    "heading": "Accessible and responsible services",
+                    "paragraphs": [
+                        "Digital convenience should be supported by accessible design and appropriate alternatives for passengers who require additional assistance.",
+                        "The initiative illustrates potential resource management improvements without claiming measured environmental savings."
+                    ]
+                }
+            ],
+            "relatedLinks": [
+                {
+                    "label": "Explore sustainability",
+                    "url": "sustainability.html"
+                },
+                {
+                    "label": "Online check-in information",
+                    "url": "check-in-info.html"
+                },
+                {
+                    "label": "Accessibility and assistance",
+                    "url": "accessibility.html"
+                }
+            ]
+        }
+    ]
+}

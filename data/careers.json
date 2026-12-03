@@ -1,0 +1,653 @@
+
+{
+    "airline": "Velora Airways",
+    "simulation": true,
+    "lastUpdated": "2026-12-03",
+    "departments": [
+        {
+            "id": "flight-operations",
+            "name": "Flight Operations"
+        },
+        {
+            "id": "cabin-services",
+            "name": "Cabin Services"
+        },
+        {
+            "id": "ground-operations",
+            "name": "Ground Operations"
+        },
+        {
+            "id": "engineering",
+            "name": "Engineering & Maintenance"
+        },
+        {
+            "id": "commercial-corporate",
+            "name": "Commercial & Corporate"
+        },
+        {
+            "id": "technology",
+            "name": "Technology & Digital"
+        }
+    ],
+    "locations": [
+        {
+            "code": "KUL",
+            "city": "Kuala Lumpur",
+            "country": "Malaysia",
+            "workplace": "Kuala Lumpur International Airport"
+        },
+        {
+            "code": "KCH",
+            "city": "Kuching",
+            "country": "Malaysia",
+            "workplace": "Kuching International Airport"
+        },
+        {
+            "code": "BKI",
+            "city": "Kota Kinabalu",
+            "country": "Malaysia",
+            "workplace": "Kota Kinabalu International Airport"
+        },
+        {
+            "code": "PEN",
+            "city": "Penang",
+            "country": "Malaysia",
+            "workplace": "Penang International Airport"
+        }
+    ],
+    "employmentTypes": [
+        {
+            "id": "full-time",
+            "name": "Full-time"
+        },
+        {
+            "id": "contract",
+            "name": "Contract"
+        },
+        {
+            "id": "internship",
+            "name": "Internship"
+        }
+    ],
+    "vacancies": [
+        {
+            "id": "VA-CAR-001",
+            "title": "Airbus A350 First Officer",
+            "department": "flight-operations",
+            "location": "KUL",
+            "employmentType": "full-time",
+            "experienceLevel": "Experienced Professional",
+            "postedDate": "2026-11-24",
+            "featured": true,
+            "status": "open",
+            "description": "Join our long-haul flight operations team and support the safe and efficient operation of the Airbus A350-1000 across our international network.",
+            "responsibilities": [
+                "Support the Captain in the safe operation of assigned flights.",
+                "Participate in flight planning and operational briefings.",
+                "Maintain compliance with applicable aviation regulations and company procedures.",
+                "Coordinate effectively with cabin crew and ground operations personnel.",
+                "Participate in recurrent training and professional development."
+            ],
+            "requirements": [
+                "Valid commercial pilot qualifications appropriate to the position.",
+                "Relevant Airbus aircraft experience and applicable type rating.",
+                "Valid aviation medical certification.",
+                "Strong communication and crew resource management skills.",
+                "Ability to work international flight schedules."
+            ],
+            "benefits": [
+                "Proposed staff travel privileges.",
+                "Recurrent professional training.",
+                "Career progression opportunities.",
+                "Health and wellbeing support."
+            ]
+        },
+        {
+            "id": "VA-CAR-002",
+            "title": "Boeing 737 First Officer",
+            "department": "flight-operations",
+            "location": "KUL",
+            "employmentType": "full-time",
+            "experienceLevel": "Experienced Professional",
+            "postedDate": "2026-11-20",
+            "featured": false,
+            "status": "open",
+            "description": "Support domestic and regional flight operations aboard our Boeing 737 MAX 8 fleet while maintaining high standards of safety, professionalism and operational efficiency.",
+            "responsibilities": [
+                "Assist with safe aircraft operations and flight preparation.",
+                "Review operational information before departure.",
+                "Support effective flight deck communication.",
+                "Maintain required operational documentation.",
+                "Participate in mandatory training programmes."
+            ],
+            "requirements": [
+                "Appropriate commercial pilot licence and qualifications.",
+                "Relevant Boeing 737 experience and applicable type rating.",
+                "Valid aviation medical certification.",
+                "Strong decision-making and teamwork skills.",
+                "Willingness to work variable flight schedules."
+            ],
+            "benefits": [
+                "Proposed staff travel privileges.",
+                "Professional flight training.",
+                "Career development opportunities.",
+                "Employee wellbeing support."
+            ]
+        },
+        {
+            "id": "VA-CAR-003",
+            "title": "Flight Operations Officer",
+            "department": "flight-operations",
+            "location": "KUL",
+            "employmentType": "full-time",
+            "experienceLevel": "Early Career",
+            "postedDate": "2026-11-26",
+            "featured": false,
+            "status": "open",
+            "description": "Support the coordination of daily airline operations by assisting with flight planning, operational documentation and communication between operational departments.",
+            "responsibilities": [
+                "Assist with daily flight operations coordination.",
+                "Maintain accurate operational records.",
+                "Monitor scheduled flight activities.",
+                "Coordinate information between relevant departments.",
+                "Support operational reporting and administrative activities."
+            ],
+            "requirements": [
+                "Diploma or degree in aviation management or a related discipline.",
+                "Relevant operational qualifications where required.",
+                "Strong organisational and analytical skills.",
+                "Good written and verbal communication.",
+                "Ability to work rotating shifts."
+            ],
+            "benefits": [
+                "Structured operational training.",
+                "Professional development opportunities.",
+                "Proposed employee travel benefits.",
+                "Collaborative working environment."
+            ]
+        },
+        {
+            "id": "VA-CAR-004",
+            "title": "Cabin Crew",
+            "department": "cabin-services",
+            "location": "KUL",
+            "employmentType": "full-time",
+            "experienceLevel": "Entry Level",
+            "postedDate": "2026-12-01",
+            "featured": true,
+            "status": "open",
+            "description": "Represent the warmth and professionalism of Velora Airways by delivering exceptional passenger experiences across our domestic and international flights.",
+            "responsibilities": [
+                "Support passenger safety and comfort throughout each journey.",
+                "Deliver attentive and professional inflight service.",
+                "Assist passengers with general enquiries and special requirements.",
+                "Work collaboratively with flight and cabin crew members.",
+                "Maintain company service and presentation standards."
+            ],
+            "requirements": [
+                "Minimum secondary education or equivalent.",
+                "Good communication skills in English and Bahasa Malaysia.",
+                "Strong customer service and interpersonal skills.",
+                "Ability to meet applicable cabin crew safety and medical requirements.",
+                "Willingness to work irregular hours and international schedules."
+            ],
+            "benefits": [
+                "Structured cabin crew training.",
+                "Proposed staff travel privileges.",
+                "Professional development opportunities.",
+                "Health and wellbeing support."
+            ]
+        },
+        {
+            "id": "VA-CAR-005",
+            "title": "Senior Cabin Crew",
+            "department": "cabin-services",
+            "location": "KUL",
+            "employmentType": "full-time",
+            "experienceLevel": "Experienced Professional",
+            "postedDate": "2026-11-18",
+            "featured": false,
+            "status": "open",
+            "description": "Lead cabin service teams in delivering consistent passenger care, professional hospitality and operational excellence across our international network.",
+            "responsibilities": [
+                "Coordinate cabin crew activities during assigned flights.",
+                "Support consistent safety and service standards.",
+                "Provide guidance and mentoring to junior crew members.",
+                "Assist with passenger concerns and service recovery.",
+                "Complete relevant cabin service reports."
+            ],
+            "requirements": [
+                "Relevant professional cabin crew experience.",
+                "Applicable cabin crew qualifications and certifications.",
+                "Demonstrated leadership and communication skills.",
+                "Strong understanding of passenger service standards.",
+                "Ability to manage challenging service situations professionally."
+            ],
+            "benefits": [
+                "Leadership development programmes.",
+                "Proposed premium staff travel benefits.",
+                "Professional progression opportunities.",
+                "Employee wellbeing support."
+            ]
+        },
+        {
+            "id": "VA-CAR-006",
+            "title": "Cabin Services Training Coordinator",
+            "department": "cabin-services",
+            "location": "KUL",
+            "employmentType": "contract",
+            "experienceLevel": "Experienced Professional",
+            "postedDate": "2026-11-22",
+            "featured": false,
+            "status": "open",
+            "description": "Coordinate cabin service training activities and support the development of learning materials, training schedules and professional service standards.",
+            "responsibilities": [
+                "Coordinate cabin services training schedules.",
+                "Maintain training records and learning materials.",
+                "Assist instructors with training administration.",
+                "Monitor training attendance and completion records.",
+                "Support continuous improvement of training programmes."
+            ],
+            "requirements": [
+                "Diploma or degree in human resources, education, aviation or a related field.",
+                "Relevant training administration experience.",
+                "Strong organisational and documentation skills.",
+                "Proficiency in common office applications.",
+                "Good interpersonal and communication skills."
+            ],
+            "benefits": [
+                "Professional learning opportunities.",
+                "Exposure to aviation training operations.",
+                "Collaborative working environment.",
+                "Proposed employee wellbeing benefits."
+            ]
+        },
+        {
+            "id": "VA-CAR-007",
+            "title": "Passenger Services Agent",
+            "department": "ground-operations",
+            "location": "KCH",
+            "employmentType": "full-time",
+            "experienceLevel": "Entry Level",
+            "postedDate": "2026-12-02",
+            "featured": true,
+            "status": "open",
+            "description": "Be the welcoming face of Velora Airways at Kuching International Airport by assisting passengers throughout their airport journey.",
+            "responsibilities": [
+                "Assist passengers with airport check-in procedures.",
+                "Provide information about flights and boarding arrangements.",
+                "Support passengers requiring additional assistance.",
+                "Coordinate with relevant airport service teams.",
+                "Maintain professional customer service standards."
+            ],
+            "requirements": [
+                "Minimum secondary education or equivalent.",
+                "Diploma qualifications are an advantage.",
+                "Good communication in English and Bahasa Malaysia.",
+                "Friendly and professional customer service approach.",
+                "Willingness to work weekends and rotating shifts."
+            ],
+            "benefits": [
+                "Airport operations training.",
+                "Proposed staff travel privileges.",
+                "Career development opportunities.",
+                "Employee wellbeing support."
+            ]
+        },
+        {
+            "id": "VA-CAR-008",
+            "title": "Ground Operations Coordinator",
+            "department": "ground-operations",
+            "location": "BKI",
+            "employmentType": "full-time",
+            "experienceLevel": "Early Career",
+            "postedDate": "2026-11-27",
+            "featured": false,
+            "status": "open",
+            "description": "Support efficient airport operations at Kota Kinabalu by coordinating operational activities, maintaining records and assisting with aircraft turnaround management.",
+            "responsibilities": [
+                "Coordinate daily ground operations activities.",
+                "Support communication between airport service teams.",
+                "Maintain operational records and reports.",
+                "Monitor service delivery and turnaround performance.",
+                "Promote compliance with applicable airport procedures."
+            ],
+            "requirements": [
+                "Diploma or degree in aviation, logistics or a related discipline.",
+                "Relevant operational experience is an advantage.",
+                "Strong coordination and problem-solving skills.",
+                "Good attention to detail.",
+                "Ability to work rotating shifts."
+            ],
+            "benefits": [
+                "Operational training programmes.",
+                "Proposed employee travel benefits.",
+                "Professional development opportunities.",
+                "Team-oriented working environment."
+            ]
+        },
+        {
+            "id": "VA-CAR-009",
+            "title": "Airport Customer Experience Assistant",
+            "department": "ground-operations",
+            "location": "PEN",
+            "employmentType": "contract",
+            "experienceLevel": "Entry Level",
+            "postedDate": "2026-11-29",
+            "featured": false,
+            "status": "open",
+            "description": "Assist travellers at Penang International Airport by providing helpful information, supporting passenger enquiries and contributing to a positive airport experience.",
+            "responsibilities": [
+                "Respond to general passenger enquiries.",
+                "Assist travellers with airport navigation.",
+                "Support passengers during service disruptions.",
+                "Collect and organise customer feedback.",
+                "Coordinate with passenger services personnel."
+            ],
+            "requirements": [
+                "Minimum secondary education or equivalent.",
+                "Good interpersonal and communication skills.",
+                "Customer service experience is an advantage.",
+                "Ability to remain professional in busy environments.",
+                "Flexible availability for airport shifts."
+            ],
+            "benefits": [
+                "Customer service training.",
+                "Exposure to airline operations.",
+                "Professional skills development.",
+                "Supportive working environment."
+            ]
+        },
+        {
+            "id": "VA-CAR-010",
+            "title": "Licensed Aircraft Maintenance Engineer",
+            "department": "engineering",
+            "location": "KUL",
+            "employmentType": "full-time",
+            "experienceLevel": "Experienced Professional",
+            "postedDate": "2026-11-19",
+            "featured": true,
+            "status": "open",
+            "description": "Support aircraft airworthiness and fleet reliability through professional maintenance activities conducted within applicable regulatory and organisational requirements.",
+            "responsibilities": [
+                "Perform authorised aircraft maintenance activities.",
+                "Maintain accurate technical documentation.",
+                "Support aircraft inspections and reliability programmes.",
+                "Coordinate with engineering and maintenance personnel.",
+                "Promote compliance with applicable aviation safety requirements."
+            ],
+            "requirements": [
+                "Valid aircraft maintenance licence appropriate to the assigned responsibilities.",
+                "Relevant aircraft type qualifications and authorisations.",
+                "Professional aircraft maintenance experience.",
+                "Strong technical knowledge and attention to detail.",
+                "Ability to work within regulated maintenance environments."
+            ],
+            "benefits": [
+                "Technical professional development.",
+                "Proposed staff travel privileges.",
+                "Career progression opportunities.",
+                "Health and wellbeing support."
+            ]
+        },
+        {
+            "id": "VA-CAR-011",
+            "title": "Aircraft Maintenance Technician",
+            "department": "engineering",
+            "location": "KUL",
+            "employmentType": "full-time",
+            "experienceLevel": "Early Career",
+            "postedDate": "2026-11-25",
+            "featured": false,
+            "status": "open",
+            "description": "Assist qualified engineering personnel with aircraft maintenance activities, technical documentation and workshop operations across our modern fleet.",
+            "responsibilities": [
+                "Support authorised maintenance personnel.",
+                "Assist with technical inspections and documentation.",
+                "Maintain organised workshop equipment and records.",
+                "Follow applicable maintenance and workplace safety procedures.",
+                "Participate in technical training activities."
+            ],
+            "requirements": [
+                "Certificate or diploma in aircraft maintenance or a related technical discipline.",
+                "Relevant technical training and qualifications.",
+                "Good mechanical aptitude and attention to detail.",
+                "Ability to follow technical documentation.",
+                "Willingness to work rotating maintenance shifts."
+            ],
+            "benefits": [
+                "Technical skills development.",
+                "Professional mentoring.",
+                "Proposed employee travel benefits.",
+                "Career development opportunities."
+            ]
+        },
+        {
+            "id": "VA-CAR-012",
+            "title": "Engineering Planning Assistant",
+            "department": "engineering",
+            "location": "KUL",
+            "employmentType": "contract",
+            "experienceLevel": "Early Career",
+            "postedDate": "2026-11-23",
+            "featured": false,
+            "status": "open",
+            "description": "Support engineering planning teams by coordinating maintenance schedules, organising technical records and assisting with fleet maintenance administration.",
+            "responsibilities": [
+                "Assist with maintenance planning documentation.",
+                "Maintain organised engineering records.",
+                "Support coordination of scheduled maintenance activities.",
+                "Prepare administrative and operational reports.",
+                "Assist with technical information management."
+            ],
+            "requirements": [
+                "Diploma in engineering, aviation management or a related discipline.",
+                "Good administrative and organisational skills.",
+                "Proficiency in spreadsheet and office applications.",
+                "Strong attention to detail.",
+                "Ability to work collaboratively with technical teams."
+            ],
+            "benefits": [
+                "Exposure to airline engineering operations.",
+                "Professional skills development.",
+                "Structured workplace guidance.",
+                "Collaborative working environment."
+            ]
+        },
+        {
+            "id": "VA-CAR-013",
+            "title": "Digital Marketing Executive",
+            "department": "commercial-corporate",
+            "location": "KUL",
+            "employmentType": "full-time",
+            "experienceLevel": "Early Career",
+            "postedDate": "2026-11-30",
+            "featured": true,
+            "status": "open",
+            "description": "Help strengthen the Velora Airways brand through creative digital campaigns, engaging content and data-informed marketing strategies.",
+            "responsibilities": [
+                "Develop digital marketing content and campaigns.",
+                "Support social media and website promotional activities.",
+                "Monitor campaign performance and audience engagement.",
+                "Coordinate with design and commercial teams.",
+                "Maintain consistent corporate brand communication."
+            ],
+            "requirements": [
+                "Diploma or degree in marketing, communications or a related field.",
+                "Knowledge of digital marketing platforms.",
+                "Strong creative and written communication skills.",
+                "Basic understanding of marketing analytics.",
+                "Ability to manage multiple projects and deadlines."
+            ],
+            "benefits": [
+                "Creative professional development.",
+                "Proposed staff travel privileges.",
+                "Exposure to international airline marketing.",
+                "Collaborative corporate environment."
+            ]
+        },
+        {
+            "id": "VA-CAR-014",
+            "title": "Finance Executive",
+            "department": "commercial-corporate",
+            "location": "KUL",
+            "employmentType": "full-time",
+            "experienceLevel": "Early Career",
+            "postedDate": "2026-11-21",
+            "featured": false,
+            "status": "open",
+            "description": "Support the financial management of Velora Airways through accurate reporting, financial administration and responsible resource planning.",
+            "responsibilities": [
+                "Assist with financial reporting and reconciliation.",
+                "Maintain accurate financial documentation.",
+                "Support budgeting and expenditure monitoring.",
+                "Coordinate with relevant corporate departments.",
+                "Assist with internal financial control procedures."
+            ],
+            "requirements": [
+                "Diploma or degree in accounting, finance or a related discipline.",
+                "Knowledge of basic accounting principles.",
+                "Proficiency in spreadsheet applications.",
+                "Strong analytical and organisational skills.",
+                "Commitment to accuracy and confidentiality."
+            ],
+            "benefits": [
+                "Financial professional development.",
+                "Proposed employee travel benefits.",
+                "Career progression opportunities.",
+                "Structured workplace mentoring."
+            ]
+        },
+        {
+            "id": "VA-CAR-015",
+            "title": "Corporate Communications Intern",
+            "department": "commercial-corporate",
+            "location": "KUL",
+            "employmentType": "internship",
+            "experienceLevel": "Student",
+            "postedDate": "2026-11-28",
+            "featured": false,
+            "status": "open",
+            "description": "Gain practical experience in corporate communications by supporting content development, internal communication and organisational branding activities.",
+            "responsibilities": [
+                "Assist with corporate content preparation.",
+                "Support internal communication activities.",
+                "Organise communication materials and media records.",
+                "Assist with research and corporate announcements.",
+                "Support departmental administrative tasks."
+            ],
+            "requirements": [
+                "Currently pursuing a diploma or degree in communications, marketing or a related field.",
+                "Good written and verbal communication skills.",
+                "Interest in corporate branding and content development.",
+                "Basic proficiency in office applications.",
+                "Willingness to learn and collaborate."
+            ],
+            "benefits": [
+                "Practical workplace experience.",
+                "Professional mentoring.",
+                "Exposure to airline corporate communications.",
+                "Opportunities to develop a professional portfolio."
+            ]
+        },
+        {
+            "id": "VA-CAR-016",
+            "title": "Information Management Intern",
+            "department": "technology",
+            "location": "KUL",
+            "employmentType": "internship",
+            "experienceLevel": "Student",
+            "postedDate": "2026-12-03",
+            "featured": true,
+            "status": "open",
+            "description": "Explore how information supports a modern international airline by assisting with records management, digital information organisation, metadata and corporate knowledge management activities.",
+            "responsibilities": [
+                "Assist with organising and classifying corporate records.",
+                "Support digital document management activities.",
+                "Assist with metadata creation and information retrieval.",
+                "Maintain organised departmental information resources.",
+                "Support records retention and information governance activities.",
+                "Assist with research, reporting and documentation."
+            ],
+            "requirements": [
+                "Currently pursuing a diploma or degree in Information Management, Records Management, Information Science or a related discipline.",
+                "Basic knowledge of records and information management principles.",
+                "Familiarity with digital document organisation and metadata.",
+                "Proficiency in common office applications.",
+                "Strong attention to detail and organisational skills.",
+                "Willingness to learn within a professional aviation environment."
+            ],
+            "benefits": [
+                "Practical information management experience.",
+                "Exposure to corporate digital records systems.",
+                "Professional mentoring and guidance.",
+                "Opportunities to apply academic knowledge.",
+                "Development of workplace and technical skills."
+            ]
+        },
+        {
+            "id": "VA-CAR-017",
+            "title": "Digital Experience Developer",
+            "department": "technology",
+            "location": "KUL",
+            "employmentType": "full-time",
+            "experienceLevel": "Early Career",
+            "postedDate": "2026-11-28",
+            "featured": true,
+            "status": "open",
+            "description": "Contribute to the development of accessible, responsive and user-friendly digital experiences that support passengers throughout their journey with Velora Airways.",
+            "responsibilities": [
+                "Develop and maintain passenger-facing web interfaces.",
+                "Support improvements to digital booking experiences.",
+                "Implement responsive and accessible interface designs.",
+                "Participate in website testing and troubleshooting.",
+                "Collaborate with design, commercial and technology teams."
+            ],
+            "requirements": [
+                "Diploma or degree in information technology, computer science, digital media or a related discipline.",
+                "Knowledge of HTML, CSS and JavaScript.",
+                "Understanding of responsive web design.",
+                "Familiarity with accessibility and usability principles.",
+                "Strong problem-solving and collaborative skills."
+            ],
+            "benefits": [
+                "Digital technology professional development.",
+                "Opportunities to work on aviation digital projects.",
+                "Proposed staff travel privileges.",
+                "Creative and collaborative working environment."
+            ]
+        },
+        {
+            "id": "VA-CAR-018",
+            "title": "Information Technology Support Intern",
+            "department": "technology",
+            "location": "KUL",
+            "employmentType": "internship",
+            "experienceLevel": "Student",
+            "postedDate": "2026-11-26",
+            "featured": false,
+            "status": "open",
+            "description": "Develop practical technology support skills by assisting with workplace systems, technical documentation and general information technology services.",
+            "responsibilities": [
+                "Assist with basic workplace technology support.",
+                "Maintain organised technical documentation.",
+                "Support information technology asset records.",
+                "Assist with routine system troubleshooting.",
+                "Participate in departmental learning activities."
+            ],
+            "requirements": [
+                "Currently pursuing a diploma or degree in information technology, computer science or a related discipline.",
+                "Basic knowledge of computer hardware and software.",
+                "Good problem-solving and communication skills.",
+                "Interest in corporate technology environments.",
+                "Willingness to learn from experienced personnel."
+            ],
+            "benefits": [
+                "Practical technology support experience.",
+                "Professional mentoring.",
+                "Exposure to corporate information systems.",
+                "Development of technical and workplace skills."
+            ]
+        }
+    ]
+}

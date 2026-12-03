@@ -1,0 +1,576 @@
+
+{
+    "airline": "Velora Airways",
+    "programme": "Velora Horizon",
+    "version": 1,
+    "simulation": true,
+    "currency": "Horizon Points",
+    "redemptionPolicy": {
+        "minimumMembershipTier": "blue",
+        "pointsOnly": true,
+        "cashPaymentAllowed": false,
+        "affectsTierPoints": false,
+        "affectsMembershipTier": false,
+        "modifiesExistingBooking": false,
+        "cancellationAllowed": false,
+        "transferable": false,
+        "monetaryValue": false,
+        "validForTravel": false
+    },
+    "categories": [
+        {
+            "id": "flights",
+            "name": "Flight rewards",
+            "label": "FLIGHT REWARD",
+            "icon": "plane"
+        },
+        {
+            "id": "upgrades",
+            "name": "Cabin upgrades",
+            "label": "CABIN UPGRADE",
+            "icon": "armchair"
+        },
+        {
+            "id": "extras",
+            "name": "Travel extras",
+            "label": "TRAVEL EXTRA",
+            "icon": "luggage"
+        },
+        {
+            "id": "experiences",
+            "name": "Travel experiences",
+            "label": "EXPERIENCE",
+            "icon": "star"
+        }
+    ],
+    "generalConditions": [
+        "A signed-in Velora Horizon demonstration account is required.",
+        "Members must have sufficient available Horizon Points.",
+        "Redemption deducts Horizon Points only and does not affect Tier Points.",
+        "Completed demonstration redemptions cannot be cancelled through the website.",
+        "Rewards are non-transferable and have no monetary value.",
+        "Redemption does not create or modify a flight reservation.",
+        "All rewards are fictional and are not valid for actual travel or services."
+    ],
+    "rewards": [
+        {
+            "id": "flight-tokyo",
+            "name": "Tokyo awaits",
+            "category": "flights",
+            "points": 25000,
+            "featured": true,
+            "featuredOrder": 1,
+            "active": true,
+            "image": "assets/images/destinations/tokyo.webp",
+            "imageAlt": "Mount Fuji and a Japanese pagoda",
+            "icon": "plane",
+            "description": "Discover the beauty of Japan with a simulated one-way Economy flight reward from Kuala Lumpur to Tokyo.",
+            "longDescription": "From the vibrant streets of Tokyo to the timeless beauty of Japanese culture, imagine your next adventure with Velora Airways. This demonstration reward represents a one-way Economy journey from Kuala Lumpur International Airport to Narita International Airport.",
+            "tags": [
+                "International",
+                "Economy",
+                "One-way"
+            ],
+            "keywords": [
+                "Japan",
+                "Tokyo",
+                "Narita",
+                "NRT",
+                "KUL",
+                "East Asia",
+                "flight",
+                "economy"
+            ],
+            "information": {
+                "Route": "Kuala Lumpur (KUL) to Tokyo (NRT)",
+                "Cabin": "Economy",
+                "Journey type": "One-way",
+                "Region": "East Asia",
+                "Reward coverage": "One passenger",
+                "Minimum tier": "Horizon Blue"
+            },
+            "conditions": [
+                "Represents one Economy flight segment for one passenger.",
+                "Does not include a return flight.",
+                "No actual flight date or seat is reserved.",
+                "Does not generate a flight ticket or booking reference."
+            ],
+            "relatedPage": "destination.html?code=NRT"
+        },
+        {
+            "id": "upgrade-business",
+            "name": "Experience Business",
+            "category": "upgrades",
+            "points": 12000,
+            "featured": true,
+            "featuredOrder": 2,
+            "active": true,
+            "image": "assets/images/cabins/business.webp",
+            "imageAlt": "Premium Business Class seating",
+            "icon": "armchair",
+            "description": "Explore a simulated upgrade from Economy to Business Class on an eligible domestic flight.",
+            "longDescription": "Discover a more elevated journey with the comfort, attentive service and premium experience of Velora Business Class. This fictional reward demonstrates an Economy to Business upgrade on a selected domestic flight segment.",
+            "tags": [
+                "Domestic",
+                "Business Class",
+                "Single segment"
+            ],
+            "keywords": [
+                "Business",
+                "upgrade",
+                "premium",
+                "domestic",
+                "economy",
+                "Malaysia",
+                "comfort"
+            ],
+            "information": {
+                "Original cabin": "Economy",
+                "Upgrade cabin": "Business",
+                "Eligible region": "Domestic",
+                "Reward coverage": "One passenger, one segment",
+                "Availability": "Demonstration only",
+                "Minimum tier": "Horizon Blue"
+            },
+            "conditions": [
+                "Represents an Economy to Business Class upgrade.",
+                "Applies conceptually to domestic Velora Airways flights.",
+                "Does not modify the cabin of an existing reservation.",
+                "Does not grant actual Business Class services or privileges."
+            ],
+            "relatedPage": "business.html"
+        },
+        {
+            "id": "wifi-premium",
+            "name": "Premium onboard Wi-Fi",
+            "category": "extras",
+            "points": 3500,
+            "featured": true,
+            "featuredOrder": 3,
+            "active": true,
+            "image": "assets/images/services/connectivity.webp",
+            "imageAlt": "Onboard digital connectivity",
+            "icon": "wifi",
+            "description": "Discover enhanced onboard connectivity with a simulated Premium Wi-Fi reward.",
+            "longDescription": "Stay connected to what matters throughout your journey. This demonstration reward represents the Premium connectivity package on a single eligible Wi-Fi-equipped Velora Airways flight segment.",
+            "tags": [
+                "Connectivity",
+                "All cabins",
+                "Single segment"
+            ],
+            "keywords": [
+                "wifi",
+                "Wi-Fi",
+                "internet",
+                "premium",
+                "connectivity",
+                "online",
+                "travel extra"
+            ],
+            "information": {
+                "Package": "Premium Wi-Fi",
+                "Eligible cabins": "All cabins",
+                "Reward coverage": "One passenger, one segment",
+                "Aircraft requirement": "Wi-Fi-equipped aircraft",
+                "Availability": "Demonstration only",
+                "Minimum tier": "Horizon Blue"
+            },
+            "conditions": [
+                "Represents one Premium Wi-Fi package.",
+                "Connectivity depends on aircraft equipment in a real-world scenario.",
+                "Does not issue an internet access code.",
+                "Does not add connectivity services to an existing reservation."
+            ],
+            "relatedPage": "connectivity.html"
+        },
+        {
+            "id": "flight-kuching",
+            "name": "Discover Kuching",
+            "category": "flights",
+            "points": 8000,
+            "featured": false,
+            "featuredOrder": 4,
+            "active": true,
+            "image": null,
+            "imageAlt": "",
+            "icon": "plane",
+            "description": "Explore the cultural heritage and natural beauty of Sarawak with a simulated Economy flight reward.",
+            "longDescription": "Experience the charm of Kuching, from its scenic waterfront and diverse cultural heritage to the natural wonders of Sarawak. This demonstration reward represents a one-way Economy flight from Kuala Lumpur to Kuching.",
+            "tags": [
+                "Domestic",
+                "Economy",
+                "One-way"
+            ],
+            "keywords": [
+                "Kuching",
+                "Sarawak",
+                "Malaysia",
+                "KCH",
+                "KUL",
+                "Borneo",
+                "domestic",
+                "flight"
+            ],
+            "information": {
+                "Route": "Kuala Lumpur (KUL) to Kuching (KCH)",
+                "Cabin": "Economy",
+                "Journey type": "One-way",
+                "Region": "Domestic",
+                "Reward coverage": "One passenger",
+                "Minimum tier": "Horizon Blue"
+            },
+            "conditions": [
+                "Represents one domestic Economy flight segment.",
+                "Does not include a return flight.",
+                "No actual travel date or seat is reserved.",
+                "Does not generate a valid flight ticket."
+            ],
+            "relatedPage": "destination.html?code=KCH"
+        },
+        {
+            "id": "flight-singapore",
+            "name": "Escape to Singapore",
+            "category": "flights",
+            "points": 10000,
+            "featured": false,
+            "featuredOrder": 5,
+            "active": true,
+            "image": "assets/images/destinations/singapore.webp",
+            "imageAlt": "Singapore city skyline",
+            "icon": "plane",
+            "description": "Discover a vibrant city escape with a simulated one-way Economy flight to Singapore.",
+            "longDescription": "Explore Singapore's iconic skyline, diverse neighbourhoods, culinary experiences and beautiful urban gardens. This fictional reward represents a one-way Economy journey from Kuala Lumpur to Singapore Changi Airport.",
+            "tags": [
+                "International",
+                "Economy",
+                "One-way"
+            ],
+            "keywords": [
+                "Singapore",
+                "Changi",
+                "SIN",
+                "KUL",
+                "Southeast Asia",
+                "city",
+                "flight",
+                "economy"
+            ],
+            "information": {
+                "Route": "Kuala Lumpur (KUL) to Singapore (SIN)",
+                "Cabin": "Economy",
+                "Journey type": "One-way",
+                "Region": "Southeast Asia",
+                "Reward coverage": "One passenger",
+                "Minimum tier": "Horizon Blue"
+            },
+            "conditions": [
+                "Represents one international Economy flight segment.",
+                "Does not include a return flight.",
+                "Travel documentation remains the responsibility of the traveller in a real-world scenario.",
+                "No actual reservation or ticket is issued."
+            ],
+            "relatedPage": "destination.html?code=SIN"
+        },
+        {
+            "id": "flight-london",
+            "name": "London calling",
+            "category": "flights",
+            "points": 45000,
+            "featured": false,
+            "featuredOrder": 6,
+            "active": true,
+            "image": "assets/images/destinations/london.webp",
+            "imageAlt": "London city landmarks",
+            "icon": "plane",
+            "description": "Imagine a journey to the United Kingdom with a simulated long-haul Economy flight reward.",
+            "longDescription": "Discover London's remarkable history, world-famous landmarks, museums and vibrant neighbourhoods. This demonstration reward represents a one-way long-haul Economy journey from Kuala Lumpur to London Heathrow.",
+            "tags": [
+                "Long-haul",
+                "Economy",
+                "One-way"
+            ],
+            "keywords": [
+                "London",
+                "United Kingdom",
+                "England",
+                "Heathrow",
+                "LHR",
+                "KUL",
+                "Europe",
+                "long-haul"
+            ],
+            "information": {
+                "Route": "Kuala Lumpur (KUL) to London (LHR)",
+                "Cabin": "Economy",
+                "Journey type": "One-way",
+                "Region": "Europe",
+                "Reward coverage": "One passenger",
+                "Minimum tier": "Horizon Blue"
+            },
+            "conditions": [
+                "Represents one long-haul Economy flight segment.",
+                "Does not include a return flight.",
+                "No actual flight inventory is reserved.",
+                "Does not include accommodation or ground transportation."
+            ],
+            "relatedPage": "destination.html?code=LHR"
+        },
+        {
+            "id": "upgrade-premium-economy",
+            "name": "A little more extraordinary",
+            "category": "upgrades",
+            "points": 10000,
+            "featured": false,
+            "featuredOrder": 7,
+            "active": true,
+            "image": "assets/images/cabins/premium-economy.webp",
+            "imageAlt": "Premium Economy cabin seating",
+            "icon": "armchair",
+            "description": "Discover additional comfort with a simulated Economy to Premium Economy cabin upgrade.",
+            "longDescription": "Enjoy the idea of more personal space, enhanced comfort and thoughtful details. This fictional reward demonstrates an upgrade from Economy to Premium Economy on an eligible international flight operated by an aircraft featuring the Premium Economy cabin.",
+            "tags": [
+                "International",
+                "Premium Economy",
+                "Single segment"
+            ],
+            "keywords": [
+                "premium economy",
+                "upgrade",
+                "economy",
+                "international",
+                "comfort",
+                "seat"
+            ],
+            "information": {
+                "Original cabin": "Economy",
+                "Upgrade cabin": "Premium Economy",
+                "Eligible region": "International",
+                "Reward coverage": "One passenger, one segment",
+                "Aircraft requirement": "Premium Economy-equipped aircraft",
+                "Minimum tier": "Horizon Blue"
+            },
+            "conditions": [
+                "Represents an Economy to Premium Economy upgrade.",
+                "Only applicable conceptually to aircraft offering Premium Economy.",
+                "Does not modify an existing flight reservation.",
+                "Does not grant actual cabin services or seating."
+            ],
+            "relatedPage": "premium-economy.html"
+        },
+        {
+            "id": "wifi-standard",
+            "name": "Standard onboard Wi-Fi",
+            "category": "extras",
+            "points": 2000,
+            "featured": false,
+            "featuredOrder": 8,
+            "active": true,
+            "image": "assets/images/services/connectivity.webp",
+            "imageAlt": "Digital connectivity during a journey",
+            "icon": "wifi",
+            "description": "Stay connected with a simulated Standard onboard Wi-Fi package.",
+            "longDescription": "Keep in touch, browse and enjoy everyday online activities with the Standard connectivity reward. This demonstration represents one Wi-Fi package on a single eligible Velora Airways flight segment.",
+            "tags": [
+                "Connectivity",
+                "All cabins",
+                "Single segment"
+            ],
+            "keywords": [
+                "wifi",
+                "Wi-Fi",
+                "standard",
+                "internet",
+                "connectivity",
+                "browsing"
+            ],
+            "information": {
+                "Package": "Standard Wi-Fi",
+                "Eligible cabins": "All cabins",
+                "Reward coverage": "One passenger, one segment",
+                "Aircraft requirement": "Wi-Fi-equipped aircraft",
+                "Availability": "Demonstration only",
+                "Minimum tier": "Horizon Blue"
+            },
+            "conditions": [
+                "Represents one Standard Wi-Fi package.",
+                "Connectivity depends on aircraft equipment in a real-world scenario.",
+                "No actual internet access code is issued.",
+                "Does not modify an existing reservation."
+            ],
+            "relatedPage": "connectivity.html"
+        },
+        {
+            "id": "baggage-5kg",
+            "name": "Extra baggage - 5 kg",
+            "category": "extras",
+            "points": 2500,
+            "featured": false,
+            "featuredOrder": 9,
+            "active": true,
+            "image": null,
+            "imageAlt": "",
+            "icon": "luggage",
+            "description": "Make room for more memories with a simulated additional 5 kg checked baggage reward.",
+            "longDescription": "Whether you are bringing gifts home or packing for a longer adventure, this fictional reward represents an additional 5 kg of checked baggage allowance on one eligible Velora Airways flight segment.",
+            "tags": [
+                "5 kg",
+                "Checked baggage",
+                "Single segment"
+            ],
+            "keywords": [
+                "baggage",
+                "luggage",
+                "suitcase",
+                "extra",
+                "5kg",
+                "5 kg",
+                "checked baggage"
+            ],
+            "information": {
+                "Additional allowance": "5 kg",
+                "Baggage type": "Checked baggage",
+                "Eligible cabins": "All cabins",
+                "Reward coverage": "One passenger, one segment",
+                "Maximum individual bag weight": "32 kg",
+                "Minimum tier": "Horizon Blue"
+            },
+            "conditions": [
+                "Represents 5 kg of additional checked baggage allowance.",
+                "Does not increase the maximum permitted weight of an individual bag.",
+                "Does not add baggage allowance to an existing reservation.",
+                "Does not provide an actual baggage entitlement."
+            ],
+            "relatedPage": "baggage.html"
+        },
+        {
+            "id": "baggage-10kg",
+            "name": "Extra baggage - 10 kg",
+            "category": "extras",
+            "points": 4500,
+            "featured": false,
+            "featuredOrder": 10,
+            "active": true,
+            "image": null,
+            "imageAlt": "",
+            "icon": "luggage",
+            "description": "Enjoy more packing flexibility with a simulated additional 10 kg checked baggage reward.",
+            "longDescription": "Prepare for extended holidays, shopping adventures or meaningful journeys with additional packing flexibility. This demonstration reward represents 10 kg of extra checked baggage on one eligible Velora Airways flight segment.",
+            "tags": [
+                "10 kg",
+                "Checked baggage",
+                "Single segment"
+            ],
+            "keywords": [
+                "baggage",
+                "luggage",
+                "suitcase",
+                "extra",
+                "10kg",
+                "10 kg",
+                "checked baggage"
+            ],
+            "information": {
+                "Additional allowance": "10 kg",
+                "Baggage type": "Checked baggage",
+                "Eligible cabins": "All cabins",
+                "Reward coverage": "One passenger, one segment",
+                "Maximum individual bag weight": "32 kg",
+                "Minimum tier": "Horizon Blue"
+            },
+            "conditions": [
+                "Represents 10 kg of additional checked baggage allowance.",
+                "Does not increase the maximum permitted weight of an individual bag.",
+                "Does not add baggage allowance to an existing reservation.",
+                "Does not provide an actual baggage entitlement."
+            ],
+            "relatedPage": "baggage.html"
+        },
+        {
+            "id": "seat-preferred",
+            "name": "Your preferred Economy seat",
+            "category": "extras",
+            "points": 3000,
+            "featured": false,
+            "featuredOrder": 11,
+            "active": true,
+            "image": "assets/images/cabins/economy.webp",
+            "imageAlt": "Economy cabin seating",
+            "icon": "armchair",
+            "description": "Discover greater seating flexibility with a simulated preferred Economy seat reward.",
+            "longDescription": "Make your journey more personal with the opportunity to explore preferred Economy seating. This fictional reward represents preferred seat selection for one passenger on one eligible Velora Airways flight segment.",
+            "tags": [
+                "Economy",
+                "Preferred seating",
+                "Single segment"
+            ],
+            "keywords": [
+                "seat",
+                "preferred",
+                "economy",
+                "window",
+                "aisle",
+                "seat selection",
+                "comfort"
+            ],
+            "information": {
+                "Cabin": "Economy",
+                "Seat category": "Preferred seat",
+                "Reward coverage": "One passenger, one segment",
+                "Seat assignment": "Not included",
+                "Availability": "Demonstration only",
+                "Minimum tier": "Horizon Blue"
+            },
+            "conditions": [
+                "Represents preferred Economy seat selection.",
+                "Does not guarantee a particular seat number or position.",
+                "Does not override exit-row eligibility requirements.",
+                "Does not modify an existing seat assignment."
+            ],
+            "relatedPage": "fare-types.html"
+        },
+        {
+            "id": "experience-destination",
+            "name": "Discover more at your destination",
+            "category": "experiences",
+            "points": 6000,
+            "featured": false,
+            "featuredOrder": 12,
+            "active": true,
+            "image": "assets/images/destinations/sydney.webp",
+            "imageAlt": "Sydney harbour and city landmarks",
+            "icon": "gift",
+            "description": "Imagine memorable local discoveries with a fictional destination experience reward.",
+            "longDescription": "Great journeys continue beyond the airport. Discover the idea of cultural experiences, sightseeing and memorable local adventures with this fictional destination experience reward created for the Velora Horizon demonstration programme.",
+            "tags": [
+                "Destination experience",
+                "Lifestyle",
+                "Demonstration"
+            ],
+            "keywords": [
+                "experience",
+                "destination",
+                "tour",
+                "sightseeing",
+                "culture",
+                "lifestyle",
+                "adventure",
+                "activities"
+            ],
+            "information": {
+                "Reward type": "Destination experience",
+                "Reward coverage": "One member",
+                "Destination": "Not restricted",
+                "Partner provider": "None - fictional reward",
+                "Voucher validity": "Not valid for actual services",
+                "Minimum tier": "Horizon Blue"
+            },
+            "conditions": [
+                "Represents a fictional destination experience.",
+                "No external travel partner or service provider is involved.",
+                "Does not include flights, accommodation or transportation.",
+                "No actual voucher, admission ticket or tour reservation is issued."
+            ],
+            "relatedPage": "travel-inspiration.html"
+        }
+    ]
+}
