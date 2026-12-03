@@ -1,0 +1,776 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Every Journey, Elevated.
+   Navigation & Footer Stylesheet
+   ================================================== */
+
+
+/* 01. SITE HEADER
+   ================================================== */
+
+#site-header {
+    position: sticky;
+    top: 0;
+    z-index: var(--z-header);
+    width: 100%;
+    background: var(--white);
+    box-shadow: 0 2px 12px rgba(16, 45, 101, 0.08);
+}
+
+
+/* 02. UTILITY BAR
+   ================================================== */
+
+.utility-bar {
+    background: var(--royal-navy);
+    color: var(--white);
+}
+
+.utility-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 38px;
+    gap: 24px;
+}
+
+.utility-message {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    color: var(--platinum);
+}
+
+.utility-navigation {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.utility-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 38px;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--white);
+    white-space: nowrap;
+    transition: color var(--transition-fast);
+}
+
+a.utility-link:hover {
+    color: var(--platinum);
+}
+
+.utility-link[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.utility-link:focus-visible {
+    outline-color: var(--white);
+    outline-offset: 2px;
+}
+
+.utility-link .icon {
+    width: 16px;
+    height: 16px;
+}
+
+.utility-divider {
+    display: block;
+    width: 1px;
+    height: 16px;
+    background: rgba(255, 255, 255, 0.22);
+}
+
+.locale-display {
+    cursor: default;
+}
+
+
+/* 03. MAIN HEADER
+   ================================================== */
+
+.main-header {
+    position: relative;
+    background: var(--white);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.main-header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 88px;
+    gap: 40px;
+}
+
+.brand-link {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    padding-block: 8px;
+}
+
+.header-logo {
+    display: block;
+    width: 210px;
+    max-width: 100%;
+    max-height: 70px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* 04. PRIMARY NAVIGATION
+   ================================================== */
+
+.primary-navigation {
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+}
+
+.nav-list {
+    display: flex;
+    align-items: stretch;
+    align-self: stretch;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 4px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: stretch;
+}
+
+.nav-trigger {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 16px;
+    border: 0;
+    background: transparent;
+    color: var(--royal-navy);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    white-space: nowrap;
+    transition:
+        color var(--transition-fast),
+        background var(--transition-fast);
+}
+
+.nav-trigger::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 16px;
+    right: 16px;
+    height: 3px;
+    background: var(--royal-blue);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform var(--transition-normal);
+}
+
+.nav-trigger:hover {
+    background: var(--background-light);
+    color: var(--royal-blue);
+}
+
+.nav-trigger:hover::after,
+.nav-trigger[aria-expanded="true"]::after,
+.nav-item.is-active .nav-trigger::after {
+    transform: scaleX(1);
+}
+
+.nav-trigger[aria-expanded="true"] {
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+.nav-item.is-active .nav-trigger {
+    color: var(--royal-blue);
+}
+
+.nav-trigger .icon {
+    width: 15px;
+    height: 15px;
+    transition: transform var(--transition-normal);
+}
+
+.nav-trigger[aria-expanded="true"] .icon {
+    transform: rotate(180deg);
+}
+
+.nav-trigger:focus-visible {
+    outline-offset: -5px;
+}
+
+
+/* 05. MEGA MENU CONTAINER
+   ================================================== */
+
+.mega-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-height: calc(100vh - 126px);
+    max-height: calc(100dvh - 126px);
+    overflow-y: auto;
+    background: var(--white);
+    border-top: 1px solid var(--border-light);
+    border-bottom: 3px solid var(--royal-blue);
+    box-shadow: 0 18px 36px rgba(8, 28, 66, 0.15);
+    z-index: 2;
+    animation: megaMenuReveal 180ms ease both;
+}
+
+@keyframes megaMenuReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.mega-menu-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    align-items: start;
+    gap: 48px;
+    padding-top: 36px;
+    padding-bottom: 36px;
+}
+
+
+/* 06. MEGA MENU LINK GROUPS
+   ================================================== */
+
+.mega-menu-columns {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(170px, 1fr));
+    align-items: start;
+    gap: 32px;
+}
+
+.mega-menu-group {
+    min-width: 0;
+}
+
+.mega-menu-heading {
+    font-family: var(--font-heading);
+    font-size: 0.9375rem;
+    font-weight: 800;
+    line-height: 1.5;
+    color: var(--royal-navy);
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.mega-menu-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mega-menu-links li {
+    margin-bottom: 4px;
+}
+
+.mega-menu-links a {
+    display: block;
+    padding: 9px 10px;
+    margin-inline: -10px;
+    border-radius: var(--radius-sm);
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.5;
+    transition:
+        color var(--transition-fast),
+        background var(--transition-fast),
+        padding var(--transition-fast);
+}
+
+.mega-menu-links a:hover {
+    color: var(--royal-blue);
+    background: var(--ice-blue);
+    padding-left: 16px;
+}
+
+.mega-menu-links a[aria-current="page"] {
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    font-weight: 700;
+}
+
+
+/* 07. MEGA MENU PROMOTIONAL CARD
+   ================================================== */
+
+.mega-menu-promotion {
+    overflow: hidden;
+    background: var(--ice-blue);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.mega-menu-image {
+    display: block;
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.mega-menu-promotion-content {
+    padding: 20px;
+}
+
+.mega-menu-promotion-content h3 {
+    font-size: 1.125rem;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.mega-menu-promotion-content p {
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+}
+
+.mega-menu-promotion-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--royal-blue);
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.mega-menu-promotion-link:hover {
+    color: var(--royal-navy);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.mega-menu-promotion-link .icon {
+    transition: transform var(--transition-fast);
+}
+
+.mega-menu-promotion-link:hover .icon {
+    transform: translateX(4px);
+}
+
+
+/* 08. NAVIGATION BACKDROP
+   ================================================== */
+
+.navigation-backdrop {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: 100vh;
+    height: 100dvh;
+    background: rgba(8, 28, 66, 0.42);
+    z-index: -1;
+    animation: backdropReveal 180ms ease both;
+}
+
+@keyframes backdropReveal {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+/* 09. MOBILE NAVIGATION CONTROLS
+   ================================================== */
+
+.mobile-menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    color: var(--royal-navy);
+}
+
+.mobile-menu-toggle:hover {
+    background: var(--ice-blue);
+}
+
+.mobile-open-icon,
+.mobile-close-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mobile-utility {
+    display: none;
+}
+
+
+/* 10. SITE FOOTER
+   ================================================== */
+
+#site-footer {
+    background: var(--royal-navy);
+    color: var(--white);
+}
+
+.footer-main {
+    padding-top: 64px;
+    padding-bottom: 48px;
+}
+
+.footer-brand-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.footer-brand {
+    max-width: 360px;
+}
+
+.footer-brand > a {
+    display: inline-block;
+}
+
+.footer-logo {
+    width: 230px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.footer-brand-description {
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    color: var(--platinum);
+    margin-bottom: 0;
+}
+
+
+/* 11. FOOTER SUPPORT CARD
+   ================================================== */
+
+.footer-support {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px 28px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-lg);
+}
+
+.footer-support-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border-radius: var(--radius-full);
+    background: rgba(255, 255, 255, 0.10);
+    color: var(--white);
+}
+
+.footer-support-content h2 {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 6px;
+}
+
+.footer-support-content p {
+    font-size: 0.875rem;
+    color: var(--platinum);
+    margin-bottom: 10px;
+}
+
+.footer-support-content a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--white);
+}
+
+.footer-support-content a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* 12. FOOTER NAVIGATION
+   ================================================== */
+
+.footer-navigation {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 40px;
+}
+
+.footer-column {
+    min-width: 0;
+}
+
+.footer-heading {
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links li:last-child {
+    margin-bottom: 0;
+}
+
+.footer-links a {
+    display: inline-block;
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--platinum);
+    transition: color var(--transition-fast);
+}
+
+.footer-links a:hover,
+.footer-links a[aria-current="page"] {
+    color: var(--white);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* 13. FOOTER LEGAL SECTION
+   ================================================== */
+
+.footer-bottom {
+    background: var(--navy-dark);
+    padding-top: 28px;
+    padding-bottom: 28px;
+}
+
+.footer-legal-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px;
+}
+
+.footer-legal-links a {
+    color: var(--platinum);
+    font-size: 0.8125rem;
+    line-height: 1.5;
+}
+
+.footer-legal-links a:hover,
+.footer-legal-links a[aria-current="page"] {
+    color: var(--white);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.footer-copyright {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-copyright p {
+    margin: 0;
+    font-size: 0.8125rem;
+    color: var(--platinum);
+}
+
+.footer-locale {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8125rem;
+    color: var(--platinum);
+}
+
+
+/* 14. ACADEMIC DISCLAIMER
+   ================================================== */
+
+.footer-disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    color: var(--platinum);
+}
+
+.footer-disclaimer .icon {
+    margin-top: 3px;
+}
+
+.footer-disclaimer p {
+    max-width: 1000px;
+    margin: 0;
+    font-size: 0.75rem;
+    line-height: 1.8;
+}
+
+.footer-disclaimer a {
+    color: var(--white);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+
+/* 15. FOOTER ACCESSIBILITY
+   ================================================== */
+
+#site-footer a:focus-visible {
+    outline-color: var(--white);
+    outline-offset: 4px;
+}
+
+
+/* 16. NAVIGATION FALLBACK
+   ================================================== */
+
+.fallback-navigation {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    padding: 20px var(--container-padding);
+}
+
+.fallback-navigation a {
+    color: var(--royal-navy);
+    font-size: 0.9375rem;
+    font-weight: 600;
+}
+
+.fallback-navigation a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+#site-footer .fallback-navigation a {
+    color: var(--white);
+}
+
+
+/* 17. DESKTOP WIDTH ADJUSTMENTS
+   ================================================== */
+
+@media (max-width: 1200px) {
+
+    .main-header-inner {
+        gap: 24px;
+    }
+
+    .header-logo {
+        width: 185px;
+    }
+
+    .nav-trigger {
+        padding-inline: 12px;
+        font-size: 0.875rem;
+    }
+
+    .nav-trigger::after {
+        left: 12px;
+        right: 12px;
+    }
+
+    .mega-menu-inner {
+        grid-template-columns: minmax(0, 1fr) 280px;
+        gap: 32px;
+    }
+
+    .mega-menu-columns {
+        gap: 24px;
+    }
+
+}
+
+
+/* 18. REDUCED MOTION
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .mega-menu,
+    .navigation-backdrop {
+        animation: none;
+    }
+
+    .mega-menu-promotion-link:hover .icon {
+        transform: none;
+    }
+
+}
+
+
+/* ==================================================
+   END OF NAVIGATION & FOOTER STYLESHEET
+   VELORA AIRWAYS
+   ================================================== */

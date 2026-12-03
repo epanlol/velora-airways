@@ -1,0 +1,540 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Dedicated Booking Pages
+   ================================================== */
+
+
+/* 01. BOOKING PAGE HERO
+   ================================================== */
+
+.booking-page-hero {
+    position: relative;
+    isolation: isolate;
+    min-height: 360px;
+    background: var(--royal-navy);
+    color: var(--white);
+    overflow: hidden;
+}
+
+.booking-page-hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 48%;
+    z-index: -2;
+}
+
+.booking-page-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(8, 28, 66, 0.92) 0%,
+        rgba(8, 28, 66, 0.72) 45%,
+        rgba(8, 28, 66, 0.18) 100%
+    );
+    z-index: -1;
+}
+
+.booking-page-hero-content {
+    padding-top: 28px;
+    padding-bottom: 100px;
+}
+
+.booking-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 42px;
+}
+
+.booking-breadcrumb a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+.booking-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.booking-page-eyebrow {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: var(--platinum);
+    margin-bottom: 12px;
+}
+
+.booking-page-hero h1 {
+    color: var(--white);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 16px;
+}
+
+.booking-page-hero p {
+    max-width: 610px;
+    font-size: 1.1rem;
+    line-height: 1.75;
+    color: rgba(255, 255, 255, 0.88);
+    margin-bottom: 0;
+}
+
+
+/* 02. DEDICATED BOOKING WIDGET
+   ================================================== */
+
+.dedicated-booking-section {
+    position: relative;
+    z-index: 10;
+    margin-top: -58px;
+}
+
+.dedicated-booking-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 28px 36px 22px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.dedicated-booking-heading h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    margin: 6px 0 8px;
+}
+
+.dedicated-booking-heading p {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.dedicated-booking-heading > .icon {
+    color: var(--royal-blue);
+    flex-shrink: 0;
+}
+
+.booking-simulation-notice {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.booking-simulation-notice .icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.booking-simulation-notice p {
+    margin: 0;
+}
+
+
+/* 03. BOOKING BENEFITS
+   ================================================== */
+
+.booking-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.booking-benefit {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.booking-benefit:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.booking-benefit-icon {
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    border-radius: var(--radius-lg);
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    margin-bottom: 22px;
+}
+
+.booking-benefit h3 {
+    font-size: 1.15rem;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.booking-benefit p {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.booking-benefit a {
+    font-size: 0.88rem;
+    font-weight: 700;
+    margin-top: auto;
+}
+
+
+/* 04. FARE PACKAGE CARDS
+   ================================================== */
+
+.booking-fare-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.booking-fare-card {
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.booking-fare-featured {
+    border: 2px solid var(--royal-blue);
+    box-shadow: var(--shadow-md);
+}
+
+.booking-fare-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.13em;
+    font-weight: 700;
+    color: var(--royal-blue);
+    margin-bottom: 12px;
+}
+
+.booking-fare-card h3 {
+    font-size: 1.85rem;
+    margin-bottom: 12px;
+}
+
+.booking-fare-card > p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    min-height: 55px;
+    margin-bottom: 24px;
+}
+
+.booking-fare-features {
+    list-style: none;
+    padding: 24px 0;
+    margin: 0 0 24px;
+    border-top: 1px solid var(--border-light);
+    flex: 1;
+}
+
+.booking-fare-features li {
+    position: relative;
+    padding-left: 27px;
+    margin-bottom: 16px;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+}
+
+.booking-fare-features li:last-child {
+    margin-bottom: 0;
+}
+
+.booking-fare-features li::before {
+    content: "\2713";
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: var(--royal-blue);
+    font-weight: 700;
+}
+
+.booking-fare-card .btn {
+    margin-top: auto;
+}
+
+.booking-fare-note {
+    margin: 24px 0 0;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+
+/* 05. CABIN CLASS CARDS
+   ================================================== */
+
+.booking-cabin-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.booking-cabin-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    color: var(--text-primary);
+    text-decoration: none;
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.booking-cabin-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.booking-cabin-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.booking-cabin-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 24px;
+}
+
+.booking-cabin-content h3 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.booking-cabin-content p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+}
+
+.booking-cabin-content span {
+    margin-top: auto;
+    color: var(--royal-blue);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+
+/* 06. BOOKING SUPPORT
+   ================================================== */
+
+.booking-support-banner {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 36px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.booking-support-icon {
+    display: grid;
+    place-items: center;
+    width: 84px;
+    height: 84px;
+    flex-shrink: 0;
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    border-radius: var(--radius-full);
+}
+
+.booking-support-content {
+    flex: 1;
+}
+
+.booking-support-content h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.booking-support-content p {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.booking-support-banner > .btn {
+    flex-shrink: 0;
+}
+
+
+/* 07. TABLET RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+    .booking-benefits-grid,
+    .booking-cabin-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .booking-fare-grid {
+        gap: 16px;
+    }
+
+    .booking-fare-card {
+        padding: 24px;
+    }
+
+    .booking-support-banner {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* 08. MOBILE RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 767px) {
+
+    .booking-page-hero {
+        min-height: 320px;
+    }
+
+    .booking-page-hero-content {
+        padding-top: 24px;
+        padding-bottom: 75px;
+    }
+
+    .booking-breadcrumb {
+        margin-bottom: 30px;
+    }
+
+    .booking-page-hero p {
+        font-size: 1rem;
+    }
+
+    .booking-page-hero-overlay {
+        background: rgba(8, 28, 66, 0.72);
+    }
+
+    .dedicated-booking-section {
+        margin-top: -30px;
+    }
+
+    .dedicated-booking-heading {
+        padding: 24px 20px;
+    }
+
+    .dedicated-booking-heading > .icon {
+        display: none;
+    }
+
+    .booking-simulation-notice {
+        justify-content: flex-start;
+        font-size: 0.78rem;
+    }
+
+    .booking-benefits-grid,
+    .booking-fare-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-fare-card > p {
+        min-height: 0;
+    }
+
+    .booking-cabin-grid {
+        gap: 16px;
+    }
+
+    .booking-cabin-card img {
+        height: 190px;
+    }
+
+    .booking-cabin-content {
+        padding: 20px;
+    }
+
+    .booking-support-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 24px;
+        gap: 20px;
+    }
+
+    .booking-support-banner > .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* 09. SMALL MOBILE SCREENS
+   ================================================== */
+
+@media (max-width: 480px) {
+
+    .booking-cabin-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-cabin-card img {
+        height: 240px;
+    }
+
+    .booking-benefit {
+        padding: 24px;
+    }
+
+    .booking-fare-card {
+        padding: 24px;
+    }
+
+}
+
+
+/* 10. REDUCED MOTION
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .booking-benefit,
+    .booking-cabin-card {
+        transition: none;
+    }
+
+    .booking-benefit:hover,
+    .booking-cabin-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* ==================================================
+   END OF BOOKING PAGES STYLESHEET
+   ================================================== */

@@ -1,0 +1,1554 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   HELP CENTRE STYLESHEET
+   ========================================================= */
+
+
+/* =========================================================
+   01. HELP HERO
+   ========================================================= */
+
+.help-hero .support-hero-inner {
+    padding-bottom: 76px;
+}
+
+.help-hero-content {
+    max-width: 920px;
+    margin: 0 auto;
+    padding-top: 48px;
+    text-align: center;
+}
+
+.help-hero-content h1 {
+    margin-bottom: 20px;
+}
+
+.help-hero-content > p {
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   02. HERO SEARCH FORM
+   ========================================================= */
+
+.help-search-form {
+    position: relative;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 760px;
+    margin: 34px auto 0;
+    padding: 8px;
+    background: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 14px;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.18);
+    text-align: left;
+}
+
+.help-search-input {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+
+.help-search-input > .icon {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    color: var(--support-muted);
+    pointer-events: none;
+}
+
+.help-search-input input {
+    display: block;
+    width: 100%;
+    min-height: 54px;
+    padding: 12px 48px 12px 50px;
+    border: 0;
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    outline: none;
+}
+
+.help-search-input input::placeholder {
+    color: var(--support-muted);
+}
+
+.help-search-input input:focus-visible {
+    outline: 2px solid var(--support-blue);
+    outline-offset: -2px;
+}
+
+.help-search-input input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+}
+
+.help-search-form > .btn {
+    flex-shrink: 0;
+    min-height: 54px;
+    padding-left: 28px;
+    padding-right: 28px;
+    border-radius: 9px;
+}
+
+.help-search-clear {
+    position: absolute;
+    top: 50%;
+    right: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    transform: translateY(-50%);
+    color: var(--support-muted);
+    background: transparent;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.help-search-clear:hover {
+    color: var(--support-navy);
+    background: var(--support-light);
+}
+
+.help-search-clear:focus-visible {
+    outline: 2px solid var(--support-blue);
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   03. LIVE SEARCH SUGGESTIONS
+   ========================================================= */
+
+.help-search-results {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    right: 0;
+    max-height: 380px;
+    overflow-y: auto;
+    padding: 10px;
+    color: var(--text-primary);
+    background: #FFFFFF;
+    border: 1px solid var(--support-border);
+    border-radius: 12px;
+    box-shadow: 0 16px 40px rgba(8, 28, 66, 0.2);
+}
+
+.help-search-results .help-search-results-label {
+    padding: 10px 14px;
+    color: var(--support-muted);
+    font-size: 0.73rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+#help-search-suggestions {
+    display: grid;
+    gap: 4px;
+}
+
+.help-search-suggestion {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 14px;
+    color: var(--text-primary);
+    background: #FFFFFF;
+    border: 0;
+    border-radius: 8px;
+    font-family: var(--font-body);
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background var(--transition-fast);
+}
+
+.help-search-suggestion:hover,
+.help-search-suggestion.is-active,
+.help-search-suggestion:focus-visible {
+    background: var(--support-light);
+}
+
+.help-search-suggestion > .icon {
+    flex-shrink: 0;
+    color: var(--support-blue);
+}
+
+.help-search-suggestion-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.help-search-suggestion-title {
+    display: block;
+    color: var(--support-navy);
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.help-search-suggestion-description {
+    display: block;
+    margin-top: 4px;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+.help-search-results .help-search-empty {
+    padding: 18px 14px;
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* =========================================================
+   04. POPULAR SEARCHES
+   ========================================================= */
+
+.help-popular-searches {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.help-popular-searches > span {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.83rem;
+    font-weight: 500;
+}
+
+.help-popular-searches button {
+    min-height: 34px;
+    padding: 7px 15px;
+    color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    border-radius: 999px;
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.help-popular-searches button:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.65);
+}
+
+
+/* =========================================================
+   05. DEMONSTRATION NOTICE
+   ========================================================= */
+
+.help-notice-section {
+    padding-top: 28px;
+    padding-bottom: 0;
+}
+
+.help-notice-section + .section {
+    padding-top: 64px;
+}
+
+
+/* =========================================================
+   06. QUICK SELF-SERVICE CARDS
+   ========================================================= */
+
+.help-quick-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.help-quick-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    min-height: 280px;
+    padding: 28px;
+    overflow: hidden;
+    color: var(--text-primary);
+    background: #FFFFFF;
+    border: 1px solid var(--support-border);
+    border-radius: var(--support-radius);
+    box-shadow: var(--support-shadow);
+    text-decoration: none;
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.help-quick-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--support-blue);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--transition-normal);
+}
+
+.help-quick-card:hover {
+    color: var(--text-primary);
+    border-color: #A9BFDC;
+    box-shadow: 0 14px 34px rgba(8, 28, 66, 0.12);
+    transform: translateY(-5px);
+}
+
+.help-quick-card:hover::before {
+    transform: scaleX(1);
+}
+
+.help-quick-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    margin-bottom: 24px;
+    color: var(--support-blue);
+    background: var(--support-light);
+    border-radius: 15px;
+    transition:
+        color var(--transition-normal),
+        background var(--transition-normal);
+}
+
+.help-quick-card:hover .help-quick-icon {
+    color: #FFFFFF;
+    background: var(--support-blue);
+}
+
+.help-quick-card h3 {
+    color: var(--support-navy);
+    font-family: var(--font-heading);
+    font-size: 1.16rem;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.help-quick-card p {
+    flex: 1;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.75;
+    margin-bottom: 24px;
+}
+
+.help-card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--support-blue);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.help-card-link .icon {
+    flex-shrink: 0;
+    transition: transform var(--transition-fast);
+}
+
+.help-quick-card:hover .help-card-link .icon {
+    transform: translateX(4px);
+}
+
+
+/* =========================================================
+   07. HELP TOPIC FILTERS
+   ========================================================= */
+
+.help-topic-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.help-topic-filter {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#help-topic-count {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+
+/* =========================================================
+   08. HELP TOPIC DIRECTORY
+   ========================================================= */
+
+.help-topic-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.help-topic-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 30px;
+    background: #FFFFFF;
+    border: 1px solid var(--support-border);
+    border-radius: var(--support-radius);
+    box-shadow: 0 5px 18px rgba(8, 28, 66, 0.04);
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.help-topic-card:hover {
+    border-color: #A9BFDC;
+    box-shadow: var(--support-shadow);
+}
+
+.help-topic-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    margin-bottom: 22px;
+    color: var(--support-blue);
+    background: var(--support-light);
+    border-radius: 13px;
+}
+
+.help-topic-card h3 {
+    color: var(--support-navy);
+    font-family: var(--font-heading);
+    font-size: 1.18rem;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.help-topic-card > p {
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+    line-height: 1.75;
+    margin-bottom: 22px;
+}
+
+.help-topic-links {
+    display: grid;
+    width: 100%;
+    padding: 14px 0 0;
+    margin: auto 0 0;
+    list-style: none;
+    border-top: 1px solid var(--support-border);
+}
+
+.help-topic-links li {
+    padding: 0;
+    margin: 0;
+}
+
+.help-topic-links a {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 10px 22px 10px 0;
+    color: var(--support-blue);
+    font-size: 0.87rem;
+    font-weight: 500;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
+.help-topic-links a::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 4px;
+    width: 7px;
+    height: 7px;
+    border-top: 1.5px solid currentColor;
+    border-right: 1.5px solid currentColor;
+    transform: translateY(-50%) rotate(45deg);
+    transition: right var(--transition-fast);
+}
+
+.help-topic-links a:hover {
+    color: var(--support-navy);
+    text-decoration: underline;
+}
+
+.help-topic-links a:hover::after {
+    right: 0;
+}
+
+
+/* =========================================================
+   09. BOOKING ASSISTANCE FEATURE
+   ========================================================= */
+
+.help-assistance-feature {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 64px;
+}
+
+.help-assistance-image {
+    position: relative;
+    min-height: 440px;
+    overflow: hidden;
+    background: var(--support-light);
+    border-radius: 20px;
+    box-shadow: var(--support-shadow);
+}
+
+.help-assistance-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.help-image-caption {
+    position: absolute;
+    right: 14px;
+    bottom: 14px;
+    padding: 7px 12px;
+    color: #FFFFFF;
+    background: rgba(8, 28, 66, 0.8);
+    border-radius: 5px;
+    font-size: 0.7rem;
+}
+
+.help-assistance-content .eyebrow {
+    display: inline-block;
+    margin-bottom: 14px;
+}
+
+.help-assistance-content h2 {
+    color: var(--support-navy);
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+    margin-bottom: 20px;
+}
+
+.help-assistance-content > p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.85;
+    margin-bottom: 22px;
+}
+
+.help-feature-list {
+    display: grid;
+    gap: 16px;
+    padding: 0;
+    margin: 26px 0 32px;
+    list-style: none;
+}
+
+.help-feature-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--text-primary);
+    font-size: 0.93rem;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.help-feature-list .icon {
+    flex-shrink: 0;
+    margin-top: 3px;
+    color: var(--success);
+}
+
+.help-assistance-content .help-assistance-note {
+    margin: 18px 0 0;
+    color: var(--support-muted);
+    font-size: 0.8rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   10. FREQUENTLY ASKED QUESTIONS
+   ========================================================= */
+
+.help-faq-list {
+    max-width: 920px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.help-faq-list .experience-faq {
+    background: #FFFFFF;
+}
+
+.help-faq-list .experience-faq summary {
+    color: var(--support-navy);
+}
+
+.help-faq-list .experience-faq-answer {
+    line-height: 1.85;
+}
+
+.help-faq-list .experience-faq-answer .text-link {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 8px;
+    color: var(--support-blue);
+    font-weight: 600;
+}
+
+.help-faq-action {
+    display: flex;
+    justify-content: center;
+    margin-top: 32px;
+}
+
+
+/* =========================================================
+   11. GUIDED ASSISTANCE FINDER
+   ========================================================= */
+
+.help-finder-panel {
+    max-width: 960px;
+    padding: 36px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    border: 1px solid var(--support-border);
+    border-radius: 20px;
+    box-shadow: var(--support-shadow);
+}
+
+.help-finder-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
+}
+
+.help-finder-fields .form-group {
+    min-width: 0;
+    margin-bottom: 0;
+}
+
+.help-finder-fields .form-label {
+    display: block;
+    color: var(--support-navy);
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.help-finder-fields .form-control {
+    width: 100%;
+    min-height: 54px;
+    background-color: #FFFFFF;
+}
+
+.help-finder-fields .form-control:disabled {
+    color: var(--support-muted);
+    background-color: var(--support-light);
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+.help-finder-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.help-finder-actions .btn {
+    min-width: 110px;
+}
+
+.help-finder-actions .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   12. ASSISTANCE FINDER RESULT
+   ========================================================= */
+
+.help-finder-result {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 30px;
+    margin-top: 30px;
+    background: var(--support-light);
+    border: 1px solid #CFDDF0;
+    border-left: 4px solid var(--support-blue);
+    border-radius: 12px;
+    animation: help-result-enter 0.3s ease both;
+}
+
+@keyframes help-result-enter {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.help-finder-result-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    color: var(--support-blue);
+    background: #FFFFFF;
+    border-radius: 14px;
+}
+
+.help-finder-result-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.help-finder-result-content .eyebrow {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--support-blue);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.help-finder-result-content h3 {
+    color: var(--support-navy);
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.help-finder-result-content p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+
+/* =========================================================
+   13. CONTACT CHANNELS
+   ========================================================= */
+
+.help-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.help-contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    padding: 36px 28px;
+    background: #FFFFFF;
+    border: 1px solid var(--support-border);
+    border-radius: var(--support-radius);
+    box-shadow: var(--support-shadow);
+    text-align: center;
+}
+
+.help-contact-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    margin-bottom: 24px;
+    color: var(--support-blue);
+    background: var(--support-light);
+    border-radius: 50%;
+}
+
+.help-contact-card h3 {
+    color: var(--support-navy);
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.help-contact-card p {
+    flex: 1;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.75;
+    margin-bottom: 28px;
+}
+
+.help-contact-card .btn {
+    min-width: 160px;
+}
+
+.help-contact-note {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 12px;
+    max-width: 850px;
+    padding: 18px 24px;
+    margin: 30px auto 0;
+    color: var(--text-secondary);
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid var(--support-border);
+    border-radius: 10px;
+}
+
+.help-contact-note .icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--support-blue);
+}
+
+.help-contact-note p {
+    font-size: 0.83rem;
+    line-height: 1.75;
+    margin: 0;
+}
+
+
+/* =========================================================
+   14. CUSTOMER SAFETY AND PRIVACY
+   ========================================================= */
+
+.help-security-panel {
+    display: flex;
+    align-items: flex-start;
+    gap: 36px;
+    padding: 42px;
+    background: var(--support-light);
+    border: 1px solid var(--support-border);
+    border-radius: 20px;
+}
+
+.help-security-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 100px;
+    height: 100px;
+    color: var(--support-blue);
+    background: #FFFFFF;
+    border: 1px solid var(--support-border);
+    border-radius: 22px;
+}
+
+.help-security-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.help-security-content .eyebrow {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.help-security-content h2 {
+    color: var(--support-navy);
+    font-size: clamp(1.6rem, 3vw, 2.3rem);
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 16px;
+}
+
+.help-security-content > p {
+    max-width: 850px;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.help-security-content ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 32px;
+    padding-left: 20px;
+    margin: 22px 0 28px;
+}
+
+.help-security-content li {
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+    line-height: 1.7;
+}
+
+.help-security-content li::marker {
+    color: var(--support-blue);
+}
+
+.help-security-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.help-security-links .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--support-blue);
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   15. LARGE TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .help-quick-grid {
+        gap: 18px;
+    }
+
+    .help-quick-card {
+        padding: 24px;
+    }
+
+    .help-quick-card h3 {
+        font-size: 1.08rem;
+    }
+
+    .help-topic-card {
+        padding: 26px;
+    }
+
+    .help-assistance-feature {
+        gap: 40px;
+    }
+
+}
+
+
+/* =========================================================
+   16. TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    .help-hero .support-hero-inner {
+        padding-bottom: 60px;
+    }
+
+    .help-hero-content {
+        padding-top: 36px;
+    }
+
+    .help-quick-grid,
+    .help-topic-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .help-quick-card {
+        min-height: 250px;
+        padding: 28px;
+    }
+
+    .help-assistance-feature {
+        gap: 32px;
+    }
+
+    .help-assistance-image {
+        min-height: 420px;
+    }
+
+    .help-contact-grid {
+        gap: 18px;
+    }
+
+    .help-contact-card {
+        padding: 28px 22px;
+    }
+
+    .help-security-panel {
+        padding: 32px;
+        gap: 26px;
+    }
+
+    .help-security-icon {
+        width: 80px;
+        height: 80px;
+        border-radius: 18px;
+    }
+
+}
+
+
+/* =========================================================
+   17. MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .help-hero .support-hero-inner {
+        padding-bottom: 44px;
+    }
+
+    .help-hero-content {
+        padding-top: 30px;
+    }
+
+    .help-hero-content > p {
+        font-size: 0.93rem;
+        line-height: 1.75;
+    }
+
+    .help-search-form {
+        gap: 6px;
+        padding: 6px;
+        margin-top: 26px;
+        border-radius: 12px;
+    }
+
+    .help-search-input input {
+        min-height: 48px;
+        padding-left: 40px;
+        padding-right: 36px;
+        font-size: 16px;
+    }
+
+    .help-search-input > .icon {
+        left: 12px;
+        width: 19px;
+        height: 19px;
+    }
+
+    .help-search-form > .btn {
+        min-height: 48px;
+        padding-left: 18px;
+        padding-right: 18px;
+        font-size: 0.85rem;
+    }
+
+    .help-search-clear {
+        right: 2px;
+        width: 30px;
+        height: 30px;
+    }
+
+    .help-search-results {
+        max-height: 300px;
+        padding: 6px;
+    }
+
+    .help-search-suggestion {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .help-search-suggestion-title {
+        font-size: 0.85rem;
+    }
+
+    .help-search-suggestion-description {
+        font-size: 0.76rem;
+    }
+
+    .help-popular-searches {
+        gap: 8px;
+        margin-top: 18px;
+    }
+
+    .help-popular-searches > span {
+        width: 100%;
+        font-size: 0.78rem;
+    }
+
+    .help-popular-searches button {
+        font-size: 0.76rem;
+        padding: 7px 12px;
+    }
+
+    .help-notice-section {
+        padding-top: 20px;
+    }
+
+    .help-notice-section + .section {
+        padding-top: 44px;
+    }
+
+    .help-quick-grid,
+    .help-topic-grid {
+        gap: 16px;
+    }
+
+    .help-quick-card {
+        min-height: 0;
+        padding: 22px;
+    }
+
+    .help-quick-icon {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 18px;
+        border-radius: 12px;
+    }
+
+    .help-quick-icon .icon {
+        width: 26px;
+        height: 26px;
+    }
+
+    .help-quick-card h3 {
+        font-size: 1rem;
+    }
+
+    .help-quick-card p {
+        font-size: 0.83rem;
+        margin-bottom: 18px;
+    }
+
+    .help-card-link {
+        font-size: 0.8rem;
+    }
+
+    .help-topic-toolbar {
+        gap: 14px;
+        margin-bottom: 22px;
+    }
+
+    .help-topic-filter {
+        gap: 8px;
+    }
+
+    .help-topic-card {
+        padding: 22px;
+    }
+
+    .help-topic-card h3 {
+        font-size: 1.05rem;
+    }
+
+    .help-topic-card > p {
+        font-size: 0.84rem;
+    }
+
+    .help-topic-links a {
+        font-size: 0.82rem;
+    }
+
+    .help-assistance-feature {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .help-assistance-image {
+        min-height: 320px;
+        border-radius: 16px;
+    }
+
+    .help-assistance-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .help-feature-list {
+        gap: 12px;
+        margin-top: 22px;
+        margin-bottom: 26px;
+    }
+
+    .help-feature-list li {
+        font-size: 0.87rem;
+    }
+
+    .help-faq-action {
+        margin-top: 24px;
+    }
+
+    .help-finder-panel {
+        padding: 24px;
+        border-radius: 16px;
+    }
+
+    .help-finder-fields {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .help-finder-fields .form-control {
+        font-size: 16px;
+    }
+
+    .help-finder-actions {
+        margin-top: 24px;
+    }
+
+    .help-finder-result {
+        gap: 16px;
+        padding: 22px;
+        margin-top: 24px;
+    }
+
+    .help-finder-result-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 10px;
+    }
+
+    .help-finder-result-icon .icon {
+        width: 26px;
+        height: 26px;
+    }
+
+    .help-finder-result-content h3 {
+        font-size: 1.15rem;
+    }
+
+    .help-contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .help-contact-card {
+        padding: 28px 24px;
+    }
+
+    .help-contact-card p {
+        max-width: 440px;
+    }
+
+    .help-contact-note {
+        padding: 18px;
+        margin-top: 22px;
+    }
+
+    .help-security-panel {
+        flex-direction: column;
+        padding: 26px;
+        gap: 22px;
+        border-radius: 16px;
+    }
+
+    .help-security-icon {
+        width: 64px;
+        height: 64px;
+        border-radius: 14px;
+    }
+
+    .help-security-icon .icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .help-security-content ul {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .help-security-links {
+        gap: 16px;
+    }
+
+}
+
+
+/* =========================================================
+   18. SMALL MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .help-search-form {
+        flex-wrap: wrap;
+        padding: 8px;
+    }
+
+    .help-search-input {
+        flex: 1 1 100%;
+    }
+
+    .help-search-form > .btn {
+        width: 100%;
+    }
+
+    .help-search-input input {
+        font-size: 16px;
+    }
+
+    .help-quick-grid,
+    .help-topic-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .help-quick-card {
+        padding: 24px;
+    }
+
+    .help-quick-card h3 {
+        font-size: 1.12rem;
+    }
+
+    .help-quick-card p {
+        font-size: 0.88rem;
+    }
+
+    .help-topic-card {
+        padding: 24px;
+    }
+
+    .help-topic-card h3 {
+        font-size: 1.12rem;
+    }
+
+    .help-topic-links a {
+        min-height: 44px;
+        font-size: 0.86rem;
+    }
+
+    .help-assistance-image {
+        min-height: 260px;
+    }
+
+    .help-assistance-content > .btn {
+        width: 100%;
+    }
+
+    .help-faq-action .btn {
+        width: 100%;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .help-finder-panel {
+        padding: 20px;
+    }
+
+    .help-finder-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .help-finder-actions .btn {
+        width: 100%;
+    }
+
+    .help-finder-result {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .help-finder-result-content {
+        width: 100%;
+    }
+
+    .help-finder-result-content .btn {
+        width: 100%;
+    }
+
+    .help-contact-card .btn {
+        width: 100%;
+    }
+
+    .help-security-panel {
+        padding: 22px;
+    }
+
+    .help-security-links {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+
+/* =========================================================
+   19. TOUCH DEVICE OPTIMISATION
+   ========================================================= */
+
+@media (hover: none) {
+
+    .help-quick-card:hover {
+        transform: none;
+    }
+
+    .help-quick-card:hover .help-card-link .icon {
+        transform: none;
+    }
+
+    .help-topic-links a:hover::after {
+        right: 4px;
+    }
+
+}
+
+
+/* =========================================================
+   20. REDUCED MOTION ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .help-finder-result {
+        animation: none;
+    }
+
+    .help-quick-card,
+    .help-quick-card::before,
+    .help-quick-icon,
+    .help-card-link .icon,
+    .help-topic-card,
+    .help-topic-links a::after,
+    .help-popular-searches button {
+        transition: none;
+    }
+
+    .help-quick-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   21. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    .help-search-form,
+    .help-popular-searches,
+    .help-topic-toolbar,
+    .help-finder-panel,
+    .help-faq-action,
+    .help-contact-card .btn {
+        display: none !important;
+    }
+
+    .help-hero .support-hero-inner {
+        padding-bottom: 20px;
+    }
+
+    .help-hero-content {
+        padding-top: 20px;
+    }
+
+    .help-hero-content h1 {
+        font-size: 28pt;
+    }
+
+    .help-quick-grid,
+    .help-topic-grid,
+    .help-contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .help-quick-card,
+    .help-topic-card,
+    .help-contact-card,
+    .help-security-panel {
+        min-height: 0;
+        padding: 16px;
+        box-shadow: none;
+        break-inside: avoid;
+        background: #FFFFFF;
+    }
+
+    .help-quick-card::before {
+        display: none;
+    }
+
+    .help-assistance-feature {
+        display: block;
+    }
+
+    .help-assistance-image {
+        display: none;
+    }
+
+    .help-assistance-content {
+        padding: 0;
+    }
+
+    .help-security-icon {
+        display: none;
+    }
+
+    .help-security-content ul {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .help-quick-card h3,
+    .help-topic-card h3,
+    .help-contact-card h3,
+    .help-security-content h2 {
+        color: #000000;
+    }
+
+}
+
+
+/* =========================================================
+   END OF HELP CENTRE STYLESHEET
+   ========================================================= */

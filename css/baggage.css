@@ -1,0 +1,1873 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   BAGGAGE INFORMATION STYLESHEET
+   ========================================================= */
+
+
+/* =========================================================
+   01. BAGGAGE INTRODUCTION
+   ========================================================= */
+
+.baggage-intro-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.baggage-intro-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-top: 4px solid var(--royal-blue);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.baggage-intro-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.baggage-intro-label {
+    display: block;
+    margin-bottom: 20px;
+    color: var(--royal-blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.baggage-intro-number {
+    margin-bottom: 18px;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: clamp(38px, 4vw, 54px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.baggage-intro-number span {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0;
+}
+
+.baggage-intro-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 21px;
+}
+
+.baggage-intro-card p {
+    flex: 1;
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.baggage-intro-card .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   02. BAGGAGE CALCULATOR LAYOUT
+   ========================================================= */
+
+.baggage-calculator-layout {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+    gap: 28px;
+    align-items: stretch;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.baggage-calculator-form-card {
+    min-width: 0;
+    padding: 36px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.baggage-calculator-form-card .experience-card-label {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--royal-blue);
+}
+
+.baggage-calculator-form-card h3 {
+    margin-bottom: 28px;
+    color: var(--royal-navy);
+    font-size: 27px;
+}
+
+.baggage-calculator-form-card .form-group {
+    margin-bottom: 22px;
+}
+
+.baggage-calculator-form-card .form-label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.baggage-calculator-form-card .form-control {
+    width: 100%;
+    min-height: 52px;
+    font-family: var(--font-body);
+    font-size: 15px;
+}
+
+.baggage-calculator-form-card select {
+    cursor: pointer;
+}
+
+.baggage-calculator-form-card .form-hint {
+    margin-top: 8px;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.baggage-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.baggage-form-row .form-group {
+    margin-bottom: 8px;
+}
+
+.baggage-extra-field {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-light);
+}
+
+.baggage-calculator-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 28px;
+}
+
+.baggage-calculator-actions .btn-primary {
+    min-height: 54px;
+}
+
+.baggage-calculator-actions .btn-ghost {
+    min-height: 44px;
+}
+
+
+/* =========================================================
+   03. CALCULATOR LOADING AND ERROR STATES
+   ========================================================= */
+
+#baggage-loading {
+    min-height: 280px;
+}
+
+#baggage-error {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 28px;
+    text-align: center;
+}
+
+#baggage-error p {
+    margin-bottom: 18px;
+}
+
+#baggage-error .btn {
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   04. BAGGAGE RESULT CARD
+   ========================================================= */
+
+.baggage-result-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    min-height: 600px;
+    padding: 36px;
+    background: linear-gradient(
+        145deg,
+        #081C42 0%,
+        #102D65 65%,
+        #194780 100%
+    );
+    color: var(--white);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.baggage-result-card::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -150px;
+    right: -150px;
+    width: 350px;
+    height: 350px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 35px rgba(255, 255, 255, 0.025),
+        0 0 0 70px rgba(255, 255, 255, 0.015);
+    pointer-events: none;
+}
+
+.baggage-result-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 340px;
+    margin: auto;
+    text-align: center;
+}
+
+.baggage-result-placeholder > .icon {
+    width: 76px;
+    height: 76px;
+    margin-bottom: 28px;
+    color: #BFC8D4;
+    stroke-width: 1.3;
+}
+
+.baggage-result-placeholder h3 {
+    margin-bottom: 14px;
+    color: var(--white);
+    font-size: 25px;
+}
+
+.baggage-result-placeholder p {
+    margin: 0;
+    color: #DDE4ED;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+#baggage-result-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+}
+
+.baggage-result-label {
+    display: block;
+    margin-bottom: 12px;
+    color: #BFC8D4;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+#baggage-result-title {
+    margin-bottom: 8px;
+    color: var(--white);
+    font-size: clamp(23px, 2.5vw, 30px);
+    line-height: 1.3;
+}
+
+#baggage-result-region {
+    margin-bottom: 26px;
+    color: #BFC8D4;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   05. RESULT WEIGHT CARDS
+   ========================================================= */
+
+.baggage-result-weights {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 26px;
+}
+
+.baggage-weight-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.075);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--radius-lg);
+}
+
+.baggage-weight-card > .icon {
+    margin-bottom: 16px;
+    color: #BFC8D4;
+}
+
+.baggage-weight-card > span {
+    margin-bottom: 8px;
+    color: #DDE4ED;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.baggage-weight-card strong {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(25px, 3vw, 34px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.baggage-weight-card strong span {
+    font-variant-numeric: tabular-nums;
+}
+
+.baggage-weight-card small {
+    color: #BFC8D4;
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   06. RESULT BREAKDOWN
+   ========================================================= */
+
+.baggage-result-details {
+    margin: 0 0 26px;
+    padding: 0;
+}
+
+.baggage-result-details > div {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        auto;
+    gap: 16px;
+    align-items: start;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.baggage-result-details > div:first-child {
+    padding-top: 0;
+}
+
+.baggage-result-details dt {
+    color: #DDE4ED;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.baggage-result-details dd {
+    margin: 0;
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+}
+
+#baggage-result-total-weight {
+    color: #D8E8FF;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   07. RESULT PRICE
+   ========================================================= */
+
+.baggage-result-price {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 26px;
+    padding: 22px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--radius-lg);
+}
+
+.baggage-result-price > span {
+    color: #DDE4ED;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.baggage-result-price strong {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(27px, 3vw, 36px);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3;
+    letter-spacing: -0.8px;
+    overflow-wrap: anywhere;
+}
+
+.baggage-result-price small {
+    color: #BFC8D4;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+#baggage-result-book {
+    min-height: 52px;
+    white-space: normal;
+    text-align: center;
+}
+
+
+/* =========================================================
+   08. CABIN BAGGAGE CARDS
+   ========================================================= */
+
+.baggage-cabin-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.baggage-cabin-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    padding: 30px 22px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.baggage-cabin-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.baggage-cabin-label {
+    display: block;
+    min-height: 18px;
+    margin-bottom: 24px;
+    color: var(--royal-blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.baggage-cabin-card > .icon {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 20px;
+    color: var(--royal-blue);
+    stroke-width: 1.5;
+}
+
+.baggage-cabin-card > strong {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.baggage-cabin-card p {
+    flex: 1;
+    margin-bottom: 22px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.baggage-cabin-card .text-link {
+    margin-top: auto;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.baggage-cabin-card.is-first {
+    background: #102D65;
+    border-color: #102D65;
+}
+
+.baggage-cabin-card.is-first .baggage-cabin-label,
+.baggage-cabin-card.is-first > .icon,
+.baggage-cabin-card.is-first .text-link {
+    color: #E4CCA0;
+}
+
+.baggage-cabin-card.is-first > strong {
+    color: var(--white);
+}
+
+.baggage-cabin-card.is-first p {
+    color: #DDE4ED;
+}
+
+
+/* =========================================================
+   09. BAGGAGE DIMENSIONS DIAGRAM
+   ========================================================= */
+
+.baggage-dimensions-layout {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 0.9fr)
+        minmax(0, 1.1fr);
+    gap: 48px;
+    align-items: center;
+    margin-top: 48px;
+    padding: 40px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+}
+
+.baggage-dimensions-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    min-width: 0;
+    padding: 24px;
+    background: var(--ice-blue);
+    border-radius: var(--radius-lg);
+}
+
+.baggage-dimensions-visual svg {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+}
+
+.baggage-dimensions-visual > span {
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.baggage-dimensions-content {
+    min-width: 0;
+}
+
+.baggage-dimensions-content .eyebrow {
+    display: block;
+    margin-bottom: 14px;
+}
+
+.baggage-dimensions-content h3 {
+    margin-bottom: 16px;
+    color: var(--royal-navy);
+    font-size: 28px;
+    line-height: 1.3;
+}
+
+.baggage-dimensions-content > p {
+    margin-bottom: 18px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.baggage-dimension-value {
+    margin: 20px 0 12px;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: clamp(26px, 3.5vw, 40px);
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.baggage-dimensions-content .experience-feature-list {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   10. BAGGAGE ALLOWANCE AND RATE TABLES
+   ========================================================= */
+
+.baggage-allowance-table,
+.baggage-rate-table {
+    overflow-x: auto;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.baggage-allowance-table .table,
+.baggage-rate-table .table {
+    width: 100%;
+    min-width: 650px;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+.baggage-allowance-table thead th,
+.baggage-rate-table thead th {
+    padding: 22px 24px;
+    background: var(--royal-navy);
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.baggage-allowance-table thead th:first-child,
+.baggage-rate-table thead th:first-child {
+    text-align: left;
+}
+
+.baggage-allowance-table thead th small {
+    display: block;
+    margin-top: 7px;
+    color: #DDE4ED;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.baggage-allowance-table tbody th,
+.baggage-allowance-table tbody td,
+.baggage-rate-table tbody th,
+.baggage-rate-table tbody td {
+    padding: 22px 24px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: middle;
+}
+
+.baggage-allowance-table tbody th,
+.baggage-rate-table tbody th {
+    color: var(--royal-navy);
+    font-size: 15px;
+    font-weight: 700;
+    text-align: left;
+}
+
+.baggage-allowance-table tbody td {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+}
+
+.baggage-rate-table tbody td {
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.baggage-allowance-table tbody tr:nth-child(even),
+.baggage-rate-table tbody tr:nth-child(even) {
+    background: var(--background-light);
+}
+
+.baggage-allowance-table tbody tr:hover,
+.baggage-rate-table tbody tr:hover {
+    background: var(--ice-blue);
+}
+
+.baggage-allowance-table tbody tr:last-child th,
+.baggage-allowance-table tbody tr:last-child td,
+.baggage-rate-table tbody tr:last-child th,
+.baggage-rate-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.baggage-allowance-table tbody td:last-child {
+    color: var(--royal-blue);
+}
+
+.baggage-rate-table td[colspan] {
+    padding: 30px;
+    color: var(--text-muted);
+    font-weight: 400;
+    text-align: center;
+    white-space: normal;
+}
+
+
+/* =========================================================
+   11. CHECKED BAGGAGE POLICY CARDS
+   ========================================================= */
+
+.baggage-policy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.baggage-policy-card {
+    padding: 26px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.baggage-policy-card > .icon {
+    margin-bottom: 18px;
+    color: var(--royal-blue);
+}
+
+.baggage-policy-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.baggage-policy-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   12. ADDITIONAL BAGGAGE OPTIONS
+   ========================================================= */
+
+.baggage-extra-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.baggage-extra-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    min-height: 220px;
+    padding: 26px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    font-family: var(--font-body);
+    text-align: left;
+    cursor: pointer;
+    transition:
+        transform var(--transition-normal),
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal),
+        background-color var(--transition-normal);
+}
+
+.baggage-extra-card:not(:disabled):hover {
+    transform: translateY(-5px);
+    border-color: var(--royal-blue);
+    box-shadow: var(--shadow-md);
+}
+
+.baggage-extra-card > .icon {
+    margin-bottom: 20px;
+    color: var(--royal-blue);
+}
+
+.baggage-extra-card > strong {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.baggage-extra-card > span:not(.baggage-extra-action) {
+    flex: 1;
+    margin-bottom: 22px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.baggage-extra-action {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    color: var(--royal-blue);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.baggage-extra-action .icon {
+    transition: transform var(--transition-fast);
+}
+
+.baggage-extra-card:not(:disabled):hover
+.baggage-extra-action .icon {
+    transform: translateX(4px);
+}
+
+.baggage-extra-card.is-selected,
+.baggage-extra-card[aria-pressed="true"] {
+    background: var(--ice-blue);
+    border-color: var(--royal-blue);
+    box-shadow: inset 0 0 0 1px var(--royal-blue);
+}
+
+.baggage-extra-card:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.baggage-rate-heading {
+    margin-top: 42px;
+    margin-bottom: 20px;
+}
+
+.baggage-rate-heading h3 {
+    margin-bottom: 10px;
+    color: var(--royal-navy);
+    font-size: 25px;
+}
+
+.baggage-rate-heading p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   13. RESTRICTED BAGGAGE ITEMS
+   ========================================================= */
+
+.baggage-restriction-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.baggage-restriction-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 28px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.baggage-restriction-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    margin-bottom: 22px;
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    border-radius: var(--radius-md);
+}
+
+.baggage-restriction-icon .icon {
+    width: 28px;
+    height: 28px;
+}
+
+.baggage-restriction-card h3 {
+    margin-bottom: 14px;
+    color: var(--royal-navy);
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.baggage-restriction-card p {
+    flex: 1;
+    margin-bottom: 22px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.baggage-restriction-label {
+    display: inline-block;
+    max-width: 100%;
+    margin-top: auto;
+    padding: 7px 12px;
+    background: #F1F5FA;
+    color: var(--royal-navy);
+    border-radius: var(--radius-sm);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.baggage-restriction-card .text-link {
+    margin-top: auto;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   14. PREPARATION CHECKLIST CONTAINER
+   ========================================================= */
+
+.baggage-checklist-card {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 36px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.baggage-checklist-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.baggage-checklist-header h3 {
+    margin-bottom: 7px;
+    color: var(--royal-navy);
+    font-size: 25px;
+}
+
+.baggage-checklist-header p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+}
+
+#baggage-checklist-reset {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+
+/* =========================================================
+   15. CHECKLIST PROGRESS BAR
+   ========================================================= */
+
+.baggage-checklist-progress {
+    width: 100%;
+    height: 8px;
+    margin-bottom: 28px;
+    background: var(--border-light);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+#baggage-checklist-progress-fill {
+    display: block;
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #102D65,
+        #2459A6
+    );
+    border-radius: var(--radius-full);
+    transition:
+        width 300ms ease,
+        background-color 300ms ease;
+}
+
+.baggage-checklist-progress[aria-valuenow="6"]
+#baggage-checklist-progress-fill {
+    background: var(--success);
+}
+
+
+/* =========================================================
+   16. CHECKLIST ITEMS
+   ========================================================= */
+
+.baggage-checklist {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.baggage-checklist-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition:
+        background-color var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.baggage-checklist-item:hover {
+    background: var(--background-light);
+    border-color: var(--platinum);
+}
+
+.baggage-checklist-item input[type="checkbox"] {
+    flex-shrink: 0;
+    width: 21px;
+    height: 21px;
+    margin: 2px 0 0;
+    accent-color: var(--royal-blue);
+    cursor: pointer;
+}
+
+.baggage-checklist-item > span {
+    flex: 1;
+    min-width: 0;
+}
+
+.baggage-checklist-item strong {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--royal-navy);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.baggage-checklist-item small {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.baggage-checklist-item.is-complete,
+.baggage-checklist-item.is-checked,
+.baggage-checklist-item:has(input:checked) {
+    background: #EDF7F1;
+    border-color: #C7E4D3;
+}
+
+.baggage-checklist-item.is-complete strong,
+.baggage-checklist-item.is-checked strong,
+.baggage-checklist-item:has(input:checked) strong {
+    color: var(--success);
+}
+
+.baggage-checklist-item input:checked {
+    accent-color: var(--success);
+}
+
+
+/* =========================================================
+   17. CHECKLIST COMPLETION MESSAGE
+   ========================================================= */
+
+.baggage-checklist-complete {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 24px;
+    padding: 22px;
+    background: #EDF7F1;
+    border: 1px solid #C7E4D3;
+    border-radius: var(--radius-lg);
+}
+
+.baggage-checklist-complete > .icon {
+    flex-shrink: 0;
+    color: var(--success);
+}
+
+.baggage-checklist-complete strong {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--success);
+    font-size: 16px;
+}
+
+.baggage-checklist-complete p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   18. PAGE-SPECIFIC REFINEMENTS
+   ========================================================= */
+
+body[data-travel-info="baggage"] .section-heading {
+    margin-bottom: 36px;
+}
+
+body[data-travel-info="baggage"] .section-heading.centered {
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body[data-travel-info="baggage"] .experience-information-box {
+    margin-top: 30px;
+}
+
+body[data-travel-info="baggage"] .experience-section-note {
+    max-width: 1000px;
+}
+
+body[data-travel-info="baggage"] #restricted-items .alert {
+    margin-top: 30px;
+}
+
+
+/* =========================================================
+   19. KEYBOARD ACCESSIBILITY
+   ========================================================= */
+
+.baggage-calculator-form-card .form-control:focus-visible,
+.baggage-extra-card:focus-visible,
+.baggage-checklist-item input:focus-visible,
+#baggage-checklist-reset:focus-visible {
+    outline: 3px solid var(--royal-blue);
+    outline-offset: 4px;
+}
+
+.baggage-result-card a:focus-visible,
+.baggage-cabin-card.is-first a:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 4px;
+}
+
+.baggage-checklist-item:focus-within {
+    border-color: var(--royal-blue);
+}
+
+
+/* =========================================================
+   20. LARGE TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .baggage-intro-card {
+        padding: 28px;
+    }
+
+    .baggage-calculator-form-card,
+    .baggage-result-card {
+        padding: 30px;
+    }
+
+    .baggage-cabin-grid,
+    .baggage-extra-grid {
+        gap: 16px;
+    }
+
+    .baggage-extra-card {
+        padding: 22px;
+    }
+
+    .baggage-dimensions-layout {
+        gap: 32px;
+        padding: 32px;
+    }
+
+    .baggage-restriction-grid {
+        gap: 20px;
+    }
+
+    .baggage-restriction-card {
+        padding: 24px;
+    }
+
+}
+
+
+/* =========================================================
+   21. TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    .baggage-intro-grid {
+        gap: 18px;
+    }
+
+    .baggage-intro-card {
+        padding: 24px;
+    }
+
+    .baggage-intro-card h3 {
+        font-size: 19px;
+    }
+
+    .baggage-calculator-layout {
+        gap: 20px;
+    }
+
+    .baggage-calculator-form-card,
+    .baggage-result-card {
+        padding: 26px;
+    }
+
+    .baggage-weight-card {
+        padding: 16px;
+    }
+
+    .baggage-result-details dt {
+        font-size: 12px;
+    }
+
+    .baggage-result-details dd {
+        font-size: 13px;
+    }
+
+    .baggage-cabin-card {
+        padding: 26px 18px;
+    }
+
+    .baggage-policy-grid {
+        gap: 18px;
+    }
+
+    .baggage-policy-card {
+        padding: 22px;
+    }
+
+    .baggage-extra-card > strong {
+        font-size: 28px;
+    }
+
+    .baggage-restriction-card h3 {
+        font-size: 18px;
+    }
+
+}
+
+
+/* =========================================================
+   22. SMALL TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .baggage-calculator-layout {
+        grid-template-columns: 1fr;
+        max-width: 720px;
+    }
+
+    .baggage-calculator-form-card,
+    .baggage-result-card {
+        padding: 32px;
+    }
+
+    .baggage-result-card {
+        min-height: 340px;
+    }
+
+    .baggage-weight-card {
+        padding: 22px;
+    }
+
+    .baggage-result-details dt,
+    .baggage-result-details dd {
+        font-size: 14px;
+    }
+
+    .baggage-cabin-grid,
+    .baggage-extra-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .baggage-extra-card {
+        min-height: 200px;
+        padding: 26px;
+    }
+
+    .baggage-dimensions-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .baggage-dimensions-visual svg {
+        max-width: 360px;
+    }
+
+    .baggage-restriction-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================================
+   23. MOBILE RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    body[data-travel-info="baggage"] .section-heading {
+        margin-bottom: 28px;
+    }
+
+    .baggage-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .baggage-intro-card {
+        padding: 26px;
+    }
+
+    .baggage-intro-label {
+        margin-bottom: 14px;
+    }
+
+    .baggage-intro-number {
+        margin-bottom: 14px;
+        font-size: 44px;
+    }
+
+    .baggage-intro-card h3 {
+        font-size: 21px;
+    }
+
+    .baggage-intro-card p {
+        margin-bottom: 18px;
+        font-size: 14px;
+    }
+
+    .baggage-calculator-form-card,
+    .baggage-result-card {
+        padding: 26px;
+        border-radius: var(--radius-lg);
+    }
+
+    .baggage-calculator-form-card h3 {
+        font-size: 24px;
+    }
+
+    .baggage-result-card {
+        min-height: 300px;
+    }
+
+    .baggage-result-placeholder > .icon {
+        width: 62px;
+        height: 62px;
+        margin-bottom: 20px;
+    }
+
+    .baggage-result-placeholder h3 {
+        font-size: 22px;
+    }
+
+    .baggage-result-placeholder p {
+        font-size: 14px;
+    }
+
+    .baggage-weight-card {
+        padding: 18px;
+    }
+
+    .baggage-weight-card strong {
+        font-size: 30px;
+    }
+
+    .baggage-cabin-grid,
+    .baggage-extra-grid {
+        gap: 14px;
+    }
+
+    .baggage-cabin-card {
+        padding: 24px 16px;
+    }
+
+    .baggage-cabin-label {
+        margin-bottom: 18px;
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .baggage-cabin-card > .icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .baggage-cabin-card > strong {
+        font-size: 34px;
+    }
+
+    .baggage-dimensions-layout {
+        margin-top: 28px;
+        padding: 24px;
+    }
+
+    .baggage-dimensions-visual {
+        padding: 18px;
+    }
+
+    .baggage-dimensions-content h3 {
+        font-size: 24px;
+    }
+
+    .baggage-dimensions-content > p {
+        font-size: 14px;
+    }
+
+    .baggage-policy-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-top: 22px;
+    }
+
+    .baggage-allowance-table thead th,
+    .baggage-rate-table thead th {
+        padding: 18px;
+        font-size: 14px;
+    }
+
+    .baggage-allowance-table tbody th,
+    .baggage-allowance-table tbody td,
+    .baggage-rate-table tbody th,
+    .baggage-rate-table tbody td {
+        padding: 18px;
+    }
+
+    .baggage-allowance-table tbody td {
+        font-size: 18px;
+    }
+
+    .baggage-extra-card {
+        min-height: 190px;
+        padding: 22px;
+    }
+
+    .baggage-rate-heading {
+        margin-top: 30px;
+    }
+
+    .baggage-rate-heading h3 {
+        font-size: 23px;
+    }
+
+    .baggage-restriction-grid {
+        gap: 16px;
+    }
+
+    .baggage-restriction-card {
+        padding: 22px;
+    }
+
+    .baggage-checklist-card {
+        padding: 26px;
+        border-radius: var(--radius-lg);
+    }
+
+    .baggage-checklist-item {
+        padding: 18px;
+    }
+
+}
+
+
+/* =========================================================
+   24. SMALL MOBILE RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .baggage-calculator-form-card,
+    .baggage-result-card {
+        padding: 22px;
+    }
+
+    .baggage-form-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .baggage-result-weights {
+        gap: 10px;
+    }
+
+    .baggage-weight-card {
+        padding: 14px;
+    }
+
+    .baggage-weight-card > .icon {
+        width: 26px;
+        height: 26px;
+    }
+
+    .baggage-weight-card > span {
+        font-size: 11px;
+    }
+
+    .baggage-weight-card strong {
+        font-size: 27px;
+    }
+
+    .baggage-weight-card small {
+        font-size: 10px;
+    }
+
+    .baggage-result-details > div {
+        gap: 10px;
+    }
+
+    .baggage-result-details dt,
+    .baggage-result-details dd {
+        font-size: 12px;
+    }
+
+    .baggage-result-price {
+        padding: 18px;
+    }
+
+    .baggage-result-price strong {
+        font-size: 29px;
+    }
+
+    #baggage-result-book {
+        font-size: 13px;
+    }
+
+    .baggage-cabin-grid,
+    .baggage-extra-grid {
+        gap: 12px;
+    }
+
+    .baggage-cabin-card {
+        padding: 22px 12px;
+    }
+
+    .baggage-cabin-label {
+        min-height: 30px;
+        line-height: 1.5;
+    }
+
+    .baggage-cabin-card > strong {
+        font-size: 30px;
+    }
+
+    .baggage-cabin-card p {
+        font-size: 12px;
+    }
+
+    .baggage-cabin-card .text-link {
+        font-size: 12px;
+    }
+
+    .baggage-dimensions-layout {
+        padding: 18px;
+    }
+
+    .baggage-dimensions-visual {
+        padding: 12px;
+    }
+
+    .baggage-dimensions-content h3 {
+        font-size: 22px;
+    }
+
+    .baggage-dimension-value {
+        font-size: 28px;
+    }
+
+    .baggage-extra-card {
+        min-height: 185px;
+        padding: 18px;
+    }
+
+    .baggage-extra-card > strong {
+        font-size: 26px;
+    }
+
+    .baggage-extra-card > span:not(.baggage-extra-action) {
+        font-size: 12px;
+    }
+
+    .baggage-extra-action {
+        gap: 5px;
+        font-size: 11px;
+    }
+
+    .baggage-restriction-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .baggage-restriction-card h3 {
+        font-size: 20px;
+    }
+
+    .baggage-checklist-card {
+        padding: 20px;
+    }
+
+    .baggage-checklist-header h3 {
+        font-size: 22px;
+    }
+
+    .baggage-checklist-header p {
+        font-size: 12px;
+    }
+
+    .baggage-checklist-item {
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .baggage-checklist-item strong {
+        font-size: 14px;
+    }
+
+    .baggage-checklist-item small {
+        font-size: 12px;
+    }
+
+    .baggage-checklist-complete {
+        gap: 12px;
+        padding: 16px;
+    }
+
+}
+
+
+/* =========================================================
+   25. VERY SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 360px) {
+
+    .baggage-cabin-grid,
+    .baggage-extra-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .baggage-cabin-label {
+        min-height: 0;
+    }
+
+    .baggage-extra-card {
+        min-height: 170px;
+    }
+
+    .baggage-result-weights {
+        grid-template-columns: 1fr;
+    }
+
+    .baggage-weight-card {
+        padding: 18px;
+    }
+
+    .baggage-calculator-form-card,
+    .baggage-result-card,
+    .baggage-checklist-card {
+        padding: 18px;
+    }
+
+}
+
+
+/* =========================================================
+   26. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .baggage-intro-card,
+    .baggage-cabin-card,
+    .baggage-extra-card,
+    .baggage-extra-action .icon,
+    .baggage-checklist-item,
+    #baggage-checklist-progress-fill {
+        transition: none;
+    }
+
+    .baggage-intro-card:hover,
+    .baggage-cabin-card:hover,
+    .baggage-extra-card:not(:disabled):hover,
+    .baggage-extra-card:not(:disabled):hover
+    .baggage-extra-action .icon {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   27. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    .baggage-calculator-actions,
+    #baggage-result-book,
+    .baggage-extra-grid,
+    #baggage-checklist-reset,
+    #baggage-retry {
+        display: none !important;
+    }
+
+    .baggage-calculator-layout {
+        display: block;
+    }
+
+    .baggage-calculator-form-card {
+        margin-bottom: 20px;
+        box-shadow: none;
+    }
+
+    .baggage-result-card {
+        min-height: 0;
+        padding: 24px;
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        border: 1px solid #CCCCCC;
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .baggage-result-card::before {
+        display: none;
+    }
+
+    .baggage-result-card h3,
+    .baggage-result-card p,
+    .baggage-result-card span,
+    .baggage-result-card strong,
+    .baggage-result-card small,
+    .baggage-result-card dt,
+    .baggage-result-card dd {
+        color: #000000 !important;
+    }
+
+    .baggage-weight-card,
+    .baggage-result-price {
+        background: #F5F5F5 !important;
+        border: 1px solid #CCCCCC;
+    }
+
+    .baggage-weight-card .icon {
+        color: #333333;
+    }
+
+    .baggage-result-details > div {
+        border-bottom-color: #CCCCCC;
+    }
+
+    .baggage-intro-card,
+    .baggage-cabin-card,
+    .baggage-policy-card,
+    .baggage-restriction-card,
+    .baggage-checklist-card,
+    .baggage-dimensions-layout {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .baggage-cabin-card.is-first {
+        background: #FFFFFF !important;
+        border-color: #CCCCCC;
+    }
+
+    .baggage-cabin-card.is-first strong,
+    .baggage-cabin-card.is-first p,
+    .baggage-cabin-card.is-first .icon,
+    .baggage-cabin-card.is-first .text-link,
+    .baggage-cabin-card.is-first .baggage-cabin-label {
+        color: #000000 !important;
+    }
+
+    .baggage-allowance-table,
+    .baggage-rate-table {
+        overflow: visible;
+        box-shadow: none;
+    }
+
+    .baggage-allowance-table .table,
+    .baggage-rate-table .table {
+        min-width: 0;
+    }
+
+    .baggage-allowance-table thead th,
+    .baggage-rate-table thead th {
+        background: #EEEEEE !important;
+        color: #000000 !important;
+    }
+
+    .baggage-allowance-table thead th small {
+        color: #333333 !important;
+    }
+
+    .baggage-allowance-table tbody td,
+    .baggage-allowance-table tbody th,
+    .baggage-rate-table tbody td,
+    .baggage-rate-table tbody th {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .baggage-checklist-item {
+        break-inside: avoid;
+    }
+
+}
+
+
+/* =========================================================
+   END OF BAGGAGE INFORMATION STYLESHEET
+   ========================================================= */

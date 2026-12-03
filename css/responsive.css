@@ -1,0 +1,706 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Every Journey, Elevated.
+   Responsive Stylesheet
+   ================================================== */
+
+
+/* 01. DESKTOP NAVIGATION REFINEMENTS
+   ================================================== */
+
+@media (min-width: 1025px) {
+
+    .primary-navigation {
+        display: flex;
+    }
+
+    .mobile-menu-toggle,
+    .mobile-utility {
+        display: none;
+    }
+
+    .main-header-inner {
+        min-width: 0;
+    }
+
+}
+
+
+/* 02. SMALL DESKTOP SCREENS
+   ================================================== */
+
+@media (min-width: 1025px) and (max-width: 1200px) {
+
+    .main-header-inner {
+        gap: 16px;
+    }
+
+    .header-logo {
+        width: 175px;
+    }
+
+    .nav-list {
+        gap: 0;
+    }
+
+    .nav-trigger {
+        padding-inline: 10px;
+        gap: 6px;
+        font-size: 0.875rem;
+    }
+
+    .mega-menu-inner {
+        grid-template-columns: minmax(0, 1fr) 260px;
+        gap: 28px;
+    }
+
+    .mega-menu-columns {
+        grid-template-columns:
+            repeat(auto-fit, minmax(155px, 1fr));
+        gap: 24px;
+    }
+
+    .footer-navigation {
+        gap: 28px;
+    }
+
+}
+
+
+/* 03. TABLET & MOBILE NAVIGATION
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+    :root {
+        --mobile-header-height: 80px;
+    }
+
+    html {
+        scroll-padding-top: 96px;
+    }
+
+    body.navigation-open {
+        overflow: hidden;
+    }
+
+
+    /* Utility bar */
+
+    .utility-bar {
+        display: none;
+    }
+
+
+    /* Main header */
+
+    .main-header-inner {
+        min-height: var(--mobile-header-height);
+        gap: 20px;
+    }
+
+    .header-logo {
+        width: 185px;
+        max-height: 60px;
+    }
+
+    .mobile-menu-toggle {
+        display: inline-flex;
+        flex-shrink: 0;
+    }
+
+    .mobile-menu-toggle[aria-expanded="true"] {
+        background: var(--ice-blue);
+        border-color: var(--royal-blue);
+        color: var(--royal-blue);
+    }
+
+
+    /* Mobile navigation panel */
+
+    .primary-navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-height:
+            calc(100vh - var(--mobile-header-height));
+        max-height:
+            calc(100dvh - var(--mobile-header-height));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        background: var(--white);
+        border-top: 1px solid var(--border-light);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .primary-navigation.is-open {
+        display: block;
+        animation: mobileNavigationReveal 200ms ease both;
+    }
+
+    @keyframes mobileNavigationReveal {
+
+        from {
+            opacity: 0;
+            transform: translateY(-8px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+    }
+
+
+    /* Navigation categories */
+
+    .nav-list {
+        display: block;
+        width: 100%;
+        padding: 12px var(--container-padding);
+        margin: 0;
+    }
+
+    .nav-item {
+        display: block;
+        width: 100%;
+        border-bottom: 1px solid var(--border-light);
+    }
+
+    .nav-item:last-child {
+        border-bottom: 0;
+    }
+
+    .nav-trigger {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        min-height: 60px;
+        padding: 16px 12px;
+        font-size: 1rem;
+        text-align: left;
+        border-radius: var(--radius-sm);
+    }
+
+    .nav-trigger::after {
+        display: none;
+    }
+
+    .nav-trigger .icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .nav-trigger[aria-expanded="true"] {
+        background: var(--ice-blue);
+        color: var(--royal-blue);
+    }
+
+    .nav-item.is-active > .nav-trigger {
+        color: var(--royal-blue);
+        font-weight: 700;
+    }
+
+
+    /* Expandable mega menus */
+
+    .mega-menu {
+        position: static;
+        width: 100%;
+        max-height: none;
+        overflow: visible;
+        background: var(--background-light);
+        border: 0;
+        border-radius: var(--radius-md);
+        box-shadow: none;
+        animation: none;
+        margin-bottom: 12px;
+    }
+
+    .mega-menu-inner {
+        display: block;
+        width: 100%;
+        max-width: none;
+        padding: 24px;
+    }
+
+    .mega-menu-columns {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+        gap: 28px;
+    }
+
+    .mega-menu-heading {
+        font-size: 0.875rem;
+        margin-bottom: 10px;
+        padding-bottom: 10px;
+    }
+
+    .mega-menu-links a {
+        min-height: 44px;
+        padding: 12px 8px;
+        margin-inline: -8px;
+        font-size: 0.9375rem;
+    }
+
+    .mega-menu-links a:hover {
+        padding-left: 12px;
+    }
+
+
+    /* Promotional cards */
+
+    .mega-menu-promotion {
+        display: none;
+    }
+
+
+    /* Desktop backdrop is unnecessary on mobile */
+
+    .navigation-backdrop {
+        display: none !important;
+    }
+
+
+    /* Mobile utility navigation */
+
+    .mobile-utility {
+        display: grid;
+        gap: 10px;
+        padding: 24px var(--container-padding) 32px;
+        background: var(--ice-blue);
+        border-top: 1px solid var(--border-light);
+    }
+
+    .mobile-utility a,
+    .mobile-utility > span {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-height: 48px;
+        padding: 12px 16px;
+        border-radius: var(--radius-md);
+        color: var(--royal-navy);
+        font-size: 0.9375rem;
+        font-weight: 600;
+    }
+
+    .mobile-utility a {
+        background: var(--white);
+        border: 1px solid var(--border-light);
+    }
+
+    .mobile-utility a:hover {
+        background: var(--royal-navy);
+        color: var(--white);
+    }
+
+    .mobile-utility .icon {
+        width: 20px;
+        height: 20px;
+    }
+
+
+    /* Footer adjustments */
+
+    .footer-main {
+        padding-top: 48px;
+        padding-bottom: 40px;
+    }
+
+    .footer-brand-row {
+        gap: 32px;
+    }
+
+    .footer-logo {
+        width: 200px;
+    }
+
+    .footer-support {
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .footer-navigation {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+        gap: 36px;
+    }
+
+}
+
+
+/* 04. SMARTPHONE LAYOUT
+   ================================================== */
+
+@media (max-width: 767px) {
+
+    :root {
+        --mobile-header-height: 72px;
+    }
+
+    html {
+        scroll-padding-top: 88px;
+    }
+
+
+    /* Compact header */
+
+    .main-header-inner {
+        gap: 16px;
+    }
+
+    .header-logo {
+        width: 160px;
+        max-height: 54px;
+    }
+
+    .mobile-menu-toggle {
+        width: 44px;
+        height: 44px;
+    }
+
+
+    /* Mobile navigation */
+
+    .nav-list {
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
+
+    .nav-trigger {
+        min-height: 56px;
+        padding: 14px 10px;
+        font-size: 0.9375rem;
+    }
+
+    .mega-menu-inner {
+        padding: 18px;
+    }
+
+    .mega-menu-columns {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .mega-menu-heading {
+        margin-bottom: 8px;
+    }
+
+    .mega-menu-links a {
+        font-size: 0.875rem;
+    }
+
+    .mobile-utility {
+        padding-top: 20px;
+        padding-bottom: 24px;
+    }
+
+
+    /* Footer brand and support */
+
+    .footer-main {
+        padding-top: 40px;
+        padding-bottom: 32px;
+    }
+
+    .footer-brand-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 28px;
+        padding-bottom: 32px;
+        margin-bottom: 32px;
+    }
+
+    .footer-brand {
+        max-width: 100%;
+    }
+
+    .footer-logo {
+        width: 190px;
+        margin-bottom: 16px;
+    }
+
+    .footer-brand-description {
+        font-size: 0.875rem;
+    }
+
+    .footer-support {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .footer-support-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .footer-support-icon .icon {
+        width: 26px;
+        height: 26px;
+    }
+
+    .footer-support-content h2 {
+        font-size: 1rem;
+    }
+
+
+    /* Footer navigation */
+
+    .footer-navigation {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+        gap: 32px 20px;
+    }
+
+    .footer-heading {
+        font-size: 0.9375rem;
+        margin-bottom: 16px;
+    }
+
+    .footer-links li {
+        margin-bottom: 10px;
+    }
+
+    .footer-links a {
+        font-size: 0.8125rem;
+        overflow-wrap: break-word;
+    }
+
+
+    /* Legal footer */
+
+    .footer-bottom {
+        padding-top: 24px;
+        padding-bottom: 24px;
+    }
+
+    .footer-legal-links {
+        display: grid;
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+        gap: 14px 20px;
+        margin-bottom: 20px;
+    }
+
+    .footer-legal-links a {
+        font-size: 0.75rem;
+    }
+
+    .footer-copyright {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .footer-disclaimer {
+        gap: 8px;
+    }
+
+    .footer-disclaimer p {
+        font-size: 0.75rem;
+    }
+
+}
+
+
+/* 05. SMALL SMARTPHONES
+   ================================================== */
+
+@media (max-width: 380px) {
+
+    :root {
+        --mobile-header-height: 68px;
+    }
+
+    .header-logo {
+        width: 145px;
+        max-height: 50px;
+    }
+
+    .main-header-inner {
+        gap: 12px;
+    }
+
+    .nav-trigger {
+        padding-inline: 8px;
+    }
+
+    .mega-menu-inner {
+        padding: 16px;
+    }
+
+    .footer-navigation {
+        gap: 28px 16px;
+    }
+
+    .footer-heading {
+        font-size: 0.875rem;
+    }
+
+    .footer-support {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .footer-support-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+}
+
+
+/* 06. TOUCHSCREEN REFINEMENTS
+   ================================================== */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .card-hover:hover {
+        transform: none;
+    }
+
+    .mega-menu-links a:hover {
+        padding-left: 8px;
+    }
+
+    .footer-links a,
+    .footer-legal-links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+    .footer-links li {
+        margin-bottom: 2px;
+    }
+
+}
+
+
+/* 07. LANDSCAPE MOBILE DEVICES
+   ================================================== */
+
+@media (max-width: 1024px)
+       and (max-height: 500px)
+       and (orientation: landscape) {
+
+    :root {
+        --mobile-header-height: 64px;
+    }
+
+    .header-logo {
+        max-height: 48px;
+    }
+
+    .primary-navigation {
+        max-height:
+            calc(100dvh - var(--mobile-header-height));
+    }
+
+    .nav-trigger {
+        min-height: 48px;
+        padding-block: 10px;
+    }
+
+}
+
+
+/* 08. REDUCED MOTION
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .primary-navigation.is-open {
+        animation: none;
+    }
+
+}
+
+
+/* 09. PRINT STYLES
+   ================================================== */
+
+@media print {
+
+    #site-header,
+    #site-footer,
+    .skip-link,
+    .navigation-backdrop,
+    .mobile-menu-toggle {
+        display: none !important;
+    }
+
+    body {
+        display: block;
+        background: #FFFFFF;
+        color: #000000;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    .container,
+    .container-narrow {
+        max-width: none;
+        padding-inline: 0;
+    }
+
+    .section,
+    .section-compact {
+        padding-block: 20px;
+    }
+
+    .card {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .page-banner {
+        min-height: auto;
+        padding-block: 24px;
+        background: #FFFFFF;
+        color: #000000;
+    }
+
+    .page-banner-image,
+    .page-banner::before {
+        display: none;
+    }
+
+    .page-banner h1,
+    .page-banner p,
+    .page-banner .eyebrow {
+        color: #000000;
+    }
+
+    .section-dark {
+        background: #FFFFFF;
+        color: #000000;
+    }
+
+    .section-dark h1,
+    .section-dark h2,
+    .section-dark h3,
+    .section-dark h4,
+    .section-dark .eyebrow,
+    .section-dark .lead,
+    .section-dark .text-secondary,
+    .section-dark .text-muted {
+        color: #000000;
+    }
+
+}
+
+
+/* ==================================================
+   END OF RESPONSIVE STYLESHEET
+   VELORA AIRWAYS
+   ================================================== */

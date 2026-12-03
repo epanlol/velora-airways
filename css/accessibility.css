@@ -1,0 +1,1429 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   ACCESSIBILITY & SPECIAL ASSISTANCE
+   ========================================================= */
+
+
+/* =========================================================
+   01. PAGE HERO
+   ========================================================= */
+
+.accessibility-hero .experience-hero-image {
+    object-position: center 45%;
+}
+
+.accessibility-hero .experience-hero-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(8, 28, 66, 0.96) 0%,
+        rgba(16, 45, 101, 0.85) 40%,
+        rgba(16, 45, 101, 0.25) 100%
+    );
+}
+
+.accessibility-hero .experience-hero-copy {
+    max-width: 720px;
+}
+
+.accessibility-hero .experience-breadcrumb,
+.accessibility-hero .experience-breadcrumb a,
+.accessibility-hero .experience-breadcrumb span {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+body[data-travel-info="accessibility"] section[id] {
+    scroll-margin-top: 160px;
+}
+
+
+/* =========================================================
+   02. ADVANCE ASSISTANCE NOTICE
+   ========================================================= */
+
+.accessibility-notice {
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 28px;
+    padding: 36px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-left: 5px solid var(--royal-blue);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.accessibility-notice-icon {
+    display: grid;
+    place-items: center;
+    width: 88px;
+    height: 88px;
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    border-radius: var(--radius-xl);
+}
+
+.accessibility-notice-content h2 {
+    margin: 10px 0 14px;
+    font-size: clamp(23px, 3vw, 30px);
+}
+
+.accessibility-notice-content p {
+    margin-bottom: 10px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.accessibility-notice-content p:last-child {
+    margin-bottom: 0;
+}
+
+.accessibility-notice > .btn {
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   03. ASSISTANCE SERVICE CARDS
+   ========================================================= */
+
+.accessibility-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.accessibility-service-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.accessibility-service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--royal-blue);
+    box-shadow: var(--shadow-md);
+}
+
+.accessibility-service-icon {
+    display: grid;
+    place-items: center;
+    width: 80px;
+    height: 80px;
+    margin-bottom: 24px;
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    border-radius: 20px;
+}
+
+.accessibility-service-card h3 {
+    margin-bottom: 14px;
+    font-size: 21px;
+}
+
+.accessibility-service-card p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.accessibility-service-card .text-link {
+    margin-top: auto;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   04. WHEELCHAIR ASSISTANCE TYPES
+   ========================================================= */
+
+.accessibility-wheelchair-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 28px;
+}
+
+.accessibility-wheelchair-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.accessibility-wheelchair-card:hover,
+.accessibility-wheelchair-card.is-selected {
+    border-color: var(--royal-blue);
+    box-shadow: var(--shadow-md);
+}
+
+.accessibility-wheelchair-card.is-selected {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: -2px;
+}
+
+.accessibility-service-code {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 88px;
+    padding: 12px 18px;
+    margin-bottom: 24px;
+    background: var(--royal-navy);
+    color: var(--white);
+    border-radius: var(--radius-md);
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.accessibility-wheelchair-card h3 {
+    margin-bottom: 16px;
+    font-size: 21px;
+    line-height: 1.4;
+}
+
+.accessibility-wheelchair-card p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.accessibility-wheelchair-card .experience-feature-list {
+    width: 100%;
+    margin-bottom: 28px;
+}
+
+.accessibility-wheelchair-card .experience-feature-list li {
+    font-size: 13px;
+}
+
+.accessibility-wheelchair-card > .btn {
+    width: 100%;
+    margin-top: auto;
+}
+
+.accessibility-wheelchair-card.is-selected > .btn {
+    background: var(--royal-blue);
+    color: var(--white);
+    border-color: var(--royal-blue);
+}
+
+
+/* =========================================================
+   05. SENSORY ASSISTANCE
+   ========================================================= */
+
+.accessibility-sensory-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    margin-bottom: 32px;
+}
+
+.accessibility-sensory-card {
+    padding: 36px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+}
+
+.accessibility-sensory-card > .icon {
+    display: block;
+    margin-bottom: 24px;
+    color: var(--royal-blue);
+}
+
+.accessibility-sensory-card .experience-card-label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.accessibility-sensory-card h3 {
+    margin-bottom: 16px;
+    font-size: 25px;
+}
+
+.accessibility-sensory-card p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.accessibility-sensory-card .experience-feature-list {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   06. NON-VISIBLE DISABILITIES
+   ========================================================= */
+
+.accessibility-inclusive-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr)
+                           minmax(0, 0.9fr);
+    align-items: center;
+    gap: 56px;
+    padding: 56px;
+    background:
+        radial-gradient(
+            circle at 100% 0%,
+            rgba(191, 200, 212, 0.15),
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #081C42,
+            #102D65 65%,
+            #2459A6
+        );
+    color: var(--white);
+    border-radius: var(--radius-xl);
+}
+
+.accessibility-inclusive-panel .eyebrow {
+    color: #BFCFE8;
+}
+
+.accessibility-inclusive-panel h2 {
+    margin: 14px 0 24px;
+    color: var(--white);
+    font-size: clamp(28px, 4vw, 42px);
+}
+
+.accessibility-inclusive-panel p {
+    color: #DCE5F3;
+    line-height: 1.8;
+}
+
+.accessibility-inclusive-panel .btn {
+    margin-top: 16px;
+}
+
+.accessibility-inclusive-options {
+    display: grid;
+    gap: 18px;
+}
+
+.accessibility-inclusive-options article {
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: var(--radius-lg);
+}
+
+.accessibility-inclusive-options .icon {
+    color: #BFCFE8;
+}
+
+.accessibility-inclusive-options h3 {
+    margin-bottom: 8px;
+    color: var(--white);
+    font-size: 18px;
+}
+
+.accessibility-inclusive-options p {
+    margin: 0;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   07. MOBILITY EQUIPMENT
+   ========================================================= */
+
+.accessibility-equipment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.accessibility-equipment-card {
+    padding: 32px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.accessibility-equipment-card > .icon {
+    display: block;
+    margin-bottom: 24px;
+    color: var(--royal-blue);
+}
+
+.accessibility-equipment-card h3 {
+    margin-bottom: 16px;
+    font-size: 21px;
+    line-height: 1.4;
+}
+
+.accessibility-equipment-card p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.accessibility-equipment-card .experience-feature-list {
+    margin-bottom: 0;
+}
+
+.accessibility-equipment-card .experience-feature-list li {
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   08. ASSISTANCE PLANNER LAYOUT
+   ========================================================= */
+
+.accessibility-planner-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr)
+                           minmax(0, 1.1fr);
+    align-items: stretch;
+    gap: 28px;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.accessibility-planner-form-card {
+    padding: 36px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.accessibility-planner-form-card h3 {
+    margin: 12px 0 14px;
+    font-size: 25px;
+}
+
+.accessibility-planner-intro {
+    margin-bottom: 28px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.accessibility-planner-form-card .form-group {
+    margin-bottom: 22px;
+}
+
+.accessibility-planner-form-card .form-control {
+    width: 100%;
+    min-height: 52px;
+}
+
+.accessibility-planner-form-card select {
+    font-size: 14px;
+}
+
+.accessibility-planner-actions {
+    display: grid;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+#assistance-planner-error {
+    margin-top: 20px;
+}
+
+
+/* =========================================================
+   09. ASSISTANCE CHECKBOX OPTIONS
+   ========================================================= */
+
+.accessibility-options-fieldset {
+    min-width: 0;
+    padding: 0;
+    margin: 0 0 26px;
+    border: 0;
+}
+
+.accessibility-options-fieldset legend {
+    width: 100%;
+    padding: 0;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.accessibility-options-fieldset > .form-hint {
+    margin-bottom: 16px;
+}
+
+.accessibility-option {
+    display: grid;
+    grid-template-columns: 22px minmax(0, 1fr);
+    align-items: start;
+    gap: 14px;
+    min-height: 72px;
+    padding: 16px;
+    margin-bottom: 10px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.accessibility-option:hover {
+    background: var(--ice-blue);
+    border-color: var(--platinum);
+}
+
+.accessibility-option:has(input:checked),
+.accessibility-option.is-selected {
+    background: #EEF4FC;
+    border-color: var(--royal-blue);
+}
+
+.accessibility-option input[type="checkbox"] {
+    width: 19px;
+    height: 19px;
+    margin: 3px 0 0;
+    accent-color: var(--royal-blue);
+    cursor: pointer;
+}
+
+.accessibility-option > span {
+    display: grid;
+    gap: 5px;
+}
+
+.accessibility-option strong {
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.accessibility-option small {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.accessibility-option:focus-within {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+
+/* =========================================================
+   10. ASSISTANCE PLANNER RESULT
+   ========================================================= */
+
+.accessibility-planner-result {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    min-height: 650px;
+    padding: 36px;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 100% 0%,
+            rgba(255, 255, 255, 0.12),
+            transparent 45%
+        ),
+        linear-gradient(
+            145deg,
+            #081C42,
+            #102D65 65%,
+            #194780
+        );
+    color: var(--white);
+    border-radius: var(--radius-xl);
+}
+
+.accessibility-result-placeholder {
+    width: 100%;
+    max-width: 340px;
+    margin: auto;
+    text-align: center;
+}
+
+.accessibility-result-placeholder > .icon {
+    display: block;
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 28px;
+    color: #BFC8D4;
+    stroke-width: 1.2;
+}
+
+.accessibility-result-placeholder h3 {
+    margin-bottom: 18px;
+    color: var(--white);
+    font-size: 26px;
+    line-height: 1.4;
+}
+
+.accessibility-result-placeholder p {
+    color: #D1DDEF;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+#assistance-result-content {
+    width: 100%;
+}
+
+.accessibility-result-label {
+    display: block;
+    margin-bottom: 12px;
+    color: #BFCFE8;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+#assistance-result-title {
+    margin-bottom: 14px;
+    color: var(--white);
+    font-size: 28px;
+    line-height: 1.4;
+}
+
+#assistance-result-summary {
+    margin-bottom: 28px;
+    color: #D1DDEF;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   11. RESULT OVERVIEW
+   ========================================================= */
+
+.accessibility-result-overview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.accessibility-result-overview > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    min-height: 108px;
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-md);
+}
+
+.accessibility-result-overview span {
+    display: block;
+    margin-bottom: 10px;
+    color: #BFCFE8;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.accessibility-result-overview strong {
+    display: block;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   12. RESULT PLANNING NOTICE
+   ========================================================= */
+
+.accessibility-result-notice {
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr);
+    align-items: start;
+    gap: 16px;
+    padding: 20px;
+    margin-bottom: 28px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--radius-lg);
+}
+
+.accessibility-result-notice > .icon {
+    color: #BFCFE8;
+}
+
+.accessibility-result-notice h4 {
+    margin-bottom: 8px;
+    color: var(--white);
+    font-size: 16px;
+}
+
+.accessibility-result-notice p {
+    margin: 0;
+    color: #DCE5F3;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.accessibility-result-notice.is-warning {
+    background: rgba(233, 216, 181, 0.12);
+    border-color: rgba(233, 216, 181, 0.45);
+}
+
+.accessibility-result-notice.is-warning > .icon,
+.accessibility-result-notice.is-warning h4 {
+    color: #F2DEB5;
+}
+
+
+/* =========================================================
+   13. RESULT RECOMMENDATION SECTIONS
+   ========================================================= */
+
+.accessibility-result-section {
+    padding: 24px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.accessibility-result-section h4 {
+    margin-bottom: 18px;
+    color: var(--white);
+    font-size: 18px;
+}
+
+.accessibility-result-list {
+    display: grid;
+    gap: 14px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.accessibility-result-list li {
+    position: relative;
+    padding-left: 24px;
+    color: #E0E8F5;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.accessibility-result-list li::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 2px;
+    width: 7px;
+    height: 7px;
+    background: #BFCFE8;
+    border-radius: 50%;
+}
+
+.accessibility-result-disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px;
+    margin: 8px 0 24px;
+    background: rgba(0, 0, 0, 0.15);
+    border-radius: var(--radius-md);
+}
+
+.accessibility-result-disclaimer > .icon {
+    flex-shrink: 0;
+    margin-top: 3px;
+    color: #BFCFE8;
+}
+
+.accessibility-result-disclaimer p {
+    margin: 0;
+    color: #D1DDEF;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.accessibility-result-actions {
+    display: grid;
+    gap: 12px;
+}
+
+.accessibility-result-secondary {
+    background: transparent;
+    color: var(--white);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.accessibility-result-secondary:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--white);
+    border-color: var(--white);
+}
+
+.accessibility-planner-result :focus-visible {
+    outline: 3px solid #FFFFFF;
+    outline-offset: 4px;
+}
+
+
+/* =========================================================
+   14. ACCESSIBLE JOURNEY PROCESS
+   ========================================================= */
+
+.accessibility-journey-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.accessibility-journey-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 260px;
+    padding: 32px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.accessibility-journey-number {
+    position: absolute;
+    top: 20px;
+    right: 24px;
+    color: #DCE5F1;
+    font-family: var(--font-heading);
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.accessibility-journey-card > .icon {
+    margin-bottom: 24px;
+    color: var(--royal-blue);
+}
+
+.accessibility-journey-card h3 {
+    margin-bottom: 14px;
+    font-size: 20px;
+}
+
+.accessibility-journey-card p {
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.accessibility-journey-card .text-link {
+    margin-top: auto;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   15. ASSISTANCE ANIMALS
+   ========================================================= */
+
+.accessibility-animal-panel {
+    display: grid;
+    grid-template-columns: minmax(200px, 0.65fr)
+                           minmax(0, 1.35fr);
+    align-items: center;
+    gap: 48px;
+    padding: 48px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+}
+
+.accessibility-animal-icon {
+    display: grid;
+    place-items: center;
+    min-height: 300px;
+    padding: 32px;
+    background:
+        radial-gradient(
+            circle at 50% 50%,
+            #E1EAF7,
+            #F1F5FA 75%
+        );
+    border-radius: var(--radius-xl);
+}
+
+.accessibility-animal-icon > .icon {
+    width: 110px;
+    height: 110px;
+    color: var(--royal-blue);
+    stroke-width: 1.2;
+}
+
+.accessibility-animal-panel h2 {
+    margin: 12px 0 20px;
+}
+
+.accessibility-animal-panel p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.accessibility-animal-panel .experience-feature-list {
+    margin-bottom: 28px;
+}
+
+
+/* =========================================================
+   16. DIGITAL ACCESSIBILITY
+   ========================================================= */
+
+.accessibility-digital-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.accessibility-digital-card {
+    padding: 28px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.accessibility-digital-card > .icon {
+    display: block;
+    margin-bottom: 24px;
+    color: var(--royal-blue);
+}
+
+.accessibility-digital-card h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.accessibility-digital-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   17. TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .accessibility-notice {
+        grid-template-columns: 72px minmax(0, 1fr);
+    }
+
+    .accessibility-notice-icon {
+        width: 72px;
+        height: 72px;
+    }
+
+    .accessibility-notice > .btn {
+        grid-column: 2;
+        justify-self: start;
+    }
+
+    .accessibility-service-card,
+    .accessibility-wheelchair-card,
+    .accessibility-equipment-card,
+    .accessibility-journey-card {
+        padding: 26px;
+    }
+
+    .accessibility-inclusive-panel {
+        gap: 32px;
+        padding: 40px;
+    }
+
+    .accessibility-planner-form-card,
+    .accessibility-planner-result {
+        padding: 28px;
+    }
+
+    .accessibility-digital-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .accessibility-animal-panel {
+        gap: 32px;
+        padding: 36px;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    body[data-travel-info="accessibility"] section[id] {
+        scroll-margin-top: 110px;
+    }
+
+    .accessibility-services-grid,
+    .accessibility-journey-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .accessibility-wheelchair-grid,
+    .accessibility-equipment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .accessibility-wheelchair-card,
+    .accessibility-equipment-card {
+        padding: 32px;
+    }
+
+    .accessibility-inclusive-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .accessibility-planner-layout {
+        grid-template-columns: 1fr;
+        max-width: 700px;
+    }
+
+    .accessibility-planner-result {
+        min-height: 360px;
+    }
+
+    .accessibility-animal-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .accessibility-animal-icon {
+        min-height: 220px;
+    }
+
+}
+
+
+/* =========================================================
+   18. MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .accessibility-hero .experience-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.94),
+            rgba(16, 45, 101, 0.72)
+        );
+    }
+
+    .accessibility-notice {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 24px;
+    }
+
+    .accessibility-notice > .btn {
+        grid-column: auto;
+        justify-self: stretch;
+        white-space: normal;
+    }
+
+    .accessibility-notice-icon {
+        width: 64px;
+        height: 64px;
+    }
+
+    .accessibility-notice-icon .icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .accessibility-services-grid,
+    .accessibility-journey-grid,
+    .accessibility-digital-grid {
+        gap: 16px;
+    }
+
+    .accessibility-service-card,
+    .accessibility-journey-card,
+    .accessibility-digital-card {
+        padding: 22px;
+    }
+
+    .accessibility-service-icon {
+        width: 64px;
+        height: 64px;
+        margin-bottom: 20px;
+        border-radius: var(--radius-lg);
+    }
+
+    .accessibility-service-icon .icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .accessibility-service-card h3,
+    .accessibility-journey-card h3 {
+        font-size: 18px;
+    }
+
+    .accessibility-sensory-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .accessibility-sensory-card,
+    .accessibility-wheelchair-card,
+    .accessibility-equipment-card {
+        padding: 24px;
+    }
+
+    .accessibility-sensory-card h3 {
+        font-size: 22px;
+    }
+
+    .accessibility-inclusive-panel {
+        gap: 28px;
+        padding: 28px;
+        border-radius: var(--radius-lg);
+    }
+
+    .accessibility-inclusive-options article {
+        gap: 14px;
+        padding: 20px;
+    }
+
+    .accessibility-planner-form-card,
+    .accessibility-planner-result {
+        padding: 24px;
+        border-radius: var(--radius-lg);
+    }
+
+    .accessibility-planner-form-card h3 {
+        font-size: 22px;
+    }
+
+    .accessibility-result-overview {
+        gap: 12px;
+    }
+
+    .accessibility-result-overview > div {
+        padding: 16px;
+    }
+
+    .accessibility-result-overview strong {
+        font-size: 15px;
+    }
+
+    .accessibility-animal-panel {
+        gap: 24px;
+        padding: 24px;
+    }
+
+    .accessibility-animal-icon {
+        min-height: 180px;
+    }
+
+    .accessibility-animal-icon > .icon {
+        width: 80px;
+        height: 80px;
+    }
+
+}
+
+
+/* =========================================================
+   19. SMALL MOBILE SCREENS
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .accessibility-services-grid,
+    .accessibility-journey-grid,
+    .accessibility-digital-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .accessibility-journey-card {
+        min-height: auto;
+    }
+
+    .accessibility-inclusive-panel {
+        padding: 22px;
+    }
+
+    .accessibility-inclusive-options article {
+        grid-template-columns: 28px minmax(0, 1fr);
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .accessibility-inclusive-options .icon {
+        width: 26px;
+        height: 26px;
+    }
+
+    .accessibility-inclusive-options h3 {
+        font-size: 16px;
+    }
+
+    .accessibility-planner-form-card,
+    .accessibility-planner-result {
+        padding: 20px;
+    }
+
+    .accessibility-option {
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .accessibility-option strong {
+        font-size: 13px;
+    }
+
+    #assistance-result-title {
+        font-size: 24px;
+    }
+
+    .accessibility-result-overview {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .accessibility-result-overview > div {
+        min-height: 0;
+    }
+
+    .accessibility-result-notice {
+        grid-template-columns: 24px minmax(0, 1fr);
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .accessibility-result-notice > .icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .accessibility-result-section h4 {
+        font-size: 17px;
+    }
+
+    .accessibility-result-placeholder h3 {
+        font-size: 23px;
+    }
+
+    .accessibility-animal-panel {
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================================================
+   20. HIGH CONTRAST SUPPORT
+   ========================================================= */
+
+@media (forced-colors: active) {
+
+    .accessibility-service-card,
+    .accessibility-wheelchair-card,
+    .accessibility-equipment-card,
+    .accessibility-sensory-card,
+    .accessibility-option,
+    .accessibility-result-overview > div,
+    .accessibility-result-notice,
+    .accessibility-inclusive-options article {
+        border: 1px solid CanvasText;
+    }
+
+    .accessibility-wheelchair-card.is-selected,
+    .accessibility-option:has(input:checked) {
+        outline: 2px solid Highlight;
+    }
+
+    .accessibility-result-list li::before {
+        background: CanvasText;
+    }
+
+}
+
+
+/* =========================================================
+   21. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .accessibility-service-card,
+    .accessibility-wheelchair-card,
+    .accessibility-option {
+        transition: none;
+    }
+
+    .accessibility-service-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   22. PRINT ASSISTANCE GUIDE
+   ========================================================= */
+
+@media print {
+
+    body.print-assistance-guide {
+        display: block !important;
+        background: #FFFFFF !important;
+        color: #000000 !important;
+    }
+
+    body.print-assistance-guide > *:not(main) {
+        display: none !important;
+    }
+
+    body.print-assistance-guide main {
+        display: block !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    body.print-assistance-guide
+    main > *:not(#assistance-planner) {
+        display: none !important;
+    }
+
+    body.print-assistance-guide #assistance-planner {
+        padding: 0 !important;
+        margin: 0 !important;
+        background: #FFFFFF !important;
+    }
+
+    body.print-assistance-guide
+    #assistance-planner .container {
+        width: 100% !important;
+        max-width: none !important;
+        padding: 0 !important;
+    }
+
+    body.print-assistance-guide
+    #assistance-planner .section-heading,
+    body.print-assistance-guide
+    .accessibility-planner-form-card,
+    body.print-assistance-guide
+    .accessibility-result-actions,
+    body.print-assistance-guide
+    .accessibility-result-placeholder {
+        display: none !important;
+    }
+
+    body.print-assistance-guide
+    .accessibility-planner-layout {
+        display: block !important;
+        max-width: none !important;
+    }
+
+    body.print-assistance-guide
+    .accessibility-planner-result {
+        display: block !important;
+        min-height: 0 !important;
+        padding: 20px !important;
+        overflow: visible !important;
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        border: 1px solid #BBBBBB !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+
+    body.print-assistance-guide
+    .accessibility-planner-result * {
+        color: #000000 !important;
+        text-shadow: none !important;
+    }
+
+    body.print-assistance-guide
+    .accessibility-result-label::before {
+        content: "VELORA AIRWAYS — ";
+    }
+
+    body.print-assistance-guide
+    .accessibility-result-overview > div,
+    body.print-assistance-guide
+    .accessibility-result-notice,
+    body.print-assistance-guide
+    .accessibility-result-disclaimer {
+        background: #FFFFFF !important;
+        border: 1px solid #BBBBBB !important;
+        break-inside: avoid;
+    }
+
+    body.print-assistance-guide
+    .accessibility-result-section {
+        border-top: 1px solid #BBBBBB !important;
+    }
+
+    body.print-assistance-guide
+    .accessibility-result-section h4 {
+        break-after: avoid;
+    }
+
+    body.print-assistance-guide
+    .accessibility-result-list li {
+        break-inside: avoid;
+    }
+
+    body.print-assistance-guide
+    .accessibility-result-list li::before {
+        background: #000000 !important;
+    }
+
+    body.print-assistance-guide
+    .experience-section-note {
+        color: #333333 !important;
+        font-size: 10px !important;
+    }
+
+}
+
+
+/* =========================================================
+   END OF ACCESSIBILITY & SPECIAL ASSISTANCE
+   ========================================================= */

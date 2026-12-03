@@ -1,0 +1,2556 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   INDIVIDUAL AIRCRAFT DETAILS STYLESHEET
+   ========================================================= */
+
+
+/* =========================================================
+   01. AIRCRAFT VARIABLES
+   ========================================================= */
+
+body[data-experience="aircraft"] {
+    --aircraft-navy: #102D65;
+    --aircraft-blue: #2459A6;
+    --aircraft-light: #F1F5FA;
+    --aircraft-border: #DDE4ED;
+    --aircraft-gold: #927344;
+    --aircraft-gold-light: #F7F3EA;
+
+    --cabin-economy: #2459A6;
+    --cabin-premium-economy: #527E9B;
+    --cabin-business: #102D65;
+    --cabin-first: #927344;
+
+    --seat-window: #C4D8F0;
+    --seat-middle: #E8EDF4;
+    --seat-aisle: #DCE6F2;
+    --seat-selected: #102D65;
+    --seat-border: #A8BBD1;
+}
+
+#aircraft-overview,
+#aircraft-specifications,
+#aircraft-cabins,
+#aircraft-seat-map,
+#aircraft-routes {
+    scroll-margin-top: 150px;
+}
+
+
+/* =========================================================
+   02. PAGE LOADING AND ERROR STATES
+   ========================================================= */
+
+.aircraft-page-state {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 480px;
+}
+
+.aircraft-page-state .experience-loading {
+    min-height: 300px;
+    text-align: center;
+}
+
+.aircraft-page-state .experience-loading h2 {
+    margin: 16px 0 8px;
+    color: var(--aircraft-navy);
+    font-size: 24px;
+}
+
+.aircraft-error-card {
+    padding: 48px;
+    border: 1px solid var(--aircraft-border);
+    border-radius: 16px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+}
+
+.aircraft-error-card > .icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 24px;
+    color: var(--aircraft-blue);
+    stroke-width: 1.4;
+}
+
+.aircraft-error-card h1 {
+    margin-bottom: 16px;
+    color: var(--aircraft-navy);
+    font-size: clamp(28px, 4vw, 40px);
+}
+
+.aircraft-error-card p {
+    max-width: 540px;
+    margin: 0 auto 28px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.aircraft-error-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+
+/* =========================================================
+   03. AIRCRAFT HERO
+   ========================================================= */
+
+.aircraft-hero {
+    min-height: 640px;
+    background: linear-gradient(
+        135deg,
+        #081C42,
+        #102D65,
+        #2459A6
+    );
+}
+
+.aircraft-hero .experience-hero-image {
+    object-position: center;
+}
+
+.aircraft-hero .experience-hero-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(8, 28, 66, 0.94) 0%,
+        rgba(16, 45, 101, 0.78) 35%,
+        rgba(16, 45, 101, 0.28) 75%,
+        rgba(8, 28, 66, 0.12) 100%
+    );
+}
+
+.aircraft-hero .experience-hero-copy {
+    max-width: 800px;
+}
+
+.aircraft-hero .experience-hero-copy h1 {
+    margin-bottom: 20px;
+    color: var(--white);
+    font-size: clamp(40px, 5.5vw, 72px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -2px;
+}
+
+.aircraft-hero .experience-hero-copy p {
+    max-width: 640px;
+    font-size: clamp(16px, 2vw, 20px);
+    line-height: 1.8;
+}
+
+.aircraft-hero .experience-breadcrumb,
+.aircraft-hero .experience-breadcrumb a,
+.aircraft-hero .experience-breadcrumb span {
+    color: #FFFFFF;
+}
+
+body[data-aircraft="a350-1000"]
+.aircraft-hero .experience-hero-label {
+    color: #E5D2AD;
+}
+
+
+/* =========================================================
+   04. AIRCRAFT SWITCHER
+   ========================================================= */
+
+.aircraft-switcher {
+    padding: 24px 0;
+    border-bottom: 1px solid var(--aircraft-border);
+    background: var(--white);
+}
+
+.aircraft-switcher-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.aircraft-switcher-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.aircraft-switcher-heading > .icon {
+    flex-shrink: 0;
+    color: var(--aircraft-blue);
+    stroke-width: 1.5;
+}
+
+.aircraft-switcher-heading > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.aircraft-switcher-heading strong {
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.aircraft-switcher-heading span {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.aircraft-switcher-control {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 560px;
+}
+
+.aircraft-switcher-control select {
+    flex: 1;
+    min-width: 0;
+    min-height: 48px;
+}
+
+.aircraft-switcher-control .btn {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   05. AIRCRAFT QUICK NAVIGATION
+   ========================================================= */
+
+.aircraft-navigation {
+    border-bottom: 1px solid var(--aircraft-border);
+    background: var(--background-light);
+}
+
+.aircraft-navigation-inner {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 36px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+}
+
+.aircraft-navigation a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    min-height: 64px;
+    padding: 0 4px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color var(--transition-fast);
+}
+
+.aircraft-navigation a::after {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    background: var(--aircraft-blue);
+    content: "";
+    transform: scaleX(0);
+    transition: transform var(--transition-normal);
+}
+
+.aircraft-navigation a:hover,
+.aircraft-navigation a.is-active {
+    color: var(--aircraft-navy);
+}
+
+.aircraft-navigation a:hover::after,
+.aircraft-navigation a.is-active::after {
+    transform: scaleX(1);
+}
+
+
+/* =========================================================
+   06. AIRCRAFT STATISTICS
+   ========================================================= */
+
+.aircraft-statistics {
+    padding: 42px 0;
+    border-bottom: 1px solid var(--aircraft-border);
+    background: var(--white);
+}
+
+.aircraft-statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.aircraft-statistic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px;
+    border-right: 1px solid var(--aircraft-border);
+    text-align: center;
+}
+
+.aircraft-statistic:last-child {
+    border-right: 0;
+}
+
+.aircraft-statistic > .icon {
+    color: var(--aircraft-blue);
+    stroke-width: 1.5;
+}
+
+.aircraft-statistic > strong {
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    font-variant-numeric: tabular-nums;
+}
+
+.aircraft-statistic > span {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   07. AIRCRAFT OVERVIEW
+   ========================================================= */
+
+#aircraft-overview .experience-feature-image {
+    min-height: 420px;
+    background: linear-gradient(
+        145deg,
+        #DDE7F4,
+        #A8BBD1
+    );
+}
+
+#aircraft-overview .experience-feature-image img {
+    object-position: center;
+}
+
+#aircraft-overview .experience-feature-content h2 {
+    font-size: clamp(30px, 4vw, 46px);
+}
+
+#aircraft-overview-features {
+    margin-top: 24px;
+    margin-bottom: 28px;
+}
+
+
+/* =========================================================
+   08. FLAGSHIP EXCLUSIVE BANNER
+   ========================================================= */
+
+.aircraft-flagship-banner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr)
+                           minmax(0, 1fr);
+    overflow: hidden;
+    border-radius: 16px;
+    background: #081C42;
+    box-shadow: var(--shadow-md);
+}
+
+.aircraft-flagship-image {
+    position: relative;
+    min-height: 420px;
+    overflow: hidden;
+    background: #17243A;
+}
+
+.aircraft-flagship-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.aircraft-flagship-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: clamp(32px, 5vw, 64px);
+    background: linear-gradient(
+        145deg,
+        #081C42,
+        #102D65
+    );
+}
+
+.aircraft-flagship-label {
+    margin-bottom: 18px;
+    color: #E5D2AD;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.aircraft-flagship-content h2 {
+    margin: 0 0 20px;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1px;
+}
+
+.aircraft-flagship-content p {
+    margin-bottom: 18px;
+    color: #D7E1EF;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.aircraft-flagship-content .btn {
+    margin-top: 10px;
+}
+
+
+/* =========================================================
+   09. SPECIFICATIONS LAYOUT
+   ========================================================= */
+
+.aircraft-specifications-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 26px;
+}
+
+.aircraft-specification-card {
+    min-width: 0;
+    padding: 34px;
+    border: 1px solid var(--aircraft-border);
+    border-radius: 14px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.aircraft-specification-card > .experience-card-label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.aircraft-specification-card > h3 {
+    margin: 0 0 24px;
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   10. SPECIFICATION LISTS
+   ========================================================= */
+
+.aircraft-specification-list {
+    margin: 0;
+    padding: 0;
+}
+
+.aircraft-specification-list > div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr)
+                           minmax(0, 1fr);
+    align-items: baseline;
+    gap: 16px;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--aircraft-border);
+}
+
+.aircraft-specification-list > div:first-child {
+    padding-top: 0;
+}
+
+.aircraft-specification-list > div:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.aircraft-specification-list dt {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.aircraft-specification-list dd {
+    margin: 0;
+    color: var(--aircraft-navy);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.6;
+    text-align: right;
+    overflow-wrap: anywhere;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================================
+   11. CABIN DISTRIBUTION PANEL
+   ========================================================= */
+
+.aircraft-cabin-distribution {
+    margin-bottom: 36px;
+    padding: 34px;
+    border: 1px solid var(--aircraft-border);
+    border-radius: 16px;
+    background: var(--background-light);
+}
+
+.aircraft-cabin-distribution-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.aircraft-cabin-distribution-header h3 {
+    margin: 10px 0 0;
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.aircraft-cabin-total {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+}
+
+.aircraft-cabin-total strong {
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+
+.aircraft-cabin-total span {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   12. CABIN DISTRIBUTION BAR
+   ========================================================= */
+
+.aircraft-cabin-distribution-bar {
+    display: flex;
+    width: 100%;
+    height: 38px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #E3EAF4;
+}
+
+.aircraft-cabin-distribution-segment,
+.aircraft-cabin-segment {
+    flex-shrink: 0;
+    height: 100%;
+    transition: width 500ms ease;
+}
+
+.aircraft-cabin-distribution-bar .is-economy,
+.aircraft-cabin-legend-dot.is-economy,
+.aircraft-cabin-distribution-bar [data-cabin="economy"],
+.aircraft-cabin-legend-dot[data-cabin="economy"] {
+    background: var(--cabin-economy);
+}
+
+.aircraft-cabin-distribution-bar .is-premium-economy,
+.aircraft-cabin-legend-dot.is-premium-economy,
+.aircraft-cabin-distribution-bar [data-cabin="premium-economy"],
+.aircraft-cabin-legend-dot[data-cabin="premium-economy"] {
+    background: var(--cabin-premium-economy);
+}
+
+.aircraft-cabin-distribution-bar .is-business,
+.aircraft-cabin-legend-dot.is-business,
+.aircraft-cabin-distribution-bar [data-cabin="business"],
+.aircraft-cabin-legend-dot[data-cabin="business"] {
+    background: var(--cabin-business);
+}
+
+.aircraft-cabin-distribution-bar .is-first,
+.aircraft-cabin-legend-dot.is-first,
+.aircraft-cabin-distribution-bar [data-cabin="first"],
+.aircraft-cabin-legend-dot[data-cabin="first"] {
+    background: var(--cabin-first);
+}
+
+
+/* =========================================================
+   13. CABIN DISTRIBUTION LEGEND
+   ========================================================= */
+
+.aircraft-cabin-distribution-legend {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.aircraft-cabin-legend-item {
+    display: grid;
+    grid-template-columns: 12px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid var(--aircraft-border);
+    border-radius: 8px;
+    background: var(--white);
+}
+
+.aircraft-cabin-legend-dot {
+    display: block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.aircraft-cabin-legend-item > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.aircraft-cabin-legend-item > div > strong {
+    color: var(--aircraft-navy);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.aircraft-cabin-legend-item > div > span {
+    color: var(--text-secondary);
+    font-size: 11px;
+}
+
+.aircraft-cabin-legend-item > strong {
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================================
+   14. CABIN CONFIGURATION CARDS
+   ========================================================= */
+
+.aircraft-cabin-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 26px;
+}
+
+.aircraft-cabin-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--aircraft-border);
+    border-radius: 14px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.aircraft-cabin-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.aircraft-cabin-card.is-first,
+.aircraft-cabin-card[data-cabin="first"] {
+    border-color: #CDBB9B;
+}
+
+.aircraft-cabin-image {
+    position: relative;
+    height: 290px;
+    overflow: hidden;
+    background: var(--aircraft-light);
+}
+
+.aircraft-cabin-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.aircraft-cabin-card:hover .aircraft-cabin-image img {
+    transform: scale(1.035);
+}
+
+.aircraft-cabin-capacity-label {
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    padding: 9px 14px;
+    border-radius: 6px;
+    background: rgba(8, 28, 66, 0.92);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.aircraft-cabin-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.aircraft-cabin-content > .experience-card-label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.aircraft-cabin-content h3 {
+    margin: 0 0 14px;
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.aircraft-cabin-content > p {
+    margin: 0 0 24px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   15. CABIN CARD SPECIFICATIONS
+   ========================================================= */
+
+.aircraft-cabin-specifications {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: auto 0 24px;
+    padding: 22px 0;
+    border-top: 1px solid var(--aircraft-border);
+    border-bottom: 1px solid var(--aircraft-border);
+}
+
+.aircraft-cabin-specifications > div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.aircraft-cabin-specifications dt {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.aircraft-cabin-specifications dd {
+    margin: 0;
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.aircraft-cabin-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+}
+
+.aircraft-cabin-actions > .btn {
+    justify-content: space-between;
+}
+
+.aircraft-cabin-actions > .text-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   16. INTERACTIVE SEAT MAP PANEL
+   ========================================================= */
+
+.aircraft-seat-map-panel {
+    overflow: hidden;
+    border: 1px solid var(--aircraft-border);
+    border-radius: 16px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.aircraft-seat-map-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 30px 34px;
+    border-bottom: 1px solid var(--aircraft-border);
+}
+
+.aircraft-seat-map-header h3 {
+    margin: 10px 0 0;
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.aircraft-preview-label {
+    flex-shrink: 0;
+    padding: 8px 12px;
+    border: 1px solid #D3DFED;
+    border-radius: 6px;
+    background: var(--aircraft-light);
+    color: var(--aircraft-navy);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+}
+
+
+/* =========================================================
+   17. SEAT MAP CABIN TABS
+   ========================================================= */
+
+.aircraft-seat-cabin-tabs {
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+    padding: 20px 34px;
+    overflow-x: auto;
+    border-bottom: 1px solid var(--aircraft-border);
+    background: var(--background-light);
+    scrollbar-width: thin;
+}
+
+.aircraft-seat-cabin-tabs button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    gap: 8px;
+    min-height: 44px;
+    padding: 11px 20px;
+    border: 1px solid var(--aircraft-border);
+    border-radius: 7px;
+    background: var(--white);
+    color: var(--text-secondary);
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast),
+        color var(--transition-fast);
+}
+
+.aircraft-seat-cabin-tabs button:hover {
+    border-color: var(--aircraft-blue);
+    color: var(--aircraft-blue);
+}
+
+.aircraft-seat-cabin-tabs button.is-active,
+.aircraft-seat-cabin-tabs button[aria-pressed="true"] {
+    border-color: var(--aircraft-navy);
+    background: var(--aircraft-navy);
+    color: var(--white);
+}
+
+
+/* =========================================================
+   18. SEAT MAP CONTENT LAYOUT
+   ========================================================= */
+
+.aircraft-seat-map-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr)
+                           minmax(280px, 1fr);
+    align-items: start;
+}
+
+.aircraft-seat-map-main {
+    min-width: 0;
+    padding: 30px;
+    border-right: 1px solid var(--aircraft-border);
+}
+
+.aircraft-seat-map-title {
+    margin-bottom: 24px;
+}
+
+.aircraft-seat-map-title h4 {
+    margin: 0 0 8px;
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.aircraft-seat-map-title p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   19. SEAT MAP LEGEND
+   ========================================================= */
+
+.aircraft-seat-map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 20px;
+    margin-bottom: 24px;
+}
+
+.aircraft-seat-map-legend > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.aircraft-seat-key {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 1px solid var(--seat-border);
+    border-radius: 5px;
+}
+
+.aircraft-seat-key.is-window {
+    background: var(--seat-window);
+}
+
+.aircraft-seat-key.is-middle {
+    background: var(--seat-middle);
+}
+
+.aircraft-seat-key.is-aisle {
+    background: var(--seat-aisle);
+}
+
+.aircraft-seat-key.is-selected {
+    border-color: var(--seat-selected);
+    background: var(--seat-selected);
+}
+
+
+/* =========================================================
+   20. SCROLLABLE SEAT MAP
+   ========================================================= */
+
+.aircraft-seat-map-scroll {
+    position: relative;
+    max-height: 720px;
+    min-height: 320px;
+    overflow: auto;
+    padding: 28px;
+    border: 1px solid var(--aircraft-border);
+    border-radius: 12px;
+    background: #EAF0F7;
+    scrollbar-width: thin;
+    scrollbar-color: #A8BBD1 #EAF0F7;
+    overscroll-behavior: contain;
+}
+
+.aircraft-fuselage {
+    --seat-size: 38px;
+    --seat-gap: 6px;
+    --aisle-size: 24px;
+    --row-label-size: 28px;
+
+    display: flex;
+    flex-direction: column;
+    width: max-content;
+    min-width: 230px;
+    max-width: none;
+    margin: 0 auto;
+    padding: 0 16px 24px;
+    border: 2px solid #B7C8DC;
+    border-radius: 100px 100px 45px 45px;
+    background: var(--white);
+    box-shadow: 0 6px 18px rgba(16, 45, 101, 0.06);
+}
+
+
+/* =========================================================
+   21. CABIN FRONT AND REAR
+   ========================================================= */
+
+.aircraft-cabin-front {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 130px;
+    padding: 24px 12px;
+    color: var(--aircraft-blue);
+    text-align: center;
+}
+
+.aircraft-cabin-front > .icon {
+    width: 42px;
+    height: 42px;
+    transform: rotate(-90deg);
+    stroke-width: 1.4;
+}
+
+.aircraft-cabin-front > span,
+.aircraft-cabin-rear {
+    color: var(--text-muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.aircraft-cabin-rear {
+    padding: 28px 10px 4px;
+    text-align: center;
+}
+
+
+/* =========================================================
+   22. SEAT ROWS AND COLUMN LABELS
+   ========================================================= */
+
+.aircraft-seat-columns,
+.aircraft-seat-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--seat-gap);
+    width: max-content;
+    min-width: 100%;
+}
+
+.aircraft-seat-columns {
+    position: sticky;
+    top: -28px;
+    z-index: 2;
+    padding: 12px 0;
+    border-top: 1px solid var(--aircraft-border);
+    border-bottom: 1px solid var(--aircraft-border);
+    background: var(--white);
+}
+
+.aircraft-seat-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 16px;
+}
+
+.aircraft-seat-column,
+.aircraft-seat-column-label,
+.aircraft-seat-letter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 var(--seat-size);
+    width: var(--seat-size);
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 11px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.aircraft-seat-row-label,
+.aircraft-row-label,
+.aircraft-row-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 var(--row-label-size);
+    width: var(--row-label-size);
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.aircraft-seat-group {
+    display: flex;
+    align-items: center;
+    gap: var(--seat-gap);
+}
+
+.aircraft-seat-aisle,
+.aircraft-aisle {
+    flex: 0 0 var(--aisle-size);
+    width: var(--aisle-size);
+    min-height: 1px;
+}
+
+.aircraft-seat-space,
+.aircraft-seat-placeholder,
+.aircraft-seat-excluded {
+    flex: 0 0 var(--seat-size);
+    width: var(--seat-size);
+    height: var(--seat-size);
+    visibility: hidden;
+}
+
+
+/* =========================================================
+   23. INTERACTIVE SEAT BUTTONS
+   ========================================================= */
+
+.aircraft-seat,
+.aircraft-seat-button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 var(--seat-size);
+    width: var(--seat-size);
+    height: var(--seat-size);
+    padding: 0;
+    border: 1px solid var(--seat-border);
+    border-bottom-width: 3px;
+    border-radius: 7px 7px 5px 5px;
+    background: var(--seat-middle);
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        color var(--transition-fast),
+        border-color var(--transition-fast),
+        transform var(--transition-fast);
+}
+
+.aircraft-seat > .icon,
+.aircraft-seat-button > .icon {
+    width: 20px;
+    height: 20px;
+    stroke-width: 1.7;
+    pointer-events: none;
+}
+
+.aircraft-seat.is-window,
+.aircraft-seat-button.is-window,
+.aircraft-seat[data-position="window"],
+.aircraft-seat-button[data-position="window"] {
+    background: var(--seat-window);
+}
+
+.aircraft-seat.is-middle,
+.aircraft-seat-button.is-middle,
+.aircraft-seat[data-position="middle"],
+.aircraft-seat-button[data-position="middle"] {
+    background: var(--seat-middle);
+}
+
+.aircraft-seat.is-aisle,
+.aircraft-seat-button.is-aisle,
+.aircraft-seat[data-position="aisle"],
+.aircraft-seat-button[data-position="aisle"] {
+    background: var(--seat-aisle);
+}
+
+.aircraft-seat:hover,
+.aircraft-seat-button:hover {
+    z-index: 1;
+    transform: translateY(-2px);
+    border-color: var(--aircraft-blue);
+    background: #AFC9E9;
+}
+
+.aircraft-seat.is-selected,
+.aircraft-seat-button.is-selected,
+.aircraft-seat[aria-pressed="true"],
+.aircraft-seat-button[aria-pressed="true"] {
+    border-color: var(--seat-selected);
+    background: var(--seat-selected);
+    color: var(--white);
+}
+
+.aircraft-seat:focus-visible,
+.aircraft-seat-button:focus-visible {
+    z-index: 3;
+    outline: 3px solid var(--aircraft-blue);
+    outline-offset: 2px;
+}
+
+.aircraft-seat:disabled,
+.aircraft-seat-button:disabled {
+    cursor: default;
+    opacity: 0.5;
+    transform: none;
+}
+
+
+/* =========================================================
+   24. PREMIUM CABIN SEAT SIZING
+   ========================================================= */
+
+.aircraft-fuselage[data-cabin="premium-economy"] {
+    --seat-size: 42px;
+    --seat-gap: 7px;
+    --aisle-size: 26px;
+}
+
+.aircraft-fuselage[data-cabin="business"] {
+    --seat-size: 48px;
+    --seat-gap: 8px;
+    --aisle-size: 30px;
+}
+
+.aircraft-fuselage[data-cabin="first"] {
+    --seat-size: 56px;
+    --seat-gap: 10px;
+    --aisle-size: 34px;
+}
+
+.aircraft-fuselage[data-cabin="first"] .aircraft-seat,
+.aircraft-fuselage[data-cabin="first"] .aircraft-seat-button {
+    border-radius: 10px 10px 6px 6px;
+}
+
+
+/* =========================================================
+   25. SEAT MAP SIDEBAR
+   ========================================================= */
+
+.aircraft-seat-map-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+    padding: 30px;
+    background: var(--white);
+}
+
+.aircraft-seat-information,
+.aircraft-selected-seat-card {
+    padding: 24px;
+    border: 1px solid var(--aircraft-border);
+    border-radius: 12px;
+    background: var(--background-light);
+}
+
+.aircraft-seat-information > h3 {
+    margin: 10px 0 24px;
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.aircraft-seat-information .aircraft-specification-list > div,
+.aircraft-selected-seat-card .aircraft-specification-list > div {
+    gap: 10px;
+    padding: 14px 0;
+}
+
+.aircraft-seat-information .aircraft-specification-list dt,
+.aircraft-selected-seat-card .aircraft-specification-list dt {
+    font-size: 12px;
+}
+
+.aircraft-seat-information .aircraft-specification-list dd,
+.aircraft-selected-seat-card .aircraft-specification-list dd {
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   26. SELECTED SEAT INFORMATION
+   ========================================================= */
+
+#aircraft-seat-selection-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+    padding: 24px 8px 12px;
+    text-align: center;
+}
+
+#aircraft-seat-selection-empty > .icon {
+    width: 54px;
+    height: 54px;
+    margin-bottom: 20px;
+    color: #8298B5;
+    stroke-width: 1.4;
+}
+
+#aircraft-seat-selection-empty h3 {
+    margin: 0 0 10px;
+    color: var(--aircraft-navy);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+#aircraft-seat-selection-empty p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+#aircraft-seat-selection-details {
+    padding-top: 20px;
+}
+
+.aircraft-selected-seat-number {
+    display: block;
+    margin-bottom: 24px;
+    padding: 20px;
+    border: 1px solid #D1DDEC;
+    border-radius: 10px;
+    background: var(--aircraft-light);
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.1;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+#aircraft-clear-seat {
+    margin-top: 22px;
+}
+
+.aircraft-seat-preview-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px;
+    border: 1px solid #D3DFED;
+    border-radius: 8px;
+    background: var(--aircraft-light);
+}
+
+.aircraft-seat-preview-notice > .icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--aircraft-blue);
+}
+
+.aircraft-seat-preview-notice p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   27. DESTINATION FILTER PANEL
+   ========================================================= */
+
+.aircraft-route-filter-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr)
+                           minmax(0, 1fr);
+    align-items: end;
+    gap: 20px;
+    margin-bottom: 24px;
+    padding: 26px;
+    border: 1px solid var(--aircraft-border);
+    border-radius: 12px;
+    background: var(--white);
+}
+
+.aircraft-route-filter-panel .form-group {
+    min-width: 0;
+    margin: 0;
+}
+
+.aircraft-route-filter-panel .form-label {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--aircraft-navy);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.aircraft-route-filter-panel .form-control {
+    width: 100%;
+    min-height: 50px;
+}
+
+.aircraft-route-search-field {
+    position: relative;
+}
+
+.aircraft-route-search-field > .icon {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    pointer-events: none;
+}
+
+.aircraft-route-search-field input {
+    padding-left: 44px;
+}
+
+
+/* =========================================================
+   28. DESTINATION CARD GRID
+   ========================================================= */
+
+.aircraft-route-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 24px;
+}
+
+.aircraft-route-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--aircraft-border);
+    border-radius: 14px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.aircraft-route-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.aircraft-route-image {
+    position: relative;
+    height: 210px;
+    overflow: hidden;
+    background: var(--aircraft-light);
+}
+
+.aircraft-route-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.aircraft-route-card:hover .aircraft-route-image > img {
+    transform: scale(1.04);
+}
+
+.aircraft-route-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        145deg,
+        #102D65,
+        #2459A6,
+        #8298B5
+    );
+    color: #DCE8F7;
+}
+
+.aircraft-route-placeholder > .icon {
+    width: 70px;
+    height: 70px;
+    stroke-width: 1.1;
+}
+
+.aircraft-route-region {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    padding: 7px 12px;
+    border-radius: 5px;
+    background: rgba(8, 28, 66, 0.92);
+    color: var(--white);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   29. DESTINATION CARD CONTENT
+   ========================================================= */
+
+.aircraft-route-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 26px;
+}
+
+.aircraft-route-country {
+    margin-bottom: 8px;
+    color: var(--aircraft-blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.aircraft-route-content h3 {
+    margin: 0 0 18px;
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.aircraft-route-airport-codes {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 22px;
+    padding: 16px;
+    border-radius: 8px;
+    background: var(--aircraft-light);
+}
+
+.aircraft-route-airport-codes strong {
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.aircraft-route-airport-codes > .icon {
+    flex: 1;
+    color: var(--aircraft-blue);
+    transform: rotate(45deg);
+}
+
+.aircraft-route-specifications {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: auto 0 24px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--aircraft-border);
+}
+
+.aircraft-route-specifications > div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.aircraft-route-specifications dt {
+    color: var(--text-secondary);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.aircraft-route-specifications dd {
+    margin: 0;
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.aircraft-route-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.aircraft-route-actions > .text-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   30. ROUTE LOADING AND EMPTY STATES
+   ========================================================= */
+
+#aircraft-routes-loading {
+    min-height: 220px;
+}
+
+#aircraft-routes-error {
+    max-width: 780px;
+    margin: 24px auto;
+}
+
+#aircraft-routes-error p {
+    margin: 8px 0 16px;
+}
+
+#aircraft-route-empty {
+    min-height: 280px;
+}
+
+#aircraft-seat-map-unavailable {
+    min-height: 300px;
+}
+
+
+/* =========================================================
+   31. RELATED AIRCRAFT GRID
+   ========================================================= */
+
+.related-aircraft-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 24px;
+}
+
+.related-aircraft-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--aircraft-border);
+    border-radius: 14px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.related-aircraft-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.related-aircraft-image {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+    background: var(--aircraft-light);
+}
+
+.related-aircraft-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.related-aircraft-card:hover .related-aircraft-image > img {
+    transform: scale(1.04);
+}
+
+.related-aircraft-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        145deg,
+        #E3EAF4,
+        #C6D4E5
+    );
+    color: var(--aircraft-blue);
+}
+
+.related-aircraft-placeholder > .icon {
+    width: 70px;
+    height: 70px;
+    stroke-width: 1.1;
+}
+
+.related-aircraft-category {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    padding: 7px 12px;
+    border-radius: 5px;
+    background: rgba(8, 28, 66, 0.92);
+    color: var(--white);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   32. RELATED AIRCRAFT CONTENT
+   ========================================================= */
+
+.related-aircraft-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 26px;
+}
+
+.related-aircraft-content > .experience-card-label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.related-aircraft-content h3 {
+    margin: 0 0 14px;
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.related-aircraft-content > p {
+    margin: 0 0 24px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.related-aircraft-specifications {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: auto 0 24px;
+    padding: 20px 0;
+    border-top: 1px solid var(--aircraft-border);
+    border-bottom: 1px solid var(--aircraft-border);
+}
+
+.related-aircraft-specifications > div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.related-aircraft-specifications dt {
+    color: var(--text-secondary);
+    font-size: 11px;
+}
+
+.related-aircraft-specifications dd {
+    margin: 0;
+    color: var(--aircraft-navy);
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+
+.related-aircraft-content > .btn {
+    justify-content: space-between;
+}
+
+
+/* =========================================================
+   33. KEYBOARD ACCESSIBILITY
+   ========================================================= */
+
+.aircraft-navigation a:focus-visible,
+.aircraft-switcher-control .form-control:focus-visible,
+.aircraft-seat-cabin-tabs button:focus-visible,
+.aircraft-seat-map-scroll:focus-visible,
+.aircraft-route-filter-panel .form-control:focus-visible,
+.aircraft-cabin-actions .btn:focus-visible,
+.related-aircraft-content .btn:focus-visible {
+    outline: 3px solid var(--aircraft-blue);
+    outline-offset: 3px;
+}
+
+.aircraft-hero .btn:focus-visible,
+.aircraft-flagship-content .btn:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 4px;
+}
+
+
+/* =========================================================
+   34. LARGE TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .aircraft-cabin-distribution-legend {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .aircraft-seat-map-main {
+        padding: 24px;
+    }
+
+    .aircraft-seat-map-sidebar {
+        padding: 24px;
+    }
+
+    .aircraft-seat-information,
+    .aircraft-selected-seat-card {
+        padding: 20px;
+    }
+
+    .aircraft-route-grid,
+    .related-aircraft-grid {
+        gap: 20px;
+    }
+
+    .aircraft-route-content,
+    .related-aircraft-content {
+        padding: 22px;
+    }
+
+}
+
+
+/* =========================================================
+   35. TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    .aircraft-hero {
+        min-height: 560px;
+    }
+
+    .aircraft-navigation-inner {
+        justify-content: flex-start;
+        gap: 28px;
+    }
+
+    .aircraft-flagship-banner {
+        grid-template-columns: 1fr;
+    }
+
+    .aircraft-flagship-image {
+        min-height: 380px;
+    }
+
+    .aircraft-specification-card {
+        padding: 28px;
+    }
+
+    .aircraft-cabin-image {
+        height: 250px;
+    }
+
+    .aircraft-cabin-content {
+        padding: 24px;
+    }
+
+    .aircraft-seat-map-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .aircraft-seat-map-main {
+        border-right: 0;
+        border-bottom: 1px solid var(--aircraft-border);
+    }
+
+    .aircraft-seat-map-sidebar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+
+    .aircraft-seat-preview-notice {
+        grid-column: 1 / -1;
+    }
+
+    #aircraft-seat-book-link {
+        grid-column: 1 / -1;
+    }
+
+    .aircraft-route-grid,
+    .related-aircraft-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #aircraft-overview,
+    #aircraft-specifications,
+    #aircraft-cabins,
+    #aircraft-seat-map,
+    #aircraft-routes {
+        scroll-margin-top: 100px;
+    }
+
+}
+
+
+/* =========================================================
+   36. SMALL TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .aircraft-hero {
+        min-height: 520px;
+    }
+
+    .aircraft-hero .experience-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.94),
+            rgba(16, 45, 101, 0.65)
+        );
+    }
+
+    .aircraft-hero .experience-hero-copy h1 {
+        font-size: clamp(34px, 7vw, 48px);
+        letter-spacing: -1px;
+    }
+
+    .aircraft-switcher-inner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .aircraft-switcher-control {
+        max-width: none;
+    }
+
+    .aircraft-navigation-inner {
+        gap: 24px;
+    }
+
+    .aircraft-navigation a {
+        min-height: 56px;
+        font-size: 13px;
+    }
+
+    .aircraft-statistics {
+        padding: 20px 0;
+    }
+
+    .aircraft-statistics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .aircraft-statistic {
+        padding: 24px 12px;
+    }
+
+    .aircraft-statistic:nth-child(2) {
+        border-right: 0;
+    }
+
+    .aircraft-statistic:nth-child(-n+2) {
+        border-bottom: 1px solid var(--aircraft-border);
+    }
+
+    .aircraft-statistic > strong {
+        font-size: 36px;
+    }
+
+    .aircraft-statistic > span {
+        font-size: 12px;
+    }
+
+    #aircraft-overview .experience-feature-image {
+        min-height: 300px;
+    }
+
+    .aircraft-flagship-image {
+        min-height: 300px;
+    }
+
+    .aircraft-specifications-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .aircraft-cabin-grid {
+        gap: 20px;
+    }
+
+    .aircraft-cabin-image {
+        height: 200px;
+    }
+
+    .aircraft-cabin-content {
+        padding: 20px;
+    }
+
+    .aircraft-cabin-specifications {
+        gap: 10px;
+    }
+
+    .aircraft-cabin-specifications dd {
+        font-size: 20px;
+    }
+
+    .aircraft-seat-map-header {
+        padding: 24px;
+    }
+
+    .aircraft-seat-cabin-tabs {
+        padding: 16px 24px;
+    }
+
+    .aircraft-route-image,
+    .related-aircraft-image {
+        height: 190px;
+    }
+
+}
+
+
+/* =========================================================
+   37. MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 560px) {
+
+    .aircraft-hero {
+        min-height: 500px;
+    }
+
+    .aircraft-hero .experience-hero-copy h1 {
+        font-size: 36px;
+    }
+
+    .aircraft-page-state {
+        min-height: 420px;
+    }
+
+    .aircraft-error-card {
+        padding: 28px 20px;
+    }
+
+    .aircraft-error-actions {
+        flex-direction: column;
+    }
+
+    .aircraft-error-actions .btn {
+        width: 100%;
+    }
+
+    .aircraft-switcher {
+        padding: 20px 0;
+    }
+
+    .aircraft-switcher-control {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .aircraft-switcher-control .btn {
+        width: 100%;
+    }
+
+    .aircraft-statistic > strong {
+        font-size: 32px;
+    }
+
+    .aircraft-statistic > .icon {
+        width: 28px;
+        height: 28px;
+    }
+
+    #aircraft-overview .experience-feature-image {
+        min-height: 240px;
+    }
+
+    .aircraft-flagship-image {
+        min-height: 240px;
+    }
+
+    .aircraft-flagship-content {
+        padding: 30px 24px;
+    }
+
+    .aircraft-flagship-content .btn {
+        width: 100%;
+    }
+
+    .aircraft-specification-card {
+        padding: 24px;
+    }
+
+    .aircraft-specification-card > h3 {
+        font-size: 22px;
+    }
+
+    .aircraft-specification-list > div {
+        gap: 12px;
+        padding: 14px 0;
+    }
+
+    .aircraft-specification-list dt {
+        font-size: 12px;
+    }
+
+    .aircraft-specification-list dd {
+        font-size: 13px;
+    }
+
+    .aircraft-cabin-distribution {
+        padding: 22px;
+        border-radius: 12px;
+    }
+
+    .aircraft-cabin-distribution-header {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .aircraft-cabin-distribution-header h3 {
+        font-size: 19px;
+    }
+
+    .aircraft-cabin-total strong {
+        font-size: 32px;
+    }
+
+    .aircraft-cabin-total span {
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .aircraft-cabin-distribution-bar {
+        height: 28px;
+    }
+
+    .aircraft-cabin-distribution-legend {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .aircraft-cabin-legend-item {
+        padding: 14px;
+    }
+
+    .aircraft-cabin-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aircraft-cabin-image {
+        height: 230px;
+    }
+
+    .aircraft-cabin-content {
+        padding: 24px;
+    }
+
+    .aircraft-cabin-content h3 {
+        font-size: 25px;
+    }
+
+    .aircraft-cabin-specifications dd {
+        font-size: 22px;
+    }
+
+    .aircraft-seat-map-panel {
+        border-radius: 12px;
+    }
+
+    .aircraft-seat-map-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 22px;
+    }
+
+    .aircraft-seat-map-header h3 {
+        font-size: 23px;
+    }
+
+    .aircraft-seat-cabin-tabs {
+        padding: 16px 20px;
+    }
+
+    .aircraft-seat-cabin-tabs button {
+        min-height: 42px;
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    .aircraft-seat-map-main {
+        padding: 20px 16px;
+    }
+
+    .aircraft-seat-map-title h4 {
+        font-size: 20px;
+    }
+
+    .aircraft-seat-map-legend {
+        gap: 12px 16px;
+    }
+
+    .aircraft-seat-map-legend > span {
+        font-size: 11px;
+    }
+
+    .aircraft-seat-key {
+        width: 17px;
+        height: 17px;
+    }
+
+    .aircraft-seat-map-scroll {
+        max-height: 560px;
+        padding: 16px;
+    }
+
+    .aircraft-seat-columns {
+        top: -16px;
+    }
+
+    .aircraft-fuselage {
+        --seat-size: 34px;
+        --seat-gap: 5px;
+        --aisle-size: 18px;
+        --row-label-size: 22px;
+
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .aircraft-fuselage[data-cabin="premium-economy"] {
+        --seat-size: 38px;
+        --seat-gap: 6px;
+        --aisle-size: 22px;
+    }
+
+    .aircraft-fuselage[data-cabin="business"] {
+        --seat-size: 44px;
+        --seat-gap: 7px;
+        --aisle-size: 26px;
+    }
+
+    .aircraft-fuselage[data-cabin="first"] {
+        --seat-size: 50px;
+        --seat-gap: 8px;
+        --aisle-size: 30px;
+    }
+
+    .aircraft-seat-map-sidebar {
+        grid-template-columns: 1fr;
+        padding: 20px 16px;
+        gap: 16px;
+    }
+
+    .aircraft-seat-information,
+    .aircraft-selected-seat-card {
+        padding: 22px;
+    }
+
+    .aircraft-route-filter-panel {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .aircraft-route-grid,
+    .related-aircraft-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .aircraft-route-image,
+    .related-aircraft-image {
+        height: 230px;
+    }
+
+    .aircraft-route-content,
+    .related-aircraft-content {
+        padding: 24px;
+    }
+
+    .aircraft-cabin-card:hover,
+    .aircraft-route-card:hover,
+    .related-aircraft-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   38. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+    .aircraft-hero .experience-hero-copy h1 {
+        font-size: 32px;
+    }
+
+    .aircraft-statistic > strong {
+        font-size: 28px;
+    }
+
+    .aircraft-statistic > span {
+        font-size: 11px;
+    }
+
+    .aircraft-cabin-distribution,
+    .aircraft-specification-card,
+    .aircraft-cabin-content,
+    .aircraft-route-content,
+    .related-aircraft-content {
+        padding: 18px;
+    }
+
+    .aircraft-cabin-image,
+    .aircraft-route-image,
+    .related-aircraft-image {
+        height: 200px;
+    }
+
+    .aircraft-cabin-specifications dd {
+        font-size: 19px;
+    }
+
+    .aircraft-cabin-specifications dt {
+        font-size: 10px;
+    }
+
+    .aircraft-seat-map-header {
+        padding: 18px;
+    }
+
+    .aircraft-seat-map-main,
+    .aircraft-seat-map-sidebar {
+        padding: 16px 12px;
+    }
+
+    .aircraft-seat-information,
+    .aircraft-selected-seat-card {
+        padding: 18px;
+    }
+
+    .aircraft-seat-map-scroll {
+        padding: 12px;
+    }
+
+    .aircraft-seat-columns {
+        top: -12px;
+    }
+
+}
+
+
+/* =========================================================
+   39. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .aircraft-navigation a::after,
+    .aircraft-cabin-distribution-segment,
+    .aircraft-cabin-segment,
+    .aircraft-cabin-card,
+    .aircraft-cabin-image img,
+    .aircraft-route-card,
+    .aircraft-route-image img,
+    .related-aircraft-card,
+    .related-aircraft-image img,
+    .aircraft-seat,
+    .aircraft-seat-button,
+    .aircraft-seat-cabin-tabs button {
+        transition: none;
+    }
+
+    .aircraft-cabin-card:hover,
+    .aircraft-route-card:hover,
+    .related-aircraft-card:hover,
+    .aircraft-seat:hover,
+    .aircraft-seat-button:hover {
+        transform: none;
+    }
+
+    .aircraft-cabin-card:hover .aircraft-cabin-image img,
+    .aircraft-route-card:hover .aircraft-route-image img,
+    .related-aircraft-card:hover .related-aircraft-image img {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   40. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    .aircraft-switcher,
+    .aircraft-navigation,
+    .aircraft-hero .experience-hero-actions,
+    .aircraft-seat-cabin-tabs,
+    .aircraft-cabin-actions,
+    .aircraft-route-filter-panel,
+    .aircraft-route-actions,
+    #aircraft-route-reset,
+    #aircraft-route-load-more,
+    #aircraft-clear-seat,
+    #aircraft-seat-book-link,
+    .related-aircraft-content > .btn,
+    .aircraft-flagship-content > .btn {
+        display: none !important;
+    }
+
+    .aircraft-statistics-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .aircraft-specifications-layout,
+    .aircraft-cabin-grid,
+    .aircraft-route-grid,
+    .related-aircraft-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .aircraft-specification-card,
+    .aircraft-cabin-card,
+    .aircraft-route-card,
+    .related-aircraft-card,
+    .aircraft-cabin-distribution,
+    .aircraft-statistic {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+    .aircraft-cabin-image,
+    .aircraft-route-image,
+    .related-aircraft-image {
+        height: 150px;
+    }
+
+    .aircraft-cabin-content,
+    .aircraft-route-content,
+    .related-aircraft-content,
+    .aircraft-specification-card {
+        padding: 16px;
+    }
+
+    .aircraft-seat-map-layout {
+        display: block;
+    }
+
+    .aircraft-seat-map-main {
+        border-right: 0;
+        padding: 16px;
+    }
+
+    .aircraft-seat-map-scroll {
+        max-height: none;
+        overflow: visible;
+        background: #FFFFFF;
+    }
+
+    .aircraft-seat-columns {
+        position: static;
+    }
+
+    .aircraft-seat-row {
+        break-inside: avoid;
+    }
+
+    .aircraft-fuselage {
+        box-shadow: none;
+    }
+
+    .aircraft-seat-map-sidebar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 16px;
+    }
+
+    .aircraft-flagship-content {
+        background: #FFFFFF;
+    }
+
+    .aircraft-flagship-content * {
+        color: #17243A !important;
+    }
+
+    .aircraft-cabin-distribution-bar,
+    .aircraft-cabin-distribution-segment,
+    .aircraft-cabin-segment,
+    .aircraft-cabin-legend-dot,
+    .aircraft-seat,
+    .aircraft-seat-button,
+    .aircraft-seat-key {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+}
+
+
+/* =========================================================
+   END OF INDIVIDUAL AIRCRAFT DETAILS STYLESHEET
+   ========================================================= */

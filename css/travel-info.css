@@ -1,0 +1,2606 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   SHARED TRAVEL INFORMATION STYLESHEET
+   ========================================================= */
+
+
+/* =========================================================
+   01. PAGE CONFIGURATION
+   ========================================================= */
+
+body[data-travel-info] {
+
+    --travel-navy: #102D65;
+    --travel-blue: #2459A6;
+    --travel-dark: #081C42;
+    --travel-light: #F1F5FA;
+    --travel-border: #DDE4ED;
+
+}
+
+body[data-travel-info] main section[id] {
+
+    scroll-margin-top: 150px;
+
+}
+
+
+/* =========================================================
+   02. TRAVEL INFORMATION HERO
+   ========================================================= */
+
+.travel-hero {
+
+    position: relative;
+
+    padding: 30px 0 64px;
+
+    background: linear-gradient(
+        115deg,
+        #081C42 0%,
+        #102D65 55%,
+        #2459A6 100%
+    );
+
+    color: var(--white);
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+}
+
+.travel-hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    z-index: -1;
+
+    width: 600px;
+    height: 600px;
+
+    top: -300px;
+    right: -100px;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 50px rgba(255, 255, 255, 0.025),
+        0 0 0 100px rgba(255, 255, 255, 0.025),
+        0 0 0 150px rgba(255, 255, 255, 0.015);
+
+    pointer-events: none;
+
+}
+
+.travel-hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    z-index: -1;
+
+    width: 350px;
+    height: 350px;
+
+    bottom: -240px;
+    left: 20%;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+}
+
+.travel-hero-inner {
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+
+/* =========================================================
+   03. HERO BREADCRUMB
+   ========================================================= */
+
+.travel-breadcrumb {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin: 0 0 46px;
+
+    font-size: 13px;
+
+}
+
+.travel-breadcrumb,
+.travel-breadcrumb a,
+.travel-breadcrumb span {
+
+    color: rgba(255, 255, 255, 0.80);
+
+}
+
+.travel-breadcrumb a {
+
+    text-decoration: none;
+
+    transition: color var(--transition-fast);
+
+}
+
+.travel-breadcrumb a:hover {
+
+    color: var(--white);
+
+    text-decoration: underline;
+
+}
+
+.travel-breadcrumb [aria-current="page"] {
+
+    color: var(--white);
+
+    font-weight: 700;
+
+}
+
+.travel-breadcrumb [aria-hidden="true"] {
+
+    opacity: 0.55;
+
+}
+
+
+/* =========================================================
+   04. HERO CONTENT
+   ========================================================= */
+
+.travel-hero-layout {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.5fr)
+        minmax(0, 0.7fr);
+
+    gap: 48px;
+
+    align-items: center;
+
+    min-height: 290px;
+
+}
+
+.travel-hero-copy {
+
+    max-width: 780px;
+
+}
+
+.travel-hero-label {
+
+    display: inline-block;
+
+    margin-bottom: 18px;
+
+    color: #BFC8D4;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+}
+
+.travel-hero-copy h1 {
+
+    margin: 0 0 22px;
+
+    color: var(--white);
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    letter-spacing: -1.8px;
+
+}
+
+.travel-hero-copy > p {
+
+    max-width: 650px;
+
+    margin: 0 0 32px;
+
+    color: rgba(255, 255, 255, 0.85);
+
+    font-size: clamp(16px, 1.6vw, 19px);
+
+    line-height: 1.85;
+
+}
+
+.travel-hero-actions {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 14px;
+
+}
+
+.travel-hero-actions .btn {
+
+    min-height: 52px;
+
+}
+
+.travel-hero-secondary {
+
+    background: transparent;
+
+    color: var(--white);
+
+    border: 1px solid rgba(255, 255, 255, 0.55);
+
+}
+
+.travel-hero-secondary:hover {
+
+    background: rgba(255, 255, 255, 0.12);
+
+    color: var(--white);
+
+    border-color: var(--white);
+
+}
+
+
+/* =========================================================
+   05. HERO ICON VISUAL
+   ========================================================= */
+
+.travel-hero-visual {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 30px;
+
+    min-width: 0;
+
+    padding: 20px;
+
+}
+
+.travel-hero-icon-ring {
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 210px;
+    height: 210px;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 16px rgba(255, 255, 255, 0.025),
+        0 0 0 32px rgba(255, 255, 255, 0.02);
+
+}
+
+.travel-hero-icon-ring::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 16px;
+
+    border: 1px dashed rgba(255, 255, 255, 0.20);
+
+    border-radius: 50%;
+
+}
+
+.travel-hero-icon-ring .icon {
+
+    width: 94px;
+    height: 94px;
+
+    color: #E2E8F0;
+
+    stroke-width: 1.25;
+
+}
+
+.travel-hero-visual > span {
+
+    color: rgba(255, 255, 255, 0.65);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    text-align: center;
+
+}
+
+
+/* =========================================================
+   06. TRAVEL INFORMATION NAVIGATION
+   ========================================================= */
+
+.travel-navigation {
+
+    position: relative;
+
+    background: var(--white);
+
+    border-bottom: 1px solid var(--border-light);
+
+    box-shadow: var(--shadow-sm);
+
+}
+
+.travel-navigation-inner {
+
+    display: flex;
+
+    align-items: stretch;
+
+    gap: 0;
+
+    overflow-x: auto;
+
+    scrollbar-width: thin;
+
+    scrollbar-color: var(--platinum) transparent;
+
+    -webkit-overflow-scrolling: touch;
+
+}
+
+.travel-navigation-link {
+
+    position: relative;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex: 1 0 auto;
+
+    min-height: 66px;
+
+    padding: 18px 20px;
+
+    color: var(--text-secondary);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-align: center;
+
+    white-space: nowrap;
+
+    text-decoration: none;
+
+    transition:
+        background-color var(--transition-fast),
+        color var(--transition-fast);
+
+}
+
+.travel-navigation-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    height: 3px;
+
+    background: var(--royal-blue);
+
+    transform: scaleX(0);
+
+    transition: transform var(--transition-normal);
+
+}
+
+.travel-navigation-link:hover {
+
+    background: var(--background-light);
+
+    color: var(--royal-blue);
+
+}
+
+.travel-navigation-link.is-active {
+
+    background: var(--ice-blue);
+
+    color: var(--royal-navy);
+
+}
+
+.travel-navigation-link.is-active::after,
+.travel-navigation-link:hover::after {
+
+    transform: scaleX(1);
+
+}
+
+
+/* =========================================================
+   07. QUICK INFORMATION GRID
+   ========================================================= */
+
+.travel-quick-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+
+}
+
+.travel-quick-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    min-width: 0;
+
+    min-height: 116px;
+
+    padding: 20px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+
+    border-radius: var(--radius-lg);
+
+    text-decoration: none;
+
+    transition:
+        transform var(--transition-normal),
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+
+}
+
+.travel-quick-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: var(--royal-blue);
+
+    box-shadow: var(--shadow-md);
+
+}
+
+.travel-quick-icon {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 48px;
+    height: 48px;
+
+    background: var(--ice-blue);
+
+    color: var(--royal-blue);
+
+    border-radius: var(--radius-md);
+
+}
+
+.travel-quick-icon .icon {
+
+    width: 25px;
+    height: 25px;
+
+}
+
+.travel-quick-card > div:not(.travel-quick-icon) {
+
+    flex: 1;
+
+    min-width: 0;
+
+}
+
+.travel-quick-card h3 {
+
+    margin: 0 0 5px;
+
+    color: var(--royal-navy);
+
+    font-size: 15px;
+
+    line-height: 1.4;
+
+}
+
+.travel-quick-card p {
+
+    margin: 0;
+
+    color: var(--text-muted);
+
+    font-size: 12px;
+
+    line-height: 1.5;
+
+}
+
+.travel-quick-arrow {
+
+    flex-shrink: 0;
+
+    color: var(--royal-blue);
+
+    transition: transform var(--transition-fast);
+
+}
+
+.travel-quick-card:hover .travel-quick-arrow {
+
+    transform: translateX(3px);
+
+}
+
+
+/* =========================================================
+   08. SHARED INFORMATION CARDS
+   ========================================================= */
+
+.travel-info-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+
+}
+
+.travel-info-card {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    min-width: 0;
+
+    padding: 30px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+
+    border-radius: var(--radius-lg);
+
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal),
+        transform var(--transition-normal);
+
+}
+
+.travel-info-card:hover {
+
+    border-color: var(--platinum);
+
+    box-shadow: var(--shadow-sm);
+
+    transform: translateY(-3px);
+
+}
+
+.travel-info-icon {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 62px;
+    height: 62px;
+
+    margin-bottom: 22px;
+
+    background: var(--ice-blue);
+
+    color: var(--royal-blue);
+
+    border-radius: var(--radius-lg);
+
+}
+
+.travel-info-icon .icon {
+
+    width: 30px;
+    height: 30px;
+
+}
+
+.travel-info-card > .icon {
+
+    margin-bottom: 22px;
+
+    color: var(--royal-blue);
+
+}
+
+.travel-info-card h3 {
+
+    margin-bottom: 12px;
+
+    color: var(--royal-navy);
+
+    font-size: 21px;
+
+}
+
+.travel-info-card p {
+
+    flex: 1;
+
+    margin-bottom: 20px;
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+}
+
+.travel-info-card .text-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: auto;
+
+}
+
+
+/* =========================================================
+   09. SHARED CONTENT PANELS
+   ========================================================= */
+
+.travel-content-panel {
+
+    padding: 36px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-sm);
+
+}
+
+.travel-content-panel h2,
+.travel-content-panel h3 {
+
+    color: var(--royal-navy);
+
+}
+
+.travel-content-panel > h3 {
+
+    margin-bottom: 18px;
+
+    font-size: 24px;
+
+}
+
+.travel-content-panel p {
+
+    color: var(--text-secondary);
+
+    line-height: 1.8;
+
+}
+
+.travel-content-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 28px;
+
+    align-items: start;
+
+}
+
+
+/* =========================================================
+   10. SHARED INFORMATION LIST
+   ========================================================= */
+
+.travel-information-list {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+
+    padding: 0;
+
+    margin: 24px 0;
+
+    list-style: none;
+
+}
+
+.travel-information-list li {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+}
+
+.travel-information-list li .icon {
+
+    flex-shrink: 0;
+
+    width: 20px;
+    height: 20px;
+
+    margin-top: 3px;
+
+    color: var(--royal-blue);
+
+}
+
+.travel-information-list li strong {
+
+    color: var(--royal-navy);
+
+}
+
+
+/* =========================================================
+   11. SHARED NOTICE PANELS
+   ========================================================= */
+
+.travel-notice {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 18px;
+
+    margin-top: 28px;
+
+    padding: 24px;
+
+    background: var(--ice-blue);
+
+    border: 1px solid #D2DEEF;
+
+    border-left: 4px solid var(--royal-blue);
+
+    border-radius: var(--radius-md);
+
+}
+
+.travel-notice > .icon {
+
+    flex-shrink: 0;
+
+    width: 28px;
+    height: 28px;
+
+    color: var(--royal-blue);
+
+}
+
+.travel-notice h3 {
+
+    margin-bottom: 8px;
+
+    color: var(--royal-navy);
+
+    font-size: 17px;
+
+}
+
+.travel-notice p {
+
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+.travel-notice.is-warning {
+
+    background: #FFFAEB;
+
+    border-color: #EAD8A6;
+
+    border-left-color: #946200;
+
+}
+
+.travel-notice.is-warning > .icon,
+.travel-notice.is-warning h3 {
+
+    color: #946200;
+
+}
+
+.travel-notice.is-success {
+
+    background: #EDF7F1;
+
+    border-color: #C7E4D3;
+
+    border-left-color: var(--success);
+
+}
+
+.travel-notice.is-success > .icon,
+.travel-notice.is-success h3 {
+
+    color: var(--success);
+
+}
+
+
+/* =========================================================
+   12. SHARED STEP-BY-STEP GUIDANCE
+   ========================================================= */
+
+.travel-steps-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+
+}
+
+.travel-step {
+
+    position: relative;
+
+    padding: 32px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+
+    border-radius: var(--radius-lg);
+
+}
+
+.travel-step-number {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    margin-bottom: 24px;
+
+    background: var(--royal-navy);
+
+    color: var(--white);
+
+    border-radius: 50%;
+
+    font-family: var(--font-heading);
+
+    font-size: 19px;
+
+    font-weight: 800;
+
+}
+
+.travel-step h3 {
+
+    margin-bottom: 12px;
+
+    color: var(--royal-navy);
+
+    font-size: 21px;
+
+}
+
+.travel-step p {
+
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================================================
+   13. SHARED TIMELINE
+   ========================================================= */
+
+.travel-timeline {
+
+    position: relative;
+
+    max-width: 900px;
+
+    margin: 0 auto;
+
+}
+
+.travel-timeline::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 24px;
+    bottom: 24px;
+    left: 24px;
+
+    width: 2px;
+
+    background: var(--border-light);
+
+}
+
+.travel-timeline-item {
+
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns: 50px minmax(0, 1fr);
+
+    gap: 24px;
+
+    padding-bottom: 28px;
+
+}
+
+.travel-timeline-item:last-child {
+
+    padding-bottom: 0;
+
+}
+
+.travel-timeline-marker {
+
+    position: relative;
+
+    z-index: 1;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 50px;
+    height: 50px;
+
+    background: var(--royal-navy);
+
+    color: var(--white);
+
+    border: 4px solid var(--ice-blue);
+
+    border-radius: 50%;
+
+}
+
+.travel-timeline-marker .icon {
+
+    width: 21px;
+    height: 21px;
+
+}
+
+.travel-timeline-content {
+
+    padding: 24px 28px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+
+    border-radius: var(--radius-lg);
+
+}
+
+.travel-timeline-time {
+
+    display: inline-block;
+
+    margin-bottom: 10px;
+
+    color: var(--royal-blue);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+
+}
+
+.travel-timeline-content h3 {
+
+    margin-bottom: 10px;
+
+    color: var(--royal-navy);
+
+    font-size: 21px;
+
+}
+
+.travel-timeline-content p {
+
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================================================
+   14. SHARED FORM COMPONENTS
+   ========================================================= */
+
+.travel-form-card {
+
+    padding: 32px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+
+    border-radius: var(--radius-xl);
+
+    box-shadow: var(--shadow-sm);
+
+}
+
+.travel-form-card h3 {
+
+    margin-bottom: 24px;
+
+    color: var(--royal-navy);
+
+    font-size: 25px;
+
+}
+
+.travel-form-card .form-group {
+
+    margin-bottom: 22px;
+
+}
+
+.travel-form-card .form-label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: var(--text-primary);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+.travel-form-card .form-control {
+
+    width: 100%;
+
+    min-height: 50px;
+
+    font-family: var(--font-body);
+
+    font-size: 15px;
+
+}
+
+.travel-form-card select {
+
+    cursor: pointer;
+
+}
+
+.travel-form-card textarea {
+
+    min-height: 120px;
+
+    resize: vertical;
+
+}
+
+.travel-form-row {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+
+}
+
+.travel-form-actions {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 24px;
+
+}
+
+.travel-form-actions .btn {
+
+    min-height: 48px;
+
+}
+
+
+/* =========================================================
+   15. SHARED CHECKLIST COMPONENTS
+   ========================================================= */
+
+.travel-checklist {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+
+}
+
+.travel-checklist-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 14px;
+
+    padding: 18px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+
+    border-radius: var(--radius-md);
+
+    cursor: pointer;
+
+    transition:
+        border-color var(--transition-fast),
+        background-color var(--transition-fast);
+
+}
+
+.travel-checklist-item:hover {
+
+    background: var(--background-light);
+
+    border-color: var(--platinum);
+
+}
+
+.travel-checklist-item input[type="checkbox"] {
+
+    flex-shrink: 0;
+
+    width: 20px;
+    height: 20px;
+
+    margin-top: 2px;
+
+    accent-color: var(--royal-blue);
+
+    cursor: pointer;
+
+}
+
+.travel-checklist-item strong {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: var(--royal-navy);
+
+    font-size: 15px;
+
+}
+
+.travel-checklist-item small {
+
+    display: block;
+
+    color: var(--text-secondary);
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+}
+
+.travel-checklist-item.is-complete {
+
+    background: #EDF7F1;
+
+    border-color: #C7E4D3;
+
+}
+
+.travel-checklist-item.is-complete strong {
+
+    color: var(--success);
+
+}
+
+
+/* =========================================================
+   16. SHARED TABLE STYLING
+   ========================================================= */
+
+.travel-table-wrapper {
+
+    overflow-x: auto;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+
+    border-radius: var(--radius-lg);
+
+}
+
+.travel-table-wrapper .table {
+
+    width: 100%;
+
+    min-width: 650px;
+
+    margin: 0;
+
+    border-collapse: collapse;
+
+}
+
+.travel-table-wrapper thead th {
+
+    padding: 18px 20px;
+
+    background: var(--royal-navy);
+
+    color: var(--white);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+.travel-table-wrapper tbody th,
+.travel-table-wrapper tbody td {
+
+    padding: 18px 20px;
+
+    border-bottom: 1px solid var(--border-light);
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+}
+
+.travel-table-wrapper tbody th {
+
+    color: var(--royal-navy);
+
+    font-weight: 700;
+
+}
+
+.travel-table-wrapper tbody td {
+
+    color: var(--text-secondary);
+
+}
+
+.travel-table-wrapper tbody tr:nth-child(even) {
+
+    background: var(--background-light);
+
+}
+
+.travel-table-wrapper tbody tr:last-child th,
+.travel-table-wrapper tbody tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+
+/* =========================================================
+   17. SHARED SUPPORT PANEL
+   ========================================================= */
+
+.travel-support-panel {
+
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        180px
+        minmax(0, 1fr);
+
+    gap: 40px;
+
+    align-items: center;
+
+    padding: 48px;
+
+    background: linear-gradient(
+        120deg,
+        #F1F5FA,
+        #FFFFFF
+    );
+
+    border: 1px solid var(--border-light);
+
+    border-radius: var(--radius-xl);
+
+    overflow: hidden;
+
+}
+
+.travel-support-icon {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 150px;
+    height: 150px;
+
+    margin: 0 auto;
+
+    background: var(--white);
+
+    color: var(--royal-blue);
+
+    border: 1px solid var(--border-light);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 12px rgba(36, 89, 166, 0.035),
+        0 0 0 24px rgba(36, 89, 166, 0.025);
+
+}
+
+.travel-support-icon .icon {
+
+    width: 66px;
+    height: 66px;
+
+    stroke-width: 1.5;
+
+}
+
+.travel-support-content {
+
+    min-width: 0;
+
+}
+
+.travel-support-content .eyebrow {
+
+    margin-bottom: 12px;
+
+}
+
+.travel-support-content h2 {
+
+    margin-bottom: 18px;
+
+    color: var(--royal-navy);
+
+    font-size: clamp(25px, 3vw, 36px);
+
+    line-height: 1.3;
+
+}
+
+.travel-support-content p {
+
+    max-width: 780px;
+
+    margin-bottom: 14px;
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+}
+
+.travel-support-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 24px;
+
+}
+
+
+/* =========================================================
+   18. RELATED TRAVEL INFORMATION
+   ========================================================= */
+
+.travel-related-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+
+}
+
+.travel-related-card {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    min-width: 0;
+
+    padding: 32px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+
+    border-radius: var(--radius-lg);
+
+    text-decoration: none;
+
+    overflow: hidden;
+
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+
+}
+
+.travel-related-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background: var(--royal-blue);
+
+    transform: scaleX(0);
+
+    transform-origin: left;
+
+    transition: transform var(--transition-normal);
+
+}
+
+.travel-related-card:hover {
+
+    transform: translateY(-5px);
+
+    border-color: var(--platinum);
+
+    box-shadow: var(--shadow-md);
+
+}
+
+.travel-related-card:hover::before {
+
+    transform: scaleX(1);
+
+}
+
+.travel-related-card > .icon {
+
+    width: 40px;
+    height: 40px;
+
+    margin-bottom: 24px;
+
+    color: var(--royal-blue);
+
+}
+
+.travel-related-card h3 {
+
+    margin-bottom: 12px;
+
+    color: var(--royal-navy);
+
+    font-size: 22px;
+
+}
+
+.travel-related-card p {
+
+    flex: 1;
+
+    margin-bottom: 24px;
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+
+    line-height: 1.75;
+
+}
+
+.travel-related-card .text-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: auto;
+
+    color: var(--royal-blue);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+.travel-related-card .text-link .icon {
+
+    transition: transform var(--transition-fast);
+
+}
+
+.travel-related-card:hover .text-link .icon {
+
+    transform: translateX(4px);
+
+}
+
+
+/* =========================================================
+   19. SECTION REFINEMENTS
+   ========================================================= */
+
+body[data-travel-info] .experience-section-note {
+
+    max-width: 1080px;
+
+    margin: 28px auto 0;
+
+    color: var(--text-muted);
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    text-align: center;
+
+}
+
+body[data-travel-info] .experience-information-box {
+
+    margin-top: 28px;
+
+}
+
+body[data-travel-info] .experience-faq-list {
+
+    max-width: 960px;
+
+    margin: 0 auto;
+
+}
+
+body[data-travel-info] .experience-booking-cta {
+
+    background: linear-gradient(
+        115deg,
+        #081C42,
+        #102D65 60%,
+        #2459A6
+    );
+
+}
+
+body[data-travel-info] .alert {
+
+    line-height: 1.75;
+
+}
+
+body[data-travel-info] .alert > strong {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+}
+
+body[data-travel-info] .alert p:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* =========================================================
+   20. LARGE TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .travel-quick-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .travel-quick-card {
+
+        min-height: 100px;
+
+        padding: 22px;
+
+    }
+
+    .travel-quick-card h3 {
+
+        font-size: 16px;
+
+    }
+
+    .travel-quick-card p {
+
+        font-size: 13px;
+
+    }
+
+    .travel-navigation-link {
+
+        padding-left: 17px;
+        padding-right: 17px;
+
+    }
+
+}
+
+
+/* =========================================================
+   21. TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    .travel-hero {
+
+        padding-bottom: 48px;
+
+    }
+
+    .travel-hero-layout {
+
+        gap: 28px;
+
+        min-height: 260px;
+
+    }
+
+    .travel-hero-icon-ring {
+
+        width: 170px;
+        height: 170px;
+
+    }
+
+    .travel-hero-icon-ring .icon {
+
+        width: 76px;
+        height: 76px;
+
+    }
+
+    .travel-hero-visual > span {
+
+        font-size: 10px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .travel-breadcrumb {
+
+        margin-bottom: 36px;
+
+    }
+
+    .travel-info-grid,
+    .travel-related-grid,
+    .travel-steps-grid {
+
+        gap: 18px;
+
+    }
+
+    .travel-info-card,
+    .travel-related-card,
+    .travel-step {
+
+        padding: 24px;
+
+    }
+
+    .travel-support-panel {
+
+        grid-template-columns:
+            140px
+            minmax(0, 1fr);
+
+        gap: 28px;
+
+        padding: 36px;
+
+    }
+
+    .travel-support-icon {
+
+        width: 120px;
+        height: 120px;
+
+    }
+
+    .travel-support-icon .icon {
+
+        width: 54px;
+        height: 54px;
+
+    }
+
+    .travel-content-panel,
+    .travel-form-card {
+
+        padding: 28px;
+
+    }
+
+}
+
+
+/* =========================================================
+   22. SMALL TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .travel-hero-layout {
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            200px;
+
+    }
+
+    .travel-hero-visual {
+
+        padding: 10px;
+
+    }
+
+    .travel-hero-icon-ring {
+
+        width: 140px;
+        height: 140px;
+
+    }
+
+    .travel-hero-icon-ring .icon {
+
+        width: 64px;
+        height: 64px;
+
+    }
+
+    .travel-hero-icon-ring::before {
+
+        inset: 12px;
+
+    }
+
+    .travel-info-grid,
+    .travel-steps-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* =========================================================
+   23. MOBILE RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    body[data-travel-info] main section[id] {
+
+        scroll-margin-top: 100px;
+
+    }
+
+    .travel-hero {
+
+        padding: 22px 0 42px;
+
+    }
+
+    .travel-hero::before {
+
+        width: 350px;
+        height: 350px;
+
+        top: -180px;
+        right: -170px;
+
+    }
+
+    .travel-breadcrumb {
+
+        gap: 8px;
+
+        margin-bottom: 30px;
+
+        font-size: 12px;
+
+    }
+
+    .travel-hero-layout {
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+
+        min-height: 0;
+
+    }
+
+    .travel-hero-copy {
+
+        max-width: 100%;
+
+    }
+
+    .travel-hero-label {
+
+        margin-bottom: 14px;
+
+        font-size: 10px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .travel-hero-copy h1 {
+
+        margin-bottom: 18px;
+
+        font-size: clamp(32px, 7vw, 44px);
+
+        letter-spacing: -1px;
+
+    }
+
+    .travel-hero-copy > p {
+
+        margin-bottom: 26px;
+
+        font-size: 15px;
+
+        line-height: 1.8;
+
+    }
+
+    .travel-hero-visual {
+
+        display: none;
+
+    }
+
+    .travel-hero-actions {
+
+        gap: 10px;
+
+    }
+
+    .travel-hero-actions .btn {
+
+        min-height: 48px;
+
+        font-size: 13px;
+
+    }
+
+    .travel-navigation-link {
+
+        flex: 0 0 auto;
+
+        min-height: 56px;
+
+        padding: 16px 18px;
+
+        font-size: 12px;
+
+    }
+
+    .travel-quick-grid {
+
+        gap: 12px;
+
+    }
+
+    .travel-quick-card {
+
+        gap: 12px;
+
+        min-height: 100px;
+
+        padding: 16px;
+
+    }
+
+    .travel-quick-icon {
+
+        width: 42px;
+        height: 42px;
+
+    }
+
+    .travel-quick-icon .icon {
+
+        width: 22px;
+        height: 22px;
+
+    }
+
+    .travel-quick-card h3 {
+
+        font-size: 14px;
+
+    }
+
+    .travel-quick-card p {
+
+        font-size: 12px;
+
+    }
+
+    .travel-quick-arrow {
+
+        display: none;
+
+    }
+
+    .travel-info-grid,
+    .travel-related-grid,
+    .travel-steps-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 16px;
+
+    }
+
+    .travel-info-card,
+    .travel-related-card,
+    .travel-step {
+
+        padding: 22px;
+
+    }
+
+    .travel-info-card h3,
+    .travel-related-card h3,
+    .travel-step h3 {
+
+        font-size: 19px;
+
+    }
+
+    .travel-info-card p,
+    .travel-related-card p,
+    .travel-step p {
+
+        font-size: 14px;
+
+    }
+
+    .travel-content-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+    }
+
+    .travel-content-panel,
+    .travel-form-card {
+
+        padding: 24px;
+
+    }
+
+    .travel-support-panel {
+
+        grid-template-columns: 1fr;
+
+        gap: 26px;
+
+        padding: 30px;
+
+    }
+
+    .travel-support-icon {
+
+        width: 100px;
+        height: 100px;
+
+        margin: 12px 0;
+
+    }
+
+    .travel-support-icon .icon {
+
+        width: 44px;
+        height: 44px;
+
+    }
+
+    .travel-support-content h2 {
+
+        font-size: 27px;
+
+    }
+
+    .travel-support-content p {
+
+        font-size: 14px;
+
+    }
+
+    .travel-notice {
+
+        gap: 14px;
+
+        padding: 20px;
+
+    }
+
+    .travel-notice > .icon {
+
+        width: 24px;
+        height: 24px;
+
+    }
+
+    .travel-timeline-item {
+
+        gap: 16px;
+
+    }
+
+    .travel-timeline-content {
+
+        padding: 20px;
+
+    }
+
+    .travel-timeline-content h3 {
+
+        font-size: 19px;
+
+    }
+
+    .travel-timeline-content p {
+
+        font-size: 14px;
+
+    }
+
+}
+
+
+/* =========================================================
+   24. SMALL MOBILE RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .travel-hero-actions {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .travel-hero-actions .btn {
+
+        width: 100%;
+
+        justify-content: center;
+
+        white-space: normal;
+
+        text-align: center;
+
+    }
+
+    .travel-quick-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .travel-quick-card {
+
+        min-height: 82px;
+
+        padding: 16px 18px;
+
+    }
+
+    .travel-quick-arrow {
+
+        display: block;
+
+    }
+
+    .travel-info-grid,
+    .travel-related-grid,
+    .travel-steps-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .travel-info-card,
+    .travel-related-card,
+    .travel-step {
+
+        padding: 24px;
+
+    }
+
+    .travel-info-card h3,
+    .travel-related-card h3,
+    .travel-step h3 {
+
+        font-size: 21px;
+
+    }
+
+    .travel-form-row {
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+
+    }
+
+    .travel-content-panel,
+    .travel-form-card {
+
+        padding: 22px;
+
+        border-radius: var(--radius-lg);
+
+    }
+
+    .travel-form-actions {
+
+        flex-direction: column;
+
+    }
+
+    .travel-form-actions .btn {
+
+        width: 100%;
+
+    }
+
+    .travel-support-panel {
+
+        padding: 24px;
+
+        border-radius: var(--radius-lg);
+
+    }
+
+    .travel-support-content h2 {
+
+        font-size: 25px;
+
+    }
+
+    .travel-support-actions {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .travel-support-actions .btn {
+
+        width: 100%;
+
+    }
+
+    .travel-timeline::before {
+
+        left: 18px;
+
+    }
+
+    .travel-timeline-item {
+
+        grid-template-columns: 38px minmax(0, 1fr);
+
+        gap: 12px;
+
+    }
+
+    .travel-timeline-marker {
+
+        width: 38px;
+        height: 38px;
+
+        border-width: 3px;
+
+    }
+
+    .travel-timeline-marker .icon {
+
+        width: 17px;
+        height: 17px;
+
+    }
+
+    .travel-timeline-content {
+
+        padding: 18px;
+
+    }
+
+    .travel-checklist-item {
+
+        padding: 16px;
+
+    }
+
+    .travel-notice {
+
+        padding: 16px;
+
+    }
+
+}
+
+
+/* =========================================================
+   25. KEYBOARD ACCESSIBILITY
+   ========================================================= */
+
+.travel-navigation-link:focus-visible {
+
+    outline: 3px solid var(--royal-blue);
+
+    outline-offset: -4px;
+
+}
+
+.travel-quick-card:focus-visible,
+.travel-related-card:focus-visible,
+.travel-support-actions .btn:focus-visible,
+.travel-form-card .form-control:focus-visible,
+.travel-checklist-item input:focus-visible {
+
+    outline: 3px solid var(--royal-blue);
+
+    outline-offset: 4px;
+
+}
+
+.travel-hero a:focus-visible {
+
+    outline: 3px solid var(--white);
+
+    outline-offset: 4px;
+
+}
+
+.travel-checklist-item:focus-within {
+
+    border-color: var(--royal-blue);
+
+}
+
+
+/* =========================================================
+   26. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .travel-navigation-link,
+    .travel-navigation-link::after,
+    .travel-quick-card,
+    .travel-quick-arrow,
+    .travel-info-card,
+    .travel-related-card,
+    .travel-related-card::before,
+    .travel-related-card .text-link .icon,
+    .travel-checklist-item {
+
+        transition: none;
+
+    }
+
+    .travel-quick-card:hover,
+    .travel-info-card:hover,
+    .travel-related-card:hover,
+    .travel-quick-card:hover .travel-quick-arrow,
+    .travel-related-card:hover .text-link .icon {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* =========================================================
+   27. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    .travel-navigation,
+    .travel-hero-visual,
+    .travel-hero-actions,
+    .travel-quick-grid,
+    .travel-support-actions,
+    .travel-related-grid,
+    .travel-form-actions,
+    body[data-travel-info] .experience-booking-cta {
+
+        display: none !important;
+
+    }
+
+    .travel-hero {
+
+        padding: 20px 0;
+
+        background: #FFFFFF !important;
+
+        color: #000000 !important;
+
+    }
+
+    .travel-hero::before,
+    .travel-hero::after {
+
+        display: none;
+
+    }
+
+    .travel-hero-layout {
+
+        display: block;
+
+        min-height: 0;
+
+    }
+
+    .travel-hero h1,
+    .travel-hero p,
+    .travel-hero-label,
+    .travel-breadcrumb,
+    .travel-breadcrumb a,
+    .travel-breadcrumb span {
+
+        color: #000000 !important;
+
+    }
+
+    .travel-hero h1 {
+
+        font-size: 30px;
+
+    }
+
+    .travel-info-card,
+    .travel-content-panel,
+    .travel-form-card,
+    .travel-step,
+    .travel-timeline-content,
+    .travel-support-panel,
+    .travel-notice,
+    .travel-checklist-item {
+
+        box-shadow: none;
+
+        break-inside: avoid;
+
+    }
+
+    .travel-support-panel {
+
+        display: block;
+
+        padding: 20px;
+
+        background: #FFFFFF;
+
+    }
+
+    .travel-support-icon {
+
+        display: none;
+
+    }
+
+    .travel-table-wrapper {
+
+        overflow: visible;
+
+    }
+
+    .travel-table-wrapper .table {
+
+        min-width: 0;
+
+    }
+
+    .travel-table-wrapper thead th {
+
+        background: #EEEEEE !important;
+
+        color: #000000 !important;
+
+    }
+
+}
+
+
+/* =========================================================
+   END OF SHARED TRAVEL INFORMATION STYLESHEET
+   ========================================================= */

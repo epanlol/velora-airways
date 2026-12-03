@@ -1,0 +1,1331 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   ABOUT US PAGE
+   ========================================================= */
+
+
+/* =========================================================
+   01. CORPORATE INTRODUCTION
+   ========================================================= */
+
+.about-introduction {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+}
+
+.about-introduction-content h2 {
+    margin: 14px 0 24px;
+    color: var(--corporate-navy);
+    font-size: clamp(30px, 3.5vw, 46px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+}
+
+.about-introduction-content p {
+    margin-bottom: 18px;
+    color: var(--text-secondary);
+    line-height: 1.85;
+}
+
+.about-introduction-content .lead {
+    color: var(--corporate-navy);
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.about-introduction-content .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.about-introduction-visual {
+    position: relative;
+    min-width: 0;
+    padding-bottom: 28px;
+}
+
+.about-introduction-visual > img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: var(--corporate-shadow);
+}
+
+.about-image-caption {
+    position: absolute;
+    right: 24px;
+    bottom: 0;
+    left: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 22px 26px;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: 12px;
+    box-shadow: 0 10px 32px rgba(8, 28, 66, 0.14);
+}
+
+.about-image-caption > .icon {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    color: var(--corporate-blue);
+}
+
+.about-image-caption strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--corporate-navy);
+    font-size: 16px;
+}
+
+.about-image-caption span {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   02. AIRLINE STATISTICS
+   ========================================================= */
+
+.about-statistics-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 72px 0;
+    background: linear-gradient(
+        120deg,
+        #081C42 0%,
+        #102D65 65%,
+        #194780 100%
+    );
+    color: #FFFFFF;
+}
+
+.about-statistics-section::before {
+    content: "";
+    position: absolute;
+    top: -240px;
+    right: -160px;
+    width: 620px;
+    height: 620px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.about-statistics-section::after {
+    content: "";
+    position: absolute;
+    top: -315px;
+    right: -235px;
+    width: 770px;
+    height: 770px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.about-statistics-section .section-heading .eyebrow {
+    color: #BFCFE5;
+}
+
+.about-statistics-section .section-heading h2 {
+    color: #FFFFFF;
+}
+
+.about-statistics-section .section-heading p {
+    color: #D3DFEF;
+}
+
+.about-statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.about-statistic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 210px;
+    padding: 30px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    transition:
+        background var(--transition-normal),
+        transform var(--transition-normal);
+}
+
+.about-statistic:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.10);
+}
+
+.about-statistic > .icon {
+    width: 34px;
+    height: 34px;
+    margin-bottom: 20px;
+    color: #BFCFE5;
+}
+
+.about-statistic > strong {
+    display: block;
+    margin-bottom: 12px;
+    color: #FFFFFF;
+    font-family: var(--font-heading);
+    font-size: clamp(38px, 4.5vw, 58px);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.035em;
+    font-variant-numeric: tabular-nums;
+}
+
+.about-statistic > span {
+    color: #DCE6F4;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.about-statistics-note {
+    margin: 28px 0 0;
+    color: #BFCFE5;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   03. CORPORATE PROFILE
+   ========================================================= */
+
+.about-profile-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    overflow: hidden;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: 20px;
+    box-shadow: var(--corporate-shadow);
+}
+
+.about-profile-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 56px 40px;
+    text-align: center;
+    background: linear-gradient(
+        145deg,
+        #FFFFFF 0%,
+        #F1F5FA 100%
+    );
+    border-right: 1px solid var(--corporate-border);
+}
+
+.about-profile-brand > img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin-bottom: 36px;
+}
+
+.about-profile-brand-divider {
+    width: 64px;
+    height: 3px;
+    margin-bottom: 32px;
+    background: var(--corporate-platinum);
+    border-radius: 3px;
+}
+
+.about-profile-brand > span {
+    margin-bottom: 14px;
+    color: var(--corporate-blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+.about-profile-brand h3 {
+    margin-bottom: 16px;
+    color: var(--corporate-navy);
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.035em;
+}
+
+.about-profile-brand p {
+    max-width: 280px;
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.about-profile-details {
+    min-width: 0;
+    padding: 24px 36px;
+}
+
+.about-profile-list {
+    margin: 0;
+}
+
+.about-profile-list > div {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    align-items: start;
+    gap: 24px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--corporate-border);
+}
+
+.about-profile-list > div:last-child {
+    border-bottom: 0;
+}
+
+.about-profile-list dt {
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.about-profile-list dd {
+    margin: 0;
+    color: var(--corporate-navy);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   04. VISION, MISSION AND PURPOSE
+   ========================================================= */
+
+.about-purpose-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.about-purpose-card {
+    position: relative;
+    overflow: hidden;
+    min-width: 0;
+    padding: 36px 30px;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-top: 4px solid var(--corporate-blue);
+    border-radius: 16px;
+    box-shadow: var(--corporate-shadow);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.about-purpose-card:nth-child(2) {
+    border-top-color: var(--corporate-navy);
+}
+
+.about-purpose-card:nth-child(3) {
+    border-top-color: #8999AE;
+}
+
+.about-purpose-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 36px rgba(8, 28, 66, 0.12);
+}
+
+.about-purpose-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    margin-bottom: 28px;
+    color: var(--corporate-blue);
+    background: var(--corporate-light);
+    border-radius: 16px;
+}
+
+.about-purpose-card .eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 11px;
+}
+
+.about-purpose-card h3 {
+    margin-bottom: 18px;
+    color: var(--corporate-navy);
+    font-size: 24px;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+}
+
+.about-purpose-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+   05. CORE CORPORATE VALUES
+   ========================================================= */
+
+.about-values-section {
+    background: var(--corporate-light);
+}
+
+.about-values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.about-value-card {
+    min-width: 0;
+    padding: 30px;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: 14px;
+    transition:
+        border-color var(--transition-normal),
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.about-value-card:hover {
+    border-color: var(--corporate-blue);
+    transform: translateY(-4px);
+    box-shadow: var(--corporate-shadow);
+}
+
+.about-value-card > .icon {
+    width: 34px;
+    height: 34px;
+    margin-bottom: 22px;
+    color: var(--corporate-blue);
+}
+
+.about-value-card h3 {
+    margin-bottom: 12px;
+    color: var(--corporate-navy);
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.about-value-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   06. GLOBAL NETWORK FEATURE
+   ========================================================= */
+
+.about-network-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+    gap: 48px;
+}
+
+.about-network-visual {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 500px;
+    background: var(--corporate-dark);
+    border-radius: 20px;
+}
+
+.about-network-visual > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: -2;
+}
+
+.about-network-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(8, 28, 66, 0.96) 0%,
+        rgba(8, 28, 66, 0.65) 35%,
+        rgba(8, 28, 66, 0.08) 75%
+    );
+    z-index: -1;
+}
+
+.about-network-image-copy {
+    position: absolute;
+    left: 32px;
+    right: 32px;
+    bottom: 36px;
+    color: #FFFFFF;
+}
+
+.about-network-image-copy > span {
+    display: block;
+    margin-bottom: 14px;
+    color: #DCE6F4;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.about-network-image-copy > strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #FFFFFF;
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+}
+
+.about-network-image-copy > p {
+    margin: 0;
+    color: #DCE6F4;
+    font-size: 17px;
+}
+
+.about-network-content {
+    align-self: center;
+    min-width: 0;
+    padding: 12px 0;
+}
+
+.about-network-content h2 {
+    margin: 14px 0 20px;
+    color: var(--corporate-navy);
+    font-size: clamp(30px, 3.5vw, 44px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+}
+
+.about-network-content > p {
+    margin-bottom: 28px;
+    color: var(--text-secondary);
+    line-height: 1.85;
+}
+
+.about-region-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.about-region-grid > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100px;
+    padding: 16px 8px;
+    text-align: center;
+    background: var(--corporate-light);
+    border: 1px solid var(--corporate-border);
+    border-radius: 10px;
+}
+
+.about-region-grid strong {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--corporate-navy);
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+
+.about-region-grid span {
+    color: var(--text-secondary);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.about-network-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* =========================================================
+   07. OUR PEOPLE
+   ========================================================= */
+
+.about-people-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.about-people-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: 16px;
+    box-shadow: var(--corporate-shadow);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.about-people-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 36px rgba(8, 28, 66, 0.12);
+}
+
+.about-people-image {
+    overflow: hidden;
+    aspect-ratio: 16 / 11;
+    background: var(--corporate-light);
+}
+
+.about-people-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 500ms ease;
+}
+
+.about-people-card:hover .about-people-image > img {
+    transform: scale(1.045);
+}
+
+.about-people-content {
+    flex: 1;
+    padding: 28px;
+}
+
+.about-people-content .eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 11px;
+}
+
+.about-people-content h3 {
+    margin-bottom: 14px;
+    color: var(--corporate-navy);
+    font-size: 23px;
+    line-height: 1.3;
+}
+
+.about-people-content p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.about-centered-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 36px;
+}
+
+
+/* =========================================================
+   08. CORPORATE COMMITMENTS
+   ========================================================= */
+
+.about-commitment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.about-commitment-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: 16px;
+    box-shadow: var(--corporate-shadow);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.about-commitment-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 36px rgba(8, 28, 66, 0.12);
+}
+
+.about-commitment-card > img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    background: var(--corporate-light);
+}
+
+.about-commitment-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 28px;
+}
+
+.about-commitment-content .eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 11px;
+}
+
+.about-commitment-content h3 {
+    margin-bottom: 14px;
+    color: var(--corporate-navy);
+    font-size: 23px;
+    line-height: 1.35;
+    letter-spacing: -0.015em;
+}
+
+.about-commitment-content p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.about-commitment-content .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.about-commitment-content .text-link .icon {
+    flex-shrink: 0;
+    transition: transform var(--transition-fast);
+}
+
+.about-commitment-content .text-link:hover .icon {
+    transform: translateX(4px);
+}
+
+
+/* =========================================================
+   09. ABOUT PAGE FAQ
+   ========================================================= */
+
+#about-faq {
+    margin-top: 32px;
+}
+
+#about-faq .experience-faq {
+    border-radius: 10px;
+}
+
+#about-faq .experience-faq-answer .text-link {
+    display: inline-flex;
+    margin-top: 8px;
+}
+
+
+/* =========================================================
+   10. TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .about-introduction {
+        gap: 40px;
+    }
+
+    .about-network-feature {
+        gap: 36px;
+    }
+
+    .about-purpose-card {
+        padding: 30px 24px;
+    }
+
+    .about-people-content,
+    .about-commitment-content {
+        padding: 24px;
+    }
+
+    .about-region-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 1024px) {
+
+    .about-introduction {
+        gap: 32px;
+    }
+
+    .about-introduction-visual > img {
+        height: 420px;
+    }
+
+    .about-introduction-content .lead {
+        font-size: 17px;
+    }
+
+    .about-statistics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .about-statistic {
+        min-height: 190px;
+    }
+
+    .about-profile-brand {
+        padding: 36px 24px;
+    }
+
+    .about-profile-details {
+        padding: 20px 24px;
+    }
+
+    .about-profile-list > div {
+        gap: 16px;
+    }
+
+    .about-purpose-grid,
+    .about-people-grid,
+    .about-commitment-grid {
+        gap: 18px;
+    }
+
+    .about-purpose-card h3,
+    .about-people-content h3,
+    .about-commitment-content h3 {
+        font-size: 21px;
+    }
+
+    .about-values-grid {
+        gap: 18px;
+    }
+
+    .about-value-card {
+        padding: 24px;
+    }
+
+    .about-network-visual {
+        min-height: 520px;
+    }
+
+    .about-network-image-copy {
+        left: 24px;
+        right: 24px;
+        bottom: 28px;
+    }
+
+    .about-commitment-card > img {
+        height: 190px;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .about-introduction,
+    .about-network-feature {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .about-introduction-visual > img {
+        height: 380px;
+    }
+
+    .about-profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .about-profile-brand {
+        padding: 48px 32px;
+        border-right: 0;
+        border-bottom: 1px solid var(--corporate-border);
+    }
+
+    .about-profile-brand > img {
+        max-width: 260px;
+    }
+
+    .about-profile-details {
+        padding: 24px 32px;
+    }
+
+    .about-purpose-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-purpose-card {
+        padding: 30px;
+    }
+
+    .about-values-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-network-visual {
+        min-height: 380px;
+    }
+
+    .about-region-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .about-people-grid,
+    .about-commitment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================================
+   11. MOBILE RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .about-introduction-content h2,
+    .about-network-content h2 {
+        font-size: clamp(28px, 6vw, 36px);
+    }
+
+    .about-introduction-content p,
+    .about-network-content > p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .about-introduction-content .lead {
+        font-size: 17px;
+    }
+
+    .about-introduction-visual > img {
+        height: 300px;
+        border-radius: 14px;
+    }
+
+    .about-image-caption {
+        left: 16px;
+        right: 16px;
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .about-image-caption strong {
+        font-size: 14px;
+    }
+
+    .about-image-caption span {
+        font-size: 12px;
+    }
+
+    .about-statistics-section {
+        padding: 48px 0;
+    }
+
+    .about-statistics-grid {
+        gap: 14px;
+    }
+
+    .about-statistic {
+        min-height: 160px;
+        padding: 24px 12px;
+        border-radius: 12px;
+    }
+
+    .about-statistic > .icon {
+        width: 28px;
+        height: 28px;
+        margin-bottom: 16px;
+    }
+
+    .about-statistic > strong {
+        font-size: 38px;
+    }
+
+    .about-statistic > span {
+        font-size: 12px;
+    }
+
+    .about-statistics-note {
+        font-size: 11px;
+    }
+
+    .about-profile-layout {
+        border-radius: 14px;
+    }
+
+    .about-profile-brand {
+        padding: 36px 24px;
+    }
+
+    .about-profile-brand > img {
+        max-width: 230px;
+        margin-bottom: 28px;
+    }
+
+    .about-profile-details {
+        padding: 12px 24px;
+    }
+
+    .about-profile-list > div {
+        padding: 16px 0;
+    }
+
+    .about-profile-list dt,
+    .about-profile-list dd {
+        font-size: 13px;
+    }
+
+    .about-purpose-card {
+        padding: 26px;
+    }
+
+    .about-purpose-icon {
+        width: 56px;
+        height: 56px;
+        margin-bottom: 22px;
+    }
+
+    .about-purpose-card h3 {
+        font-size: 22px;
+    }
+
+    .about-purpose-card p {
+        font-size: 14px;
+    }
+
+    .about-values-grid {
+        gap: 14px;
+    }
+
+    .about-value-card {
+        padding: 22px;
+    }
+
+    .about-value-card h3 {
+        font-size: 18px;
+    }
+
+    .about-value-card p {
+        font-size: 13px;
+    }
+
+    .about-network-visual {
+        min-height: 340px;
+        border-radius: 14px;
+    }
+
+    .about-network-image-copy > strong {
+        font-size: 34px;
+    }
+
+    .about-network-image-copy > p {
+        font-size: 15px;
+    }
+
+    .about-region-grid {
+        gap: 10px;
+    }
+
+    .about-region-grid > div {
+        min-height: 90px;
+    }
+
+    .about-region-grid strong {
+        font-size: 25px;
+    }
+
+    .about-people-grid,
+    .about-commitment-grid {
+        gap: 16px;
+    }
+
+    .about-people-content,
+    .about-commitment-content {
+        padding: 22px;
+    }
+
+    .about-people-content h3,
+    .about-commitment-content h3 {
+        font-size: 20px;
+    }
+
+    .about-centered-actions {
+        margin-top: 28px;
+    }
+
+}
+
+
+/* =========================================================
+   12. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .about-introduction-content h2 br,
+    .about-network-content h2 br {
+        display: none;
+    }
+
+    .about-introduction-visual > img {
+        height: 260px;
+    }
+
+    .about-image-caption {
+        left: 12px;
+        right: 12px;
+        padding: 16px;
+    }
+
+    .about-statistic {
+        min-height: 150px;
+    }
+
+    .about-statistic > strong {
+        font-size: 34px;
+    }
+
+    .about-profile-details {
+        padding: 8px 20px;
+    }
+
+    .about-profile-list > div {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .about-profile-list dt {
+        font-size: 12px;
+    }
+
+    .about-profile-list dd {
+        font-size: 14px;
+    }
+
+    .about-purpose-card {
+        padding: 24px;
+    }
+
+    .about-values-grid,
+    .about-people-grid,
+    .about-commitment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-value-card {
+        padding: 24px;
+    }
+
+    .about-network-visual {
+        min-height: 300px;
+    }
+
+    .about-network-image-copy {
+        left: 20px;
+        right: 20px;
+        bottom: 24px;
+    }
+
+    .about-network-image-copy > span {
+        font-size: 10px;
+    }
+
+    .about-network-image-copy > strong {
+        font-size: 30px;
+    }
+
+    .about-region-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-region-grid > div {
+        min-height: 85px;
+    }
+
+    .about-region-grid span {
+        font-size: 12px;
+    }
+
+    .about-network-actions,
+    .about-centered-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .about-network-actions .btn,
+    .about-centered-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .about-people-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    .about-commitment-card > img {
+        height: 220px;
+    }
+
+}
+
+
+/* =========================================================
+   13. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-statistic,
+    .about-purpose-card,
+    .about-value-card,
+    .about-people-card,
+    .about-people-image > img,
+    .about-commitment-card,
+    .about-commitment-content .text-link .icon {
+        transition: none;
+    }
+
+    .about-statistic:hover,
+    .about-purpose-card:hover,
+    .about-value-card:hover,
+    .about-people-card:hover,
+    .about-people-card:hover .about-people-image > img,
+    .about-commitment-card:hover,
+    .about-commitment-content .text-link:hover .icon {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   14. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    .about-introduction,
+    .about-network-feature {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .about-statistics-section {
+        padding: 24px 0;
+        color: #000000;
+        background: #FFFFFF !important;
+    }
+
+    .about-statistics-section::before,
+    .about-statistics-section::after {
+        display: none;
+    }
+
+    .about-statistics-section .section-heading h2,
+    .about-statistics-section .section-heading p,
+    .about-statistics-section .section-heading .eyebrow,
+    .about-statistic > strong,
+    .about-statistic > span,
+    .about-statistic > .icon,
+    .about-statistics-note {
+        color: #000000 !important;
+    }
+
+    .about-statistics-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .about-statistic {
+        min-height: auto;
+        padding: 16px 8px;
+        border: 1px solid #CCCCCC;
+    }
+
+    .about-statistic > strong {
+        font-size: 26pt;
+    }
+
+    .about-profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .about-profile-brand {
+        border-right: 0;
+        border-bottom: 1px solid #CCCCCC;
+    }
+
+    .about-purpose-card,
+    .about-value-card,
+    .about-people-card,
+    .about-commitment-card,
+    .about-statistic,
+    .about-profile-list > div {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+    .about-introduction-visual,
+    .about-network-visual,
+    .about-network-actions,
+    .about-centered-actions {
+        display: none !important;
+    }
+
+    .about-profile-brand,
+    .about-values-section,
+    .about-region-grid > div {
+        background: #FFFFFF !important;
+    }
+
+}

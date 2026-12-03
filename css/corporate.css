@@ -1,0 +1,1397 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   SHARED CORPORATE STYLESHEET
+   ========================================================= */
+
+
+/* =========================================================
+   01. CORPORATE DESIGN VARIABLES
+   ========================================================= */
+
+:root {
+    --corporate-navy: #102D65;
+    --corporate-dark: #081C42;
+    --corporate-blue: #2459A6;
+    --corporate-platinum: #BFC8D4;
+    --corporate-light: #F1F5FA;
+    --corporate-white: #FFFFFF;
+    --corporate-border: #DDE4ED;
+    --corporate-radius: 16px;
+    --corporate-shadow: 0 8px 30px rgba(8, 28, 66, 0.08);
+}
+
+
+/* =========================================================
+   02. CORPORATE HERO
+   ========================================================= */
+
+.corporate-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 540px;
+    background: var(--corporate-dark);
+    color: var(--corporate-white);
+}
+
+.corporate-hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: -3;
+}
+
+.corporate-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.97) 0%,
+            rgba(8, 28, 66, 0.85) 35%,
+            rgba(8, 28, 66, 0.42) 70%,
+            rgba(8, 28, 66, 0.15) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(8, 28, 66, 0.55),
+            transparent 40%
+        );
+}
+
+.corporate-hero-inner {
+    position: relative;
+    min-height: inherit;
+    display: flex;
+    flex-direction: column;
+    padding-top: 28px;
+    padding-bottom: 56px;
+}
+
+.corporate-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 48px;
+    font-size: 13px;
+    color: #DCE6F4;
+}
+
+.corporate-breadcrumb a,
+.corporate-breadcrumb span {
+    color: #DCE6F4;
+}
+
+.corporate-breadcrumb a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+.corporate-breadcrumb [aria-current="page"] {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.corporate-hero-copy {
+    max-width: 760px;
+    margin-top: auto;
+    margin-bottom: auto;
+    padding: 20px 0 48px;
+}
+
+.corporate-hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    color: #DCE6F4;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.corporate-hero-label::before {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 2px;
+    background: var(--corporate-platinum);
+}
+
+.corporate-hero h1 {
+    margin: 0 0 24px;
+    color: #FFFFFF;
+    font-family: var(--font-heading);
+    font-size: clamp(42px, 5.5vw, 78px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+}
+
+.corporate-hero-copy > p {
+    max-width: 620px;
+    margin-bottom: 32px;
+    color: #E1E9F5;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.corporate-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+}
+
+.btn.corporate-hero-secondary {
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.btn.corporate-hero-secondary:hover {
+    color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.16);
+    border-color: #FFFFFF;
+}
+
+.corporate-hero-caption {
+    position: absolute;
+    right: var(--container-padding);
+    bottom: 22px;
+    color: #E1E9F5;
+    font-size: 11px;
+    letter-spacing: 0.02em;
+}
+
+
+/* =========================================================
+   03. ALTERNATIVE CORPORATE PAGE HERO
+   ========================================================= */
+
+.corporate-page-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    color: #FFFFFF;
+    background: linear-gradient(
+        120deg,
+        #081C42 0%,
+        #102D65 55%,
+        #2459A6 100%
+    );
+}
+
+.corporate-page-hero::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    right: -160px;
+    top: -180px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.corporate-page-hero::after {
+    content: "";
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    right: -235px;
+    top: -255px;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.corporate-page-hero-inner {
+    position: relative;
+    padding-top: 28px;
+    padding-bottom: 72px;
+}
+
+.corporate-page-hero-content {
+    max-width: 800px;
+}
+
+.corporate-page-hero-content .eyebrow {
+    color: #DCE6F4;
+}
+
+.corporate-page-hero h1 {
+    margin: 16px 0 20px;
+    color: #FFFFFF;
+    font-size: clamp(36px, 4.8vw, 64px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+}
+
+.corporate-page-hero-content > p {
+    max-width: 680px;
+    margin-bottom: 28px;
+    color: #DCE6F4;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.corporate-page-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* =========================================================
+   04. CORPORATE SECTION NAVIGATION
+   ========================================================= */
+
+.corporate-navigation {
+    position: relative;
+    background: #FFFFFF;
+    border-bottom: 1px solid var(--corporate-border);
+    box-shadow: 0 3px 12px rgba(8, 28, 66, 0.04);
+}
+
+.corporate-navigation-inner {
+    display: flex;
+    align-items: stretch;
+    gap: 32px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--corporate-platinum) transparent;
+}
+
+.corporate-navigation-link {
+    position: relative;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 68px;
+    padding: 20px 4px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.corporate-navigation-link::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: transparent;
+    border-radius: 3px 3px 0 0;
+    transition: background var(--transition-fast);
+}
+
+.corporate-navigation-link:hover {
+    color: var(--corporate-blue);
+}
+
+.corporate-navigation-link.is-active,
+.corporate-navigation-link[aria-current="page"] {
+    color: var(--corporate-navy);
+    font-weight: 700;
+}
+
+.corporate-navigation-link.is-active::after,
+.corporate-navigation-link[aria-current="page"]::after {
+    background: var(--corporate-blue);
+}
+
+.corporate-navigation-link:focus-visible {
+    outline-offset: -5px;
+}
+
+
+/* =========================================================
+   05. SHARED CORPORATE CONTENT
+   ========================================================= */
+
+.corporate-intro {
+    max-width: 850px;
+}
+
+.corporate-intro.centered {
+    margin-inline: auto;
+    text-align: center;
+}
+
+.corporate-intro h2 {
+    margin-bottom: 24px;
+    color: var(--corporate-navy);
+    letter-spacing: -0.025em;
+}
+
+.corporate-intro p {
+    color: var(--text-secondary);
+    line-height: 1.85;
+}
+
+.corporate-content-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+}
+
+.corporate-panel {
+    min-width: 0;
+    padding: 32px;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: var(--corporate-radius);
+    box-shadow: var(--corporate-shadow);
+}
+
+.corporate-panel h2,
+.corporate-panel h3 {
+    color: var(--corporate-navy);
+}
+
+.corporate-panel p {
+    color: var(--text-secondary);
+    line-height: 1.75;
+}
+
+.corporate-panel-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+    color: var(--corporate-blue);
+    background: var(--corporate-light);
+    border-radius: 14px;
+}
+
+.corporate-section-note {
+    margin-top: 24px;
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.corporate-centered-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 36px;
+}
+
+
+/* =========================================================
+   06. CORPORATE FEATURE LAYOUT
+   ========================================================= */
+
+.corporate-feature {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 64px;
+}
+
+.corporate-feature-image {
+    position: relative;
+    overflow: hidden;
+    min-height: 360px;
+    border-radius: var(--corporate-radius);
+    background: var(--corporate-light);
+}
+
+.corporate-feature-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+}
+
+.corporate-feature-content h2 {
+    margin: 12px 0 24px;
+    color: var(--corporate-navy);
+    font-size: clamp(28px, 3vw, 42px);
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+
+.corporate-feature-content p {
+    margin-bottom: 18px;
+    color: var(--text-secondary);
+    line-height: 1.85;
+}
+
+.corporate-feature.is-reversed .corporate-feature-image {
+    order: 2;
+}
+
+.corporate-feature.is-reversed .corporate-feature-content {
+    order: 1;
+}
+
+.corporate-image-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 16px 20px;
+    color: #FFFFFF;
+    background: rgba(8, 28, 66, 0.85);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   07. CORPORATE INFORMATION CARDS
+   ========================================================= */
+
+.corporate-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.corporate-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: var(--corporate-radius);
+    box-shadow: var(--corporate-shadow);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.corporate-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 36px rgba(8, 28, 66, 0.12);
+}
+
+.corporate-card-image {
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    background: var(--corporate-light);
+}
+
+.corporate-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 500ms ease;
+}
+
+.corporate-card:hover .corporate-card-image img {
+    transform: scale(1.04);
+}
+
+.corporate-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 26px;
+}
+
+.corporate-card-content .eyebrow {
+    margin-bottom: 10px;
+}
+
+.corporate-card-content h3 {
+    margin-bottom: 12px;
+    color: var(--corporate-navy);
+    font-size: 22px;
+    line-height: 1.35;
+}
+
+.corporate-card-content p {
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+}
+
+.corporate-card-content .text-link {
+    margin-top: auto;
+}
+
+
+/* =========================================================
+   08. EXPLORE CORPORATE PAGES
+   ========================================================= */
+
+.corporate-explore-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.corporate-explore-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 28px;
+    color: var(--text-primary);
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: var(--corporate-radius);
+    text-decoration: none;
+    transition:
+        transform var(--transition-normal),
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.corporate-explore-card:hover {
+    color: var(--text-primary);
+    border-color: var(--corporate-blue);
+    box-shadow: var(--corporate-shadow);
+    transform: translateY(-4px);
+}
+
+.corporate-explore-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    margin-bottom: 24px;
+    color: var(--corporate-blue);
+    background: var(--corporate-light);
+    border-radius: 14px;
+    transition:
+        color var(--transition-normal),
+        background var(--transition-normal);
+}
+
+.corporate-explore-card:hover .corporate-explore-icon {
+    color: #FFFFFF;
+    background: var(--corporate-blue);
+}
+
+.corporate-explore-card h3 {
+    margin-bottom: 12px;
+    color: var(--corporate-navy);
+    font-size: 21px;
+    line-height: 1.3;
+}
+
+.corporate-explore-card p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.corporate-explore-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    color: var(--corporate-blue);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.corporate-explore-link .icon {
+    flex-shrink: 0;
+    transition: transform var(--transition-fast);
+}
+
+.corporate-explore-card:hover .corporate-explore-link .icon {
+    transform: translateX(4px);
+}
+
+
+/* =========================================================
+   09. CORPORATE STATISTICS
+   ========================================================= */
+
+.corporate-statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.corporate-statistic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 20px;
+    text-align: center;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: var(--corporate-radius);
+}
+
+.corporate-statistic .icon {
+    margin-bottom: 18px;
+    color: var(--corporate-blue);
+}
+
+.corporate-statistic strong {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--corporate-navy);
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 800;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+
+.corporate-statistic span {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   10. CORPORATE INFORMATION BOXES
+   ========================================================= */
+
+.corporate-information-box,
+.corporate-disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 28px 32px;
+    background: var(--corporate-light);
+    border: 1px solid #D6E1F0;
+    border-left: 4px solid var(--corporate-blue);
+    border-radius: 12px;
+}
+
+.corporate-information-box > .icon,
+.corporate-disclaimer > .icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--corporate-blue);
+}
+
+.corporate-information-box h3,
+.corporate-disclaimer h3 {
+    margin: 0 0 10px;
+    color: var(--corporate-navy);
+    font-size: 18px;
+}
+
+.corporate-information-box p,
+.corporate-disclaimer p {
+    margin-bottom: 12px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.corporate-information-box p:last-child,
+.corporate-disclaimer p:last-child {
+    margin-bottom: 0;
+}
+
+.corporate-disclaimer .text-link {
+    display: inline-flex;
+    margin-top: 4px;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   11. CORPORATE FILTERS AND SEARCH
+   ========================================================= */
+
+.corporate-filter-panel {
+    padding: 24px;
+    margin-bottom: 32px;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: var(--corporate-radius);
+    box-shadow: var(--corporate-shadow);
+}
+
+.corporate-filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.corporate-filter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 10px 20px;
+    color: var(--text-secondary);
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: 999px;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        color var(--transition-fast),
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.corporate-filter:hover {
+    color: var(--corporate-blue);
+    border-color: var(--corporate-blue);
+}
+
+.corporate-filter.is-active,
+.corporate-filter[aria-pressed="true"] {
+    color: #FFFFFF;
+    background: var(--corporate-navy);
+    border-color: var(--corporate-navy);
+}
+
+.corporate-search-field {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.corporate-search-field > .icon {
+    position: absolute;
+    left: 16px;
+    width: 20px;
+    height: 20px;
+    color: var(--text-muted);
+    pointer-events: none;
+}
+
+.corporate-search-field .form-control {
+    width: 100%;
+    padding-left: 48px;
+}
+
+.corporate-results-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.corporate-results-toolbar p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   12. LOADING AND EMPTY STATES
+   ========================================================= */
+
+.corporate-loading,
+.corporate-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 240px;
+    padding: 48px 24px;
+    text-align: center;
+    background: var(--background-light);
+    border: 1px dashed var(--corporate-border);
+    border-radius: var(--corporate-radius);
+}
+
+.corporate-loading p,
+.corporate-empty-state p {
+    max-width: 500px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.corporate-empty-state > .icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 20px;
+    color: var(--corporate-blue);
+}
+
+.corporate-empty-state h3 {
+    margin-bottom: 12px;
+    color: var(--corporate-navy);
+}
+
+.corporate-spinner {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 20px;
+    border: 3px solid var(--corporate-border);
+    border-top-color: var(--corporate-blue);
+    border-radius: 50%;
+    animation: corporate-spin 800ms linear infinite;
+}
+
+@keyframes corporate-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================================
+   13. CORPORATE FORMS
+   ========================================================= */
+
+.corporate-form-card {
+    padding: 32px;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: var(--corporate-radius);
+    box-shadow: var(--corporate-shadow);
+}
+
+.corporate-form-card h2,
+.corporate-form-card h3 {
+    color: var(--corporate-navy);
+}
+
+.corporate-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.corporate-form-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.corporate-form-note {
+    margin-top: 16px;
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   14. CORPORATE CALL TO ACTION
+   ========================================================= */
+
+.corporate-cta {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 72px 0;
+    color: #FFFFFF;
+    background: linear-gradient(
+        115deg,
+        #081C42 0%,
+        #102D65 55%,
+        #2459A6 100%
+    );
+}
+
+.corporate-cta::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    right: -140px;
+    top: -180px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.corporate-cta::after {
+    content: "";
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    right: -215px;
+    top: -255px;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.corporate-cta-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+}
+
+.corporate-cta-content {
+    max-width: 720px;
+}
+
+.corporate-cta-content .eyebrow {
+    color: #C8D8EF;
+}
+
+.corporate-cta-content h2 {
+    margin: 12px 0 18px;
+    color: #FFFFFF;
+    font-size: clamp(28px, 3.5vw, 44px);
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+
+.corporate-cta-content p {
+    margin: 0;
+    color: #DCE6F4;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.corporate-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn.corporate-cta-secondary {
+    color: #FFFFFF;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.btn.corporate-cta-secondary:hover {
+    color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.12);
+    border-color: #FFFFFF;
+}
+
+
+/* =========================================================
+   15. ACCESSIBILITY
+   ========================================================= */
+
+body[data-corporate] main section[id] {
+    scroll-margin-top: 150px;
+}
+
+body[data-corporate] .text-link {
+    text-underline-offset: 4px;
+}
+
+body[data-corporate] .text-link:hover {
+    text-decoration: underline;
+}
+
+.corporate-hero a:focus-visible,
+.corporate-page-hero a:focus-visible,
+.corporate-cta a:focus-visible {
+    outline: 2px solid #FFFFFF;
+    outline-offset: 4px;
+}
+
+.corporate-explore-card:focus-visible,
+.corporate-filter:focus-visible {
+    outline: 2px solid var(--corporate-blue);
+    outline-offset: 4px;
+}
+
+
+/* =========================================================
+   16. TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .corporate-explore-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .corporate-feature {
+        gap: 36px;
+    }
+
+    .corporate-cta-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .corporate-navigation-inner {
+        gap: 24px;
+    }
+
+}
+
+@media (max-width: 1024px) {
+
+    .corporate-hero {
+        min-height: 500px;
+    }
+
+    .corporate-hero-copy {
+        max-width: 680px;
+    }
+
+    .corporate-hero-copy > p {
+        font-size: 17px;
+    }
+
+    .corporate-card-grid {
+        gap: 18px;
+    }
+
+    .corporate-card-content {
+        padding: 22px;
+    }
+
+    .corporate-statistics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body[data-corporate] main section[id] {
+        scroll-margin-top: 100px;
+    }
+
+}
+
+
+/* =========================================================
+   17. MOBILE RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .corporate-hero {
+        min-height: 480px;
+    }
+
+    .corporate-hero-inner {
+        padding-top: 22px;
+        padding-bottom: 48px;
+    }
+
+    .corporate-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.94),
+            rgba(8, 28, 66, 0.65)
+        );
+    }
+
+    .corporate-hero-copy {
+        padding: 12px 0 32px;
+    }
+
+    .corporate-hero h1 {
+        font-size: clamp(36px, 9vw, 52px);
+        margin-bottom: 20px;
+    }
+
+    .corporate-hero-copy > p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .corporate-hero-label {
+        margin-bottom: 18px;
+        font-size: 11px;
+        letter-spacing: 0.12em;
+    }
+
+    .corporate-hero-caption {
+        bottom: 16px;
+        font-size: 10px;
+    }
+
+    .corporate-breadcrumb {
+        margin-bottom: 32px;
+        font-size: 12px;
+        gap: 9px;
+    }
+
+    .corporate-page-hero-inner {
+        padding-top: 22px;
+        padding-bottom: 48px;
+    }
+
+    .corporate-page-hero h1 {
+        font-size: clamp(32px, 8vw, 46px);
+    }
+
+    .corporate-page-hero-content > p {
+        font-size: 15px;
+    }
+
+    .corporate-navigation-inner {
+        gap: 22px;
+    }
+
+    .corporate-navigation-link {
+        min-height: 58px;
+        padding: 16px 2px;
+        font-size: 13px;
+    }
+
+    .corporate-content-grid,
+    .corporate-feature,
+    .corporate-card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .corporate-feature {
+        gap: 28px;
+    }
+
+    .corporate-feature-image,
+    .corporate-feature-image img {
+        min-height: 260px;
+    }
+
+    .corporate-feature.is-reversed .corporate-feature-image,
+    .corporate-feature.is-reversed .corporate-feature-content {
+        order: initial;
+    }
+
+    .corporate-panel,
+    .corporate-form-card {
+        padding: 24px;
+    }
+
+    .corporate-explore-grid {
+        gap: 16px;
+    }
+
+    .corporate-explore-card {
+        padding: 22px;
+    }
+
+    .corporate-explore-card h3 {
+        font-size: 19px;
+    }
+
+    .corporate-explore-icon {
+        width: 52px;
+        height: 52px;
+        margin-bottom: 18px;
+    }
+
+    .corporate-explore-link {
+        font-size: 12px;
+    }
+
+    .corporate-statistics-grid {
+        gap: 14px;
+    }
+
+    .corporate-statistic {
+        padding: 24px 12px;
+    }
+
+    .corporate-information-box,
+    .corporate-disclaimer {
+        padding: 22px;
+        gap: 14px;
+    }
+
+    .corporate-filter-panel {
+        padding: 20px;
+    }
+
+    .corporate-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .corporate-cta {
+        padding: 48px 0;
+    }
+
+    .corporate-cta-content p {
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .corporate-hero-actions,
+    .corporate-page-hero-actions,
+    .corporate-cta-actions,
+    .corporate-centered-actions,
+    .corporate-form-actions {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .corporate-hero-actions .btn,
+    .corporate-page-hero-actions .btn,
+    .corporate-cta-actions .btn,
+    .corporate-centered-actions .btn,
+    .corporate-form-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .corporate-explore-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .corporate-explore-card {
+        padding: 24px;
+    }
+
+    .corporate-information-box,
+    .corporate-disclaimer {
+        flex-direction: column;
+    }
+
+    .corporate-filter {
+        min-height: 40px;
+        padding: 9px 14px;
+        font-size: 12px;
+    }
+
+    .corporate-panel,
+    .corporate-form-card {
+        padding: 20px;
+    }
+
+    .corporate-hero-caption {
+        left: var(--container-padding);
+        right: var(--container-padding);
+        text-align: right;
+    }
+
+}
+
+
+/* =========================================================
+   18. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .corporate-card,
+    .corporate-card-image img,
+    .corporate-explore-card,
+    .corporate-explore-icon,
+    .corporate-explore-link .icon,
+    .corporate-navigation-link,
+    .corporate-navigation-link::after,
+    .corporate-filter {
+        transition: none;
+    }
+
+    .corporate-card:hover,
+    .corporate-card:hover .corporate-card-image img,
+    .corporate-explore-card:hover,
+    .corporate-explore-card:hover .corporate-explore-link .icon {
+        transform: none;
+    }
+
+    .corporate-spinner {
+        animation: none;
+    }
+
+}
+
+
+/* =========================================================
+   19. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    body[data-corporate] #site-header,
+    body[data-corporate] #site-footer,
+    .corporate-navigation,
+    .corporate-hero-actions,
+    .corporate-page-hero-actions,
+    .corporate-cta,
+    .corporate-filter-panel,
+    .corporate-form-actions,
+    .corporate-centered-actions {
+        display: none !important;
+    }
+
+    .corporate-hero,
+    .corporate-page-hero {
+        min-height: auto;
+        color: #000000;
+        background: #FFFFFF !important;
+    }
+
+    .corporate-hero-image,
+    .corporate-hero-overlay,
+    .corporate-hero-caption,
+    .corporate-page-hero::before,
+    .corporate-page-hero::after {
+        display: none !important;
+    }
+
+    .corporate-hero-inner,
+    .corporate-page-hero-inner {
+        min-height: auto;
+        padding: 20px 0;
+    }
+
+    .corporate-hero-copy {
+        padding: 0;
+    }
+
+    .corporate-hero h1,
+    .corporate-page-hero h1,
+    .corporate-hero-copy p,
+    .corporate-page-hero-content p,
+    .corporate-hero-label,
+    .corporate-page-hero-content .eyebrow,
+    .corporate-breadcrumb a,
+    .corporate-breadcrumb span,
+    .corporate-breadcrumb [aria-current="page"] {
+        color: #000000 !important;
+    }
+
+    .corporate-hero h1,
+    .corporate-page-hero h1 {
+        font-size: 32pt;
+    }
+
+    .corporate-panel,
+    .corporate-card,
+    .corporate-explore-card,
+    .corporate-statistic,
+    .corporate-disclaimer,
+    .corporate-information-box {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .corporate-feature {
+        gap: 24px;
+    }
+
+}

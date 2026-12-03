@@ -1,0 +1,2110 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Manage Booking Stylesheet
+   ================================================== */
+
+
+/* 01. PAGE HERO
+   ============================================== */
+
+.manage-hero {
+    position: relative;
+    padding: 32px 0 112px;
+    background: linear-gradient(
+        115deg,
+        var(--navy-dark) 0%,
+        var(--royal-navy) 55%,
+        var(--royal-blue) 100%
+    );
+    color: var(--white);
+}
+
+.manage-hero .breadcrumb {
+    margin-bottom: 40px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.manage-hero .breadcrumb a {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.manage-hero .breadcrumb a:hover {
+    color: var(--white);
+}
+
+.manage-hero-content {
+    max-width: 780px;
+}
+
+.manage-hero-content .eyebrow {
+    display: block;
+    margin-bottom: 16px;
+    color: var(--platinum);
+}
+
+.manage-hero-content h1 {
+    margin-bottom: 20px;
+    color: var(--white);
+}
+
+.manage-hero-content p {
+    max-width: 680px;
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+
+/* 02. BOOKING RETRIEVAL SECTION
+   ============================================== */
+
+.manage-retrieval-section {
+    position: relative;
+    z-index: 2;
+    margin-top: -56px;
+    padding-bottom: 40px;
+}
+
+.manage-retrieval-card {
+    padding: 36px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+}
+
+.manage-retrieval-heading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+.manage-retrieval-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    border-radius: var(--radius-lg);
+}
+
+.manage-retrieval-heading h2 {
+    margin-bottom: 6px;
+    font-size: 1.5rem;
+    color: var(--royal-navy);
+}
+
+.manage-retrieval-heading p {
+    margin: 0;
+    color: var(--text-secondary);
+}
+
+
+/* 03. RETRIEVAL FORM
+   ============================================== */
+
+.manage-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    align-items: start;
+    gap: 24px;
+}
+
+.manage-form-grid .form-group {
+    min-width: 0;
+    margin: 0;
+}
+
+.manage-form-grid .form-label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.manage-input-wrap {
+    position: relative;
+}
+
+.manage-input-wrap > .icon {
+    position: absolute;
+    top: 50%;
+    left: 17px;
+    z-index: 1;
+    transform: translateY(-50%);
+    color: var(--royal-blue);
+    pointer-events: none;
+}
+
+.manage-input-wrap > .form-control {
+    width: 100%;
+    height: 60px;
+    padding: 12px 16px 12px 52px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    font-size: 1rem;
+    transition:
+        border-color var(--transition-fast),
+        box-shadow var(--transition-fast);
+}
+
+.manage-input-wrap > .form-control:hover {
+    border-color: var(--platinum);
+}
+
+.manage-input-wrap > .form-control:focus {
+    border-color: var(--royal-blue);
+    box-shadow: 0 0 0 3px rgba(36, 89, 166, 0.12);
+}
+
+#booking-reference-input {
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+#booking-reference-input::placeholder {
+    text-transform: none;
+    letter-spacing: normal;
+    font-weight: 400;
+}
+
+.manage-form-grid .form-hint {
+    display: block;
+    margin-top: 8px;
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.manage-form-grid .form-error {
+    display: block;
+    margin-top: 6px;
+    color: var(--error);
+    font-size: 0.8rem;
+}
+
+.manage-input-wrap .is-invalid,
+.manage-input-wrap [aria-invalid="true"] {
+    border-color: var(--error);
+}
+
+.manage-submit-group {
+    padding-top: 30px;
+}
+
+.manage-submit-group .btn {
+    min-height: 60px;
+    padding: 14px 26px;
+    white-space: nowrap;
+}
+
+#manage-form-error {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+#manage-form-error > .icon {
+    flex-shrink: 0;
+}
+
+
+/* 04. BOOKING REFERENCE HELP
+   ============================================== */
+
+.manage-reference-help {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-light);
+}
+
+.manage-reference-help > summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    color: var(--royal-blue);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    list-style: none;
+}
+
+.manage-reference-help > summary::-webkit-details-marker {
+    display: none;
+}
+
+.manage-reference-help > summary::after {
+    content: "+";
+    margin-left: 6px;
+    font-size: 1.2rem;
+}
+
+.manage-reference-help[open] > summary::after {
+    content: "−";
+}
+
+.manage-reference-help-content {
+    max-width: 680px;
+    padding-top: 20px;
+}
+
+.manage-reference-help-content p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: var(--text-secondary);
+}
+
+.manage-reference-example {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    width: fit-content;
+    margin: 20px 0;
+    padding: 20px 28px;
+    background: var(--ice-blue);
+    border: 1px dashed var(--royal-blue);
+    border-radius: var(--radius-md);
+}
+
+.manage-reference-example > span {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--text-secondary);
+}
+
+.manage-reference-example > strong {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    letter-spacing: 4px;
+    color: var(--royal-navy);
+}
+
+.manage-reference-example > small {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+
+/* 05. SIMULATION NOTICE
+   ============================================== */
+
+.manage-storage-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    max-width: 1000px;
+    margin: 24px auto 0;
+    padding: 16px 20px;
+    background: var(--ice-blue);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+}
+
+.manage-storage-notice > .icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--royal-blue);
+}
+
+.manage-storage-notice p {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+.manage-storage-notice strong {
+    color: var(--royal-navy);
+}
+
+
+/* 06. LOADING STATE
+   ============================================== */
+
+.manage-state-section {
+    padding: 48px 0 80px;
+    background: var(--background-light);
+}
+
+.manage-state-section .results-state {
+    min-height: 280px;
+}
+
+
+/* 07. BOOKING OVERVIEW
+   ============================================== */
+
+.manage-overview-section {
+    padding: 40px 0 16px;
+    background: var(--background-light);
+}
+
+.manage-overview-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    padding: 36px;
+    background: linear-gradient(
+        120deg,
+        var(--royal-navy),
+        var(--royal-blue)
+    );
+    color: var(--white);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.manage-overview-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.manage-overview-content .eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--platinum);
+}
+
+.manage-overview-content h2 {
+    margin-bottom: 14px;
+    color: var(--white);
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    overflow-wrap: anywhere;
+}
+
+.manage-journey-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.manage-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 14px;
+    background: #E5F6ED;
+    border-radius: var(--radius-full);
+    color: #12633E;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.manage-status-badge::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    background: currentColor;
+    border-radius: 50%;
+}
+
+.manage-status-badge.is-cancelled,
+.manage-status-badge[data-status="cancelled"] {
+    background: #FDECEC;
+    color: var(--error);
+}
+
+.manage-status-badge.is-completed,
+.manage-status-badge[data-status="completed"] {
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+}
+
+
+/* 08. BOOKING REFERENCE CARD
+   ============================================== */
+
+.manage-overview-reference {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 0 0 250px;
+    gap: 12px;
+    padding: 24px;
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    color: var(--royal-navy);
+}
+
+.manage-overview-reference > span {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--text-muted);
+}
+
+.manage-overview-reference > strong {
+    font-family: var(--font-heading);
+    font-size: 2.25rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: 5px;
+    user-select: all;
+}
+
+.manage-overview-reference .btn {
+    width: 100%;
+}
+
+#manage-copy-status {
+    min-height: 16px;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--success);
+}
+
+.manage-overview-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 0;
+}
+
+.manage-overview-actions .btn {
+    font-size: 0.85rem;
+}
+
+
+/* 09. BOOKING NOTICES
+   ============================================== */
+
+.manage-notice-section {
+    padding: 0 0 24px;
+    background: var(--background-light);
+}
+
+.manage-notice-section .alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px;
+}
+
+.manage-notice-section .alert > .icon {
+    flex-shrink: 0;
+}
+
+.manage-notice-section .alert p {
+    margin: 6px 0 0;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+
+/* 10. QUICK ACTION CARDS
+   ============================================== */
+
+.manage-quick-actions-section {
+    padding: 8px 0 32px;
+    background: var(--background-light);
+}
+
+.manage-quick-actions {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.manage-action-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+    min-height: 220px;
+    padding: 24px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    text-align: left;
+    text-decoration: none;
+    font-family: var(--font-body);
+    color: var(--text-primary);
+    cursor: pointer;
+    transition:
+        transform var(--transition-normal),
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.manage-action-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--royal-blue);
+    box-shadow: var(--shadow-md);
+    text-decoration: none;
+}
+
+.manage-action-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background: var(--ice-blue);
+    border-radius: var(--radius-md);
+    color: var(--royal-blue);
+}
+
+.manage-action-card h3 {
+    margin: 0;
+    font-size: 1.05rem;
+    color: var(--royal-navy);
+}
+
+.manage-action-card p {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.65;
+    color: var(--text-secondary);
+}
+
+.manage-action-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--royal-blue);
+}
+
+.manage-action-card:disabled,
+.manage-action-card[aria-disabled="true"],
+.manage-action-card.is-disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* 11. MAIN BOOKING LAYOUT
+   ============================================== */
+
+.manage-details-section {
+    padding: 0 0 80px;
+    background: var(--background-light);
+    scroll-margin-top: 150px;
+}
+
+.manage-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    align-items: start;
+    gap: 32px;
+}
+
+.manage-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+.manage-sidebar {
+    position: sticky;
+    top: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+    max-height: calc(100dvh - 170px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.manage-sidebar > * {
+    flex-shrink: 0;
+}
+
+.manage-tab-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+.manage-tab-panel > .summary-card {
+    margin: 0;
+}
+
+
+/* 12. BOOKING NAVIGATION TABS
+   ============================================== */
+
+.manage-tabs {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    padding: 0 8px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    overflow-x: auto;
+    scrollbar-width: thin;
+}
+
+.manage-tab {
+    position: relative;
+    display: flex;
+    flex: 1 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 66px;
+    padding: 16px;
+    background: transparent;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    color: var(--text-secondary);
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+        color var(--transition-fast),
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.manage-tab > .icon {
+    width: 20px;
+    height: 20px;
+}
+
+.manage-tab:hover {
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+.manage-tab.is-active,
+.manage-tab[aria-selected="true"] {
+    border-bottom-color: var(--royal-blue);
+    color: var(--royal-blue);
+    font-weight: 700;
+}
+
+.manage-tab:focus-visible {
+    outline-offset: -4px;
+}
+
+
+/* 13. JOURNEY STATUS
+   ============================================== */
+
+.manage-journey-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 12px;
+    background: #E5F6ED;
+    border-radius: var(--radius-full);
+    color: var(--success);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.manage-journey-status.is-cancelled,
+.manage-journey-status[data-status="cancelled"] {
+    background: #FDECEC;
+    color: var(--error);
+}
+
+.manage-journey-status.is-completed,
+.manage-journey-status[data-status="completed"] {
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+}
+
+.manage-journey-status.is-upcoming {
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+#manage-inbound:not([hidden]) {
+    margin-top: 28px;
+}
+
+
+/* 14. FARE CONDITIONS
+   ============================================== */
+
+.manage-fare-conditions {
+    display: grid;
+    gap: 20px;
+}
+
+.manage-fare-card {
+    padding: 24px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.manage-fare-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    padding-bottom: 18px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.manage-fare-heading .eyebrow {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.7rem;
+}
+
+.manage-fare-heading h4 {
+    margin: 0;
+    color: var(--royal-navy);
+    font-size: 1.2rem;
+}
+
+.manage-fare-benefits {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 24px;
+    margin: 0;
+}
+
+.manage-fare-benefits > div {
+    min-width: 0;
+}
+
+.manage-fare-benefits dt {
+    margin-bottom: 5px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.manage-fare-benefits dd {
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.manage-fare-conditions + .summary-information-note {
+    margin-top: 24px;
+}
+
+
+/* 15. PASSENGER INFORMATION
+   ============================================== */
+
+.manage-passenger-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.manage-passenger-card {
+    padding: 24px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.manage-passenger-card .confirmation-passenger-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.manage-passenger-card .summary-passenger-avatar {
+    flex-shrink: 0;
+}
+
+.manage-passenger-card .confirmation-passenger-name {
+    min-width: 0;
+}
+
+.manage-passenger-card h4 {
+    margin: 6px 0;
+    color: var(--royal-navy);
+    overflow-wrap: anywhere;
+}
+
+.manage-passenger-card .summary-passenger-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 0;
+}
+
+.manage-passenger-card dt {
+    margin-bottom: 5px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.manage-passenger-card dd {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    overflow-wrap: anywhere;
+}
+
+
+/* 16. BAGGAGE ALLOWANCES
+   ============================================== */
+
+.manage-baggage-allowance {
+    display: grid;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.manage-baggage-card {
+    padding: 24px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.manage-baggage-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.manage-baggage-heading h4 {
+    margin: 0;
+    color: var(--royal-navy);
+}
+
+.manage-baggage-heading > span {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.manage-baggage-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.manage-baggage-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 20px;
+    background: var(--ice-blue);
+    border-radius: var(--radius-md);
+}
+
+.manage-baggage-item > .icon {
+    margin-bottom: 6px;
+    color: var(--royal-blue);
+}
+
+.manage-baggage-item > span {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.manage-baggage-item > strong {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--royal-navy);
+}
+
+.manage-baggage-item > small {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+
+/* 17. CONTACT INFORMATION
+   ============================================== */
+
+#manage-contact-display .summary-contact-grid {
+    margin-bottom: 24px;
+}
+
+#manage-contact-display dd {
+    overflow-wrap: anywhere;
+}
+
+.manage-contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.manage-contact-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.manage-contact-fields .form-group {
+    min-width: 0;
+    margin: 0;
+}
+
+.manage-contact-fields .form-control {
+    width: 100%;
+    min-height: 52px;
+}
+
+.manage-contact-fields .form-label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.manage-contact-form .summary-information-note {
+    margin: 0;
+}
+
+.manage-contact-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+#manage-contact-success {
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+#manage-contact-error {
+    font-size: 0.9rem;
+}
+
+
+/* 18. CANCELLATION CARD
+   ============================================== */
+
+.manage-cancellation-card {
+    border-color: #E9CACA;
+}
+
+.manage-cancellation-card .summary-card-header {
+    background: #FFF8F8;
+    border-bottom-color: #F1DADA;
+}
+
+.manage-cancellation-card .summary-card-header > .icon {
+    color: var(--error);
+}
+
+.manage-cancellation-card .summary-card-body > p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.manage-cancellation-warning {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 20px 0 24px;
+    padding: 16px;
+    background: #FFF5F5;
+    border: 1px solid #F1DADA;
+    border-radius: var(--radius-md);
+    color: var(--error);
+}
+
+.manage-cancellation-warning > .icon {
+    flex-shrink: 0;
+}
+
+.manage-cancellation-warning p {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+.manage-btn-danger {
+    background: var(--error);
+    border: 1px solid var(--error);
+    color: var(--white);
+}
+
+.manage-btn-danger:hover:not(:disabled) {
+    background: #912018;
+    border-color: #912018;
+    color: var(--white);
+}
+
+.manage-btn-danger:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#manage-cancellation-restriction {
+    margin-top: 14px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+
+/* 19. REFUND SUMMARY
+   ============================================== */
+
+.manage-refund-summary {
+    padding: 24px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.manage-refund-summary h3 {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    color: var(--royal-navy);
+}
+
+.manage-refund-summary dl {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0;
+}
+
+.manage-refund-summary dl > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.manage-refund-summary dt {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.manage-refund-summary dd {
+    margin: 0;
+    text-align: right;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--royal-navy);
+}
+
+#manage-refund-amount {
+    color: var(--success);
+}
+
+.manage-refund-summary > p {
+    margin: 16px 0 0;
+    font-size: 0.75rem;
+    line-height: 1.7;
+    color: var(--text-muted);
+}
+
+
+/* 20. SIDEBAR ADJUSTMENTS
+   ============================================== */
+
+.manage-sidebar .passenger-summary-card {
+    overflow: hidden;
+}
+
+.manage-sidebar .confirmation-payment-status {
+    margin: 16px 20px 20px;
+}
+
+.manage-sidebar .passenger-support-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.manage-sidebar .passenger-support-card .text-link {
+    display: inline-flex;
+    font-size: 0.85rem;
+}
+
+
+/* 21. MANAGE BOOKING BENEFITS
+   ============================================== */
+
+.manage-benefits-section {
+    background: var(--white);
+}
+
+.manage-benefit-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    height: 100%;
+    padding: 32px 24px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.manage-benefit-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.manage-benefit-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 88px;
+    height: 88px;
+    margin-bottom: 4px;
+    background: var(--ice-blue);
+    border-radius: 50%;
+    color: var(--royal-blue);
+}
+
+.manage-benefit-card h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    color: var(--royal-navy);
+}
+
+.manage-benefit-card p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    color: var(--text-secondary);
+}
+
+
+/* 22. TRAVEL INFORMATION CARDS
+   ============================================== */
+
+.manage-travel-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    height: 100%;
+    padding: 28px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    text-decoration: none;
+    color: var(--text-primary);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.manage-travel-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--royal-blue);
+    box-shadow: var(--shadow-md);
+    text-decoration: none;
+}
+
+.manage-travel-card > .icon {
+    color: var(--royal-blue);
+}
+
+.manage-travel-card h3 {
+    margin: 0;
+    color: var(--royal-navy);
+    font-size: 1.2rem;
+}
+
+.manage-travel-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.manage-travel-card .text-link {
+    margin-top: auto;
+    padding-top: 8px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+
+/* 23. FREQUENTLY ASKED QUESTIONS
+   ============================================== */
+
+.manage-faq-section {
+    background: var(--white);
+}
+
+.manage-faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    border-top: 1px solid var(--border-light);
+}
+
+.manage-faq-item {
+    border-bottom: 1px solid var(--border-light);
+}
+
+.manage-faq-item > summary {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 24px 0;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+
+.manage-faq-item > summary::-webkit-details-marker {
+    display: none;
+}
+
+.manage-faq-item > summary::after {
+    content: "+";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    background: var(--ice-blue);
+    border-radius: 50%;
+    color: var(--royal-blue);
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+.manage-faq-item[open] > summary::after {
+    content: "−";
+    background: var(--royal-blue);
+    color: var(--white);
+}
+
+.manage-faq-item > summary:hover {
+    color: var(--royal-blue);
+}
+
+.manage-faq-answer {
+    padding: 0 48px 24px 0;
+}
+
+.manage-faq-answer p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.85;
+    color: var(--text-secondary);
+}
+
+.manage-faq-footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 36px;
+}
+
+
+/* 24. CANCELLATION DIALOG
+   ============================================== */
+
+.manage-dialog {
+    position: fixed;
+    inset: 0;
+    width: min(580px, calc(100% - 32px));
+    max-width: none;
+    max-height: calc(100dvh - 40px);
+    margin: auto;
+    padding: 0;
+    background: var(--white);
+    border: 0;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    overflow-y: auto;
+    color: var(--text-primary);
+}
+
+.manage-dialog::backdrop {
+    background: rgba(8, 28, 66, 0.7);
+    backdrop-filter: blur(4px);
+}
+
+.manage-dialog-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 32px;
+}
+
+.manage-dialog-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    background: #FDECEC;
+    border-radius: 50%;
+    color: var(--error);
+}
+
+.manage-dialog-content h2 {
+    margin: 0;
+    font-size: 1.6rem;
+    color: var(--royal-navy);
+}
+
+.manage-dialog-content > p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.75;
+    color: var(--text-secondary);
+}
+
+.manage-dialog-reference {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background: var(--ice-blue);
+    border-radius: var(--radius-md);
+}
+
+.manage-dialog-reference > span {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.manage-dialog-reference > strong {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    color: var(--royal-navy);
+}
+
+.manage-dialog-refund {
+    padding: 20px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+}
+
+.manage-dialog-refund h3 {
+    margin-bottom: 16px;
+    font-size: 1rem;
+    color: var(--royal-navy);
+}
+
+.manage-dialog-refund .passenger-price-row {
+    gap: 12px;
+    padding: 10px 0;
+    font-size: 0.85rem;
+}
+
+.manage-dialog-refund .passenger-price-row:last-child {
+    padding-top: 14px;
+    border-top: 1px solid var(--border-light);
+}
+
+#cancel-dialog-refund {
+    color: var(--success);
+}
+
+.manage-dialog-acknowledgement {
+    padding: 16px;
+    background: #FFF8F8;
+    border: 1px solid #F1DADA;
+    border-radius: var(--radius-md);
+}
+
+.manage-dialog-acknowledgement .passenger-checkbox {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+.manage-dialog-acknowledgement input {
+    accent-color: var(--royal-blue);
+}
+
+.manage-dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.manage-dialog-actions > .btn {
+    flex: 1;
+}
+
+#manage-cancellation-error {
+    font-size: 0.85rem;
+}
+
+
+/* 25. LARGE DESKTOP
+   ============================================== */
+
+@media (min-width: 1440px) {
+
+    .manage-layout {
+        grid-template-columns: minmax(0, 1fr) 380px;
+        gap: 36px;
+    }
+
+}
+
+
+/* 26. SMALL DESKTOP
+   ============================================== */
+
+@media (max-width: 1200px) {
+
+    .manage-layout {
+        grid-template-columns: minmax(0, 1fr) 320px;
+        gap: 24px;
+    }
+
+    .manage-action-card {
+        padding: 20px;
+    }
+
+    .manage-tab {
+        padding: 14px 12px;
+        font-size: 0.8rem;
+    }
+
+    .manage-form-grid {
+        gap: 18px;
+    }
+
+    .manage-submit-group .btn {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+}
+
+
+/* 27. TABLET LANDSCAPE
+   ============================================== */
+
+@media (max-width: 1024px) {
+
+    .manage-hero {
+        padding-bottom: 96px;
+    }
+
+    .manage-retrieval-card {
+        padding: 28px;
+    }
+
+    .manage-form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .manage-submit-group {
+        grid-column: 1 / -1;
+        padding-top: 0;
+    }
+
+    .manage-submit-group .btn {
+        width: 100%;
+    }
+
+    .manage-quick-actions {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .manage-action-card {
+        min-height: 200px;
+    }
+
+    .manage-layout {
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 20px;
+    }
+
+    .manage-sidebar {
+        top: 104px;
+        max-height: calc(100dvh - 124px);
+    }
+
+    .manage-details-section {
+        scroll-margin-top: 104px;
+    }
+
+    .manage-tab {
+        min-height: 60px;
+    }
+
+    .manage-tab > .icon {
+        display: none;
+    }
+
+    .manage-fare-card,
+    .manage-passenger-card,
+    .manage-baggage-card {
+        padding: 20px;
+    }
+
+}
+
+
+/* 28. TABLET PORTRAIT
+   ============================================== */
+
+@media (max-width: 900px) {
+
+    .manage-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .manage-sidebar {
+        position: static;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-height: none;
+        overflow: visible;
+    }
+
+    .manage-sidebar > .passenger-summary-card {
+        grid-row: span 2;
+    }
+
+    .manage-tab > .icon {
+        display: block;
+    }
+
+    .manage-overview-banner {
+        padding: 28px;
+    }
+
+    .manage-overview-reference {
+        flex-basis: 220px;
+    }
+
+}
+
+
+/* 29. MOBILE
+   ============================================== */
+
+@media (max-width: 767px) {
+
+    .manage-hero {
+        padding: 24px 0 88px;
+    }
+
+    .manage-hero .breadcrumb {
+        margin-bottom: 28px;
+    }
+
+    .manage-hero-content h1 {
+        margin-bottom: 16px;
+        font-size: clamp(2rem, 7vw, 2.75rem);
+    }
+
+    .manage-hero-content p {
+        font-size: 0.95rem;
+        line-height: 1.75;
+    }
+
+    .manage-retrieval-section {
+        margin-top: -44px;
+        padding-bottom: 28px;
+    }
+
+    .manage-retrieval-card {
+        padding: 24px;
+        border-radius: var(--radius-lg);
+    }
+
+    .manage-retrieval-heading {
+        gap: 14px;
+        margin-bottom: 24px;
+    }
+
+    .manage-retrieval-icon {
+        flex-basis: 52px;
+        width: 52px;
+        height: 52px;
+    }
+
+    .manage-retrieval-heading h2 {
+        font-size: 1.25rem;
+    }
+
+    .manage-retrieval-heading p {
+        font-size: 0.85rem;
+    }
+
+    .manage-form-grid {
+        gap: 20px;
+    }
+
+    .manage-input-wrap > .form-control {
+        height: 56px;
+        padding-left: 44px;
+        font-size: 0.9rem;
+    }
+
+    .manage-input-wrap > .icon {
+        left: 14px;
+        width: 20px;
+        height: 20px;
+    }
+
+    .manage-submit-group .btn {
+        min-height: 54px;
+    }
+
+    .manage-storage-notice {
+        padding: 14px;
+    }
+
+    .manage-storage-notice p {
+        font-size: 0.8rem;
+    }
+
+    .manage-overview-section {
+        padding-top: 24px;
+    }
+
+    .manage-overview-banner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+        padding: 24px;
+        border-radius: var(--radius-lg);
+    }
+
+    .manage-overview-reference {
+        flex-basis: auto;
+        width: 100%;
+    }
+
+    .manage-overview-reference > strong {
+        font-size: 2rem;
+    }
+
+    .manage-journey-meta {
+        font-size: 0.85rem;
+    }
+
+    .manage-overview-actions {
+        gap: 8px;
+    }
+
+    .manage-overview-actions .btn {
+        padding: 10px 8px;
+        font-size: 0.75rem;
+    }
+
+    .manage-quick-actions {
+        gap: 14px;
+    }
+
+    .manage-action-card {
+        min-height: 200px;
+        padding: 18px;
+    }
+
+    .manage-action-card h3 {
+        font-size: 1rem;
+    }
+
+    .manage-action-card p {
+        font-size: 0.8rem;
+    }
+
+    .manage-action-link {
+        font-size: 0.75rem;
+    }
+
+    .manage-details-section {
+        padding-bottom: 48px;
+        scroll-margin-top: 90px;
+    }
+
+    .manage-content,
+    .manage-tab-panel {
+        gap: 20px;
+    }
+
+    .manage-tabs {
+        padding: 0 4px;
+    }
+
+    .manage-tab {
+        flex: 0 0 auto;
+        min-height: 58px;
+        padding: 14px 16px;
+    }
+
+    .manage-sidebar {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .manage-fare-benefits {
+        gap: 16px;
+    }
+
+    .manage-benefit-card {
+        padding: 24px;
+    }
+
+    .manage-benefit-icon {
+        width: 72px;
+        height: 72px;
+    }
+
+    .manage-travel-card {
+        padding: 24px;
+    }
+
+    .manage-faq-item > summary {
+        padding: 20px 0;
+        font-size: 0.95rem;
+    }
+
+    .manage-faq-answer {
+        padding-right: 16px;
+    }
+
+    .manage-dialog-content {
+        padding: 24px;
+    }
+
+}
+
+
+/* 30. SMALL MOBILE
+   ============================================== */
+
+@media (max-width: 540px) {
+
+    .manage-retrieval-card {
+        padding: 20px;
+    }
+
+    .manage-form-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .manage-reference-help > summary {
+        align-items: flex-start;
+        font-size: 0.8rem;
+    }
+
+    .manage-reference-help > summary > .icon {
+        flex-shrink: 0;
+    }
+
+    .manage-reference-example {
+        width: 100%;
+    }
+
+    .manage-quick-actions {
+        gap: 12px;
+    }
+
+    .manage-action-card {
+        min-height: 210px;
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .manage-action-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .manage-action-icon > .icon {
+        width: 26px;
+        height: 26px;
+    }
+
+    .manage-action-link {
+        align-items: flex-start;
+    }
+
+    .manage-action-link > .icon {
+        flex-shrink: 0;
+    }
+
+    .manage-tab {
+        padding: 12px 14px;
+        font-size: 0.8rem;
+    }
+
+    .manage-tab > .icon {
+        width: 18px;
+        height: 18px;
+    }
+
+    .manage-fare-heading {
+        flex-wrap: wrap;
+    }
+
+    .manage-fare-benefits {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .manage-fare-benefits > div {
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--border-light);
+    }
+
+    .manage-fare-benefits > div:last-child {
+        padding-bottom: 0;
+        border-bottom: 0;
+    }
+
+    .manage-passenger-card .summary-passenger-details {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .manage-baggage-card {
+        padding: 16px;
+    }
+
+    .manage-baggage-grid {
+        gap: 10px;
+    }
+
+    .manage-baggage-item {
+        padding: 14px;
+    }
+
+    .manage-baggage-item > strong {
+        font-size: 1.5rem;
+    }
+
+    .manage-contact-fields {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .manage-contact-actions {
+        flex-direction: column-reverse;
+    }
+
+    .manage-contact-actions > .btn {
+        width: 100%;
+    }
+
+    #edit-contact-button,
+    #cancel-booking-button {
+        width: 100%;
+    }
+
+    .manage-dialog-content {
+        gap: 16px;
+        padding: 20px;
+    }
+
+    .manage-dialog-content h2 {
+        font-size: 1.35rem;
+    }
+
+    .manage-dialog-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .manage-dialog-refund {
+        padding: 14px;
+    }
+
+    .manage-dialog-refund .passenger-price-row {
+        font-size: 0.8rem;
+    }
+
+    .manage-dialog-actions {
+        flex-direction: column-reverse;
+    }
+
+    .manage-dialog-actions > .btn {
+        width: 100%;
+    }
+
+    .manage-faq-footer > .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+
+/* 31. EXTRA SMALL MOBILE
+   ============================================== */
+
+@media (max-width: 380px) {
+
+    .manage-retrieval-card {
+        padding: 16px;
+    }
+
+    .manage-retrieval-heading {
+        gap: 12px;
+    }
+
+    .manage-retrieval-icon {
+        flex-basis: 44px;
+        width: 44px;
+        height: 44px;
+    }
+
+    .manage-retrieval-heading h2 {
+        font-size: 1.1rem;
+    }
+
+    .manage-overview-banner {
+        padding: 20px;
+    }
+
+    .manage-quick-actions {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .manage-action-card {
+        min-height: 0;
+        padding: 20px;
+    }
+
+    .manage-baggage-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .manage-overview-actions {
+        flex-wrap: wrap;
+    }
+
+    .manage-dialog {
+        width: calc(100% - 20px);
+    }
+
+}
+
+
+/* 32. REDUCED MOTION
+   ============================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .manage-action-card,
+    .manage-benefit-card,
+    .manage-travel-card,
+    .manage-tab,
+    .manage-input-wrap > .form-control {
+        transition: none;
+    }
+
+    .manage-action-card:hover,
+    .manage-benefit-card:hover,
+    .manage-travel-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* 33. PRINT STYLES
+   ============================================== */
+
+@media print {
+
+    .manage-booking-page .manage-hero,
+    .manage-booking-page .manage-retrieval-section,
+    .manage-booking-page .manage-overview-actions,
+    .manage-booking-page .manage-quick-actions-section,
+    .manage-booking-page .manage-tabs,
+    .manage-booking-page .manage-cancellation-card,
+    .manage-booking-page .manage-benefits-section,
+    .manage-booking-page #manage-travel-section,
+    .manage-booking-page .manage-faq-section,
+    .manage-booking-page .passenger-support-card,
+    .manage-booking-page .manage-dialog,
+    .manage-booking-page button {
+        display: none !important;
+    }
+
+    .manage-booking-page .manage-overview-section,
+    .manage-booking-page .manage-details-section {
+        padding: 16px 0;
+        background: white;
+    }
+
+    .manage-booking-page .manage-overview-banner {
+        background: white;
+        border: 1px solid #999;
+        box-shadow: none;
+        color: black;
+    }
+
+    .manage-booking-page .manage-overview-banner h2,
+    .manage-booking-page .manage-overview-banner .eyebrow,
+    .manage-booking-page .manage-journey-meta {
+        color: black;
+    }
+
+    .manage-booking-page .manage-layout {
+        display: block;
+    }
+
+    .manage-booking-page .manage-sidebar {
+        position: static;
+        display: block;
+        max-height: none;
+        margin-top: 24px;
+        overflow: visible;
+    }
+
+    .manage-booking-page .summary-card,
+    .manage-booking-page .passenger-summary-card,
+    .manage-booking-page .manage-refund-summary {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+}
+
+
+/* ==================================================
+   END OF MANAGE BOOKING STYLESHEET
+   ================================================== */

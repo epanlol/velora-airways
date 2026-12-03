@@ -1,0 +1,2631 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   LEADERSHIP PAGE STYLESHEET
+   ========================================================= */
+
+
+/* =========================================================
+   01. LEADERSHIP VARIABLES
+   ========================================================= */
+
+body[data-corporate="leadership"] {
+
+    --leadership-navy: #102D65;
+    --leadership-dark: #081C42;
+    --leadership-blue: #2459A6;
+    --leadership-platinum: #BFC8D4;
+    --leadership-light: #F1F5FA;
+    --leadership-white: #FFFFFF;
+    --leadership-border: #DDE4ED;
+    --leadership-radius: 16px;
+
+    --leadership-shadow:
+        0 8px 30px rgba(8, 28, 66, 0.08);
+
+}
+
+
+/* =========================================================
+   02. LEADERSHIP HERO
+   ========================================================= */
+
+.leadership-hero {
+
+    min-height: 540px;
+    background-color: var(--leadership-dark);
+
+}
+
+.leadership-hero .corporate-hero-image {
+
+    object-position: center 45%;
+
+}
+
+.leadership-hero .corporate-hero-overlay {
+
+    background: linear-gradient(
+        90deg,
+        rgba(8, 28, 66, 0.96) 0%,
+        rgba(8, 28, 66, 0.80) 42%,
+        rgba(8, 28, 66, 0.35) 100%
+    );
+
+}
+
+.leadership-hero .corporate-hero-copy {
+
+    max-width: 850px;
+
+}
+
+.leadership-hero h1 {
+
+    font-size: clamp(36px, 4.3vw, 64px);
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+
+}
+
+
+/* =========================================================
+   03. LEADERSHIP PRINCIPLES
+   ========================================================= */
+
+.leadership-principles-grid {
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+
+}
+
+.leadership-principle {
+
+    padding: 32px 24px;
+    background: var(--leadership-white);
+    border: 1px solid var(--leadership-border);
+    border-radius: var(--leadership-radius);
+    text-align: center;
+
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+
+}
+
+.leadership-principle:hover {
+
+    transform: translateY(-4px);
+    box-shadow: var(--leadership-shadow);
+    border-color: var(--leadership-platinum);
+
+}
+
+.leadership-principle-icon {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 22px;
+
+    border-radius: 18px;
+    background: var(--leadership-light);
+    color: var(--leadership-blue);
+
+}
+
+.leadership-principle h3 {
+
+    margin-bottom: 12px;
+    color: var(--leadership-navy);
+    font-size: 20px;
+
+}
+
+.leadership-principle p {
+
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.75;
+
+}
+
+
+/* =========================================================
+   04. CEO FEATURE
+   ========================================================= */
+
+.leadership-ceo-feature {
+
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+
+    overflow: hidden;
+
+    border: 1px solid var(--leadership-border);
+    border-radius: 24px;
+
+    background: var(--leadership-white);
+    box-shadow: var(--leadership-shadow);
+
+}
+
+.leadership-ceo-visual {
+
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 490px;
+    padding: 90px 32px 64px;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        145deg,
+        #081C42 0%,
+        #102D65 55%,
+        #2459A6 100%
+    );
+
+    color: var(--leadership-white);
+
+}
+
+.leadership-ceo-visual::before {
+
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    width: 460px;
+    height: 460px;
+
+    top: -210px;
+    right: -180px;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 36px rgba(255, 255, 255, 0.035),
+        0 0 0 72px rgba(255, 255, 255, 0.025);
+
+}
+
+.leadership-ceo-visual::after {
+
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    width: 340px;
+    height: 340px;
+
+    bottom: -190px;
+    left: -150px;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 32px rgba(255, 255, 255, 0.035),
+        0 0 0 64px rgba(255, 255, 255, 0.025);
+
+}
+
+.leadership-ceo-logo {
+
+    position: absolute;
+    top: 32px;
+    left: 32px;
+
+    width: 170px;
+    max-width: 45%;
+    height: auto;
+
+}
+
+.leadership-ceo-avatar {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 210px;
+    height: 210px;
+
+    margin-bottom: 32px;
+
+    border: 2px solid rgba(191, 200, 212, 0.75);
+    border-radius: 50%;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.17),
+        rgba(255, 255, 255, 0.04)
+    );
+
+    box-shadow:
+        0 0 0 12px rgba(255, 255, 255, 0.05),
+        0 18px 40px rgba(0, 0, 0, 0.18);
+
+    font-family: var(--font-heading);
+    font-size: 76px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+
+}
+
+.leadership-ceo-visual-label {
+
+    color: #E0E8F3;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-align: center;
+
+}
+
+.leadership-fictional-label {
+
+    position: absolute;
+    bottom: 24px;
+    right: 24px;
+
+    color: #C5D3E7;
+    font-size: 11px;
+
+}
+
+.leadership-ceo-content {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    padding: 48px;
+
+}
+
+.leadership-ceo-content h2 {
+
+    margin: 12px 0 24px;
+
+    color: var(--leadership-navy);
+    font-size: clamp(28px, 3vw, 40px);
+    letter-spacing: -0.025em;
+
+}
+
+.leadership-ceo-quote {
+
+    margin: 0 0 24px;
+    padding: 4px 0 4px 24px;
+
+    border-left: 4px solid var(--leadership-blue);
+
+}
+
+.leadership-ceo-quote p {
+
+    margin: 0;
+
+    color: var(--leadership-navy);
+
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.7;
+
+}
+
+.leadership-ceo-content > p {
+
+    color: var(--text-secondary);
+    line-height: 1.8;
+
+}
+
+.leadership-ceo-identity {
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    margin: 24px 0 12px;
+
+}
+
+.leadership-ceo-identity strong {
+
+    color: var(--leadership-navy);
+    font-family: var(--font-heading);
+    font-size: 19px;
+
+}
+
+.leadership-ceo-identity span {
+
+    color: var(--text-secondary);
+    font-size: 14px;
+
+}
+
+.leadership-ceo-content .leadership-message-note {
+
+    margin-bottom: 24px;
+    color: var(--text-muted);
+    font-size: 12px;
+
+}
+
+
+/* =========================================================
+   05. EXECUTIVE FILTER PANEL
+   ========================================================= */
+
+.leadership-filter-panel {
+
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    margin-bottom: 24px;
+    padding: 24px;
+
+    background: var(--leadership-light);
+    border: 1px solid var(--leadership-border);
+    border-radius: var(--leadership-radius);
+
+}
+
+.leadership-search {
+
+    width: 100%;
+    max-width: 560px;
+
+}
+
+.leadership-search-field {
+
+    position: relative;
+
+}
+
+.leadership-search-field > .icon {
+
+    position: absolute;
+    top: 50%;
+    left: 16px;
+
+    width: 20px;
+    height: 20px;
+
+    transform: translateY(-50%);
+
+    color: var(--text-muted);
+    pointer-events: none;
+
+}
+
+.leadership-search-field .form-control {
+
+    width: 100%;
+    min-height: 50px;
+
+    padding-left: 46px;
+
+    background: var(--leadership-white);
+
+}
+
+.leadership-filter-panel .corporate-filter-group {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+
+.leadership-results-toolbar {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+
+    margin-bottom: 24px;
+
+}
+
+.leadership-results-toolbar p {
+
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+
+}
+
+.leadership-reset-button {
+
+    padding: 8px 0;
+
+    border: 0;
+    background: transparent;
+
+    color: var(--leadership-blue);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+}
+
+.leadership-reset-button:hover {
+
+    text-decoration: underline;
+
+}
+
+
+/* =========================================================
+   06. EXECUTIVE TEAM GRID
+
+   Three cards on the first row.
+   Two centred cards on the second row.
+   Filtered results remain centred automatically.
+   ========================================================= */
+
+.leadership-team-grid {
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+
+    gap: 28px;
+
+}
+
+.leadership-card {
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 0 0 calc((100% - 56px) / 3);
+    min-width: 0;
+
+    overflow: hidden;
+
+    background: var(--leadership-white);
+    border: 1px solid var(--leadership-border);
+    border-radius: var(--leadership-radius);
+
+    box-shadow: 0 4px 16px rgba(8, 28, 66, 0.04);
+
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+
+}
+
+.leadership-card:hover {
+
+    transform: translateY(-5px);
+    border-color: var(--leadership-platinum);
+
+    box-shadow:
+        0 14px 36px rgba(8, 28, 66, 0.12);
+
+}
+
+.leadership-card[hidden] {
+
+    display: none !important;
+
+}
+
+
+/* =========================================================
+   07. EXECUTIVE CARD VISUAL
+   ========================================================= */
+
+.leadership-card-visual {
+
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 230px;
+    padding: 48px 20px 24px;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #081C42,
+        #102D65 60%,
+        #2459A6
+    );
+
+    color: var(--leadership-white);
+
+}
+
+.leadership-card-visual::before {
+
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    top: -110px;
+    right: -85px;
+
+    width: 240px;
+    height: 240px;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 24px rgba(255, 255, 255, 0.035),
+        0 0 0 48px rgba(255, 255, 255, 0.025);
+
+}
+
+.leadership-card-visual::after {
+
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    bottom: -100px;
+    left: -70px;
+
+    width: 190px;
+    height: 190px;
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 50%;
+
+}
+
+.leadership-role-code {
+
+    position: absolute;
+    top: 18px;
+    left: 20px;
+
+    padding: 5px 11px;
+
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 5px;
+
+    background: rgba(255, 255, 255, 0.07);
+    color: #DCE6F4;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+
+}
+
+.leadership-avatar {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 112px;
+    height: 112px;
+
+    margin: 8px 0 22px;
+
+    border: 1px solid rgba(191, 200, 212, 0.8);
+    border-radius: 50%;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.20),
+        rgba(255, 255, 255, 0.06)
+    );
+
+    box-shadow:
+        0 0 0 7px rgba(255, 255, 255, 0.045),
+        0 8px 24px rgba(0, 0, 0, 0.15);
+
+    font-family: var(--font-heading);
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+
+    transition: transform var(--transition-normal);
+
+}
+
+.leadership-card:hover .leadership-avatar {
+
+    transform: scale(1.045);
+
+}
+
+.leadership-department-label {
+
+    color: #DCE6F4;
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-align: center;
+    text-transform: uppercase;
+
+}
+
+
+/* =========================================================
+   08. EXECUTIVE CARD CONTENT
+   ========================================================= */
+
+.leadership-card-content {
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    padding: 26px;
+
+}
+
+.leadership-card-content h3 {
+
+    min-height: 56px;
+
+    margin: 0 0 8px;
+
+    color: var(--leadership-navy);
+
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+
+}
+
+.leadership-position {
+
+    min-height: 42px;
+
+    margin: 0 0 18px;
+
+    color: var(--leadership-blue);
+
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+
+}
+
+.leadership-description {
+
+    flex: 1;
+
+    margin: 0 0 24px;
+
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.75;
+
+}
+
+.leadership-profile-button {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    width: 100%;
+
+    padding: 18px 0 0;
+
+    border: 0;
+    border-top: 1px solid var(--leadership-border);
+
+    background: transparent;
+    color: var(--leadership-blue);
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: left;
+
+    cursor: pointer;
+
+}
+
+.leadership-profile-button .icon {
+
+    transition: transform var(--transition-normal);
+
+}
+
+.leadership-profile-button:hover {
+
+    color: var(--leadership-navy);
+
+}
+
+.leadership-profile-button:hover .icon {
+
+    transform: translateX(4px);
+
+}
+
+.leadership-team-note {
+
+    max-width: 850px;
+
+    margin: 32px auto 0;
+
+    color: var(--text-muted);
+
+    font-size: 13px;
+    line-height: 1.75;
+    text-align: center;
+
+}
+
+
+/* =========================================================
+   09. ORGANISATION CHART PANEL
+   ========================================================= */
+
+.leadership-org-panel {
+
+    overflow: hidden;
+
+    background: var(--leadership-white);
+    border: 1px solid var(--leadership-border);
+    border-radius: 20px;
+
+    box-shadow: var(--leadership-shadow);
+
+}
+
+.leadership-org-toolbar {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 26px 32px;
+
+    border-bottom: 1px solid var(--leadership-border);
+
+}
+
+.leadership-org-toolbar h3 {
+
+    margin: 0 0 6px;
+
+    color: var(--leadership-navy);
+    font-size: 20px;
+
+}
+
+.leadership-org-toolbar p {
+
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+
+}
+
+.leadership-org-toolbar .btn {
+
+    flex-shrink: 0;
+
+}
+
+.leadership-org-scroll {
+
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+
+    padding: 40px 24px;
+
+    background: #F8FAFC;
+
+    scrollbar-width: thin;
+    scrollbar-color:
+        var(--leadership-platinum)
+        var(--leadership-light);
+
+}
+
+.leadership-org-chart {
+
+    min-width: 880px;
+    max-width: 1160px;
+
+    margin: 0 auto;
+
+}
+
+
+/* =========================================================
+   10. ORGANISATION CHART NODES
+   ========================================================= */
+
+.leadership-org-board,
+.leadership-org-ceo {
+
+    display: flex;
+    justify-content: center;
+
+}
+
+.leadership-org-node {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 170px;
+
+    padding: 20px 14px;
+
+    border: 1px solid var(--leadership-platinum);
+    border-radius: 12px;
+
+    background: var(--leadership-white);
+    color: var(--leadership-navy);
+
+    font-family: inherit;
+    text-align: center;
+
+    transition:
+        background var(--transition-normal),
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+
+}
+
+button.leadership-org-node {
+
+    cursor: pointer;
+
+}
+
+button.leadership-org-node:hover {
+
+    border-color: var(--leadership-blue);
+    background: #EDF3FB;
+
+    box-shadow:
+        0 5px 20px rgba(8, 28, 66, 0.10);
+
+}
+
+.leadership-org-node strong {
+
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+
+}
+
+.leadership-org-node > span:not(.leadership-org-initials) {
+
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.5;
+
+}
+
+.leadership-org-board-node {
+
+    width: 280px;
+    min-height: 110px;
+
+    background: var(--leadership-dark);
+    border-color: var(--leadership-dark);
+    color: var(--leadership-white);
+
+}
+
+.leadership-org-board-node strong {
+
+    font-size: 17px;
+
+}
+
+.leadership-org-board-node > span {
+
+    color: #DCE6F4 !important;
+
+}
+
+.leadership-org-ceo-node {
+
+    width: 300px;
+    min-height: 160px;
+
+    background: var(--leadership-navy);
+    border-color: var(--leadership-navy);
+    color: var(--leadership-white);
+
+}
+
+button.leadership-org-ceo-node:hover {
+
+    background: var(--leadership-blue);
+    border-color: var(--leadership-blue);
+
+}
+
+.leadership-org-ceo-node strong {
+
+    font-size: 16px;
+
+}
+
+.leadership-org-ceo-node > span:not(.leadership-org-initials) {
+
+    color: #DCE6F4;
+
+}
+
+.leadership-org-initials {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+
+    background: var(--leadership-light);
+    color: var(--leadership-navy);
+
+    font-family: var(--font-heading);
+    font-size: 17px;
+    font-weight: 800;
+
+}
+
+.leadership-org-ceo-node .leadership-org-initials {
+
+    width: 54px;
+    height: 54px;
+
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    color: var(--leadership-white);
+
+}
+
+
+/* =========================================================
+   11. ORGANISATION CHART CONNECTORS
+   ========================================================= */
+
+.leadership-org-connector {
+
+    width: 2px;
+    height: 30px;
+
+    margin: 0 auto;
+
+    background: #A6B6CB;
+
+}
+
+.leadership-org-executives {
+
+    position: relative;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+
+    padding-top: 30px;
+
+}
+
+.leadership-org-executives::before {
+
+    content: "";
+    position: absolute;
+
+    top: 0;
+
+    left: calc((100% - 60px) / 8);
+    right: calc((100% - 60px) / 8);
+
+    height: 2px;
+
+    background: #A6B6CB;
+
+}
+
+.leadership-org-branch {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+}
+
+.leadership-org-branch::before {
+
+    content: "";
+    position: absolute;
+
+    top: -30px;
+    left: 50%;
+
+    width: 2px;
+    height: 30px;
+
+    transform: translateX(-50%);
+
+    background: #A6B6CB;
+
+}
+
+.leadership-org-departments {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 8px;
+
+    margin: 24px 0 0;
+    padding: 16px 12px;
+
+    border: 1px solid var(--leadership-border);
+    border-radius: 10px;
+
+    background: var(--leadership-white);
+
+    list-style: none;
+
+}
+
+.leadership-org-departments::before {
+
+    content: "";
+    position: absolute;
+
+    top: -25px;
+    left: 50%;
+
+    width: 2px;
+    height: 24px;
+
+    transform: translateX(-50%);
+
+    background: #A6B6CB;
+
+}
+
+.leadership-org-departments li {
+
+    padding: 9px 8px;
+
+    border-radius: 5px;
+
+    background: var(--leadership-light);
+
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+
+}
+
+.leadership-org-note {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    margin: 0;
+    padding: 20px 28px;
+
+    border-top: 1px solid var(--leadership-border);
+
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.6;
+
+}
+
+.leadership-org-note .icon {
+
+    flex-shrink: 0;
+    margin-top: 2px;
+
+    color: var(--leadership-blue);
+
+}
+
+
+/* =========================================================
+   12. CORPORATE GOVERNANCE
+   ========================================================= */
+
+.leadership-governance-grid {
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+
+}
+
+.leadership-governance-card {
+
+    padding: 32px;
+
+    background: var(--leadership-white);
+    border: 1px solid var(--leadership-border);
+    border-radius: var(--leadership-radius);
+
+    transition:
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+
+}
+
+.leadership-governance-card:hover {
+
+    border-color: var(--leadership-platinum);
+    box-shadow: var(--leadership-shadow);
+
+}
+
+.leadership-governance-icon {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 62px;
+    height: 62px;
+
+    margin-bottom: 24px;
+
+    background: var(--leadership-light);
+    border-radius: 14px;
+
+    color: var(--leadership-blue);
+
+}
+
+.leadership-governance-card h3 {
+
+    margin-bottom: 14px;
+
+    color: var(--leadership-navy);
+    font-size: 22px;
+
+}
+
+.leadership-governance-card p {
+
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.75;
+
+}
+
+.leadership-governance-card ul {
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin: 24px 0 0;
+    padding: 20px 0 0;
+
+    border-top: 1px solid var(--leadership-border);
+
+    list-style: none;
+
+}
+
+.leadership-governance-card li {
+
+    position: relative;
+
+    padding-left: 24px;
+
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+
+}
+
+.leadership-governance-card li::before {
+
+    content: "";
+    position: absolute;
+
+    top: 8px;
+    left: 3px;
+
+    width: 7px;
+    height: 7px;
+
+    background: var(--leadership-blue);
+    border-radius: 50%;
+
+}
+
+.leadership-governance-note {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+
+    margin-top: 32px;
+    padding: 24px;
+
+    border: 1px solid #D4E1F1;
+    border-radius: 12px;
+
+    background: var(--leadership-light);
+
+}
+
+.leadership-governance-note > .icon {
+
+    flex-shrink: 0;
+    color: var(--leadership-blue);
+
+}
+
+.leadership-governance-note h3 {
+
+    margin: 0 0 8px;
+
+    color: var(--leadership-navy);
+    font-size: 17px;
+
+}
+
+.leadership-governance-note p {
+
+    margin: 0;
+
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.75;
+
+}
+
+
+/* =========================================================
+   13. STRATEGIC PRIORITIES
+   ========================================================= */
+
+.leadership-priority-grid {
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 24px;
+
+}
+
+.leadership-priority-card {
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 30px 24px;
+
+    border: 1px solid var(--leadership-border);
+    border-top: 4px solid var(--leadership-blue);
+    border-radius: 12px;
+
+    background: var(--leadership-white);
+
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+
+}
+
+.leadership-priority-card:hover {
+
+    transform: translateY(-4px);
+    box-shadow: var(--leadership-shadow);
+
+}
+
+.leadership-priority-number {
+
+    display: block;
+
+    margin-bottom: 20px;
+
+    color: var(--leadership-blue);
+
+    font-family: var(--font-heading);
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1;
+
+}
+
+.leadership-priority-card h3 {
+
+    margin-bottom: 14px;
+
+    color: var(--leadership-navy);
+    font-size: 20px;
+    line-height: 1.4;
+
+}
+
+.leadership-priority-card p {
+
+    flex: 1;
+
+    margin-bottom: 24px;
+
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.75;
+
+}
+
+.leadership-priority-card .text-link {
+
+    font-size: 14px;
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   14. EXECUTIVE PROFILE DIALOG
+   ========================================================= */
+
+.leadership-profile-dialog {
+
+    position: fixed;
+
+    inset: 0;
+
+    width: min(680px, calc(100% - 32px));
+    max-width: 680px;
+
+    max-height: calc(100vh - 48px);
+    max-height: calc(100dvh - 48px);
+
+    margin: auto;
+    padding: 0;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    border: 0;
+    border-radius: 20px;
+
+    background: var(--leadership-white);
+    color: var(--text-primary);
+
+    box-shadow:
+        0 24px 80px rgba(0, 0, 0, 0.30);
+
+    overscroll-behavior: contain;
+
+}
+
+.leadership-profile-dialog:not([open]) {
+
+    display: none;
+
+}
+
+.leadership-profile-dialog[open] {
+
+    animation: leadership-dialog-enter 220ms ease;
+
+}
+
+.leadership-profile-dialog::backdrop {
+
+    background: rgba(8, 28, 66, 0.72);
+    backdrop-filter: blur(4px);
+
+}
+
+@keyframes leadership-dialog-enter {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0) scale(1);
+
+    }
+
+}
+
+body.leadership-dialog-open {
+
+    overflow: hidden;
+
+}
+
+
+/* =========================================================
+   15. DIALOG HEADER
+   ========================================================= */
+
+.leadership-dialog-header {
+
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 18px;
+
+    min-height: 210px;
+    padding: 32px 24px;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #081C42,
+        #102D65,
+        #2459A6
+    );
+
+    color: var(--leadership-white);
+
+}
+
+.leadership-dialog-header::before {
+
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    top: -150px;
+    right: -70px;
+
+    width: 320px;
+    height: 320px;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 30px rgba(255, 255, 255, 0.035),
+        0 0 0 60px rgba(255, 255, 255, 0.025);
+
+}
+
+.leadership-dialog-avatar {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100px;
+    height: 100px;
+
+    border: 1px solid var(--leadership-platinum);
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    box-shadow:
+        0 0 0 8px rgba(255, 255, 255, 0.04);
+
+    font-family: var(--font-heading);
+    font-size: 36px;
+    font-weight: 700;
+
+}
+
+.leadership-dialog-label {
+
+    color: #DCE6F4;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+
+}
+
+.leadership-dialog-close {
+
+    position: absolute;
+
+    top: 16px;
+    right: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    padding: 0;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.10);
+    color: var(--leadership-white);
+
+    cursor: pointer;
+
+    transition: background var(--transition-fast);
+
+}
+
+.leadership-dialog-close:hover {
+
+    background: rgba(255, 255, 255, 0.25);
+
+}
+
+
+/* =========================================================
+   16. DIALOG CONTENT
+   ========================================================= */
+
+.leadership-dialog-body {
+
+    padding: 32px;
+
+}
+
+.leadership-dialog-body h2 {
+
+    margin: 10px 0 8px;
+
+    color: var(--leadership-navy);
+    font-size: clamp(23px, 3vw, 30px);
+    line-height: 1.35;
+
+}
+
+.leadership-dialog-position {
+
+    margin-bottom: 24px;
+
+    color: var(--leadership-blue);
+
+    font-size: 15px;
+    font-weight: 700;
+
+}
+
+#leadership-dialog-biography {
+
+    margin-bottom: 26px;
+
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+
+}
+
+.leadership-dialog-section {
+
+    margin-top: 24px;
+    padding-top: 24px;
+
+    border-top: 1px solid var(--leadership-border);
+
+}
+
+.leadership-dialog-section h3 {
+
+    margin-bottom: 16px;
+
+    color: var(--leadership-navy);
+    font-size: 18px;
+
+}
+
+.leadership-dialog-section ul {
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+
+}
+
+.leadership-dialog-section li {
+
+    position: relative;
+
+    padding-left: 24px;
+
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.7;
+
+}
+
+.leadership-dialog-section li::before {
+
+    content: "";
+    position: absolute;
+
+    top: 6px;
+    left: 3px;
+
+    width: 7px;
+    height: 11px;
+
+    border-right: 2px solid var(--leadership-blue);
+    border-bottom: 2px solid var(--leadership-blue);
+
+    transform: rotate(45deg);
+
+}
+
+.leadership-dialog-disclaimer {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    margin-top: 28px;
+    padding: 16px;
+
+    border: 1px solid var(--leadership-border);
+    border-radius: 8px;
+
+    background: var(--leadership-light);
+
+}
+
+.leadership-dialog-disclaimer .icon {
+
+    flex-shrink: 0;
+    margin-top: 2px;
+
+    color: var(--leadership-blue);
+
+}
+
+.leadership-dialog-disclaimer p {
+
+    margin: 0;
+
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+
+}
+
+
+/* =========================================================
+   17. DIALOG NAVIGATION
+   ========================================================= */
+
+.leadership-dialog-actions {
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+
+    gap: 16px;
+
+    margin-top: 28px;
+
+}
+
+.leadership-dialog-actions .btn {
+
+    min-height: 44px;
+    padding: 10px 14px;
+
+    font-size: 13px;
+    white-space: normal;
+    text-align: center;
+
+}
+
+#leadership-profile-position {
+
+    color: var(--text-muted);
+
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+
+}
+
+.leadership-dialog-actions .btn:disabled {
+
+    opacity: 0.45;
+    cursor: not-allowed;
+
+}
+
+
+/* =========================================================
+   18. KEYBOARD ACCESSIBILITY
+   ========================================================= */
+
+.leadership-profile-button:focus-visible,
+.leadership-reset-button:focus-visible,
+.leadership-org-node:focus-visible,
+.leadership-org-scroll:focus-visible {
+
+    outline: 3px solid var(--leadership-blue);
+    outline-offset: 4px;
+
+}
+
+.leadership-dialog-close:focus-visible,
+.leadership-org-ceo-node:focus-visible {
+
+    outline: 3px solid var(--leadership-platinum);
+    outline-offset: 4px;
+
+}
+
+.leadership-card:focus-within {
+
+    border-color: var(--leadership-blue);
+
+}
+
+
+/* =========================================================
+   19. TABLET AND SMALL DESKTOP
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .leadership-principles-grid,
+    .leadership-priority-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+    .leadership-ceo-content {
+
+        padding: 36px;
+
+    }
+
+    .leadership-ceo-avatar {
+
+        width: 180px;
+        height: 180px;
+
+        font-size: 64px;
+
+    }
+
+    .leadership-card-content {
+
+        padding: 22px;
+
+    }
+
+    .leadership-card-content h3 {
+
+        font-size: 19px;
+
+    }
+
+}
+
+@media (max-width: 1024px) {
+
+    .leadership-hero {
+
+        min-height: 480px;
+
+    }
+
+    .leadership-team-grid {
+
+        gap: 24px;
+
+    }
+
+    .leadership-card {
+
+        flex-basis: calc((100% - 24px) / 2);
+
+    }
+
+    .leadership-card-content h3 {
+
+        min-height: 52px;
+
+    }
+
+    .leadership-ceo-feature {
+
+        grid-template-columns: 0.85fr 1.15fr;
+
+    }
+
+    .leadership-ceo-visual {
+
+        min-height: 460px;
+
+    }
+
+    .leadership-ceo-quote p {
+
+        font-size: 18px;
+
+    }
+
+}
+
+
+/* =========================================================
+   20. MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .leadership-hero {
+
+        min-height: 460px;
+
+    }
+
+    .leadership-hero h1 {
+
+        font-size: clamp(30px, 7vw, 44px);
+
+    }
+
+    .leadership-hero .corporate-hero-overlay {
+
+        background: linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.94),
+            rgba(8, 28, 66, 0.68)
+        );
+
+    }
+
+    .leadership-principles-grid,
+    .leadership-priority-grid,
+    .leadership-governance-grid {
+
+        gap: 16px;
+
+    }
+
+    .leadership-principle {
+
+        padding: 24px 16px;
+
+    }
+
+    .leadership-principle-icon {
+
+        width: 56px;
+        height: 56px;
+
+        margin-bottom: 16px;
+
+    }
+
+    .leadership-principle h3 {
+
+        font-size: 17px;
+
+    }
+
+    .leadership-principle p {
+
+        font-size: 13px;
+
+    }
+
+    .leadership-ceo-feature {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .leadership-ceo-visual {
+
+        min-height: 350px;
+
+        padding: 80px 24px 56px;
+
+    }
+
+    .leadership-ceo-logo {
+
+        top: 24px;
+        left: 24px;
+
+        width: 145px;
+
+    }
+
+    .leadership-ceo-avatar {
+
+        width: 160px;
+        height: 160px;
+
+        margin-bottom: 24px;
+
+        font-size: 56px;
+
+    }
+
+    .leadership-ceo-content {
+
+        padding: 28px;
+
+    }
+
+    .leadership-ceo-quote {
+
+        padding-left: 18px;
+
+    }
+
+    .leadership-ceo-quote p {
+
+        font-size: 17px;
+
+    }
+
+    .leadership-filter-panel {
+
+        gap: 18px;
+
+        padding: 18px;
+
+    }
+
+    .leadership-search {
+
+        max-width: none;
+
+    }
+
+    .leadership-filter-panel .corporate-filter-group {
+
+        gap: 8px;
+
+    }
+
+    .leadership-filter-panel .corporate-filter {
+
+        font-size: 12px;
+
+    }
+
+    .leadership-team-grid {
+
+        gap: 18px;
+
+    }
+
+    .leadership-card {
+
+        flex-basis: calc((100% - 18px) / 2);
+
+    }
+
+    .leadership-card-visual {
+
+        min-height: 200px;
+
+        padding: 44px 12px 20px;
+
+    }
+
+    .leadership-avatar {
+
+        width: 90px;
+        height: 90px;
+
+        font-size: 32px;
+
+    }
+
+    .leadership-card-content {
+
+        padding: 20px;
+
+    }
+
+    .leadership-card-content h3 {
+
+        min-height: 0;
+        font-size: 18px;
+
+    }
+
+    .leadership-position {
+
+        min-height: 0;
+        font-size: 13px;
+
+    }
+
+    .leadership-description {
+
+        font-size: 14px;
+
+    }
+
+    .leadership-department-label {
+
+        font-size: 10px;
+
+    }
+
+    .leadership-org-toolbar {
+
+        align-items: flex-start;
+        flex-direction: column;
+
+        padding: 22px;
+
+    }
+
+    .leadership-org-toolbar h3 {
+
+        font-size: 18px;
+
+    }
+
+    .leadership-org-scroll {
+
+        padding: 28px 18px;
+
+    }
+
+    .leadership-org-note {
+
+        padding: 18px;
+
+        font-size: 12px;
+
+    }
+
+    .leadership-governance-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .leadership-governance-card {
+
+        padding: 24px;
+
+    }
+
+    .leadership-governance-card h3 {
+
+        font-size: 20px;
+
+    }
+
+    .leadership-priority-card {
+
+        padding: 24px 18px;
+
+    }
+
+    .leadership-priority-card h3 {
+
+        font-size: 18px;
+
+    }
+
+    .leadership-priority-number {
+
+        font-size: 34px;
+
+    }
+
+    .leadership-dialog-body {
+
+        padding: 24px;
+
+    }
+
+}
+
+
+/* =========================================================
+   21. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .leadership-principles-grid,
+    .leadership-priority-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .leadership-card {
+
+        flex-basis: 100%;
+
+    }
+
+    .leadership-card-visual {
+
+        min-height: 220px;
+
+    }
+
+    .leadership-avatar {
+
+        width: 108px;
+        height: 108px;
+
+        font-size: 38px;
+
+    }
+
+    .leadership-card-content {
+
+        padding: 24px;
+
+    }
+
+    .leadership-card-content h3 {
+
+        font-size: 21px;
+
+    }
+
+    .leadership-position {
+
+        font-size: 14px;
+
+    }
+
+    .leadership-ceo-content {
+
+        padding: 24px;
+
+    }
+
+    .leadership-ceo-content h2 {
+
+        font-size: 28px;
+
+    }
+
+    .leadership-ceo-content .btn {
+
+        width: 100%;
+
+    }
+
+    .leadership-ceo-identity strong {
+
+        font-size: 17px;
+
+    }
+
+    .leadership-results-toolbar {
+
+        gap: 8px;
+
+    }
+
+    .leadership-results-toolbar p,
+    .leadership-reset-button {
+
+        font-size: 12px;
+
+    }
+
+    .leadership-governance-note {
+
+        padding: 18px;
+
+        gap: 12px;
+
+    }
+
+    .leadership-governance-note > .icon {
+
+        width: 24px;
+        height: 24px;
+
+    }
+
+    .leadership-profile-dialog {
+
+        width: calc(100% - 24px);
+
+        max-height: calc(100vh - 24px);
+        max-height: calc(100dvh - 24px);
+
+        border-radius: 14px;
+
+    }
+
+    .leadership-dialog-header {
+
+        min-height: 180px;
+
+        padding: 24px;
+
+    }
+
+    .leadership-dialog-avatar {
+
+        width: 86px;
+        height: 86px;
+
+        font-size: 30px;
+
+    }
+
+    .leadership-dialog-body {
+
+        padding: 20px;
+
+    }
+
+    .leadership-dialog-actions {
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 12px;
+
+    }
+
+    #leadership-profile-position {
+
+        grid-column: 1 / -1;
+        grid-row: 1;
+
+        text-align: center;
+
+    }
+
+    #leadership-previous-profile {
+
+        grid-column: 1;
+        grid-row: 2;
+
+    }
+
+    #leadership-next-profile {
+
+        grid-column: 2;
+        grid-row: 2;
+
+    }
+
+}
+
+
+/* =========================================================
+   22. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .leadership-principle,
+    .leadership-card,
+    .leadership-avatar,
+    .leadership-profile-button .icon,
+    .leadership-org-node,
+    .leadership-governance-card,
+    .leadership-priority-card,
+    .leadership-dialog-close {
+
+        transition: none !important;
+
+    }
+
+    .leadership-principle:hover,
+    .leadership-card:hover,
+    .leadership-card:hover .leadership-avatar,
+    .leadership-profile-button:hover .icon,
+    .leadership-priority-card:hover {
+
+        transform: none;
+
+    }
+
+    .leadership-profile-dialog[open] {
+
+        animation: none;
+
+    }
+
+}
+
+
+/* =========================================================
+   23. PRINT ORGANISATION CHART
+   ========================================================= */
+
+@media print {
+
+    body[data-corporate="leadership"] {
+
+        background: #FFFFFF !important;
+        color: #000000 !important;
+
+    }
+
+    .leadership-profile-dialog,
+    .leadership-filter-panel,
+    .leadership-results-toolbar,
+    .leadership-profile-button,
+    .leadership-org-toolbar .btn,
+    .leadership-ceo-content .btn {
+
+        display: none !important;
+
+    }
+
+    .leadership-card,
+    .leadership-principle,
+    .leadership-governance-card,
+    .leadership-priority-card,
+    .leadership-org-panel {
+
+        box-shadow: none !important;
+
+        break-inside: avoid;
+
+    }
+
+    .leadership-org-scroll {
+
+        overflow: visible !important;
+
+        padding: 12px 0;
+
+        background: #FFFFFF !important;
+
+    }
+
+    .leadership-org-chart {
+
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+
+    }
+
+    .leadership-org-executives {
+
+        grid-template-columns:
+            repeat(4, minmax(0, 1fr));
+
+        gap: 10px;
+
+    }
+
+    .leadership-org-executives::before {
+
+        left: calc((100% - 30px) / 8);
+        right: calc((100% - 30px) / 8);
+
+    }
+
+    .leadership-org-node {
+
+        min-height: 120px;
+
+        padding: 12px 6px;
+
+        border: 1px solid #A6B6CB;
+
+        background: #FFFFFF !important;
+        color: #102D65 !important;
+
+    }
+
+    .leadership-org-node strong {
+
+        font-size: 11px;
+
+    }
+
+    .leadership-org-node > span:not(.leadership-org-initials) {
+
+        color: #526174 !important;
+
+        font-size: 10px;
+
+    }
+
+    .leadership-org-initials {
+
+        width: 36px;
+        height: 36px;
+
+        background: #F1F5FA !important;
+        color: #102D65 !important;
+
+        font-size: 14px;
+
+    }
+
+    .leadership-org-departments {
+
+        padding: 8px 5px;
+
+    }
+
+    .leadership-org-departments li {
+
+        padding: 6px 4px;
+
+        font-size: 10px;
+
+    }
+
+    .leadership-org-board-node {
+
+        min-height: 80px;
+
+    }
+
+    .leadership-org-ceo-node {
+
+        min-height: 110px;
+
+    }
+
+    .leadership-org-panel {
+
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+
+    }
+
+
+    /* Print chart only mode */
+
+    body.leadership-print-chart #site-header,
+    body.leadership-print-chart #site-footer,
+    body.leadership-print-chart .skip-link,
+    body.leadership-print-chart main > :not(#organisation-structure) {
+
+        display: none !important;
+
+    }
+
+    body.leadership-print-chart #organisation-structure {
+
+        display: block !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        background: #FFFFFF !important;
+
+    }
+
+    body.leadership-print-chart #organisation-structure > .container {
+
+        width: 100%;
+        max-width: none;
+
+        margin: 0;
+        padding: 0;
+
+    }
+
+    body.leadership-print-chart .section-heading {
+
+        margin-bottom: 20px;
+
+    }
+
+    body.leadership-print-chart .section-heading h2 {
+
+        font-size: 24px;
+
+    }
+
+    body.leadership-print-chart .section-heading p {
+
+        font-size: 12px;
+
+    }
+
+    body.leadership-print-chart .leadership-org-toolbar {
+
+        padding: 12px;
+
+    }
+
+    body.leadership-print-chart .leadership-org-toolbar p {
+
+        display: none;
+
+    }
+
+    body.leadership-print-chart .leadership-org-note {
+
+        padding: 12px;
+
+        font-size: 10px;
+
+    }
+
+}

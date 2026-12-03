@@ -1,0 +1,2968 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Online Check-in Stylesheet
+   ================================================== */
+
+
+/* 01. PAGE HERO
+   ================================================== */
+
+.checkin-hero {
+    position: relative;
+    padding: 32px 0 110px;
+    color: var(--white);
+    background: linear-gradient(
+        120deg,
+        var(--navy-dark),
+        var(--royal-navy) 60%,
+        var(--royal-blue)
+    );
+}
+
+.checkin-hero .breadcrumb {
+    margin-bottom: 36px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.checkin-hero .breadcrumb a {
+    color: var(--white);
+}
+
+.checkin-hero-content {
+    max-width: 760px;
+}
+
+.checkin-hero-content .eyebrow {
+    color: var(--platinum);
+}
+
+.checkin-hero-content h1 {
+    margin: 12px 0 20px;
+    color: var(--white);
+}
+
+.checkin-hero-content > p {
+    max-width: 650px;
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.checkin-hero-availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 24px;
+    padding: 12px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.08);
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+
+/* 02. BOOKING RETRIEVAL
+   ================================================== */
+
+.checkin-retrieval-section {
+    position: relative;
+    z-index: 2;
+    margin-top: -56px;
+    padding-bottom: 40px;
+}
+
+.checkin-retrieval-card {
+    padding: 36px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    background: var(--white);
+    box-shadow: var(--shadow-lg);
+}
+
+.checkin-retrieval-heading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+.checkin-retrieval-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 76px;
+    height: 76px;
+    color: var(--royal-blue);
+    background: var(--ice-blue);
+    border-radius: var(--radius-lg);
+}
+
+.checkin-retrieval-heading h2 {
+    margin-bottom: 6px;
+    font-size: 1.65rem;
+}
+
+.checkin-retrieval-heading p {
+    margin: 0;
+    color: var(--text-secondary);
+}
+
+.checkin-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 200px;
+    align-items: start;
+    gap: 24px;
+}
+
+.checkin-input-wrap {
+    position: relative;
+}
+
+.checkin-input-wrap > .icon {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    z-index: 1;
+    transform: translateY(-50%);
+    color: var(--royal-blue);
+    pointer-events: none;
+}
+
+.checkin-input-wrap .form-control {
+    width: 100%;
+    height: 60px;
+    padding-left: 50px;
+    padding-right: 16px;
+}
+
+#checkin-reference-input {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+#checkin-reference-input::placeholder {
+    letter-spacing: normal;
+    font-weight: 400;
+}
+
+.checkin-submit-group {
+    padding-top: 30px;
+}
+
+.checkin-submit-group .btn {
+    width: 100%;
+    min-height: 60px;
+    justify-content: center;
+}
+
+.checkin-retrieval-card .form-hint {
+    display: block;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+.checkin-page .form-control[aria-invalid="true"],
+.checkin-page .form-control.is-invalid {
+    border-color: var(--error);
+    box-shadow: 0 0 0 3px rgba(180, 35, 24, 0.08);
+}
+
+#checkin-retrieval-error {
+    margin-top: 24px;
+}
+
+#checkin-retrieval-error p {
+    margin: 0;
+}
+
+.checkin-retrieval-card .manage-reference-help {
+    margin-top: 24px;
+}
+
+.checkin-storage-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    max-width: 1050px;
+    margin: 24px auto 0;
+    padding: 16px 20px;
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.checkin-storage-notice > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.checkin-storage-notice p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+.checkin-state-section {
+    padding: 64px 0;
+}
+
+
+/* 03. BOOKING OVERVIEW
+   ================================================== */
+
+.checkin-overview-section {
+    padding: 32px 0 0;
+    background: var(--background-light);
+}
+
+.checkin-overview-banner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    align-items: center;
+    gap: 32px;
+    padding: 36px;
+    border-radius: var(--radius-xl);
+    color: var(--white);
+    background: linear-gradient(
+        120deg,
+        var(--navy-dark),
+        var(--royal-navy),
+        var(--royal-blue)
+    );
+}
+
+.checkin-overview-content .eyebrow {
+    color: var(--platinum);
+}
+
+.checkin-overview-content h2 {
+    margin: 10px 0 16px;
+    color: var(--white);
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.checkin-journey-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.95rem;
+}
+
+.checkin-status-badge {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 20px;
+    padding: 7px 14px;
+    border-radius: var(--radius-full);
+    background: #E7F6EE;
+    color: var(--success);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.checkin-status-badge[data-status="cancelled"],
+.checkin-status-badge.is-cancelled {
+    color: var(--error);
+    background: #FEECEB;
+}
+
+.checkin-status-badge[data-status="completed"] {
+    color: var(--text-secondary);
+    background: var(--ice-blue);
+}
+
+.checkin-reference-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 24px;
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    color: var(--text-primary);
+    text-align: center;
+}
+
+.checkin-reference-card > span {
+    color: var(--text-muted);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.checkin-reference-card > strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    letter-spacing: 5px;
+    line-height: 1.3;
+}
+
+.checkin-reference-card .btn {
+    width: 100%;
+}
+
+.checkin-overview-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px 0;
+}
+
+.checkin-notice-section {
+    padding: 0 0 20px;
+    background: var(--background-light);
+}
+
+.checkin-notice-section .alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.checkin-notice-section .alert > .icon {
+    flex-shrink: 0;
+}
+
+.checkin-notice-section .alert strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.checkin-notice-section .alert p {
+    margin: 0;
+}
+
+
+/* 04. CHECK-IN PROGRESS
+   ================================================== */
+
+.checkin-progress-section {
+    padding: 28px 0;
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+    background: var(--white);
+}
+
+.checkin-progress {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+.checkin-progress-step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 0 8px;
+    color: var(--text-muted);
+    text-align: center;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.checkin-progress-step:not(:last-child)::after {
+    position: absolute;
+    top: 21px;
+    left: calc(50% + 28px);
+    width: calc(100% - 56px);
+    height: 2px;
+    background: var(--border-light);
+    content: "";
+}
+
+.checkin-progress-number {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 2px solid var(--border-light);
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--text-muted);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.checkin-progress-step.is-current {
+    color: var(--royal-navy);
+}
+
+.checkin-progress-step.is-current .checkin-progress-number {
+    border-color: var(--royal-blue);
+    background: var(--royal-blue);
+    color: var(--white);
+    box-shadow: 0 0 0 5px var(--ice-blue);
+}
+
+.checkin-progress-step.is-complete {
+    color: var(--success);
+}
+
+.checkin-progress-step.is-complete .checkin-progress-number {
+    border-color: var(--success);
+    background: var(--success);
+    color: var(--white);
+}
+
+.checkin-progress-step.is-complete::after {
+    background: var(--success);
+}
+
+
+/* 05. MAIN CHECK-IN WORKSPACE
+   ================================================== */
+
+.checkin-workspace {
+    padding: 48px 0 80px;
+    background: var(--background-light);
+}
+
+.checkin-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    align-items: start;
+    gap: 32px;
+}
+
+.checkin-content {
+    min-width: 0;
+}
+
+.checkin-panel {
+    min-width: 0;
+    scroll-margin-top: 150px;
+}
+
+.checkin-panel-heading {
+    margin-bottom: 28px;
+}
+
+.checkin-panel-heading h2 {
+    margin: 8px 0 12px;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+.checkin-panel-heading p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.checkin-panel-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.checkin-panel-actions .btn {
+    min-width: 150px;
+}
+
+.checkin-panel-actions .btn-outline:first-child {
+    margin-right: auto;
+}
+
+.checkin-empty-state {
+    padding: 48px 24px;
+    border: 1px dashed var(--platinum);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    text-align: center;
+}
+
+.checkin-empty-state > .icon {
+    margin: 0 auto 16px;
+    color: var(--royal-blue);
+}
+
+.checkin-empty-state h3 {
+    margin-bottom: 10px;
+}
+
+.checkin-empty-state p {
+    max-width: 420px;
+    margin: 0 auto 16px;
+    color: var(--text-secondary);
+}
+
+
+/* 06. FLIGHT SELECTION CARDS
+   ================================================== */
+
+.checkin-flight-list {
+    display: grid;
+    gap: 20px;
+}
+
+.checkin-flight-card {
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    transition:
+        border-color var(--transition-fast),
+        box-shadow var(--transition-fast);
+}
+
+.checkin-flight-card.is-selected,
+.checkin-flight-card:has(
+    [data-action="select-flight"][aria-pressed="true"]
+) {
+    border-color: var(--royal-blue);
+    box-shadow: 0 0 0 2px rgba(36, 89, 166, 0.15);
+}
+
+.checkin-flight-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 24px 24px 18px;
+}
+
+.checkin-flight-card-header h3 {
+    margin: 6px 0;
+    color: var(--royal-navy);
+    font-size: 1.35rem;
+}
+
+.checkin-flight-card-header p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.checkin-flight-status,
+.checkin-passenger-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.checkin-flight-status[data-status="open"],
+.checkin-flight-status[data-status="eligible"],
+.checkin-flight-status[data-status="checked-in"],
+.checkin-flight-status.is-open,
+.checkin-flight-status.is-checked-in,
+.checkin-passenger-status[data-status="checked-in"],
+.checkin-passenger-status.is-checked-in {
+    background: #E7F6EE;
+    color: var(--success);
+}
+
+.checkin-flight-status[data-status="upcoming"],
+.checkin-flight-status[data-status="not-open"],
+.checkin-flight-status[data-status="not-yet-open"],
+.checkin-flight-status.is-upcoming {
+    background: #FFF4D9;
+    color: var(--warning);
+}
+
+.checkin-flight-status[data-status="closed"],
+.checkin-flight-status[data-status="departed"],
+.checkin-flight-status[data-status="cancelled"],
+.checkin-flight-status.is-closed,
+.checkin-flight-status.is-cancelled,
+.checkin-passenger-status[data-status="unavailable"] {
+    background: #FEECEB;
+    color: var(--error);
+}
+
+.checkin-flight-route {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(80px, 1fr)
+                           minmax(0, 1fr);
+    align-items: center;
+    gap: 20px;
+    padding: 16px 24px 28px;
+}
+
+.checkin-flight-point {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.checkin-flight-point:last-child {
+    text-align: right;
+}
+
+.checkin-flight-point > strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: clamp(1.6rem, 3vw, 2.3rem);
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.checkin-airport-code {
+    color: var(--text-primary);
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.checkin-flight-point > span:not(.checkin-airport-code) {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    overflow-wrap: anywhere;
+}
+
+.checkin-flight-point small {
+    color: var(--text-muted);
+    font-size: 0.75rem;
+}
+
+.checkin-flight-path {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.checkin-flight-path-line {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.checkin-flight-path-line > span {
+    flex: 1;
+    height: 1px;
+    background: var(--platinum);
+}
+
+.checkin-flight-path-line .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.checkin-flight-path small {
+    color: var(--text-muted);
+}
+
+.checkin-flight-window {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 0 24px 20px;
+    padding: 16px;
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+}
+
+.checkin-flight-window > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.checkin-flight-window strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--royal-navy);
+    font-size: 0.875rem;
+}
+
+.checkin-flight-window p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.checkin-flight-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 18px 24px;
+    border-top: 1px solid var(--border-light);
+    background: var(--background-light);
+}
+
+.checkin-flight-card-footer > span {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.checkin-flight-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.checkin-flight-card-actions .btn {
+    min-width: 125px;
+}
+
+.checkin-flight-card-actions
+[data-action="select-flight"][aria-pressed="true"] {
+    background: var(--success);
+    border-color: var(--success);
+    color: var(--white);
+}
+
+
+/* 07. SELECTED FLIGHT SUMMARY
+   ================================================== */
+
+.checkin-selected-flight {
+    margin-bottom: 24px;
+}
+
+.checkin-selected-flight-card {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 20px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--ice-blue);
+}
+
+.checkin-selected-flight-card > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.checkin-selected-flight-card > div {
+    flex: 1;
+    min-width: 150px;
+}
+
+.checkin-selected-flight-card strong {
+    color: var(--royal-navy);
+    font-size: 1rem;
+}
+
+.checkin-selected-flight-card p {
+    margin: 4px 0 0;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+.checkin-selected-flight-card > span {
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    background: var(--white);
+    color: var(--royal-navy);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+
+/* 08. PASSENGER SELECTION
+   ================================================== */
+
+.checkin-passenger-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding: 14px 18px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--white);
+}
+
+.checkin-passenger-toolbar .passenger-checkbox {
+    margin: 0;
+}
+
+#checkin-selection-count {
+    color: var(--royal-blue);
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.checkin-passenger-list {
+    display: grid;
+    gap: 16px;
+}
+
+.checkin-passenger-card {
+    display: grid;
+    grid-template-columns: 22px 52px minmax(0, 1fr)
+                           90px auto;
+    align-items: center;
+    gap: 16px;
+    padding: 22px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    cursor: pointer;
+    transition:
+        border-color var(--transition-fast),
+        background var(--transition-fast);
+}
+
+.checkin-passenger-card:hover {
+    border-color: var(--royal-blue);
+}
+
+.checkin-passenger-card.is-selected,
+.checkin-passenger-card:has(
+    .checkin-passenger-checkbox:checked
+) {
+    border-color: var(--royal-blue);
+    background: #F4F8FF;
+    box-shadow: 0 0 0 1px var(--royal-blue);
+}
+
+.checkin-passenger-card:has(
+    .checkin-passenger-checkbox:disabled
+) {
+    cursor: default;
+    background: var(--background-light);
+    box-shadow: none;
+    border-color: var(--border-light);
+}
+
+.checkin-page input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    accent-color: var(--royal-blue);
+    cursor: pointer;
+}
+
+.checkin-page input[type="checkbox"]:disabled {
+    cursor: not-allowed;
+}
+
+.checkin-passenger-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+.checkin-passenger-information {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.checkin-passenger-information .eyebrow {
+    font-size: 0.65rem;
+}
+
+.checkin-passenger-information > strong {
+    color: var(--royal-navy);
+    font-size: 1rem;
+    overflow-wrap: anywhere;
+}
+
+.checkin-passenger-information > span:not(.eyebrow),
+.checkin-passenger-information > small {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    overflow-wrap: anywhere;
+}
+
+.checkin-passenger-seat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 10px;
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+    text-align: center;
+}
+
+.checkin-passenger-seat > span {
+    color: var(--text-muted);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.checkin-passenger-seat > strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    line-height: 1.2;
+}
+
+.checkin-passenger-seat > small {
+    color: var(--text-secondary);
+    font-size: 0.7rem;
+}
+
+.checkin-information-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 24px;
+    padding: 16px 18px;
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.checkin-information-note > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.checkin-information-note strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--royal-navy);
+}
+
+.checkin-information-note p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+#checkin-passenger-error,
+#checkin-declaration-error {
+    margin-top: 20px;
+}
+
+
+/* 09. TRAVEL DECLARATION
+   ================================================== */
+
+.checkin-declaration-summary {
+    margin-bottom: 24px;
+}
+
+.checkin-declaration-card,
+.checkin-safety-card,
+.checkin-document-card,
+.checkin-acknowledgements {
+    padding: 28px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.checkin-declaration-card h3 {
+    margin-bottom: 20px;
+}
+
+.checkin-declaration-card dl {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 0 0 24px;
+}
+
+.checkin-declaration-card dt {
+    margin-bottom: 5px;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.checkin-declaration-card dd {
+    margin: 0;
+    color: var(--royal-navy);
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.checkin-declaration-card h4 {
+    margin-bottom: 12px;
+}
+
+.checkin-declaration-card ul {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding-left: 20px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.checkin-safety-card,
+.checkin-document-card {
+    margin-bottom: 24px;
+}
+
+.checkin-safety-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.checkin-safety-heading > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.checkin-safety-heading h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.checkin-safety-card > p,
+.checkin-document-card > p {
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.checkin-restricted-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.checkin-restricted-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 18px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--background-light);
+}
+
+.checkin-restricted-item > .icon {
+    color: var(--warning);
+}
+
+.checkin-restricted-item > strong {
+    color: var(--text-primary);
+    font-size: 0.875rem;
+}
+
+.checkin-restricted-item > span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.checkin-acknowledgements {
+    display: grid;
+    gap: 16px;
+}
+
+.checkin-acknowledgements h3 {
+    margin-bottom: 4px;
+}
+
+.checkin-acknowledgement {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 18px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition:
+        border-color var(--transition-fast),
+        background var(--transition-fast);
+}
+
+.checkin-acknowledgement input {
+    margin-top: 2px;
+}
+
+.checkin-acknowledgement > span {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.7;
+}
+
+.checkin-acknowledgement strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--text-primary);
+}
+
+.checkin-acknowledgement:has(input:checked) {
+    border-color: var(--royal-blue);
+    background: var(--ice-blue);
+}
+
+.checkin-acknowledgement:has(
+    input[aria-invalid="true"]
+) {
+    border-color: var(--error);
+    background: #FFF6F5;
+}
+
+
+/* 10. CHECK-IN SIDEBAR
+   ================================================== */
+
+.checkin-sidebar {
+    position: sticky;
+    top: 150px;
+    display: grid;
+    gap: 24px;
+    min-width: 0;
+}
+
+.checkin-sidebar .passenger-summary-card {
+    overflow: hidden;
+}
+
+.checkin-sidebar-route {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 32px
+                           minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.checkin-sidebar-route > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.checkin-sidebar-route > div:last-child {
+    text-align: right;
+}
+
+.checkin-sidebar-route strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.checkin-sidebar-route span {
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    overflow-wrap: anywhere;
+}
+
+.checkin-sidebar-route > .icon {
+    color: var(--royal-blue);
+}
+
+.checkin-sidebar-details {
+    display: grid;
+    gap: 16px;
+    margin: 24px 0 0;
+}
+
+.checkin-sidebar-details > div {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.checkin-sidebar-details dt {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.checkin-sidebar-details dd {
+    max-width: 58%;
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.checkin-timing-card {
+    padding: 24px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+}
+
+.checkin-timing-card > .icon {
+    margin-bottom: 12px;
+    color: var(--royal-blue);
+}
+
+.checkin-timing-card h3 {
+    margin-bottom: 18px;
+    font-size: 1.15rem;
+}
+
+.checkin-timing-card dl {
+    display: grid;
+    gap: 14px;
+    margin: 0;
+}
+
+.checkin-timing-card dl > div {
+    display: grid;
+    gap: 4px;
+}
+
+.checkin-timing-card dt {
+    color: var(--text-muted);
+    font-size: 0.75rem;
+}
+
+.checkin-timing-card dd {
+    margin: 0;
+    color: var(--royal-navy);
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.checkin-timing-card > p {
+    margin: 20px 0 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-light);
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    line-height: 1.7;
+}
+
+
+/* 11. CHECK-IN CONFIRMATION DIALOG
+   ================================================== */
+
+.checkin-dialog {
+    position: fixed;
+    inset: 0;
+    width: min(540px, calc(100% - 32px));
+    max-height: calc(100dvh - 40px);
+    margin: auto;
+    padding: 0;
+    overflow-y: auto;
+    border: 0;
+    border-radius: var(--radius-xl);
+    background: var(--white);
+    color: var(--text-primary);
+    box-shadow: var(--shadow-lg);
+}
+
+.checkin-dialog::backdrop {
+    background: rgba(8, 28, 66, 0.65);
+    backdrop-filter: blur(4px);
+}
+
+.checkin-dialog-content {
+    padding: 32px;
+}
+
+.checkin-dialog-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: #E7F6EE;
+    color: var(--success);
+}
+
+.checkin-dialog-content > h2 {
+    margin-bottom: 12px;
+    font-size: 1.6rem;
+    text-align: center;
+}
+
+.checkin-dialog-content > p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.checkin-dialog-summary {
+    margin-top: 24px;
+    padding: 20px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--background-light);
+}
+
+.checkin-dialog-summary dl {
+    display: grid;
+    gap: 14px;
+    margin: 0;
+}
+
+.checkin-dialog-summary dl > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.checkin-dialog-summary dt {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.checkin-dialog-summary dd {
+    margin: 0;
+    color: var(--royal-navy);
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-align: right;
+}
+
+.checkin-dialog-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+#checkin-dialog-error {
+    margin-top: 20px;
+}
+
+
+/* 12. SUCCESS AND BOARDING PASS SECTION
+   ================================================== */
+
+.checkin-success-heading {
+    padding: 20px 0 32px;
+    text-align: center;
+}
+
+.checkin-success-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+    background: #E7F6EE;
+    color: var(--success);
+    box-shadow: 0 0 0 8px rgba(22, 121, 74, 0.06);
+}
+
+.checkin-success-heading .eyebrow {
+    color: var(--success);
+}
+
+.checkin-success-heading h2 {
+    margin: 12px 0;
+    color: var(--royal-navy);
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.checkin-success-heading p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.checkin-boarding-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 28px;
+    padding: 16px 20px;
+    border: 1px solid #E9C5C2;
+    border-radius: var(--radius-md);
+    background: #FFF3F2;
+    color: var(--error);
+    font-size: 0.875rem;
+}
+
+.checkin-boarding-notice > .icon {
+    flex-shrink: 0;
+}
+
+.checkin-boarding-notice p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+.checkin-boarding-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.checkin-boarding-toolbar h3 {
+    margin: 0;
+}
+
+.checkin-boarding-pass-list {
+    display: grid;
+    gap: 28px;
+}
+
+
+/* 13. BOARDING PASS DESIGN
+   ================================================== */
+
+.checkin-boarding-pass {
+    overflow: hidden;
+    border: 1px solid var(--platinum);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.boarding-pass-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 24px;
+    background: linear-gradient(
+        120deg,
+        var(--navy-dark),
+        var(--royal-navy)
+    );
+    color: var(--white);
+}
+
+.boarding-pass-header img {
+    width: 180px;
+    height: auto;
+    max-width: 55%;
+}
+
+.boarding-pass-header > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+    text-align: right;
+}
+
+.boarding-pass-header span {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.boarding-pass-header strong {
+    color: var(--platinum);
+    font-size: 0.85rem;
+}
+
+.boarding-pass-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 200px;
+}
+
+.boarding-pass-main {
+    min-width: 0;
+    padding: 24px;
+}
+
+.boarding-pass-demo-label {
+    margin-bottom: 22px;
+    padding: 10px 12px;
+    border: 1px solid #E9C5C2;
+    border-radius: var(--radius-sm);
+    background: #FFF0EF;
+    color: var(--error);
+    text-align: center;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    line-height: 1.6;
+}
+
+.boarding-pass-passenger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.boarding-pass-passenger > span,
+.boarding-pass-reference-row span {
+    color: var(--text-muted);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.boarding-pass-passenger > strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+}
+
+.boarding-pass-route {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 70px
+                           minmax(0, 1fr);
+    align-items: center;
+    gap: 16px;
+    margin: 24px 0;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.boarding-pass-route > div:not(
+    .boarding-pass-route-icon
+) {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.boarding-pass-route > div:last-child {
+    text-align: right;
+}
+
+.boarding-pass-route strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.boarding-pass-route span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    overflow-wrap: anywhere;
+}
+
+.boarding-pass-route-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--royal-blue);
+}
+
+.boarding-pass-details {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px 14px;
+    margin: 0;
+}
+
+.boarding-pass-details dt,
+.boarding-pass-stub-details dt {
+    margin-bottom: 6px;
+    color: var(--text-muted);
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+}
+
+.boarding-pass-details dd {
+    margin: 0;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.boarding-pass-details .boarding-pass-seat {
+    color: var(--royal-blue);
+    font-size: 1.4rem;
+    line-height: 1.1;
+}
+
+.boarding-pass-reference-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-light);
+}
+
+.boarding-pass-reference-row > div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.boarding-pass-reference-row strong {
+    color: var(--royal-navy);
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    overflow-wrap: anywhere;
+}
+
+
+/* 14. BOARDING PASS STUB
+   ================================================== */
+
+.boarding-pass-stub {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+    padding: 24px 18px;
+    border-left: 2px dashed var(--platinum);
+    background: var(--ice-blue);
+}
+
+.boarding-pass-stub::before,
+.boarding-pass-stub::after {
+    position: absolute;
+    left: -11px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--background-light);
+    content: "";
+}
+
+.boarding-pass-stub::before {
+    top: -10px;
+}
+
+.boarding-pass-stub::after {
+    bottom: -10px;
+}
+
+.boarding-pass-stub-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.boarding-pass-stub-brand img {
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+}
+
+.boarding-pass-stub-brand > span {
+    color: var(--royal-navy);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.boarding-pass-stub-passenger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.boarding-pass-stub-passenger > span {
+    color: var(--text-muted);
+    font-size: 0.65rem;
+    font-weight: 700;
+}
+
+.boarding-pass-stub-passenger > strong {
+    color: var(--royal-navy);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+}
+
+.boarding-pass-stub-route {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 12px 0;
+    border-top: 1px solid var(--platinum);
+    border-bottom: 1px solid var(--platinum);
+}
+
+.boarding-pass-stub-route strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.boarding-pass-stub-route .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.boarding-pass-stub-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 10px;
+    margin: 0;
+}
+
+.boarding-pass-stub-details dd {
+    margin: 0;
+    color: var(--royal-navy);
+    font-size: 0.8rem;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.boarding-pass-demo-code {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin-top: auto;
+    padding: 16px 8px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    text-align: center;
+}
+
+.boarding-pass-demo-code > .icon {
+    width: 56px;
+    height: 56px;
+    margin-bottom: 4px;
+    color: var(--royal-navy);
+}
+
+.boarding-pass-demo-code > strong {
+    color: var(--error);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.boarding-pass-demo-code > small {
+    color: var(--text-muted);
+    font-size: 0.65rem;
+}
+
+.boarding-pass-stub-disclaimer {
+    color: var(--error);
+    font-size: 0.6rem;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 0.6px;
+}
+
+.boarding-pass-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 18px 24px;
+    border-top: 1px solid var(--border-light);
+    background: var(--background-light);
+}
+
+.boarding-pass-footer p {
+    flex: 1;
+    min-width: 180px;
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    line-height: 1.7;
+}
+
+
+/* 15. POST CHECK-IN NEXT STEPS
+   ================================================== */
+
+.checkin-next-steps {
+    display: grid;
+    gap: 24px;
+    margin-top: 32px;
+    padding: 28px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+}
+
+.checkin-next-steps > h3 {
+    margin: 0;
+}
+
+.checkin-next-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.checkin-next-step > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.checkin-next-step h4 {
+    margin-bottom: 6px;
+    color: var(--royal-navy);
+    font-size: 1rem;
+}
+
+.checkin-next-step p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.7;
+}
+
+
+/* 16. ONLINE CHECK-IN GUIDE
+   ================================================== */
+
+.checkin-guide-section {
+    padding-top: 56px;
+}
+
+.checkin-guide-grid {
+    align-items: stretch;
+}
+
+.checkin-guide-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    overflow: hidden;
+    padding: 28px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.checkin-guide-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.checkin-guide-number {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    color: var(--border-light);
+    font-family: var(--font-heading);
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.checkin-guide-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin-bottom: 24px;
+    border-radius: var(--radius-lg);
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+.checkin-guide-card h3 {
+    margin-bottom: 12px;
+    font-size: 1.15rem;
+}
+
+.checkin-guide-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+
+/* 17. CHECK-IN TIMELINE
+   ================================================== */
+
+.checkin-timeline {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 48px;
+}
+
+.checkin-timeline-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.checkin-timeline-item:not(:last-child)::after {
+    position: absolute;
+    top: 35px;
+    left: calc(50% + 46px);
+    width: calc(100% - 68px);
+    height: 2px;
+    background: var(--platinum);
+    content: "";
+}
+
+.checkin-timeline-marker {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin-bottom: 24px;
+    border: 1px solid var(--border-light);
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--royal-blue);
+    box-shadow: var(--shadow-sm);
+}
+
+.checkin-timeline-time {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.checkin-timeline-item h3 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.checkin-timeline-item p {
+    max-width: 250px;
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.8;
+}
+
+.checkin-timeline-caption {
+    max-width: 760px;
+    margin: 40px auto 0;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+
+/* 18. SUPPORT BANNER
+   ================================================== */
+
+.checkin-support-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.checkin-support-banner > div {
+    max-width: 760px;
+}
+
+.checkin-support-banner .eyebrow {
+    color: var(--platinum);
+}
+
+.checkin-support-banner h2 {
+    margin: 10px 0 14px;
+    color: var(--white);
+}
+
+.checkin-support-banner p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.8;
+}
+
+.checkin-support-banner .btn {
+    flex-shrink: 0;
+}
+
+
+/* 19. BUTTON AND KEYBOARD STATES
+   ================================================== */
+
+.checkin-page button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.checkin-page button:disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.checkin-passenger-card:focus-within,
+.checkin-acknowledgement:focus-within {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+.checkin-page [aria-disabled="true"] {
+    cursor: not-allowed;
+}
+
+
+/* 20. LARGE DESKTOP
+   ================================================== */
+
+@media (min-width: 1440px) {
+
+    .checkin-layout {
+        grid-template-columns: minmax(0, 1fr) 360px;
+        gap: 36px;
+    }
+
+    .boarding-pass-body {
+        grid-template-columns: minmax(0, 1fr) 220px;
+    }
+
+}
+
+
+/* 21. SMALL DESKTOP
+   ================================================== */
+
+@media (max-width: 1200px) {
+
+    .checkin-layout {
+        grid-template-columns: minmax(0, 1fr) 310px;
+        gap: 24px;
+    }
+
+    .checkin-passenger-card {
+        grid-template-columns: 20px 44px minmax(0, 1fr)
+                               75px;
+        gap: 12px;
+        padding: 18px;
+    }
+
+    .checkin-passenger-avatar {
+        width: 44px;
+        height: 44px;
+    }
+
+    .checkin-passenger-status {
+        grid-column: 3 / -1;
+        justify-self: start;
+    }
+
+    .boarding-pass-body {
+        grid-template-columns: minmax(0, 1fr) 175px;
+    }
+
+    .boarding-pass-main {
+        padding: 20px;
+    }
+
+    .boarding-pass-details {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .boarding-pass-stub {
+        padding: 20px 14px;
+    }
+
+    .checkin-guide-card {
+        padding: 24px;
+    }
+
+}
+
+
+/* 22. TABLET
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+    .checkin-hero {
+        padding-bottom: 96px;
+    }
+
+    .checkin-form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .checkin-submit-group {
+        grid-column: 1 / -1;
+        padding-top: 0;
+    }
+
+    .checkin-submit-group .btn {
+        width: auto;
+        min-width: 220px;
+    }
+
+    .checkin-layout {
+        grid-template-columns: minmax(0, 1fr) 285px;
+        gap: 20px;
+    }
+
+    .checkin-sidebar {
+        top: 100px;
+    }
+
+    .checkin-panel {
+        scroll-margin-top: 110px;
+    }
+
+    .checkin-guide-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .checkin-timeline {
+        gap: 16px;
+    }
+
+    .checkin-timeline-time {
+        font-size: 1.5rem;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .checkin-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .checkin-sidebar {
+        position: static;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: 12px;
+    }
+
+    .checkin-sidebar .passenger-summary-card {
+        grid-row: span 2;
+    }
+
+    .checkin-passenger-card {
+        grid-template-columns: 22px 52px minmax(0, 1fr)
+                               90px auto;
+        gap: 16px;
+        padding: 22px;
+    }
+
+    .checkin-passenger-status {
+        grid-column: auto;
+    }
+
+    .boarding-pass-body {
+        grid-template-columns: minmax(0, 1fr) 210px;
+    }
+
+    .boarding-pass-details {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .boarding-pass-main {
+        padding: 24px;
+    }
+
+}
+
+
+/* 23. MOBILE
+   ================================================== */
+
+@media (max-width: 767px) {
+
+    .checkin-hero {
+        padding: 24px 0 80px;
+    }
+
+    .checkin-hero .breadcrumb {
+        margin-bottom: 24px;
+    }
+
+    .checkin-hero-content > p {
+        font-size: 1rem;
+    }
+
+    .checkin-hero-availability {
+        padding: 12px;
+        font-size: 0.8rem;
+        line-height: 1.6;
+    }
+
+    .checkin-hero-availability > .icon {
+        flex-shrink: 0;
+    }
+
+    .checkin-retrieval-section {
+        margin-top: -40px;
+        padding-bottom: 24px;
+    }
+
+    .checkin-retrieval-card {
+        padding: 24px;
+    }
+
+    .checkin-retrieval-heading {
+        align-items: flex-start;
+        gap: 14px;
+        margin-bottom: 24px;
+    }
+
+    .checkin-retrieval-icon {
+        width: 56px;
+        height: 56px;
+    }
+
+    .checkin-retrieval-icon .icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .checkin-retrieval-heading h2 {
+        font-size: 1.35rem;
+    }
+
+    .checkin-retrieval-heading p {
+        font-size: 0.875rem;
+    }
+
+    .checkin-form-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .checkin-submit-group {
+        grid-column: auto;
+    }
+
+    .checkin-submit-group .btn {
+        width: 100%;
+    }
+
+    .checkin-input-wrap .form-control {
+        height: 56px;
+        font-size: 1rem;
+    }
+
+    .checkin-storage-notice {
+        padding: 14px;
+        font-size: 0.8rem;
+    }
+
+    .checkin-overview-section {
+        padding-top: 20px;
+    }
+
+    .checkin-overview-banner {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        padding: 24px;
+    }
+
+    .checkin-reference-card {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .checkin-reference-card .btn {
+        width: auto;
+    }
+
+    .checkin-journey-meta {
+        font-size: 0.85rem;
+    }
+
+    .checkin-overview-actions {
+        gap: 8px;
+    }
+
+    .checkin-overview-actions .btn {
+        padding-left: 8px;
+        padding-right: 8px;
+        font-size: 0.8rem;
+    }
+
+    .checkin-progress-section {
+        padding: 24px 0;
+    }
+
+    .checkin-progress-step {
+        gap: 10px;
+        padding: 0 4px;
+        font-size: 0.7rem;
+    }
+
+    .checkin-progress-number {
+        width: 36px;
+        height: 36px;
+        font-size: 0.875rem;
+    }
+
+    .checkin-progress-step:not(:last-child)::after {
+        top: 17px;
+        left: calc(50% + 23px);
+        width: calc(100% - 46px);
+    }
+
+    .checkin-workspace {
+        padding: 32px 0 56px;
+    }
+
+    .checkin-flight-card-header {
+        padding: 20px 18px 14px;
+    }
+
+    .checkin-flight-route {
+        gap: 12px;
+        padding: 16px 18px 24px;
+    }
+
+    .checkin-flight-window {
+        margin: 0 18px 18px;
+        padding: 14px;
+    }
+
+    .checkin-flight-card-footer {
+        padding: 16px 18px;
+    }
+
+    .checkin-flight-card-actions {
+        width: 100%;
+    }
+
+    .checkin-flight-card-actions .btn {
+        flex: 1;
+    }
+
+    .checkin-passenger-card {
+        grid-template-columns: 20px 44px minmax(0, 1fr)
+                               75px;
+        gap: 12px;
+        padding: 18px;
+    }
+
+    .checkin-passenger-status {
+        grid-column: 3 / -1;
+        justify-self: start;
+    }
+
+    .checkin-declaration-card,
+    .checkin-safety-card,
+    .checkin-document-card,
+    .checkin-acknowledgements,
+    .checkin-next-steps {
+        padding: 22px;
+    }
+
+    .checkin-acknowledgement {
+        padding: 14px;
+    }
+
+    .checkin-sidebar {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .checkin-sidebar .passenger-summary-card {
+        grid-row: auto;
+    }
+
+    .boarding-pass-body {
+        grid-template-columns: minmax(0, 1fr) 175px;
+    }
+
+    .boarding-pass-details {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .boarding-pass-main {
+        padding: 20px;
+    }
+
+    .boarding-pass-header {
+        padding: 20px;
+    }
+
+    .checkin-timeline {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px 20px;
+    }
+
+    .checkin-timeline-item::after {
+        display: none;
+    }
+
+    .checkin-support-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+
+}
+
+
+/* 24. SMALL MOBILE
+   ================================================== */
+
+@media (max-width: 540px) {
+
+    .checkin-retrieval-card {
+        padding: 20px;
+    }
+
+    .checkin-retrieval-heading {
+        gap: 12px;
+    }
+
+    .checkin-retrieval-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .checkin-retrieval-heading h2 {
+        font-size: 1.2rem;
+    }
+
+    .checkin-progress-step {
+        font-size: 0.65rem;
+        line-height: 1.4;
+    }
+
+    .checkin-panel-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .checkin-panel-actions .btn {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .checkin-panel-actions .btn-outline:first-child {
+        margin-right: 0;
+    }
+
+    .checkin-flight-route {
+        grid-template-columns: minmax(0, 1fr) 65px
+                               minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    .checkin-flight-point > strong {
+        font-size: 1.65rem;
+    }
+
+    .checkin-flight-point > span:not(.checkin-airport-code) {
+        font-size: 0.75rem;
+    }
+
+    .checkin-flight-point small {
+        font-size: 0.65rem;
+    }
+
+    .checkin-flight-path {
+        font-size: 0.7rem;
+    }
+
+    .checkin-flight-path-line {
+        gap: 4px;
+    }
+
+    .checkin-flight-path-line .icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .checkin-passenger-toolbar {
+        padding: 12px;
+    }
+
+    .checkin-passenger-toolbar .passenger-checkbox {
+        font-size: 0.8rem;
+    }
+
+    .checkin-passenger-card {
+        grid-template-columns: 20px minmax(0, 1fr) 70px;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .checkin-passenger-avatar {
+        display: none;
+    }
+
+    .checkin-passenger-information > strong {
+        font-size: 0.9rem;
+    }
+
+    .checkin-passenger-information > small {
+        font-size: 0.7rem;
+    }
+
+    .checkin-passenger-seat {
+        padding: 8px;
+    }
+
+    .checkin-passenger-seat > strong {
+        font-size: 1.3rem;
+    }
+
+    .checkin-passenger-status {
+        grid-column: 2 / -1;
+    }
+
+    .checkin-declaration-card,
+    .checkin-safety-card,
+    .checkin-document-card,
+    .checkin-acknowledgements,
+    .checkin-next-steps {
+        padding: 18px;
+    }
+
+    .checkin-declaration-card dl {
+        gap: 16px;
+    }
+
+    .checkin-restricted-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .checkin-restricted-item {
+        padding: 16px;
+    }
+
+    .checkin-dialog-content {
+        padding: 24px 20px;
+    }
+
+    .checkin-dialog-actions {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .checkin-dialog-actions .btn-primary {
+        grid-row: 1;
+    }
+
+    .checkin-boarding-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .checkin-boarding-toolbar .btn {
+        width: 100%;
+    }
+
+    .boarding-pass-header {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .boarding-pass-header img {
+        width: 140px;
+    }
+
+    .boarding-pass-header span {
+        font-size: 0.6rem;
+        letter-spacing: 0.7px;
+    }
+
+    .boarding-pass-header strong {
+        font-size: 0.75rem;
+    }
+
+    .boarding-pass-body {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .boarding-pass-main {
+        padding: 20px;
+    }
+
+    .boarding-pass-route {
+        grid-template-columns: minmax(0, 1fr) 48px
+                               minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .boarding-pass-route strong {
+        font-size: 2.2rem;
+    }
+
+    .boarding-pass-route-icon .icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .boarding-pass-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 16px;
+    }
+
+    .boarding-pass-details dd {
+        font-size: 0.9rem;
+    }
+
+    .boarding-pass-stub {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr)
+                               minmax(0, 1fr);
+        align-items: start;
+        gap: 18px;
+        padding: 20px;
+        border-left: 0;
+        border-top: 2px dashed var(--platinum);
+    }
+
+    .boarding-pass-stub::before,
+    .boarding-pass-stub::after {
+        top: -11px;
+        bottom: auto;
+    }
+
+    .boarding-pass-stub::before {
+        left: -10px;
+    }
+
+    .boarding-pass-stub::after {
+        left: auto;
+        right: -10px;
+    }
+
+    .boarding-pass-stub-brand,
+    .boarding-pass-stub-passenger,
+    .boarding-pass-stub-route,
+    .boarding-pass-stub-disclaimer {
+        grid-column: 1 / -1;
+    }
+
+    .boarding-pass-demo-code {
+        margin-top: 0;
+    }
+
+    .boarding-pass-footer {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 16px 20px;
+    }
+
+    .boarding-pass-footer p {
+        min-width: 0;
+    }
+
+    .checkin-guide-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .checkin-guide-card {
+        padding: 24px;
+    }
+
+    .checkin-timeline {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .checkin-timeline-item {
+        display: grid;
+        grid-template-columns: 64px minmax(0, 1fr);
+        column-gap: 20px;
+        row-gap: 8px;
+        align-items: start;
+        text-align: left;
+    }
+
+    .checkin-timeline-marker {
+        grid-column: 1;
+        grid-row: 1 / 4;
+        width: 60px;
+        height: 60px;
+        margin: 0;
+    }
+
+    .checkin-timeline-time,
+    .checkin-timeline-item h3,
+    .checkin-timeline-item p {
+        grid-column: 2;
+        max-width: none;
+        margin: 0;
+    }
+
+    .checkin-support-banner .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* 25. EXTRA SMALL MOBILE
+   ================================================== */
+
+@media (max-width: 380px) {
+
+    .checkin-retrieval-card {
+        padding: 16px;
+    }
+
+    .checkin-retrieval-heading {
+        flex-direction: column;
+    }
+
+    .checkin-overview-banner {
+        padding: 20px;
+    }
+
+    .checkin-progress-step {
+        font-size: 0.6rem;
+    }
+
+    .checkin-passenger-card {
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .checkin-flight-route {
+        grid-template-columns: minmax(0, 1fr) 50px
+                               minmax(0, 1fr);
+    }
+
+    .boarding-pass-main,
+    .boarding-pass-stub {
+        padding: 16px;
+    }
+
+    .boarding-pass-demo-label {
+        font-size: 0.6rem;
+    }
+
+}
+
+
+/* 26. REDUCED MOTION
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .checkin-guide-card,
+    .checkin-flight-card,
+    .checkin-passenger-card,
+    .checkin-acknowledgement {
+        transition: none;
+    }
+
+    .checkin-guide-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* 27. PRINTABLE BOARDING PASSES
+   ================================================== */
+
+@media print {
+
+    @page {
+        size: A4 landscape;
+        margin: 12mm;
+    }
+
+    body.checkin-page {
+        display: block !important;
+        min-height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #FFFFFF !important;
+        color: #17243A !important;
+    }
+
+    .checkin-page #site-header,
+    .checkin-page #site-footer,
+    .checkin-page .skip-link,
+    .checkin-page .checkin-hero,
+    .checkin-page #checkin-retrieval-section,
+    .checkin-page #checkin-loading,
+    .checkin-page .checkin-overview-section,
+    .checkin-page .checkin-notice-section,
+    .checkin-page .checkin-progress-section,
+    .checkin-page .checkin-sidebar,
+    .checkin-page #checkin-flight-panel,
+    .checkin-page #checkin-passenger-panel,
+    .checkin-page #checkin-declaration-panel,
+    .checkin-page .checkin-success-heading,
+    .checkin-page .checkin-boarding-notice,
+    .checkin-page .checkin-boarding-toolbar,
+    .checkin-page .checkin-next-steps,
+    .checkin-page .checkin-panel-actions,
+    .checkin-page #checkin-guide-section,
+    .checkin-page #checkin-timeline-section,
+    .checkin-page #checkin-travel-section,
+    .checkin-page #checkin-faq-section,
+    .checkin-page #checkin-support-section,
+    .checkin-page .checkin-dialog,
+    .checkin-page .boarding-pass-footer button {
+        display: none !important;
+    }
+
+    .checkin-page main,
+    .checkin-page .container,
+    .checkin-page .checkin-workspace,
+    .checkin-page .checkin-layout,
+    .checkin-page .checkin-content {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #FFFFFF !important;
+    }
+
+    .checkin-page [hidden] {
+        display: none !important;
+    }
+
+    .checkin-boarding-pass-list {
+        display: block;
+    }
+
+    .checkin-boarding-pass {
+        width: 100%;
+        margin: 0 0 10mm;
+        border: 1px solid #BFC8D4;
+        border-radius: 8px;
+        box-shadow: none;
+        break-inside: avoid;
+        page-break-inside: avoid;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .checkin-boarding-pass:not(:last-child) {
+        break-after: page;
+        page-break-after: always;
+    }
+
+    .boarding-pass-header {
+        padding: 16px 24px;
+        background: #102D65 !important;
+        color: #FFFFFF !important;
+    }
+
+    .boarding-pass-header img {
+        width: 180px;
+    }
+
+    .boarding-pass-body {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) 220px;
+    }
+
+    .boarding-pass-main {
+        padding: 24px;
+    }
+
+    .boarding-pass-details {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .boarding-pass-route {
+        grid-template-columns: minmax(0, 1fr) 70px
+                               minmax(0, 1fr);
+    }
+
+    .boarding-pass-route strong {
+        font-size: 2.5rem;
+    }
+
+    .boarding-pass-stub {
+        display: flex !important;
+        flex-direction: column;
+        gap: 16px;
+        padding: 20px;
+        border-top: 0;
+        border-left: 2px dashed #BFC8D4;
+        background: #F1F5FA !important;
+    }
+
+    .boarding-pass-stub::before,
+    .boarding-pass-stub::after {
+        display: none;
+    }
+
+    .boarding-pass-demo-label {
+        background: #FFF0EF !important;
+        color: #B42318 !important;
+        font-size: 0.75rem;
+    }
+
+    .boarding-pass-stub-disclaimer {
+        color: #B42318 !important;
+    }
+
+    .boarding-pass-footer {
+        padding: 14px 24px;
+    }
+
+    /* Individual boarding pass printing */
+
+    body.checkin-page.print-single-pass
+    .checkin-boarding-pass:not(.is-print-target) {
+        display: none !important;
+    }
+
+    body.checkin-page.print-single-pass
+    .checkin-boarding-pass.is-print-target {
+        break-after: auto;
+        page-break-after: auto;
+    }
+
+}
+
+
+/* ==================================================
+   END OF ONLINE CHECK-IN STYLESHEET
+   ================================================== */

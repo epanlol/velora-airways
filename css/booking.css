@@ -1,0 +1,1052 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Every Journey, Elevated.
+   Booking Interface Stylesheet
+   ================================================== */
+
+
+/* 01. BOOKING WIDGET
+   ================================================== */
+
+.booking-widget {
+    position: relative;
+    width: 100%;
+    background: #FFFFFF;
+    border: 1px solid #DDE4ED;
+    border-radius: 16px;
+    box-shadow: 0 14px 50px rgba(16, 45, 101, 0.13);
+}
+
+.booking-widget *,
+.booking-widget *::before,
+.booking-widget *::after {
+    box-sizing: border-box;
+}
+
+.booking-widget [hidden] {
+    display: none !important;
+}
+
+
+/* 02. BOOKING TABS
+   ================================================== */
+
+.booking-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    overflow: hidden;
+    border-bottom: 1px solid #DDE4ED;
+    border-radius: 15px 15px 0 0;
+    background: #F1F5FA;
+}
+
+.booking-tab {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 76px;
+    padding: 20px 16px;
+    border: 0;
+    border-right: 1px solid #DDE4ED;
+    background: transparent;
+    color: #526174;
+    font-family: inherit;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+    transition:
+        background 200ms ease,
+        color 200ms ease;
+}
+
+.booking-tab:last-child {
+    border-right: 0;
+}
+
+.booking-tab .icon {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+}
+
+.booking-tab:hover {
+    background: #E4EBF5;
+    color: #102D65;
+}
+
+.booking-tab.is-active,
+.booking-tab[aria-selected="true"] {
+    background: #FFFFFF;
+    color: #102D65;
+    font-weight: 700;
+}
+
+.booking-tab::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 4px;
+    background: transparent;
+    transition: background 200ms ease;
+}
+
+.booking-tab.is-active::after,
+.booking-tab[aria-selected="true"]::after {
+    background: #2459A6;
+}
+
+.booking-tab:focus-visible {
+    outline: 2px solid #2459A6;
+    outline-offset: -5px;
+}
+
+
+/* 03. BOOKING PANELS
+   ================================================== */
+
+.booking-panel {
+    padding: 30px 36px 34px;
+}
+
+.booking-panel-heading {
+    margin-bottom: 26px;
+}
+
+.booking-panel-heading h2 {
+    color: #102D65;
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 10px;
+}
+
+.booking-panel-heading p {
+    color: #526174;
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+.booking-panel form {
+    margin: 0;
+}
+
+
+/* 04. TRIP TYPE SELECTION
+   ================================================== */
+
+.trip-type {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin: 0 0 24px;
+    padding: 0;
+    border: 0;
+}
+
+.trip-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #102D65;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.trip-option input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+    position: relative;
+    display: inline-grid;
+    place-content: center;
+    width: 19px;
+    height: 19px;
+    min-width: 19px;
+    margin: 0;
+    padding: 0;
+    border: 1.5px solid #8996AA;
+    border-radius: 50%;
+    background: #FFFFFF;
+    cursor: pointer;
+}
+
+.trip-option input[type="radio"]::before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #2459A6;
+    transform: scale(0);
+    transition: transform 150ms ease;
+}
+
+.trip-option input[type="radio"]:checked {
+    border-color: #2459A6;
+}
+
+.trip-option input[type="radio"]:checked::before {
+    transform: scale(1);
+}
+
+.trip-option input[type="radio"]:focus-visible {
+    outline: 2px solid #2459A6;
+    outline-offset: 4px;
+}
+
+
+/* 05. AIRPORT ROUTE LAYOUT
+   ================================================== */
+
+.booking-route {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        44px
+        minmax(0, 1fr);
+    align-items: end;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.booking-field {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.booking-field > label {
+    display: block;
+    margin: 0;
+    color: #102D65;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+
+/* 06. INPUTS AND SELECT FIELDS
+   ================================================== */
+
+.booking-field input,
+.booking-field select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 58px;
+    margin: 0;
+    padding: 14px 16px;
+    border: 1px solid #BFC8D4;
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: #102D65;
+    font-family: inherit;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.4;
+    outline: none;
+    transition:
+        border-color 180ms ease,
+        box-shadow 180ms ease,
+        background 180ms ease;
+}
+
+.booking-field input::placeholder {
+    color: #697789;
+    font-weight: 400;
+    opacity: 1;
+}
+
+.booking-field input:hover,
+.booking-field select:hover {
+    border-color: #8996AA;
+}
+
+.booking-field input:focus,
+.booking-field select:focus {
+    border-color: #2459A6;
+    box-shadow: 0 0 0 3px rgba(36, 89, 166, 0.12);
+}
+
+.booking-field input:disabled,
+.booking-field select:disabled {
+    background: #F1F5FA;
+    color: #8996AA;
+    cursor: not-allowed;
+}
+
+.booking-field input[aria-invalid="true"],
+.booking-field select[aria-invalid="true"] {
+    border-color: #B42318;
+    box-shadow: 0 0 0 3px rgba(180, 35, 24, 0.08);
+}
+
+.booking-field select {
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 42px;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23102D65' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    background-size: 18px;
+}
+
+.booking-field input[type="date"] {
+    appearance: auto;
+    color-scheme: light;
+    cursor: pointer;
+}
+
+.booking-field input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+
+/* 07. INPUT ICONS
+   ================================================== */
+
+.booking-input-wrap {
+    position: relative;
+    width: 100%;
+}
+
+.booking-input-wrap > .icon {
+    position: absolute;
+    top: 50%;
+    left: 17px;
+    width: 22px;
+    height: 22px;
+    color: #2459A6;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.booking-input-wrap > input {
+    height: 64px;
+    padding-left: 52px;
+    padding-right: 16px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+
+/* 08. AIRPORT SWAP BUTTON
+   ================================================== */
+
+.airport-swap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin: 0 0 10px;
+    padding: 0;
+    border: 1px solid #BFC8D4;
+    border-radius: 50%;
+    background: #FFFFFF;
+    color: #2459A6;
+    cursor: pointer;
+    transition:
+        background 200ms ease,
+        border-color 200ms ease,
+        color 200ms ease;
+}
+
+.airport-swap .icon {
+    width: 21px;
+    height: 21px;
+    transition: transform 300ms ease;
+}
+
+.airport-swap:hover {
+    background: #102D65;
+    border-color: #102D65;
+    color: #FFFFFF;
+}
+
+.airport-swap:hover .icon {
+    transform: rotate(180deg);
+}
+
+.airport-swap:focus-visible {
+    outline: 2px solid #2459A6;
+    outline-offset: 4px;
+}
+
+
+/* 09. AIRPORT AUTOCOMPLETE
+   ================================================== */
+
+.airport-field {
+    z-index: 2;
+}
+
+.airport-field:focus-within {
+    z-index: 5;
+}
+
+.airport-suggestions {
+    position: absolute;
+    z-index: 30;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    max-height: 320px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 6px;
+    border: 1px solid #DDE4ED;
+    border-radius: 10px;
+    background: #FFFFFF;
+    box-shadow: 0 12px 35px rgba(16, 45, 101, 0.17);
+    scrollbar-width: thin;
+    scrollbar-color: #BFC8D4 #F1F5FA;
+}
+
+.airport-suggestion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    min-height: 68px;
+    padding: 12px 14px;
+    border: 0;
+    border-radius: 6px;
+    background: #FFFFFF;
+    color: #102D65;
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: background 150ms ease;
+}
+
+.airport-suggestion:hover,
+.airport-suggestion.is-active,
+.airport-suggestion[aria-selected="true"] {
+    background: #F1F5FA;
+}
+
+.airport-suggestion:focus-visible {
+    outline: 2px solid #2459A6;
+    outline-offset: -2px;
+}
+
+.airport-suggestion-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.airport-suggestion-city {
+    color: #102D65;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.airport-suggestion-name {
+    color: #526174;
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.airport-suggestion-code {
+    flex-shrink: 0;
+    padding: 6px 9px;
+    border: 1px solid #DDE4ED;
+    border-radius: 5px;
+    background: #FFFFFF;
+    color: #2459A6;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+}
+
+.airport-suggestion-heading {
+    padding: 10px 14px;
+    color: #526174;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.airport-no-results {
+    padding: 18px 14px;
+    color: #526174;
+    font-size: 0.875rem;
+    line-height: 1.6;
+}
+
+
+/* 10. BOOKING DETAILS
+   ================================================== */
+
+.booking-details {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.booking-details.is-one-way {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+
+/* 11. BOOKING ACTIONS
+   ================================================== */
+
+.booking-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.booking-fare-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #2459A6;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.booking-fare-link:hover {
+    color: #102D65;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.booking-actions > .btn {
+    min-width: 220px;
+    min-height: 56px;
+    justify-content: center;
+}
+
+.booking-actions > .btn .icon {
+    width: 20px;
+    height: 20px;
+}
+
+
+/* 12. MANAGE BOOKING, CHECK-IN AND FLIGHT STATUS
+   ================================================== */
+
+.booking-service-fields {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        auto;
+    align-items: end;
+    gap: 20px;
+}
+
+.booking-service-fields > .btn {
+    min-width: 190px;
+    min-height: 58px;
+    justify-content: center;
+}
+
+#manage-reference,
+#checkin-reference,
+#flight-number {
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+#manage-reference::placeholder,
+#checkin-reference::placeholder,
+#flight-number::placeholder {
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+
+/* 13. VALIDATION AND DEMONSTRATION NOTICES
+   ================================================== */
+
+.booking-error {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 20px 0 0;
+    padding: 14px 16px;
+    border: 1px solid #F1B8B4;
+    border-left: 4px solid #B42318;
+    border-radius: 6px;
+    background: #FFF4F2;
+    color: #B42318;
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.booking-error .icon {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+}
+
+.booking-demo-note {
+    margin: 20px 0 0;
+    color: #526174;
+    font-size: 0.75rem;
+    line-height: 1.6;
+}
+
+.booking-field-error {
+    margin: 0;
+    color: #B42318;
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+
+
+/* 14. TABLET RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+    .booking-tab {
+        gap: 9px;
+        min-height: 70px;
+        padding: 18px 12px;
+        font-size: 0.875rem;
+    }
+
+    .booking-tab .icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .booking-panel {
+        padding: 26px 28px 30px;
+    }
+
+    .booking-details {
+        gap: 12px;
+    }
+
+    .booking-field input,
+    .booking-field select {
+        padding-inline: 12px;
+        font-size: 0.875rem;
+    }
+
+    .booking-field select {
+        padding-right: 32px;
+        background-position: right 9px center;
+    }
+
+    .booking-input-wrap > input {
+        padding-left: 48px;
+        font-size: 0.9375rem;
+    }
+
+    .booking-input-wrap > .icon {
+        left: 14px;
+    }
+
+    .booking-service-fields {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .booking-service-fields > .btn {
+        grid-column: 1 / -1;
+        justify-self: end;
+    }
+
+}
+
+
+/* 15. MOBILE RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 767px) {
+
+    .booking-widget {
+        border-radius: 12px;
+    }
+
+    .booking-tabs {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        border-radius: 11px 11px 0 0;
+    }
+
+    .booking-tab {
+        flex-direction: column;
+        gap: 7px;
+        min-height: 88px;
+        padding: 12px 6px;
+        font-size: 0.6875rem;
+        line-height: 1.3;
+        text-align: center;
+    }
+
+    .booking-tab .icon {
+        width: 21px;
+        height: 21px;
+    }
+
+    .booking-tab::after {
+        height: 3px;
+    }
+
+    .booking-panel {
+        padding: 22px 20px 24px;
+    }
+
+    .trip-type {
+        gap: 24px;
+        margin-bottom: 20px;
+    }
+
+    .trip-option {
+        font-size: 0.875rem;
+    }
+
+    .booking-route {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .airport-swap {
+        justify-self: end;
+        width: 36px;
+        height: 36px;
+        margin: -4px 12px;
+    }
+
+    .airport-swap .icon {
+        width: 18px;
+        height: 18px;
+        transform: rotate(90deg);
+    }
+
+    .airport-swap:hover .icon {
+        transform: rotate(270deg);
+    }
+
+    .booking-field {
+        gap: 7px;
+    }
+
+    .booking-field > label {
+        font-size: 0.75rem;
+    }
+
+    .booking-field input,
+    .booking-field select {
+        height: 54px;
+        font-size: 1rem;
+    }
+
+    .booking-input-wrap > input {
+        height: 58px;
+        padding-left: 48px;
+    }
+
+    .booking-details,
+    .booking-details.is-one-way {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px 12px;
+        margin-bottom: 22px;
+    }
+
+    .booking-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .booking-fare-link {
+        align-self: flex-start;
+        font-size: 0.8125rem;
+    }
+
+    .booking-actions > .btn {
+        width: 100%;
+        min-width: 0;
+        min-height: 52px;
+    }
+
+    .booking-panel-heading {
+        margin-bottom: 22px;
+    }
+
+    .booking-panel-heading h2 {
+        font-size: 1.375rem;
+    }
+
+    .booking-panel-heading p {
+        font-size: 0.875rem;
+    }
+
+    .booking-service-fields {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .booking-service-fields > .btn {
+        width: 100%;
+        min-width: 0;
+        min-height: 52px;
+    }
+
+    .airport-suggestions {
+        max-height: 260px;
+    }
+
+    .airport-suggestion {
+        min-height: 62px;
+        padding: 10px;
+    }
+
+    .airport-suggestion-city {
+        font-size: 0.875rem;
+    }
+
+    .airport-suggestion-name {
+        font-size: 0.6875rem;
+    }
+
+    .booking-demo-note {
+        font-size: 0.6875rem;
+    }
+
+}
+
+
+/* 16. SMALL MOBILE SCREENS
+   ================================================== */
+
+@media (max-width: 480px) {
+
+    .booking-tab {
+        min-height: 84px;
+        padding-inline: 4px;
+        font-size: 0.625rem;
+    }
+
+    .booking-tab .icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .booking-panel {
+        padding: 20px 16px 22px;
+    }
+
+    .booking-details {
+        gap: 14px 10px;
+    }
+
+    .booking-details .booking-field input,
+    .booking-details .booking-field select {
+        padding-left: 10px;
+        font-size: 0.875rem;
+    }
+
+    .booking-details .booking-field select {
+        padding-right: 26px;
+        background-position: right 6px center;
+        background-size: 16px;
+    }
+
+    .booking-details.is-one-way {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-error {
+        padding: 12px;
+        font-size: 0.8125rem;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .booking-details {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-tab {
+        font-size: 0.625rem;
+    }
+
+}
+
+
+/* 17. TOUCHSCREEN REFINEMENTS
+   ================================================== */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .airport-swap:hover {
+        background: #FFFFFF;
+        border-color: #BFC8D4;
+        color: #2459A6;
+    }
+
+    .airport-swap:hover .icon {
+        transform: none;
+    }
+
+    .booking-tab:hover {
+        background: #F1F5FA;
+    }
+
+    .booking-tab.is-active:hover,
+    .booking-tab[aria-selected="true"]:hover {
+        background: #FFFFFF;
+    }
+
+}
+
+@media (max-width: 767px) and (hover: none) {
+
+    .airport-swap:hover .icon {
+        transform: rotate(90deg);
+    }
+
+}
+
+
+/* 18. REDUCED MOTION
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .booking-tab,
+    .booking-tab::after,
+    .trip-option input[type="radio"]::before,
+    .booking-field input,
+    .booking-field select,
+    .airport-swap,
+    .airport-swap .icon,
+    .airport-suggestion {
+        transition: none !important;
+    }
+
+}
+
+
+/* 19. PRINT STYLES
+   ================================================== */
+
+@media print {
+
+    .booking-widget {
+        box-shadow: none;
+    }
+
+    .booking-tabs,
+    .booking-actions,
+    .airport-swap,
+    .airport-suggestions,
+    .booking-service-fields > .btn {
+        display: none !important;
+    }
+
+}
+
+
+/* ==================================================
+   END OF BOOKING INTERFACE STYLESHEET
+   VELORA AIRWAYS
+   ================================================== */
+/* ==================================================
+   BOOKING INPUT ICON ALIGNMENT FIX
+   ================================================== */
+
+.booking-field .booking-input-wrap > input,
+.booking-field .booking-input-wrap > select {
+    height: 64px;
+    padding-left: 52px;
+    padding-right: 16px;
+}
+
+.booking-field .booking-input-wrap > select {
+    padding-right: 42px;
+}
+
+.booking-input-wrap > .icon {
+    z-index: 2;
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 1024px) {
+
+    .booking-field .booking-input-wrap > input,
+    .booking-field .booking-input-wrap > select {
+        padding-left: 48px;
+    }
+
+    .booking-field .booking-input-wrap > select {
+        padding-right: 32px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    .booking-field .booking-input-wrap > input,
+    .booking-field .booking-input-wrap > select {
+        height: 58px;
+        padding-left: 44px;
+        font-size: 0.875rem;
+    }
+
+    .booking-input-wrap > .icon {
+        left: 14px;
+        width: 20px;
+        height: 20px;
+    }
+
+}
+
+/* Small mobile screens */
+
+@media (max-width: 480px) {
+
+    .booking-details .booking-input-wrap > .icon {
+        display: none;
+    }
+
+    .booking-details .booking-field .booking-input-wrap > input,
+    .booking-details .booking-field .booking-input-wrap > select {
+        padding-left: 12px;
+        padding-right: 8px;
+    }
+
+    .booking-details .booking-field .booking-input-wrap > select {
+        padding-right: 28px;
+    }
+
+}

@@ -1,0 +1,2442 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Shared Cabin Experience Stylesheet
+
+   Economy
+   Premium Economy
+   Business Class
+   First Class
+   ================================================== */
+
+
+/* 01. CABIN DESIGN VARIABLES
+   ================================================== */
+
+body[data-cabin] {
+    --cabin-accent: #2459A6;
+    --cabin-accent-dark: #102D65;
+    --cabin-accent-light: #F1F5FA;
+    --cabin-accent-soft: #BFC8D4;
+}
+
+body[data-cabin="economy"] {
+    --cabin-accent: #2459A6;
+    --cabin-accent-dark: #102D65;
+    --cabin-accent-light: #F1F5FA;
+    --cabin-accent-soft: #BFC8D4;
+}
+
+body[data-cabin="premium-economy"] {
+    --cabin-accent: #426B83;
+    --cabin-accent-dark: #203E57;
+    --cabin-accent-light: #EEF4F7;
+    --cabin-accent-soft: #B8CDD9;
+}
+
+body[data-cabin="business"] {
+    --cabin-accent: #314E78;
+    --cabin-accent-dark: #142A4A;
+    --cabin-accent-light: #EEF1F6;
+    --cabin-accent-soft: #C4CEDD;
+}
+
+body[data-cabin="first"] {
+    --cabin-accent: #826637;
+    --cabin-accent-dark: #17243A;
+    --cabin-accent-light: #F7F4EE;
+    --cabin-accent-soft: #D9C8A5;
+}
+
+
+/* 02. CABIN HERO
+   ================================================== */
+
+.cabin-hero {
+    position: relative;
+    display: flex;
+    min-height: 640px;
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--navy-dark);
+    color: var(--white);
+}
+
+.cabin-hero-image,
+.cabin-hero-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.cabin-hero-image {
+    z-index: -3;
+    object-fit: cover;
+    object-position: center;
+}
+
+.cabin-hero-overlay {
+    z-index: -2;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.96),
+            rgba(8, 28, 66, 0.72) 42%,
+            rgba(8, 28, 66, 0.18) 80%,
+            rgba(8, 28, 66, 0.08)
+        ),
+        linear-gradient(
+            0deg,
+            rgba(8, 28, 66, 0.45),
+            transparent 45%
+        );
+}
+
+.cabin-hero-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 110px;
+    padding-bottom: 100px;
+}
+
+.cabin-breadcrumb {
+    position: absolute;
+    top: 24px;
+    right: var(--container-padding);
+    left: var(--container-padding);
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.cabin-breadcrumb a,
+.cabin-breadcrumb span {
+    color: inherit;
+}
+
+.cabin-breadcrumb a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+.cabin-breadcrumb [aria-current="page"] {
+    color: var(--white);
+    font-weight: 600;
+}
+
+.cabin-hero-copy {
+    max-width: 800px;
+}
+
+.cabin-hero-label {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 16px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: var(--radius-full);
+    background: rgba(255, 255, 255, 0.10);
+    color: var(--white);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.cabin-hero h1 {
+    margin: 0 0 24px;
+    color: var(--white);
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -3px;
+}
+
+.cabin-hero-copy > p {
+    max-width: 620px;
+    margin-bottom: 32px;
+    color: rgba(255, 255, 255, 0.90);
+    font-size: 1.125rem;
+    line-height: 1.85;
+}
+
+.cabin-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.cabin-hero-secondary,
+.cabin-cta-secondary {
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    background: transparent;
+    color: var(--white);
+}
+
+.cabin-hero-secondary:hover,
+.cabin-cta-secondary:hover {
+    border-color: var(--white);
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--white);
+}
+
+.cabin-hero-caption {
+    position: absolute;
+    right: var(--container-padding);
+    bottom: 24px;
+    padding: 6px 12px;
+    border-radius: var(--radius-sm);
+    background: rgba(8, 28, 66, 0.65);
+    color: rgba(255, 255, 255, 0.90);
+    font-size: 0.72rem;
+}
+
+
+/* 03. CABIN CLASS NAVIGATION
+   ================================================== */
+
+.cabin-navigation {
+    position: relative;
+    z-index: 10;
+    border-bottom: 1px solid var(--border-light);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.cabin-navigation-inner {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.cabin-navigation-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 76px;
+    padding: 20px 16px;
+    border-bottom: 4px solid transparent;
+    color: var(--text-secondary);
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition:
+        color var(--transition-fast),
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.cabin-navigation-link:hover {
+    background: var(--background-light);
+    color: var(--royal-navy);
+}
+
+.cabin-navigation-link.is-active {
+    border-bottom-color: var(--cabin-accent);
+    background: var(--cabin-accent-light);
+    color: var(--cabin-accent-dark);
+}
+
+#cabin-overview,
+#cabin-fares {
+    scroll-margin-top: 150px;
+}
+
+
+/* 04. CABIN INTRODUCTION
+   ================================================== */
+
+.cabin-overview .section-heading {
+    max-width: 850px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.cabin-overview .section-heading h2 {
+    line-height: 1.3;
+}
+
+.cabin-overview .section-heading p {
+    max-width: 780px;
+    margin-right: auto;
+    margin-left: auto;
+    line-height: 1.9;
+}
+
+.cabin-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.cabin-benefit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 24px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    text-align: center;
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.cabin-benefit:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.cabin-benefit-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin-bottom: 24px;
+    border-radius: var(--radius-lg);
+    background: var(--cabin-accent-light);
+    color: var(--cabin-accent);
+}
+
+.cabin-benefit h3 {
+    margin: 0 0 14px;
+    color: var(--royal-navy);
+    font-size: 1.15rem;
+    line-height: 1.4;
+}
+
+.cabin-benefit p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.cabin-benefit p strong {
+    color: var(--cabin-accent-dark);
+}
+
+
+/* 05. CABIN FEATURE SECTIONS
+   ================================================== */
+
+.cabin-feature {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: clamp(32px, 5vw, 72px);
+}
+
+.cabin-feature.is-reversed {
+    grid-template-columns: 1fr 1.1fr;
+}
+
+.cabin-feature.is-reversed .cabin-feature-image {
+    order: 2;
+}
+
+.cabin-feature.is-reversed .cabin-feature-content {
+    order: 1;
+}
+
+.cabin-feature-image {
+    position: relative;
+    min-height: 520px;
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+    background: var(--royal-navy);
+    box-shadow: var(--shadow-md);
+}
+
+.cabin-feature-image > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 700ms ease;
+}
+
+.cabin-feature-image:hover > img {
+    transform: scale(1.04);
+}
+
+.cabin-image-caption {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    padding: 8px 12px;
+    border-radius: var(--radius-sm);
+    background: rgba(8, 28, 66, 0.80);
+    color: var(--white);
+    font-size: 0.72rem;
+}
+
+.cabin-feature-content .eyebrow {
+    color: var(--cabin-accent);
+}
+
+.cabin-feature-content h2 {
+    margin: 16px 0 24px;
+    color: var(--royal-navy);
+    font-size: clamp(1.9rem, 3.5vw, 3rem);
+    line-height: 1.25;
+    letter-spacing: -0.8px;
+}
+
+.cabin-feature-content > p {
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    line-height: 1.85;
+}
+
+.cabin-feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 28px 0 32px;
+    padding: 0;
+    list-style: none;
+}
+
+.cabin-feature-list > li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    line-height: 1.65;
+}
+
+.cabin-feature-list .icon {
+    flex-shrink: 0;
+    margin-top: 3px;
+    color: var(--cabin-accent);
+}
+
+
+/* 06. ONBOARD SERVICES
+   ================================================== */
+
+.cabin-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.cabin-service-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.cabin-service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.cabin-service-image {
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+    background: var(--royal-navy);
+}
+
+.cabin-service-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 600ms ease;
+}
+
+.cabin-service-card:hover .cabin-service-image > img {
+    transform: scale(1.06);
+}
+
+.cabin-service-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 28px;
+}
+
+.cabin-service-label {
+    display: block;
+    margin-bottom: 14px;
+    color: var(--cabin-accent);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.cabin-service-content h3 {
+    margin: 0 0 16px;
+    color: var(--royal-navy);
+    font-size: 1.45rem;
+    line-height: 1.4;
+}
+
+.cabin-service-content > p {
+    flex: 1;
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.85;
+}
+
+.cabin-service-content > a,
+.cabin-aircraft-content > a {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 10px;
+    color: var(--cabin-accent);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.cabin-service-content > a .icon,
+.cabin-aircraft-content > a .icon {
+    flex-shrink: 0;
+    transition: transform var(--transition-fast);
+}
+
+.cabin-service-content > a:hover .icon,
+.cabin-aircraft-content > a:hover .icon {
+    transform: translateX(4px);
+}
+
+
+/* 07. BAGGAGE ALLOWANCE
+   ================================================== */
+
+.cabin-baggage-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.cabin-baggage-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 40px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.cabin-baggage-card::after {
+    content: "";
+    position: absolute;
+    top: -140px;
+    right: -100px;
+    z-index: -1;
+    width: 320px;
+    height: 320px;
+    border: 1px solid var(--border-light);
+    border-radius: 50%;
+    background: var(--cabin-accent-light);
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.cabin-baggage-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    margin-bottom: 28px;
+    border-radius: var(--radius-lg);
+    background: var(--cabin-accent-light);
+    color: var(--cabin-accent);
+}
+
+.cabin-baggage-label {
+    margin-bottom: 12px;
+    color: var(--cabin-accent);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.cabin-baggage-weight {
+    display: block;
+    margin-bottom: 16px;
+    color: var(--cabin-accent-dark);
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 5vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.cabin-baggage-card h3 {
+    margin: 0 0 14px;
+    color: var(--royal-navy);
+    font-size: 1.3rem;
+}
+
+.cabin-baggage-card > p {
+    flex: 1;
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.cabin-baggage-note {
+    display: block;
+    width: 100%;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-light);
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.cabin-baggage-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 28px;
+}
+
+.cabin-baggage-footer > p {
+    max-width: 650px;
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height: 1.8;
+}
+
+.cabin-baggage-footer > .btn {
+    flex-shrink: 0;
+}
+
+
+/* 08. FARE PACKAGE GRID
+   ================================================== */
+
+.cabin-fare-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 24px;
+    padding-top: 24px;
+}
+
+.cabin-fare-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.cabin-fare-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.cabin-fare-card.is-featured {
+    border: 2px solid var(--cabin-accent);
+    box-shadow: var(--shadow-md);
+}
+
+.cabin-fare-recommendation {
+    position: absolute;
+    top: -16px;
+    left: 50%;
+    z-index: 1;
+    padding: 8px 20px;
+    border-radius: var(--radius-full);
+    background: var(--cabin-accent);
+    color: var(--white);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    white-space: nowrap;
+    transform: translateX(-50%);
+}
+
+.cabin-fare-header {
+    min-height: 190px;
+    padding: 32px 28px 24px;
+    border-bottom: 1px solid var(--border-light);
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    background: var(--background-light);
+}
+
+.cabin-fare-card.is-featured .cabin-fare-header {
+    background: var(--cabin-accent-light);
+}
+
+.cabin-fare-label {
+    display: block;
+    margin-bottom: 14px;
+    color: var(--cabin-accent);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.cabin-fare-header h3 {
+    margin: 0 0 12px;
+    color: var(--royal-navy);
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.cabin-fare-header > p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.cabin-fare-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 28px;
+}
+
+.cabin-fare-baggage {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.cabin-fare-baggage > strong {
+    color: var(--cabin-accent-dark);
+    font-family: var(--font-heading);
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.cabin-fare-baggage > span {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+.cabin-fare-features {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 24px 0 32px;
+    padding: 0;
+    list-style: none;
+}
+
+.cabin-fare-features > li {
+    position: relative;
+    padding-left: 26px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.65;
+}
+
+.cabin-fare-features > li::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    left: 4px;
+    width: 6px;
+    height: 11px;
+    border-right: 2px solid var(--success);
+    border-bottom: 2px solid var(--success);
+    transform: rotate(45deg);
+}
+
+.cabin-fare-features > li.is-restricted::before {
+    top: 11px;
+    left: 2px;
+    width: 12px;
+    height: 2px;
+    border: 0;
+    background: var(--text-muted);
+    transform: none;
+}
+
+.cabin-fare-features > li.is-restricted {
+    color: var(--text-muted);
+}
+
+.cabin-fare-body > .btn {
+    justify-content: center;
+    margin-top: auto;
+}
+
+.cabin-fare-card.is-featured .btn-primary {
+    border-color: var(--cabin-accent);
+    background: var(--cabin-accent);
+    color: var(--white);
+}
+
+.cabin-fare-card.is-featured .btn-primary:hover {
+    border-color: var(--cabin-accent-dark);
+    background: var(--cabin-accent-dark);
+}
+
+.cabin-fare-note {
+    max-width: 900px;
+    margin: 28px auto 0;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.85;
+    text-align: center;
+}
+
+.cabin-centered-action {
+    display: flex;
+    justify-content: center;
+    margin-top: 36px;
+}
+
+
+/* 09. AIRCRAFT LOADING STATE
+   ================================================== */
+
+.cabin-aircraft-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    min-height: 240px;
+    padding: 32px;
+    text-align: center;
+}
+
+.cabin-aircraft-loading > p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.cabin-spinner {
+    display: block;
+    width: 44px;
+    height: 44px;
+    border: 4px solid var(--border-light);
+    border-top-color: var(--cabin-accent);
+    border-radius: 50%;
+    animation: cabin-spin 800ms linear infinite;
+}
+
+@keyframes cabin-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#cabin-aircraft-error {
+    margin-bottom: 24px;
+}
+
+#cabin-aircraft-error p {
+    margin: 10px 0 16px;
+}
+
+
+/* 10. AIRCRAFT AVAILABILITY
+   ================================================== */
+
+.cabin-aircraft-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.cabin-aircraft-grid:has(> :only-child) {
+    grid-template-columns: minmax(0, 440px);
+    justify-content: center;
+}
+
+.cabin-aircraft-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.cabin-aircraft-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.cabin-aircraft-image {
+    position: relative;
+    height: 230px;
+    overflow: hidden;
+    background: var(--cabin-accent-light);
+}
+
+.cabin-aircraft-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 600ms ease;
+}
+
+.cabin-aircraft-card:hover .cabin-aircraft-image > img {
+    transform: scale(1.05);
+}
+
+.cabin-aircraft-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        radial-gradient(
+            circle at 75% 20%,
+            rgba(255, 255, 255, 0.18),
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            var(--royal-navy),
+            var(--royal-blue)
+        );
+}
+
+.cabin-aircraft-placeholder .icon {
+    width: 80px;
+    height: 80px;
+    color: rgba(255, 255, 255, 0.45);
+    transform: rotate(-12deg);
+}
+
+.cabin-aircraft-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.cabin-aircraft-label {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--cabin-accent);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.cabin-aircraft-content h3 {
+    margin: 0 0 24px;
+    color: var(--royal-navy);
+    font-size: 1.4rem;
+    line-height: 1.4;
+}
+
+.cabin-aircraft-specifications {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+    padding: 20px 0;
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.cabin-aircraft-specifications > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cabin-aircraft-specifications > div + div {
+    padding-left: 16px;
+    border-left: 1px solid var(--border-light);
+}
+
+.cabin-aircraft-specifications span {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.cabin-aircraft-specifications strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.cabin-aircraft-content > a {
+    margin-top: auto;
+}
+
+.cabin-aircraft-note {
+    max-width: 800px;
+    margin: 24px auto 0;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+
+/* 11. LOYALTY PROGRAMME BANNER
+   ================================================== */
+
+.cabin-loyalty-banner {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.5fr 0.5fr;
+    align-items: center;
+    gap: 40px;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 64px;
+    border-radius: var(--radius-xl);
+    background: linear-gradient(
+        125deg,
+        var(--navy-dark),
+        var(--royal-navy) 60%,
+        var(--royal-blue)
+    );
+    color: var(--white);
+}
+
+.cabin-loyalty-banner::before,
+.cabin-loyalty-banner::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.cabin-loyalty-banner::before {
+    top: -240px;
+    right: -160px;
+    width: 600px;
+    height: 600px;
+}
+
+.cabin-loyalty-banner::after {
+    right: -320px;
+    bottom: -500px;
+    width: 800px;
+    height: 800px;
+}
+
+.cabin-loyalty-content .eyebrow {
+    color: var(--platinum);
+}
+
+.cabin-loyalty-content h2 {
+    max-width: 780px;
+    margin: 16px 0 24px;
+    color: var(--white);
+    font-size: clamp(1.8rem, 3.5vw, 3rem);
+    line-height: 1.3;
+}
+
+.cabin-loyalty-content > p {
+    max-width: 680px;
+    margin-bottom: 28px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.85;
+}
+
+.cabin-loyalty-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.cabin-loyalty-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+}
+
+.cabin-loyalty-visual > .icon {
+    width: 200px;
+    height: 200px;
+    color: rgba(255, 255, 255, 0.22);
+    stroke-width: 1;
+    transform: rotate(-12deg);
+}
+
+
+/* 12. OTHER CABIN EXPERIENCES
+   ================================================== */
+
+.cabin-other-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.cabin-other-card {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 400px;
+    overflow: hidden;
+    isolation: isolate;
+    border-radius: var(--radius-lg);
+    background: var(--royal-navy);
+    color: var(--white);
+    text-decoration: none;
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.cabin-other-card:hover {
+    transform: translateY(-5px);
+    color: var(--white);
+    box-shadow: var(--shadow-lg);
+}
+
+.cabin-other-card > img,
+.cabin-other-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.cabin-other-card > img {
+    z-index: -3;
+    object-fit: cover;
+    transition: transform 600ms ease;
+}
+
+.cabin-other-card:hover > img {
+    transform: scale(1.06);
+}
+
+.cabin-other-overlay {
+    z-index: -2;
+    background: linear-gradient(
+        0deg,
+        rgba(8, 28, 66, 0.98),
+        rgba(8, 28, 66, 0.72) 35%,
+        rgba(8, 28, 66, 0.12) 75%
+    );
+}
+
+.cabin-other-content {
+    width: 100%;
+    padding: 28px;
+}
+
+.cabin-other-content > span:first-child {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--platinum);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.cabin-other-content h3 {
+    margin: 0 0 12px;
+    color: var(--white);
+    font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.cabin-other-content > p {
+    margin-bottom: 20px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.cabin-other-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--white);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.cabin-other-link > .icon {
+    transition: transform var(--transition-fast);
+}
+
+.cabin-other-card:hover .cabin-other-link > .icon {
+    transform: translateX(5px);
+}
+
+
+/* 13. FREQUENTLY ASKED QUESTIONS
+   ================================================== */
+
+.cabin-faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.cabin-faq {
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    transition:
+        border-color var(--transition-fast),
+        box-shadow var(--transition-fast);
+}
+
+.cabin-faq:hover {
+    border-color: var(--cabin-accent-soft);
+}
+
+.cabin-faq[open] {
+    border-color: var(--cabin-accent);
+    box-shadow: var(--shadow-sm);
+}
+
+.cabin-faq > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 76px;
+    padding: 22px 26px;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.6;
+    list-style: none;
+    cursor: pointer;
+    transition: background var(--transition-fast);
+}
+
+.cabin-faq > summary::-webkit-details-marker {
+    display: none;
+}
+
+.cabin-faq > summary::marker {
+    content: "";
+}
+
+.cabin-faq > summary:hover {
+    background: var(--background-light);
+}
+
+.cabin-faq[open] > summary {
+    background: var(--cabin-accent-light);
+}
+
+.cabin-faq > summary .icon {
+    flex-shrink: 0;
+    color: var(--cabin-accent);
+    transition: transform var(--transition-normal);
+}
+
+.cabin-faq[open] > summary .icon {
+    transform: rotate(180deg);
+}
+
+.cabin-faq-answer {
+    padding: 24px 26px;
+    border-top: 1px solid var(--border-light);
+}
+
+.cabin-faq-answer > p {
+    margin: 0 0 16px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.85;
+}
+
+.cabin-faq-answer > p:last-child {
+    margin-bottom: 0;
+}
+
+.cabin-faq-answer > a {
+    display: inline-block;
+    color: var(--cabin-accent);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+
+/* 14. PREMIUM EXPERIENCE HIGHLIGHTS
+   ================================================== */
+
+.cabin-premium-highlight {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 64px;
+    border-radius: var(--radius-xl);
+    background: linear-gradient(
+        135deg,
+        var(--cabin-accent-dark),
+        var(--navy-dark)
+    );
+    color: var(--white);
+}
+
+.cabin-premium-highlight::before {
+    content: "";
+    position: absolute;
+    top: -180px;
+    right: -160px;
+    z-index: -1;
+    width: 500px;
+    height: 500px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+}
+
+.cabin-premium-highlight .eyebrow {
+    color: var(--cabin-accent-soft);
+}
+
+.cabin-premium-highlight h2 {
+    max-width: 850px;
+    margin: 16px 0 24px;
+    color: var(--white);
+    font-size: clamp(1.8rem, 3.5vw, 3rem);
+    line-height: 1.3;
+}
+
+.cabin-premium-highlight > p {
+    max-width: 800px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.85;
+}
+
+.cabin-premium-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 32px;
+}
+
+.cabin-premium-item {
+    padding: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--radius-lg);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.cabin-premium-item > .icon {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 20px;
+    color: var(--cabin-accent-soft);
+}
+
+.cabin-premium-item h3 {
+    margin: 0 0 12px;
+    color: var(--white);
+    font-size: 1.15rem;
+}
+
+.cabin-premium-item > p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.80);
+    font-size: 0.85rem;
+    line-height: 1.8;
+}
+
+
+/* 15. LOUNGE EXPERIENCE
+   ================================================== */
+
+.cabin-lounge-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.cabin-lounge-image {
+    position: relative;
+    min-height: 480px;
+    overflow: hidden;
+    background: var(--royal-navy);
+}
+
+.cabin-lounge-image > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cabin-lounge-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: clamp(28px, 4vw, 56px);
+}
+
+.cabin-lounge-content .eyebrow {
+    color: var(--cabin-accent);
+}
+
+.cabin-lounge-content h2 {
+    margin: 16px 0 24px;
+    color: var(--royal-navy);
+    font-size: clamp(1.8rem, 3vw, 2.7rem);
+    line-height: 1.3;
+}
+
+.cabin-lounge-content > p {
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    line-height: 1.85;
+}
+
+.cabin-lounge-content > .btn {
+    margin-top: 12px;
+}
+
+
+/* 16. CABIN JOURNEY BENEFITS
+   ================================================== */
+
+.cabin-journey-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.cabin-journey-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.cabin-journey-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 24px;
+    border-radius: 50%;
+    background: var(--cabin-accent-light);
+    color: var(--cabin-accent);
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.cabin-journey-card h3 {
+    margin: 0 0 16px;
+    color: var(--royal-navy);
+    font-size: 1.3rem;
+    line-height: 1.4;
+}
+
+.cabin-journey-card > p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+
+/* 17. FINAL BOOKING CALL TO ACTION
+   ================================================== */
+
+.cabin-booking-cta {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 96px 0;
+    background: linear-gradient(
+        125deg,
+        var(--navy-dark),
+        var(--cabin-accent-dark),
+        var(--cabin-accent)
+    );
+    color: var(--white);
+}
+
+.cabin-booking-cta::before,
+.cabin-booking-cta::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.cabin-booking-cta::before {
+    top: -280px;
+    right: -140px;
+    width: 640px;
+    height: 640px;
+}
+
+.cabin-booking-cta::after {
+    bottom: -450px;
+    left: -180px;
+    width: 720px;
+    height: 720px;
+}
+
+.cabin-booking-cta-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.cabin-booking-cta .eyebrow {
+    color: var(--cabin-accent-soft);
+}
+
+.cabin-booking-cta h2 {
+    margin: 16px 0 20px;
+    color: var(--white);
+    font-size: clamp(2rem, 4.5vw, 3.8rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1.2px;
+}
+
+.cabin-booking-cta p {
+    max-width: 680px;
+    margin-bottom: 32px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 1rem;
+    line-height: 1.85;
+}
+
+.cabin-booking-cta-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+
+/* 18. FIRST CLASS EXCLUSIVE STYLING
+   ================================================== */
+
+body[data-cabin="first"] .cabin-hero-overlay {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(13, 22, 37, 0.96),
+            rgba(13, 22, 37, 0.70) 45%,
+            rgba(13, 22, 37, 0.15)
+        ),
+        linear-gradient(
+            0deg,
+            rgba(13, 22, 37, 0.45),
+            transparent 50%
+        );
+}
+
+body[data-cabin="first"] .cabin-hero-label {
+    border-color: rgba(217, 200, 165, 0.55);
+    color: #E8D9B9;
+}
+
+body[data-cabin="first"] .cabin-benefit-icon {
+    border: 1px solid #E8DFCD;
+}
+
+body[data-cabin="first"] .cabin-fare-card.is-featured {
+    border-color: var(--cabin-accent);
+}
+
+body[data-cabin="first"] .cabin-premium-highlight {
+    background: linear-gradient(
+        135deg,
+        #101C30,
+        #24344D
+    );
+}
+
+
+/* 19. BUSINESS CLASS STYLING
+   ================================================== */
+
+body[data-cabin="business"] .cabin-hero-overlay {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 22, 43, 0.96),
+            rgba(8, 22, 43, 0.70) 45%,
+            rgba(8, 22, 43, 0.12)
+        ),
+        linear-gradient(
+            0deg,
+            rgba(8, 22, 43, 0.40),
+            transparent 45%
+        );
+}
+
+
+/* 20. PREMIUM ECONOMY STYLING
+   ================================================== */
+
+body[data-cabin="premium-economy"] .cabin-hero-overlay {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(16, 39, 58, 0.95),
+            rgba(16, 39, 58, 0.68) 45%,
+            rgba(16, 39, 58, 0.12)
+        ),
+        linear-gradient(
+            0deg,
+            rgba(16, 39, 58, 0.40),
+            transparent 45%
+        );
+}
+
+
+/* 21. LARGE TABLET RESPONSIVE
+   ================================================== */
+
+@media (max-width: 1200px) {
+
+    .cabin-hero {
+        min-height: 580px;
+    }
+
+    .cabin-benefits-grid {
+        gap: 16px;
+    }
+
+    .cabin-benefit {
+        padding: 28px 20px;
+    }
+
+    .cabin-feature {
+        gap: 40px;
+    }
+
+    .cabin-feature-image {
+        min-height: 480px;
+    }
+
+    .cabin-service-content {
+        padding: 24px;
+    }
+
+    .cabin-loyalty-banner,
+    .cabin-premium-highlight {
+        padding: 48px;
+    }
+
+    .cabin-fare-header,
+    .cabin-fare-body {
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+
+}
+
+
+/* 22. TABLET RESPONSIVE
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+    .cabin-hero {
+        min-height: 540px;
+    }
+
+    .cabin-hero h1 {
+        font-size: clamp(2.8rem, 6vw, 4.5rem);
+    }
+
+    .cabin-navigation-link {
+        min-height: 68px;
+        font-size: 0.85rem;
+    }
+
+    .cabin-benefits-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .cabin-feature,
+    .cabin-feature.is-reversed {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+
+    .cabin-feature-image {
+        min-height: 440px;
+    }
+
+    .cabin-feature-content h2 {
+        font-size: 2rem;
+    }
+
+    .cabin-services-grid {
+        gap: 16px;
+    }
+
+    .cabin-service-image {
+        height: 210px;
+    }
+
+    .cabin-service-content {
+        padding: 20px;
+    }
+
+    .cabin-service-content h3 {
+        font-size: 1.2rem;
+    }
+
+    .cabin-baggage-card {
+        padding: 32px;
+    }
+
+    .cabin-fare-grid {
+        gap: 16px;
+    }
+
+    .cabin-fare-header {
+        min-height: 190px;
+        padding: 28px 20px 20px;
+    }
+
+    .cabin-fare-header h3 {
+        font-size: 1.5rem;
+    }
+
+    .cabin-fare-body {
+        padding: 20px;
+    }
+
+    .cabin-fare-features > li {
+        font-size: 0.82rem;
+    }
+
+    .cabin-aircraft-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cabin-loyalty-banner {
+        grid-template-columns: 1.6fr 0.4fr;
+        gap: 24px;
+        padding: 40px;
+    }
+
+    .cabin-loyalty-visual > .icon {
+        width: 130px;
+        height: 130px;
+    }
+
+    .cabin-other-grid {
+        gap: 16px;
+    }
+
+    .cabin-other-card {
+        min-height: 350px;
+    }
+
+    .cabin-other-content {
+        padding: 24px;
+    }
+
+    .cabin-premium-highlight {
+        padding: 40px;
+    }
+
+    .cabin-premium-grid,
+    .cabin-journey-grid {
+        gap: 16px;
+    }
+
+    .cabin-premium-item,
+    .cabin-journey-card {
+        padding: 20px;
+    }
+
+    .cabin-lounge-image {
+        min-height: 440px;
+    }
+
+    #cabin-overview,
+    #cabin-fares {
+        scroll-margin-top: 100px;
+    }
+
+}
+
+
+/* 23. MOBILE RESPONSIVE
+   ================================================== */
+
+@media (max-width: 767px) {
+
+    .cabin-hero {
+        min-height: 520px;
+    }
+
+    .cabin-hero-image {
+        object-position: 65% center;
+    }
+
+    .cabin-hero-overlay,
+    body[data-cabin] .cabin-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.94),
+            rgba(8, 28, 66, 0.55)
+        );
+    }
+
+    .cabin-hero-content {
+        padding-top: 100px;
+        padding-bottom: 76px;
+    }
+
+    .cabin-breadcrumb {
+        top: 20px;
+        font-size: 0.75rem;
+    }
+
+    .cabin-hero-label {
+        padding: 8px 12px;
+        margin-bottom: 20px;
+        font-size: 0.62rem;
+        letter-spacing: 0.8px;
+    }
+
+    .cabin-hero h1 {
+        font-size: clamp(2.5rem, 7vw, 3.8rem);
+        letter-spacing: -1.5px;
+    }
+
+    .cabin-hero-copy > p {
+        margin-bottom: 24px;
+        font-size: 1rem;
+    }
+
+    .cabin-hero-actions {
+        gap: 12px;
+    }
+
+    .cabin-hero-caption {
+        bottom: 16px;
+        font-size: 0.65rem;
+    }
+
+    .cabin-navigation-inner {
+        display: flex;
+        overflow-x: auto;
+        padding-right: 0;
+        padding-left: 0;
+        scrollbar-width: thin;
+    }
+
+    .cabin-navigation-link {
+        flex: 1 0 auto;
+        min-height: 62px;
+        padding: 18px 24px;
+        font-size: 0.8rem;
+        white-space: nowrap;
+    }
+
+    .cabin-benefits-grid {
+        gap: 16px;
+    }
+
+    .cabin-benefit {
+        padding: 24px 18px;
+    }
+
+    .cabin-benefit-icon {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 20px;
+    }
+
+    .cabin-benefit h3 {
+        font-size: 1.05rem;
+    }
+
+    .cabin-benefit p {
+        font-size: 0.82rem;
+    }
+
+    .cabin-feature,
+    .cabin-feature.is-reversed {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .cabin-feature.is-reversed .cabin-feature-image,
+    .cabin-feature.is-reversed .cabin-feature-content {
+        order: initial;
+    }
+
+    .cabin-feature-image {
+        min-height: 360px;
+    }
+
+    .cabin-feature-content h2 {
+        font-size: 2rem;
+    }
+
+    .cabin-services-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .cabin-service-image {
+        height: 280px;
+    }
+
+    .cabin-service-content {
+        padding: 24px;
+    }
+
+    .cabin-service-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .cabin-baggage-grid {
+        gap: 16px;
+    }
+
+    .cabin-baggage-card {
+        padding: 24px;
+    }
+
+    .cabin-baggage-icon {
+        width: 64px;
+        height: 64px;
+        margin-bottom: 24px;
+    }
+
+    .cabin-baggage-weight {
+        font-size: 3rem;
+    }
+
+    .cabin-baggage-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .cabin-fare-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        max-width: 540px;
+        margin: 0 auto;
+        padding-top: 0;
+    }
+
+    .cabin-fare-header {
+        min-height: auto;
+        padding: 28px 24px;
+    }
+
+    .cabin-fare-header h3 {
+        font-size: 1.8rem;
+    }
+
+    .cabin-fare-body {
+        padding: 24px;
+    }
+
+    .cabin-fare-features > li {
+        font-size: 0.9rem;
+    }
+
+    .cabin-aircraft-grid {
+        gap: 16px;
+    }
+
+    .cabin-aircraft-image {
+        height: 190px;
+    }
+
+    .cabin-aircraft-content {
+        padding: 20px;
+    }
+
+    .cabin-aircraft-content h3 {
+        font-size: 1.2rem;
+    }
+
+    .cabin-loyalty-banner {
+        grid-template-columns: 1fr;
+        padding: 36px 28px;
+    }
+
+    .cabin-loyalty-visual {
+        display: none;
+    }
+
+    .cabin-other-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .cabin-other-card {
+        min-height: 360px;
+    }
+
+    .cabin-other-content {
+        padding: 28px;
+    }
+
+    .cabin-other-content h3 {
+        font-size: 1.8rem;
+    }
+
+    .cabin-faq > summary {
+        min-height: 68px;
+        padding: 18px 20px;
+        font-size: 0.9rem;
+    }
+
+    .cabin-faq-answer {
+        padding: 20px;
+    }
+
+    .cabin-premium-highlight {
+        padding: 32px 24px;
+    }
+
+    .cabin-premium-grid,
+    .cabin-journey-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .cabin-premium-item,
+    .cabin-journey-card {
+        padding: 24px;
+    }
+
+    .cabin-lounge-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .cabin-lounge-image {
+        min-height: 340px;
+    }
+
+    .cabin-lounge-content {
+        padding: 28px 24px;
+    }
+
+    .cabin-booking-cta {
+        padding: 64px 0;
+    }
+
+    #cabin-overview,
+    #cabin-fares {
+        scroll-margin-top: 90px;
+    }
+
+}
+
+
+/* 24. SMALL MOBILE RESPONSIVE
+   ================================================== */
+
+@media (max-width: 540px) {
+
+    .cabin-hero {
+        min-height: 560px;
+    }
+
+    .cabin-hero-actions,
+    .cabin-booking-cta-actions,
+    .cabin-loyalty-actions {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .cabin-hero-actions > .btn,
+    .cabin-booking-cta-actions > .btn,
+    .cabin-loyalty-actions > .btn {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .cabin-navigation-link {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .cabin-benefit {
+        padding: 20px 14px;
+    }
+
+    .cabin-benefit-icon {
+        width: 54px;
+        height: 54px;
+        margin-bottom: 16px;
+    }
+
+    .cabin-benefit-icon > .icon {
+        width: 28px;
+        height: 28px;
+    }
+
+    .cabin-benefit h3 {
+        font-size: 0.95rem;
+    }
+
+    .cabin-benefit p {
+        font-size: 0.78rem;
+    }
+
+    .cabin-feature-image {
+        min-height: 280px;
+    }
+
+    .cabin-feature-content > .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .cabin-service-image {
+        height: 240px;
+    }
+
+    .cabin-baggage-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .cabin-baggage-card {
+        padding: 28px;
+    }
+
+    .cabin-baggage-weight {
+        font-size: 3.5rem;
+    }
+
+    .cabin-baggage-footer > .btn,
+    .cabin-centered-action > .btn {
+        width: 100%;
+        justify-content: center;
+        font-size: 0.85rem;
+        text-align: center;
+    }
+
+    .cabin-aircraft-grid,
+    .cabin-aircraft-grid:has(> :only-child) {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .cabin-aircraft-image {
+        height: 230px;
+    }
+
+    .cabin-aircraft-content {
+        padding: 24px;
+    }
+
+    .cabin-aircraft-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .cabin-loyalty-banner {
+        padding: 32px 24px;
+    }
+
+    .cabin-other-card {
+        min-height: 320px;
+    }
+
+    .cabin-lounge-image {
+        min-height: 280px;
+    }
+
+    .cabin-lounge-content > .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+}
+
+
+/* 25. EXTRA SMALL DEVICES
+   ================================================== */
+
+@media (max-width: 380px) {
+
+    .cabin-hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .cabin-hero-label {
+        font-size: 0.55rem;
+    }
+
+    .cabin-hero-copy > p {
+        font-size: 0.9rem;
+    }
+
+    .cabin-benefits-grid {
+        gap: 12px;
+    }
+
+    .cabin-benefit {
+        padding: 18px 12px;
+    }
+
+    .cabin-benefit h3 {
+        font-size: 0.9rem;
+    }
+
+    .cabin-benefit p {
+        font-size: 0.75rem;
+    }
+
+    .cabin-feature-image {
+        min-height: 240px;
+    }
+
+    .cabin-feature-content h2 {
+        font-size: 1.75rem;
+    }
+
+    .cabin-service-image,
+    .cabin-aircraft-image {
+        height: 200px;
+    }
+
+    .cabin-service-content,
+    .cabin-aircraft-content,
+    .cabin-fare-body {
+        padding: 20px;
+    }
+
+    .cabin-baggage-card {
+        padding: 24px;
+    }
+
+    .cabin-baggage-weight {
+        font-size: 3rem;
+    }
+
+    .cabin-other-content {
+        padding: 24px;
+    }
+
+    .cabin-other-card {
+        min-height: 300px;
+    }
+
+    .cabin-faq > summary {
+        padding: 16px;
+    }
+
+    .cabin-faq-answer {
+        padding: 16px;
+    }
+
+}
+
+
+/* 26. ACCESSIBILITY
+   ================================================== */
+
+.cabin-navigation-link:focus-visible,
+.cabin-other-card:focus-visible,
+.cabin-service-content > a:focus-visible,
+.cabin-aircraft-content > a:focus-visible,
+.cabin-faq-answer > a:focus-visible {
+    outline: 3px solid var(--cabin-accent);
+    outline-offset: 4px;
+}
+
+.cabin-navigation-link:focus-visible,
+.cabin-faq > summary:focus-visible {
+    outline: 3px solid var(--cabin-accent);
+    outline-offset: -4px;
+}
+
+.cabin-hero-secondary:focus-visible,
+.cabin-cta-secondary:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cabin-spinner {
+        animation: none;
+    }
+
+    .cabin-benefit,
+    .cabin-feature-image > img,
+    .cabin-service-card,
+    .cabin-service-image > img,
+    .cabin-fare-card,
+    .cabin-aircraft-card,
+    .cabin-aircraft-image > img,
+    .cabin-other-card,
+    .cabin-other-card > img,
+    .cabin-other-link > .icon,
+    .cabin-service-content > a .icon,
+    .cabin-aircraft-content > a .icon,
+    .cabin-faq > summary .icon {
+        transition: none;
+    }
+
+    .cabin-benefit:hover,
+    .cabin-feature-image:hover > img,
+    .cabin-service-card:hover,
+    .cabin-service-card:hover .cabin-service-image > img,
+    .cabin-fare-card:hover,
+    .cabin-aircraft-card:hover,
+    .cabin-aircraft-card:hover .cabin-aircraft-image > img,
+    .cabin-other-card:hover,
+    .cabin-other-card:hover > img,
+    .cabin-other-card:hover .cabin-other-link > .icon,
+    .cabin-service-content > a:hover .icon,
+    .cabin-aircraft-content > a:hover .icon {
+        transform: none;
+    }
+
+}
+
+
+/* 27. PRINT STYLES
+   ================================================== */
+
+@media print {
+
+    .cabin-hero,
+    .cabin-navigation,
+    .cabin-loyalty-banner,
+    .cabin-other-grid,
+    .cabin-booking-cta,
+    .cabin-centered-action,
+    .cabin-fare-body > .btn,
+    .cabin-baggage-footer > .btn,
+    .cabin-feature-content > .btn,
+    .cabin-lounge-content > .btn,
+    .cabin-aircraft-loading,
+    #cabin-aircraft-retry {
+        display: none !important;
+    }
+
+    .cabin-benefits-grid,
+    .cabin-services-grid,
+    .cabin-fare-grid,
+    .cabin-aircraft-grid,
+    .cabin-baggage-grid,
+    .cabin-journey-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cabin-benefit,
+    .cabin-service-card,
+    .cabin-fare-card,
+    .cabin-aircraft-card,
+    .cabin-baggage-card,
+    .cabin-feature,
+    .cabin-faq,
+    .cabin-journey-card {
+        break-inside: avoid;
+        box-shadow: none;
+        transform: none !important;
+    }
+
+    .cabin-service-image,
+    .cabin-aircraft-image {
+        height: 160px;
+    }
+
+    .cabin-feature-image,
+    .cabin-lounge-image {
+        min-height: 220px;
+    }
+
+    .cabin-premium-highlight,
+    .cabin-premium-item {
+        border: 1px solid #CCCCCC;
+        background: #FFFFFF;
+        color: #000000;
+    }
+
+    .cabin-premium-highlight h2,
+    .cabin-premium-highlight p,
+    .cabin-premium-highlight .eyebrow,
+    .cabin-premium-item h3,
+    .cabin-premium-item p {
+        color: #000000;
+    }
+
+    .cabin-faq > summary .icon {
+        display: none;
+    }
+
+}

@@ -1,0 +1,3180 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   MY HORIZON MEMBERSHIP DASHBOARD
+   ========================================================= */
+
+
+/* =========================================================
+   01. DASHBOARD VARIABLES
+   ========================================================= */
+
+body[data-horizon="dashboard"] {
+    --dashboard-navy: #081c42;
+    --dashboard-blue: #2459a6;
+    --dashboard-gold: #cbb17b;
+    --dashboard-gold-light: #e8d7b3;
+    --dashboard-background: #f1f5fa;
+    --dashboard-border: #dde4ed;
+    --dashboard-radius: 16px;
+    --dashboard-sidebar-width: 260px;
+}
+
+
+/* =========================================================
+   02. DASHBOARD HERO
+   ========================================================= */
+
+.dashboard-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    color: #ffffff;
+    background: linear-gradient(
+        120deg,
+        #081c42 0%,
+        #102d65 55%,
+        #2459a6 100%
+    );
+}
+
+.dashboard-hero::before,
+.dashboard-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.dashboard-hero::before {
+    width: 650px;
+    height: 650px;
+    top: -370px;
+    right: -100px;
+}
+
+.dashboard-hero::after {
+    width: 480px;
+    height: 480px;
+    right: 40px;
+    bottom: -350px;
+    border-color: rgba(203, 177, 123, 0.35);
+}
+
+.dashboard-hero-inner {
+    padding-top: 24px;
+    padding-bottom: 52px;
+}
+
+.dashboard-hero .breadcrumb,
+.dashboard-hero .breadcrumb a,
+.dashboard-hero .breadcrumb span {
+    color: #d3dfec;
+}
+
+.dashboard-hero .breadcrumb a:hover {
+    color: #ffffff;
+}
+
+.dashboard-hero-layout {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 32px;
+    padding-top: 38px;
+}
+
+.dashboard-hero-copy {
+    min-width: 0;
+    max-width: 850px;
+}
+
+.dashboard-hero-label {
+    display: block;
+    margin-bottom: 18px;
+    color: #e8d7b3;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.dashboard-hero h1 {
+    margin-bottom: 18px;
+    color: #ffffff;
+    font-size: clamp(34px, 4.5vw, 54px);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-hero-copy > p {
+    max-width: 700px;
+    margin: 0;
+    color: #d3dfec;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.dashboard-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.dashboard-member-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #e1f5e9;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.dashboard-member-status .icon {
+    color: #9ee0b8;
+}
+
+
+/* =========================================================
+   03. LOADING AND ERROR STATES
+   ========================================================= */
+
+#dashboard-loading {
+    min-height: 320px;
+}
+
+#dashboard-loading .experience-loading {
+    min-height: 200px;
+}
+
+#dashboard-loading h2 {
+    margin-top: 18px;
+    margin-bottom: 10px;
+    color: var(--royal-navy);
+    font-size: 22px;
+}
+
+#dashboard-error .alert {
+    padding: 30px;
+    border-radius: 14px;
+}
+
+#dashboard-error h2 {
+    margin-bottom: 14px;
+    font-size: 24px;
+}
+
+#dashboard-error p {
+    margin-bottom: 22px;
+    line-height: 1.75;
+}
+
+#dashboard-error .btn {
+    margin: 4px 8px 4px 0;
+}
+
+
+/* =========================================================
+   04. GUEST ACCESS PANEL
+   ========================================================= */
+
+.dashboard-guest-card {
+    max-width: 760px;
+    padding: 56px 42px;
+    margin: 0 auto;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 22px;
+    background: #ffffff;
+    box-shadow: var(--shadow-md);
+    text-align: center;
+}
+
+.dashboard-guest-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 28px;
+    border-radius: 50%;
+    color: var(--royal-blue);
+    background: #edf3fb;
+}
+
+.dashboard-guest-card > .eyebrow {
+    display: block;
+    margin-bottom: 16px;
+    color: #806332;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.dashboard-guest-card h2 {
+    margin-bottom: 18px;
+    color: var(--royal-navy);
+    font-size: clamp(26px, 3.5vw, 38px);
+    line-height: 1.3;
+}
+
+.dashboard-guest-card > p {
+    max-width: 540px;
+    margin: 0 auto 28px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.dashboard-guest-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.dashboard-guest-card > .dashboard-guest-note {
+    padding-top: 24px;
+    margin: 28px auto 0;
+    border-top: 1px solid var(--dashboard-border);
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   05. MAIN DASHBOARD LAYOUT
+   ========================================================= */
+
+.dashboard-section {
+    padding-top: 40px;
+    padding-bottom: 80px;
+    background: var(--dashboard-background);
+}
+
+.dashboard-layout {
+    display: grid;
+    grid-template-columns:
+        var(--dashboard-sidebar-width)
+        minmax(0, 1fr);
+    align-items: start;
+    gap: 28px;
+}
+
+.dashboard-content {
+    min-width: 0;
+}
+
+.dashboard-panel {
+    min-width: 0;
+    scroll-margin-top: 150px;
+}
+
+.dashboard-panel:focus {
+    outline: none;
+}
+
+.dashboard-panel:focus-visible {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 5px;
+    border-radius: 8px;
+}
+
+
+/* =========================================================
+   06. DASHBOARD SIDEBAR
+   ========================================================= */
+
+.dashboard-sidebar {
+    position: sticky;
+    top: 150px;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--dashboard-border);
+    border-radius: var(--dashboard-radius);
+    background: #ffffff;
+    box-shadow: var(--shadow-sm);
+}
+
+.dashboard-sidebar-profile {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 24px 18px;
+    border-bottom: 1px solid var(--dashboard-border);
+}
+
+.dashboard-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #426db1,
+        #102d65
+    );
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.dashboard-sidebar-identity {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    gap: 6px;
+}
+
+.dashboard-sidebar-identity > strong {
+    color: var(--royal-navy);
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+#dashboard-sidebar-number {
+    color: var(--text-muted);
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.5px;
+}
+
+.dashboard-sidebar-identity .horizon-tier-badge {
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   07. SIDEBAR NAVIGATION
+   ========================================================= */
+
+.dashboard-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 14px 10px;
+}
+
+.dashboard-menu-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 0;
+    border-radius: 8px;
+    color: var(--text-secondary);
+    background: transparent;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition:
+        color var(--transition-fast),
+        background var(--transition-fast);
+}
+
+.dashboard-menu-item .icon {
+    flex-shrink: 0;
+    width: 19px;
+    height: 19px;
+}
+
+.dashboard-menu-item:hover {
+    color: var(--royal-blue);
+    background: #f1f5fa;
+}
+
+.dashboard-menu-item.is-active,
+.dashboard-menu-item[aria-selected="true"] {
+    color: var(--royal-blue);
+    background: #e8eff9;
+    font-weight: 700;
+}
+
+.dashboard-menu-item.is-active::before,
+.dashboard-menu-item[aria-selected="true"]::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    bottom: 10px;
+    left: 0;
+    width: 3px;
+    border-radius: 3px;
+    background: var(--royal-blue);
+}
+
+.dashboard-sidebar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 10px;
+    border-top: 1px solid var(--dashboard-border);
+}
+
+.dashboard-sidebar-links a,
+.dashboard-sidebar-links button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 8px;
+    color: var(--text-secondary);
+    background: transparent;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.dashboard-sidebar-links .icon {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+}
+
+.dashboard-sidebar-links a:hover,
+.dashboard-sidebar-links button:hover {
+    color: var(--royal-blue);
+    background: #edf3fb;
+}
+
+.dashboard-sidebar-links button[data-dashboard-signout] {
+    color: var(--error);
+}
+
+.dashboard-sidebar-links button[data-dashboard-signout]:hover {
+    background: #fff2f1;
+}
+
+.dashboard-sidebar-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 18px;
+    border-top: 1px solid var(--dashboard-border);
+    background: #f8fafd;
+}
+
+.dashboard-sidebar-note .icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--royal-blue);
+}
+
+.dashboard-sidebar-note p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   08. DASHBOARD NOTIFICATIONS
+   ========================================================= */
+
+.dashboard-notification {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+    border: 1px solid #b9dfc7;
+    border-radius: 10px;
+    color: #17613e;
+    background: #edf8f1;
+}
+
+.dashboard-notification.is-error,
+.dashboard-notification[data-type="error"] {
+    border-color: #efc0bb;
+    color: #912018;
+    background: #fff5f4;
+}
+
+.dashboard-notification.is-info,
+.dashboard-notification[data-type="info"] {
+    border-color: #c9d9ed;
+    color: var(--royal-navy);
+    background: #edf3fb;
+}
+
+.dashboard-notification p {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+#dashboard-notification-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 0;
+    border-radius: 5px;
+    color: inherit;
+    background: transparent;
+    cursor: pointer;
+}
+
+#dashboard-notification-close:hover {
+    background: rgba(0, 0, 0, 0.06);
+}
+
+#dashboard-notification-close .icon {
+    width: 17px;
+    height: 17px;
+}
+
+
+/* =========================================================
+   09. DASHBOARD PANEL HEADINGS
+   ========================================================= */
+
+.dashboard-panel-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 26px;
+}
+
+.dashboard-panel-heading > div {
+    min-width: 0;
+}
+
+.dashboard-panel-heading .eyebrow {
+    display: block;
+    margin-bottom: 10px;
+    color: #806332;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+}
+
+.dashboard-panel-heading h2 {
+    margin-bottom: 10px;
+    color: var(--royal-navy);
+    font-size: clamp(25px, 3vw, 32px);
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+}
+
+.dashboard-panel-heading p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.dashboard-panel-heading > .btn {
+    flex-shrink: 0;
+}
+
+
+/* =========================================================
+   10. MEMBERSHIP CARD LAYOUT
+   ========================================================= */
+
+.dashboard-membership-layout {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+    align-items: stretch;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.dashboard-membership-card {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+    min-height: 280px;
+    padding: 28px;
+    overflow: hidden;
+    border: 1px solid rgba(232, 215, 179, 0.6);
+    border-radius: 20px;
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #426db1,
+        #2459a6 35%,
+        #102d65 75%,
+        #081c42
+    );
+    box-shadow: 0 15px 35px rgba(8, 28, 66, 0.18);
+}
+
+.dashboard-membership-card::before,
+.dashboard-membership-card::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.dashboard-membership-card::before {
+    width: 360px;
+    height: 360px;
+    top: -140px;
+    right: -100px;
+}
+
+.dashboard-membership-card::after {
+    width: 280px;
+    height: 280px;
+    top: -100px;
+    right: -60px;
+}
+
+
+/* =========================================================
+   11. MEMBERSHIP TIER COLOURS
+   ========================================================= */
+
+.dashboard-membership-card[data-tier="blue"] {
+    background: linear-gradient(
+        135deg,
+        #426db1,
+        #2459a6 35%,
+        #102d65 75%,
+        #081c42
+    );
+}
+
+.dashboard-membership-card[data-tier="silver"] {
+    border-color: #c4cdd7;
+    background: linear-gradient(
+        135deg,
+        #8796aa,
+        #56677e 45%,
+        #26374e
+    );
+}
+
+.dashboard-membership-card[data-tier="gold"] {
+    border-color: #e8d7b3;
+    background: linear-gradient(
+        135deg,
+        #ad8b4b,
+        #806332 45%,
+        #48371b
+    );
+}
+
+.dashboard-membership-card[data-tier="platinum"] {
+    border-color: #c4cdd7;
+    background: linear-gradient(
+        135deg,
+        #526174,
+        #202b3d 45%,
+        #101827
+    );
+}
+
+
+/* =========================================================
+   12. DIGITAL CARD CONTENT
+   ========================================================= */
+
+.dashboard-card-brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.dashboard-card-brand img {
+    width: 135px;
+    max-width: 55%;
+    max-height: 48px;
+    object-fit: contain;
+}
+
+.dashboard-card-brand > span {
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.dashboard-card-symbol {
+    position: absolute;
+    z-index: -1;
+    top: 82px;
+    right: 24px;
+    color: rgba(255, 255, 255, 0.12);
+}
+
+.dashboard-card-symbol .icon {
+    width: 90px;
+    height: 90px;
+    stroke-width: 1;
+}
+
+.dashboard-card-number {
+    margin-top: 36px;
+    margin-bottom: 30px;
+}
+
+.dashboard-card-number small,
+.dashboard-card-bottom small {
+    display: block;
+    margin-bottom: 8px;
+    color: #ffffff;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 1.3px;
+}
+
+.dashboard-card-number strong {
+    display: block;
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-size: clamp(21px, 2.4vw, 29px);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 2px;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-card-bottom {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.dashboard-card-bottom > div {
+    min-width: 0;
+}
+
+#dashboard-card-name {
+    display: block;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+}
+
+#dashboard-card-tier {
+    flex-shrink: 0;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================================
+   13. MEMBERSHIP DETAILS
+   ========================================================= */
+
+.dashboard-membership-details {
+    min-width: 0;
+    padding: 26px;
+    border: 1px solid var(--dashboard-border);
+    border-radius: var(--dashboard-radius);
+    background: #ffffff;
+    box-shadow: var(--shadow-sm);
+}
+
+.dashboard-membership-details > .eyebrow {
+    display: block;
+    margin-bottom: 10px;
+    color: #806332;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.dashboard-membership-details h3 {
+    margin-bottom: 10px;
+    color: var(--royal-navy);
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+.dashboard-membership-details > p {
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.dashboard-detail-list {
+    margin: 0 0 22px;
+}
+
+.dashboard-detail-list > div {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--dashboard-border);
+}
+
+.dashboard-detail-list dt {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.dashboard-detail-list dd {
+    max-width: 55%;
+    margin: 0;
+    color: var(--royal-navy);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.6;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-detail-list .dashboard-active-status {
+    color: var(--success);
+}
+
+.dashboard-card-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.dashboard-card-actions .btn {
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   14. POINTS STATISTICS
+   ========================================================= */
+
+.dashboard-stat-grid,
+.dashboard-journey-summary,
+.dashboard-reward-summary {
+    display: grid;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.dashboard-stat-grid,
+.dashboard-journey-summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.dashboard-reward-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.dashboard-stat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 24px;
+    border: 1px solid var(--dashboard-border);
+    border-radius: var(--dashboard-radius);
+    background: #ffffff;
+    box-shadow: var(--shadow-sm);
+}
+
+.dashboard-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    color: var(--royal-blue);
+    background: #edf3fb;
+}
+
+.dashboard-stat-icon.is-gold {
+    color: #806332;
+    background: #f8f5ee;
+}
+
+.dashboard-stat-icon .icon {
+    width: 25px;
+    height: 25px;
+}
+
+.dashboard-stat-card > span {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.dashboard-stat-card > strong {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: clamp(27px, 3.5vw, 38px);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-stat-card > p {
+    flex: 1;
+    margin-bottom: 18px;
+    color: var(--text-muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.dashboard-stat-card > .text-link,
+.dashboard-stat-card > .dashboard-text-button {
+    margin-top: auto;
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   15. GENERAL CONTENT CARDS
+   ========================================================= */
+
+.dashboard-content-card {
+    min-width: 0;
+    padding: 28px;
+    margin-bottom: 24px;
+    border: 1px solid var(--dashboard-border);
+    border-radius: var(--dashboard-radius);
+    background: #ffffff;
+    box-shadow: var(--shadow-sm);
+}
+
+.dashboard-content-card:last-child {
+    margin-bottom: 0;
+}
+
+.dashboard-card-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.dashboard-card-heading > div {
+    min-width: 0;
+}
+
+.dashboard-card-heading .eyebrow {
+    display: block;
+    margin-bottom: 9px;
+    color: #806332;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.dashboard-card-heading h3 {
+    margin: 0;
+    color: var(--royal-navy);
+    font-size: 21px;
+    line-height: 1.4;
+}
+
+.dashboard-card-heading p {
+    margin: 10px 0 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.dashboard-card-heading > .icon {
+    flex-shrink: 0;
+    color: #806332;
+}
+
+.dashboard-content-card > p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.dashboard-text-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+    border: 0;
+    color: var(--royal-blue);
+    background: transparent;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.6;
+    text-align: left;
+    cursor: pointer;
+}
+
+.dashboard-text-button:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+
+/* =========================================================
+   16. MEMBERSHIP PROGRESSION
+   ========================================================= */
+
+.dashboard-progress-summary {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.dashboard-progress-summary > div:last-child {
+    text-align: right;
+}
+
+.dashboard-progress-summary span {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.dashboard-progress-summary strong {
+    display: block;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 800;
+}
+
+#dashboard-progress-track {
+    height: 12px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #e5ebf3;
+}
+
+#dashboard-progress-fill {
+    height: 100%;
+    width: 0;
+    border-radius: 999px;
+    background: linear-gradient(
+        90deg,
+        #2459a6,
+        #cbb17b
+    );
+    transition: width 500ms ease;
+}
+
+.dashboard-content-card .horizon-progress-labels {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 10px;
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.dashboard-progress-message {
+    padding: 14px 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: var(--royal-navy);
+    background: #edf3fb;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   17. MEMBERSHIP TIER JOURNEY
+   ========================================================= */
+
+.dashboard-tier-journey {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    padding: 12px 0 26px;
+    margin: 20px 0 8px;
+}
+
+.dashboard-tier-journey::before {
+    content: "";
+    position: absolute;
+    top: 23px;
+    right: 12.5%;
+    left: 12.5%;
+    height: 2px;
+    background: #dde4ed;
+}
+
+.dashboard-tier-step {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+}
+
+.dashboard-tier-dot {
+    display: block;
+    width: 24px;
+    height: 24px;
+    border: 5px solid #ffffff;
+    border-radius: 50%;
+    background: #bfc8d4;
+    box-shadow: 0 0 0 1px #bfc8d4;
+}
+
+.dashboard-tier-step[data-dashboard-tier="blue"]
+.dashboard-tier-dot {
+    background: #2459a6;
+}
+
+.dashboard-tier-step[data-dashboard-tier="silver"]
+.dashboard-tier-dot {
+    background: #9ba9ba;
+}
+
+.dashboard-tier-step[data-dashboard-tier="gold"]
+.dashboard-tier-dot {
+    background: #cbb17b;
+}
+
+.dashboard-tier-step[data-dashboard-tier="platinum"]
+.dashboard-tier-dot {
+    background: #202b3d;
+}
+
+.dashboard-tier-step strong {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.dashboard-tier-step small {
+    color: var(--text-muted);
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+}
+
+.dashboard-tier-step.is-current .dashboard-tier-dot {
+    box-shadow: 0 0 0 3px var(--royal-blue);
+}
+
+.dashboard-tier-step.is-current strong {
+    color: var(--royal-blue);
+    font-weight: 800;
+}
+
+.dashboard-tier-step.is-complete .dashboard-tier-dot,
+.dashboard-tier-step.is-achieved .dashboard-tier-dot {
+    box-shadow: 0 0 0 2px #16794a;
+}
+
+
+/* =========================================================
+   18. QUICK ACTION CARDS
+   ========================================================= */
+
+.dashboard-quick-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.dashboard-quick-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    min-height: 145px;
+    padding: 20px 16px;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 12px;
+    color: var(--royal-blue);
+    background: #f8fafd;
+    font-family: var(--font-body);
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+        transform var(--transition-normal),
+        border-color var(--transition-normal),
+        background var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.dashboard-quick-card > .icon {
+    flex-shrink: 0;
+    margin-bottom: 18px;
+}
+
+.dashboard-quick-card strong {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--royal-navy);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.dashboard-quick-card span {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.dashboard-quick-card:hover {
+    transform: translateY(-4px);
+    border-color: #cbb17b;
+    background: #ffffff;
+    box-shadow: var(--shadow-sm);
+}
+
+
+/* =========================================================
+   19. EMPTY STATES
+   ========================================================= */
+
+.dashboard-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+    padding: 32px 20px;
+    border: 1px dashed #cfd8e4;
+    border-radius: 12px;
+    background: #f8fafd;
+    text-align: center;
+}
+
+.dashboard-empty-state > .icon {
+    margin-bottom: 20px;
+    color: #8fa6c4;
+    stroke-width: 1.5;
+}
+
+.dashboard-empty-state h3,
+.dashboard-empty-state h4 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.dashboard-empty-state p {
+    max-width: 430px;
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.dashboard-empty-state .btn {
+    margin-top: 22px;
+}
+
+
+/* =========================================================
+   20. RECENT POINTS ACTIVITY
+   ========================================================= */
+
+.dashboard-activity-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard-activity-item,
+.dashboard-activity-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--dashboard-border);
+}
+
+.dashboard-activity-item:last-child,
+.dashboard-activity-row:last-child {
+    border-bottom: 0;
+}
+
+.dashboard-activity-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    color: var(--royal-blue);
+    background: #edf3fb;
+}
+
+.dashboard-activity-icon.is-earned {
+    color: var(--success);
+    background: #eaf7ef;
+}
+
+.dashboard-activity-icon.is-redeemed {
+    color: #806332;
+    background: #f8f5ee;
+}
+
+.dashboard-activity-icon .icon {
+    width: 22px;
+    height: 22px;
+}
+
+.dashboard-activity-copy,
+.dashboard-activity-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.dashboard-activity-copy h4,
+.dashboard-activity-details h4,
+.dashboard-activity-copy strong,
+.dashboard-activity-details strong {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--royal-navy);
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-activity-copy p,
+.dashboard-activity-details p,
+.dashboard-activity-copy small,
+.dashboard-activity-details small {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.dashboard-activity-amount {
+    flex-shrink: 0;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+}
+
+.dashboard-activity-amount small {
+    display: block;
+    margin-top: 5px;
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.dashboard-points-positive,
+.dashboard-activity-amount.is-positive {
+    color: var(--success);
+}
+
+.dashboard-points-negative,
+.dashboard-activity-amount.is-negative {
+    color: var(--error);
+}
+
+
+/* =========================================================
+   21. POINTS BALANCE BANNER
+   ========================================================= */
+
+.dashboard-balance-banner {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 30px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    border-radius: var(--dashboard-radius);
+    color: #ffffff;
+    background: linear-gradient(
+        120deg,
+        #081c42,
+        #102d65 60%,
+        #2459a6
+    );
+}
+
+.dashboard-balance-banner::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -160px;
+    right: -60px;
+    width: 350px;
+    height: 350px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 50%;
+}
+
+.dashboard-balance-banner span {
+    display: block;
+    margin-bottom: 10px;
+    color: #d3dfec;
+    font-size: 13px;
+}
+
+.dashboard-balance-banner strong {
+    display: block;
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-size: clamp(34px, 5vw, 48px);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   22. FILTER TOOLBARS
+   ========================================================= */
+
+.dashboard-filter-toolbar {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 18px;
+    margin-bottom: 22px;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 10px;
+    background: #f8fafd;
+}
+
+.dashboard-filter-toolbar .form-group {
+    flex: 1;
+    min-width: 160px;
+    max-width: 300px;
+    margin: 0;
+}
+
+.dashboard-filter-toolbar .form-label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.dashboard-filter-toolbar .form-control {
+    width: 100%;
+    min-height: 44px;
+    background-color: #ffffff;
+    font-size: 13px;
+}
+
+.dashboard-result-count {
+    margin-bottom: 16px;
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   23. TRANSACTION HISTORY TABLE
+   ========================================================= */
+
+.dashboard-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 10px;
+}
+
+.dashboard-table {
+    width: 100%;
+    min-width: 650px;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+.dashboard-table th {
+    padding: 15px 14px;
+    color: var(--royal-navy);
+    background: #edf3fb;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.dashboard-table td {
+    padding: 16px 14px;
+    border-bottom: 1px solid var(--dashboard-border);
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+    vertical-align: middle;
+}
+
+.dashboard-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.dashboard-table tbody tr:hover {
+    background: #f8fafd;
+}
+
+.dashboard-table th:nth-last-child(-n+2),
+.dashboard-table td:nth-last-child(-n+2) {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.dashboard-table td:first-child {
+    white-space: nowrap;
+}
+
+.dashboard-table td.dashboard-points-positive {
+    color: var(--success);
+    font-weight: 700;
+}
+
+.dashboard-table td.dashboard-points-negative {
+    color: var(--error);
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   24. TRANSACTION AND BOOKING BADGES
+   ========================================================= */
+
+.dashboard-status-badge,
+.dashboard-transaction-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 10px;
+    border-radius: 999px;
+    color: var(--royal-blue);
+    background: #edf3fb;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.dashboard-status-badge.is-completed,
+.dashboard-status-badge.is-eligible,
+.dashboard-status-badge.is-credited,
+.dashboard-status-badge[data-status="completed"],
+.dashboard-transaction-badge.is-earned,
+.dashboard-transaction-badge[data-type="earned"] {
+    color: #17613e;
+    background: #eaf7ef;
+}
+
+.dashboard-status-badge.is-cancelled,
+.dashboard-status-badge[data-status="cancelled"] {
+    color: #912018;
+    background: #fff2f1;
+}
+
+.dashboard-status-badge.is-pending,
+.dashboard-status-badge.is-upcoming,
+.dashboard-status-badge[data-status="upcoming"],
+.dashboard-transaction-badge.is-redeemed,
+.dashboard-transaction-badge[data-type="redeemed"] {
+    color: #806332;
+    background: #f8f5ee;
+}
+
+
+/* =========================================================
+   25. REDEEMED REWARD VOUCHERS
+   ========================================================= */
+
+.dashboard-reward-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.dashboard-reward-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 14px;
+    background: #ffffff;
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.dashboard-reward-card:hover {
+    border-color: #cbb17b;
+    box-shadow: var(--shadow-sm);
+}
+
+.dashboard-reward-image {
+    position: relative;
+    height: 160px;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        #2459a6,
+        #081c42
+    );
+}
+
+.dashboard-reward-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.dashboard-reward-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 115px;
+    color: #e8d7b3;
+    background: linear-gradient(
+        135deg,
+        #2459a6,
+        #081c42
+    );
+}
+
+.dashboard-reward-visual .icon {
+    width: 48px;
+    height: 48px;
+    stroke-width: 1.5;
+}
+
+.dashboard-reward-category {
+    display: inline-block;
+    color: #806332;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.dashboard-reward-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+}
+
+.dashboard-reward-content h3,
+.dashboard-reward-content h4 {
+    margin: 10px 0 12px;
+    color: var(--royal-navy);
+    font-size: 18px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-reward-content p {
+    margin-bottom: 14px;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.dashboard-reward-points {
+    display: block;
+    margin-bottom: 16px;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.dashboard-reward-meta {
+    display: grid;
+    width: 100%;
+    gap: 8px;
+    padding: 14px 0;
+    margin-bottom: 16px;
+    border-top: 1px solid var(--dashboard-border);
+    border-bottom: 1px solid var(--dashboard-border);
+    color: var(--text-secondary);
+    font-size: 11px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-reward-content .btn {
+    width: 100%;
+    margin-top: auto;
+}
+
+
+/* =========================================================
+   26. FLIGHT POINTS CLAIM FORM
+   ========================================================= */
+
+#dashboard-claim-form {
+    padding: 22px;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 12px;
+    background: #f8fafd;
+}
+
+#dashboard-claim-reference {
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+#dashboard-claim-form .form-group {
+    margin-bottom: 20px;
+}
+
+#dashboard-claim-form .form-label {
+    font-size: 13px;
+}
+
+#dashboard-claim-form .form-control {
+    min-height: 48px;
+    background-color: #ffffff;
+}
+
+#dashboard-claim-form .form-hint {
+    font-size: 11px;
+}
+
+#dashboard-claim-error {
+    margin-bottom: 18px;
+}
+
+.dashboard-claim-result {
+    padding-top: 26px;
+    margin-top: 26px;
+    border-top: 1px solid var(--dashboard-border);
+}
+
+.dashboard-claim-result > h4 {
+    margin-bottom: 20px;
+    color: var(--royal-navy);
+    font-size: 18px;
+}
+
+#dashboard-claim-flights {
+    display: grid;
+    gap: 12px;
+}
+
+.dashboard-claim-flight {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 18px;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 10px;
+    background: #f8fafd;
+}
+
+.dashboard-claim-flight.is-eligible {
+    border-color: #b9dfc7;
+    background: #f2faf5;
+}
+
+.dashboard-claim-flight h4,
+.dashboard-claim-flight h5 {
+    margin-bottom: 8px;
+    color: var(--royal-navy);
+    font-size: 14px;
+}
+
+.dashboard-claim-flight p {
+    margin: 5px 0;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.dashboard-claim-flight strong {
+    color: var(--royal-navy);
+}
+
+.dashboard-claim-total {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 24px;
+    margin: 22px 0;
+    border: 1px solid #e4d7bb;
+    border-radius: 12px;
+    background: #f8f5ee;
+}
+
+.dashboard-claim-total > div {
+    min-width: 0;
+}
+
+.dashboard-claim-total span {
+    display: block;
+    margin-bottom: 10px;
+    color: #65563d;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.dashboard-claim-total strong {
+    display: block;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   27. LINKED JOURNEY CARDS
+   ========================================================= */
+
+.dashboard-journey-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.dashboard-journey-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.dashboard-journey-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--dashboard-border);
+    background: #f8fafd;
+}
+
+.dashboard-journey-reference {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.dashboard-journey-reference span {
+    color: var(--text-muted);
+    font-size: 10px;
+}
+
+.dashboard-journey-reference strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.dashboard-journey-body {
+    padding: 22px;
+}
+
+.dashboard-journey-route {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.dashboard-journey-airport {
+    flex: 1;
+    min-width: 0;
+}
+
+.dashboard-journey-airport:last-child {
+    text-align: right;
+}
+
+.dashboard-journey-airport strong {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.dashboard-journey-airport span {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.dashboard-journey-route > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.dashboard-journey-meta {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    padding: 16px 0;
+    border-top: 1px solid var(--dashboard-border);
+    border-bottom: 1px solid var(--dashboard-border);
+}
+
+.dashboard-journey-meta > div {
+    min-width: 0;
+}
+
+.dashboard-journey-meta span {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.dashboard-journey-meta strong {
+    display: block;
+    color: var(--royal-navy);
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-journey-segments {
+    display: grid;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.dashboard-journey-segment {
+    padding: 14px;
+    border-radius: 8px;
+    background: #f8fafd;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.dashboard-journey-segment strong {
+    color: var(--royal-navy);
+}
+
+.dashboard-journey-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.dashboard-journey-actions .btn {
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   28. MEMBERSHIP PROFILE DETAILS
+   ========================================================= */
+
+.dashboard-profile-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 24px;
+    margin: 0;
+}
+
+.dashboard-profile-details > div {
+    min-width: 0;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--dashboard-border);
+}
+
+.dashboard-profile-details dt {
+    margin-bottom: 9px;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.dashboard-profile-details dd {
+    margin: 0;
+    color: var(--royal-navy);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   29. PROFILE AND PASSWORD FORMS
+   ========================================================= */
+
+#dashboard-profile-form,
+#dashboard-password-form {
+    max-width: 720px;
+}
+
+#dashboard-profile-form .form-group,
+#dashboard-password-form .form-group {
+    min-width: 0;
+    margin-bottom: 24px;
+}
+
+#dashboard-profile-form .form-label,
+#dashboard-password-form .form-label {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--text-primary);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#dashboard-profile-form .form-control,
+#dashboard-password-form .form-control {
+    width: 100%;
+    min-height: 50px;
+    border: 1px solid #cfd8e4;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 14px;
+}
+
+#dashboard-profile-form .form-control:focus,
+#dashboard-password-form .form-control:focus,
+#dashboard-claim-form .form-control:focus {
+    border-color: var(--royal-blue);
+    outline: 2px solid rgba(36, 89, 166, 0.15);
+    outline-offset: 1px;
+}
+
+.dashboard-content-card .form-control.is-invalid,
+.dashboard-content-card .form-control[aria-invalid="true"] {
+    border-color: var(--error);
+    background: #fff8f7;
+}
+
+.dashboard-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 18px 0;
+    cursor: pointer;
+}
+
+.dashboard-checkbox input {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin: 2px 0 0;
+    accent-color: var(--royal-blue);
+    cursor: pointer;
+}
+
+.dashboard-checkbox span {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.dashboard-form-note {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+.dashboard-form-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+#dashboard-profile-error,
+#dashboard-password-error {
+    margin-bottom: 20px;
+}
+
+.dashboard-content-card button:disabled,
+.dashboard-content-card input:disabled,
+.dashboard-dialog button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   30. DASHBOARD DIALOGS
+   ========================================================= */
+
+.dashboard-dialog {
+    position: fixed;
+    inset: 0;
+    width: calc(100% - 40px);
+    max-width: 560px;
+    max-height: calc(100vh - 48px);
+    max-height: calc(100dvh - 48px);
+    padding: 32px;
+    margin: auto;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 20px;
+    color: var(--text-primary);
+    background: #ffffff;
+    box-shadow: 0 24px 80px rgba(8, 28, 66, 0.3);
+}
+
+.dashboard-dialog:not([open]) {
+    display: none;
+}
+
+.dashboard-dialog::backdrop {
+    background: rgba(8, 28, 66, 0.72);
+    backdrop-filter: blur(4px);
+}
+
+.dashboard-dialog-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.dashboard-dialog-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    border-radius: 16px;
+    color: var(--royal-blue);
+    background: #edf3fb;
+}
+
+.dashboard-dialog-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 50%;
+    color: var(--text-secondary);
+    background: #ffffff;
+    cursor: pointer;
+}
+
+.dashboard-dialog-close:hover {
+    color: var(--royal-blue);
+    background: #edf3fb;
+}
+
+.dashboard-dialog-close .icon {
+    width: 20px;
+    height: 20px;
+}
+
+.dashboard-dialog > .eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    color: #806332;
+    font-size: 10px;
+    letter-spacing: 1.8px;
+}
+
+.dashboard-dialog h2 {
+    margin-bottom: 18px;
+    color: var(--royal-navy);
+    font-size: 26px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-dialog > p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.dashboard-dialog-actions {
+    display: grid;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.dashboard-dialog .horizon-information-box {
+    margin-top: 20px;
+}
+
+body[data-horizon="dashboard"]:has(
+    .dashboard-dialog[open]
+) {
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   31. REWARD VOUCHER REFERENCE
+   ========================================================= */
+
+.dashboard-voucher-code {
+    padding: 22px;
+    margin-bottom: 24px;
+    border: 1px dashed #cbb17b;
+    border-radius: 12px;
+    background: #f8f5ee;
+    text-align: center;
+}
+
+.dashboard-voucher-code span {
+    display: block;
+    margin-bottom: 12px;
+    color: #806332;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.dashboard-voucher-code strong {
+    display: block;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    overflow-wrap: anywhere;
+}
+
+#dashboard-confirm-horizon-points,
+#dashboard-confirm-tier-points {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   32. MEMBERSHIP SUPPORT CARDS
+   ========================================================= */
+
+.dashboard-support-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.dashboard-support-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid var(--dashboard-border);
+    border-radius: var(--dashboard-radius);
+    color: var(--text-primary);
+    background: #ffffff;
+    text-decoration: none;
+    transition:
+        transform var(--transition-normal),
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.dashboard-support-card:hover {
+    transform: translateY(-5px);
+    border-color: #cbb17b;
+    box-shadow: var(--shadow-md);
+}
+
+.dashboard-support-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    margin-bottom: 24px;
+    border-radius: 15px;
+    color: var(--royal-blue);
+    background: #edf3fb;
+}
+
+.dashboard-support-card:first-child
+.dashboard-support-icon {
+    color: #806332;
+    background: #f8f5ee;
+}
+
+.dashboard-support-card h3 {
+    margin-bottom: 14px;
+    color: var(--royal-navy);
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.dashboard-support-card p {
+    flex: 1;
+    margin-bottom: 22px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.dashboard-support-card .text-link {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   33. ACCESSIBILITY
+   ========================================================= */
+
+body[data-horizon="dashboard"] [hidden] {
+    display: none !important;
+}
+
+.dashboard-menu-item:focus-visible,
+.dashboard-sidebar-links a:focus-visible,
+.dashboard-sidebar-links button:focus-visible,
+.dashboard-text-button:focus-visible,
+.dashboard-quick-card:focus-visible,
+.dashboard-support-card:focus-visible,
+.dashboard-dialog-close:focus-visible,
+.dashboard-checkbox input:focus-visible,
+#dashboard-notification-close:focus-visible {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+.dashboard-content-card .alert,
+.dashboard-dialog .alert {
+    overflow-wrap: anywhere;
+}
+
+.dashboard-panel .horizon-information-box {
+    margin-top: 24px;
+}
+
+
+/* =========================================================
+   34. SMALL DESKTOP RESPONSIVE STYLES
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    body[data-horizon="dashboard"] {
+        --dashboard-sidebar-width: 230px;
+    }
+
+    .dashboard-layout {
+        gap: 22px;
+    }
+
+    .dashboard-membership-layout {
+        gap: 18px;
+    }
+
+    .dashboard-membership-card {
+        padding: 24px;
+    }
+
+    .dashboard-membership-details {
+        padding: 22px;
+    }
+
+    .dashboard-stat-grid,
+    .dashboard-journey-summary,
+    .dashboard-reward-summary {
+        gap: 16px;
+    }
+
+    .dashboard-stat-card {
+        padding: 20px;
+    }
+
+    .dashboard-content-card {
+        padding: 24px;
+    }
+
+    .dashboard-quick-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-quick-card {
+        min-height: 130px;
+    }
+
+}
+
+
+/* =========================================================
+   35. TABLET RESPONSIVE STYLES
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    .dashboard-hero-inner {
+        padding-bottom: 44px;
+    }
+
+    .dashboard-hero-layout {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 24px;
+        padding-top: 30px;
+    }
+
+    .dashboard-section {
+        padding-top: 28px;
+        padding-bottom: 60px;
+    }
+
+    .dashboard-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .dashboard-sidebar {
+        position: static;
+        width: 100%;
+    }
+
+    .dashboard-sidebar-profile {
+        padding: 18px 22px;
+    }
+
+    .dashboard-menu {
+        flex-direction: row;
+        gap: 8px;
+        padding: 12px;
+        overflow-x: auto;
+        scrollbar-width: thin;
+    }
+
+    .dashboard-menu-item {
+        flex: 0 0 auto;
+        justify-content: center;
+        width: auto;
+        min-height: 46px;
+        padding: 12px 18px;
+        white-space: nowrap;
+    }
+
+    .dashboard-menu-item.is-active::before,
+    .dashboard-menu-item[aria-selected="true"]::before {
+        top: auto;
+        right: 12px;
+        bottom: 0;
+        left: 12px;
+        width: auto;
+        height: 3px;
+    }
+
+    .dashboard-sidebar-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 10px 12px;
+    }
+
+    .dashboard-sidebar-links a,
+    .dashboard-sidebar-links button {
+        width: auto;
+    }
+
+    .dashboard-sidebar-note {
+        display: none;
+    }
+
+    .dashboard-membership-card {
+        min-height: 280px;
+    }
+
+    .dashboard-quick-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .dashboard-support-grid {
+        gap: 18px;
+    }
+
+    .dashboard-support-card {
+        padding: 24px;
+    }
+
+    .dashboard-panel {
+        scroll-margin-top: 110px;
+    }
+
+}
+
+
+/* =========================================================
+   36. SMALL TABLET RESPONSIVE STYLES
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+    .dashboard-quick-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-card-brand img {
+        width: 115px;
+    }
+
+    .dashboard-card-brand > span {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .dashboard-card-number strong {
+        font-size: 24px;
+    }
+
+    .dashboard-support-card h3 {
+        font-size: 18px;
+    }
+
+}
+
+
+/* =========================================================
+   37. MOBILE RESPONSIVE STYLES
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .dashboard-hero-inner {
+        padding-top: 18px;
+        padding-bottom: 36px;
+    }
+
+    .dashboard-hero-layout {
+        padding-top: 26px;
+        gap: 20px;
+    }
+
+    .dashboard-hero-label {
+        margin-bottom: 14px;
+        font-size: 10px;
+        letter-spacing: 1.7px;
+    }
+
+    .dashboard-hero h1 {
+        margin-bottom: 16px;
+        font-size: clamp(30px, 7vw, 42px);
+        letter-spacing: -0.8px;
+    }
+
+    .dashboard-hero-copy > p {
+        font-size: 13px;
+    }
+
+    .dashboard-hero-actions {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .dashboard-section {
+        padding-top: 22px;
+        padding-bottom: 48px;
+    }
+
+    .dashboard-layout {
+        gap: 22px;
+    }
+
+    .dashboard-sidebar {
+        border-radius: 12px;
+    }
+
+    .dashboard-sidebar-profile {
+        padding: 16px;
+    }
+
+    .dashboard-menu {
+        padding: 10px;
+        gap: 6px;
+    }
+
+    .dashboard-menu-item {
+        min-height: 44px;
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+    .dashboard-menu-item .icon {
+        width: 17px;
+        height: 17px;
+    }
+
+    .dashboard-sidebar-links {
+        padding: 8px;
+    }
+
+    .dashboard-sidebar-links a,
+    .dashboard-sidebar-links button {
+        min-height: 40px;
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+    .dashboard-panel-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 14px;
+        margin-bottom: 22px;
+    }
+
+    .dashboard-panel-heading h2 {
+        font-size: 26px;
+    }
+
+    .dashboard-membership-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .dashboard-membership-card {
+        min-height: 255px;
+        padding: 26px;
+    }
+
+    .dashboard-card-brand img {
+        width: 135px;
+    }
+
+    .dashboard-card-brand > span {
+        font-size: 10px;
+    }
+
+    .dashboard-card-number strong {
+        font-size: 28px;
+    }
+
+    .dashboard-membership-details {
+        padding: 22px;
+    }
+
+    .dashboard-stat-grid,
+    .dashboard-journey-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .dashboard-stat-grid > :last-child,
+    .dashboard-journey-summary > :last-child {
+        grid-column: 1 / -1;
+    }
+
+    .dashboard-stat-card {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .dashboard-stat-card > strong {
+        font-size: 30px;
+    }
+
+    .dashboard-content-card {
+        padding: 22px;
+        margin-bottom: 18px;
+        border-radius: 12px;
+    }
+
+    .dashboard-card-heading {
+        margin-bottom: 20px;
+    }
+
+    .dashboard-card-heading h3 {
+        font-size: 19px;
+    }
+
+    .dashboard-progress-summary strong {
+        font-size: 21px;
+    }
+
+    .dashboard-tier-journey {
+        gap: 6px;
+    }
+
+    .dashboard-tier-step strong {
+        font-size: 11px;
+    }
+
+    .dashboard-tier-step small {
+        font-size: 10px;
+    }
+
+    .dashboard-balance-banner {
+        padding: 24px;
+        border-radius: 12px;
+    }
+
+    .dashboard-reward-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dashboard-reward-image {
+        height: 190px;
+    }
+
+    .dashboard-filter-toolbar {
+        gap: 14px;
+        padding: 16px;
+    }
+
+    .dashboard-filter-toolbar .form-group {
+        max-width: none;
+    }
+
+    #dashboard-claim-form {
+        padding: 18px;
+    }
+
+    .dashboard-claim-total {
+        padding: 18px;
+        gap: 14px;
+    }
+
+    .dashboard-claim-total strong {
+        font-size: 25px;
+    }
+
+    .dashboard-journey-header {
+        padding: 16px;
+    }
+
+    .dashboard-journey-body {
+        padding: 18px;
+    }
+
+    .dashboard-journey-meta {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-profile-details {
+        gap: 0 18px;
+    }
+
+    #dashboard-profile-form .form-control,
+    #dashboard-password-form .form-control,
+    #dashboard-claim-form .form-control {
+        font-size: 16px;
+    }
+
+    .dashboard-dialog {
+        width: calc(100% - 28px);
+        padding: 24px;
+        border-radius: 16px;
+    }
+
+    .dashboard-dialog h2 {
+        font-size: 23px;
+    }
+
+    .dashboard-guest-card {
+        padding: 36px 24px;
+        border-radius: 16px;
+    }
+
+    .dashboard-guest-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .dashboard-support-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .dashboard-support-card {
+        padding: 24px;
+    }
+
+    .dashboard-panel {
+        scroll-margin-top: 100px;
+    }
+
+}
+
+
+/* =========================================================
+   38. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+    .dashboard-membership-card {
+        min-height: 235px;
+        padding: 22px;
+    }
+
+    .dashboard-card-brand img {
+        width: 115px;
+    }
+
+    .dashboard-card-brand > span {
+        font-size: 9px;
+        letter-spacing: 1.8px;
+    }
+
+    .dashboard-card-number strong {
+        font-size: 23px;
+        letter-spacing: 1px;
+    }
+
+    .dashboard-card-number {
+        margin-top: 28px;
+        margin-bottom: 24px;
+    }
+
+    #dashboard-card-name {
+        font-size: 11px;
+    }
+
+    #dashboard-card-tier {
+        font-size: 10px;
+    }
+
+    .dashboard-membership-details {
+        padding: 18px;
+    }
+
+    .dashboard-card-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .dashboard-stat-grid,
+    .dashboard-journey-summary,
+    .dashboard-reward-summary {
+        gap: 12px;
+    }
+
+    .dashboard-stat-card {
+        padding: 16px;
+    }
+
+    .dashboard-stat-card > span {
+        font-size: 11px;
+    }
+
+    .dashboard-stat-card > strong {
+        font-size: 26px;
+    }
+
+    .dashboard-stat-card > p {
+        font-size: 10px;
+    }
+
+    .dashboard-stat-card > .text-link,
+    .dashboard-stat-card > .dashboard-text-button {
+        font-size: 11px;
+    }
+
+    .dashboard-content-card {
+        padding: 18px;
+    }
+
+    .dashboard-quick-grid {
+        gap: 10px;
+    }
+
+    .dashboard-quick-card {
+        padding: 16px 12px;
+    }
+
+    .dashboard-quick-card strong {
+        font-size: 12px;
+    }
+
+    .dashboard-quick-card span {
+        font-size: 10px;
+    }
+
+    .dashboard-progress-summary span {
+        font-size: 11px;
+    }
+
+    .dashboard-progress-summary strong {
+        font-size: 19px;
+    }
+
+    .dashboard-tier-step strong {
+        font-size: 10px;
+    }
+
+    .dashboard-tier-step small {
+        font-size: 9px;
+    }
+
+    .dashboard-activity-item,
+    .dashboard-activity-row {
+        gap: 10px;
+    }
+
+    .dashboard-activity-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .dashboard-activity-icon .icon {
+        width: 18px;
+        height: 18px;
+    }
+
+    .dashboard-activity-amount {
+        font-size: 13px;
+    }
+
+    .dashboard-filter-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .dashboard-filter-toolbar .form-group {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .dashboard-claim-total {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dashboard-claim-total > div + div {
+        padding-top: 16px;
+        border-top: 1px solid #e4d7bb;
+    }
+
+    .dashboard-profile-details {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dashboard-form-actions,
+    .dashboard-journey-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .dashboard-journey-airport strong {
+        font-size: 23px;
+    }
+
+    .dashboard-dialog {
+        padding: 20px;
+    }
+
+    .dashboard-voucher-code strong {
+        font-size: 19px;
+    }
+
+}
+
+
+/* =========================================================
+   39. PRINT MEMBERSHIP CARD
+   ========================================================= */
+
+@media print {
+
+    @page {
+        margin: 15mm;
+    }
+
+    body[data-horizon="dashboard"] {
+        color: #17243a !important;
+        background: #ffffff !important;
+    }
+
+    body[data-horizon="dashboard"] #site-header,
+    body[data-horizon="dashboard"] #site-footer,
+    body[data-horizon="dashboard"] .skip-link,
+    body[data-horizon="dashboard"] .dashboard-hero,
+    body[data-horizon="dashboard"] .horizon-navigation,
+    body[data-horizon="dashboard"] .dashboard-sidebar,
+    body[data-horizon="dashboard"] .dashboard-notification,
+    body[data-horizon="dashboard"] .dashboard-dialog,
+    body[data-horizon="dashboard"] .dashboard-card-actions,
+    body[data-horizon="dashboard"] .dashboard-panel-heading > .btn,
+    body[data-horizon="dashboard"] main > section:not(#dashboard-member) {
+        display: none !important;
+    }
+
+    body[data-horizon="dashboard"] .dashboard-section {
+        padding: 0 !important;
+        background: #ffffff !important;
+    }
+
+    body[data-horizon="dashboard"] .dashboard-layout {
+        display: block;
+        width: 100%;
+        max-width: none;
+        padding: 0;
+    }
+
+    .dashboard-content-card,
+    .dashboard-stat-card,
+    .dashboard-membership-details {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .dashboard-membership-card {
+        box-shadow: none;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+        break-inside: avoid;
+    }
+
+    body.print-dashboard-card #dashboard-panel-overview
+    > :not(.dashboard-membership-layout),
+
+    body.print-dashboard-card
+    #dashboard-panel-overview
+    .dashboard-membership-details,
+
+    body.print-dashboard-card
+    .dashboard-panel:not(#dashboard-panel-overview) {
+        display: none !important;
+    }
+
+    body.print-dashboard-card
+    .dashboard-membership-layout {
+        display: block;
+        margin: 0;
+    }
+
+    body.print-dashboard-card
+    .dashboard-membership-card {
+        width: 100%;
+        max-width: 430px;
+        min-height: 255px;
+        margin: 20px auto;
+    }
+
+    body.print-dashboard-card
+    .dashboard-membership-card::after {
+        content: "EDUCATIONAL DEMONSTRATION — NOT VALID FOR TRAVEL";
+        position: static;
+        display: block;
+        width: auto;
+        height: auto;
+        padding-top: 16px;
+        margin-top: 20px;
+        border: 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 0;
+        color: #ffffff;
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================================
+   40. REDUCED MOTION ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .dashboard-menu-item,
+    .dashboard-quick-card,
+    .dashboard-reward-card,
+    .dashboard-support-card,
+    #dashboard-progress-fill {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .dashboard-quick-card:hover,
+    .dashboard-support-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   END OF MY HORIZON MEMBERSHIP DASHBOARD
+   ========================================================= */

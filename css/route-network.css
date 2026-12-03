@@ -1,0 +1,2226 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Route Network Page
+   ================================================== */
+
+
+/* 01. HERO SECTION
+   ================================================== */
+
+.network-hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    color: var(--white);
+    background: linear-gradient(
+        120deg,
+        #081C42 0%,
+        #102D65 48%,
+        #2459A6 100%
+    );
+}
+
+.network-hero-decoration {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(
+            circle at 80% 45%,
+            rgba(255, 255, 255, 0.09),
+            transparent 40%
+        ),
+        linear-gradient(
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        );
+    background-size: auto, 48px 48px, 48px 48px;
+}
+
+.network-hero-content {
+    position: relative;
+    padding-top: 28px;
+    padding-bottom: 64px;
+}
+
+.network-breadcrumb {
+    margin-bottom: 32px;
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.network-breadcrumb a {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.network-breadcrumb a:hover {
+    color: var(--white);
+}
+
+.network-breadcrumb [aria-current="page"] {
+    color: var(--white);
+}
+
+.network-hero-layout {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 48px;
+    min-height: 350px;
+}
+
+.network-hero-copy {
+    max-width: 720px;
+}
+
+.network-hero-copy .eyebrow {
+    color: var(--platinum);
+    margin-bottom: 18px;
+}
+
+.network-hero-copy h1 {
+    color: var(--white);
+    font-size: clamp(42px, 5vw, 76px);
+    line-height: 1.12;
+    letter-spacing: -0.045em;
+    margin-bottom: 24px;
+}
+
+.network-hero-copy p {
+    max-width: 600px;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 32px;
+}
+
+
+/* 02. ORBITAL HERO GRAPHIC
+   ================================================== */
+
+.network-hero-graphic {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 1;
+    margin-inline: auto;
+    display: grid;
+    place-items: center;
+}
+
+.network-orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.23);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.network-orbit-outer {
+    width: 100%;
+    height: 100%;
+    border-style: dashed;
+    animation: network-orbit-rotate 80s linear infinite;
+}
+
+.network-orbit-middle {
+    width: 76%;
+    height: 76%;
+}
+
+.network-orbit-inner {
+    width: 52%;
+    height: 52%;
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+.network-orbit-centre {
+    position: relative;
+    z-index: 2;
+    width: 42%;
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 65px rgba(255, 255, 255, 0.08);
+}
+
+.network-orbit-centre .icon {
+    width: 34px;
+    height: 34px;
+    color: var(--platinum);
+}
+
+.network-orbit-centre strong {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 4vw, 52px);
+    line-height: 1.1;
+    letter-spacing: 0.05em;
+}
+
+.network-orbit-centre span {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: var(--platinum);
+}
+
+.network-orbit-point {
+    position: absolute;
+    z-index: 3;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--white);
+    box-shadow: 0 0 16px rgba(255, 255, 255, 0.65);
+}
+
+.network-orbit-point-one {
+    top: 12%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.network-orbit-point-two {
+    top: 50%;
+    right: 0;
+    transform: translate(50%, -50%);
+}
+
+.network-orbit-point-three {
+    bottom: 12%;
+    left: 50%;
+    transform: translate(-50%, 50%);
+}
+
+.network-orbit-point-four {
+    top: 50%;
+    left: 0;
+    transform: translate(-50%, -50%);
+}
+
+.network-orbit-point-five {
+    top: 23%;
+    right: 23%;
+}
+
+.network-orbit-point-six {
+    bottom: 23%;
+    left: 23%;
+}
+
+@keyframes network-orbit-rotate {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+
+/* 03. NETWORK STATISTICS
+   ================================================== */
+
+.network-statistics {
+    background: var(--white);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.network-statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.network-statistic {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 32px 20px;
+}
+
+.network-statistic:not(:last-child) {
+    border-right: 1px solid var(--border-light);
+}
+
+.network-statistic > .icon {
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    color: var(--royal-blue);
+}
+
+.network-statistic div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.network-statistic strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.network-statistic span {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+
+/* 04. REGIONAL FILTERS
+   ================================================== */
+
+#interactive-network {
+    scroll-margin-top: 150px;
+}
+
+.network-region-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.network-filter {
+    min-height: 42px;
+    padding: 10px 19px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-full);
+    background: var(--white);
+    color: var(--text-secondary);
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        color var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.network-filter:hover {
+    color: var(--royal-blue);
+    border-color: var(--royal-blue);
+    background: var(--ice-blue);
+}
+
+.network-filter.is-active,
+.network-filter[aria-pressed="true"] {
+    background: var(--royal-navy);
+    color: var(--white);
+    border-color: var(--royal-navy);
+}
+
+
+/* 05. LOADING AND ERROR STATES
+   ================================================== */
+
+.network-loading {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    background: var(--background-light);
+}
+
+.network-loading h3 {
+    color: var(--royal-navy);
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.network-loading p {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.network-spinner {
+    width: 42px;
+    height: 42px;
+    border: 3px solid var(--border-light);
+    border-top-color: var(--royal-blue);
+    border-radius: 50%;
+    animation: network-spin 0.8s linear infinite;
+}
+
+@keyframes network-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#network-error {
+    margin-bottom: 24px;
+}
+
+#network-error p {
+    margin: 8px 0 16px;
+}
+
+
+/* 06. MAP LAYOUT
+   ================================================== */
+
+.network-map-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 330px;
+    gap: 24px;
+    align-items: start;
+}
+
+.network-map-panel {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.network-map-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.network-map-toolbar h3 {
+    color: var(--royal-navy);
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.network-map-toolbar p {
+    color: var(--text-muted);
+    font-size: 12px;
+    margin: 0;
+}
+
+.network-map-toolbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.network-map-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 36px;
+    padding: 7px 12px;
+    background: var(--white);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.network-map-toggle:hover {
+    border-color: var(--royal-blue);
+    color: var(--royal-blue);
+}
+
+.network-map-toggle[aria-pressed="true"] {
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+    border-color: var(--platinum);
+}
+
+
+/* 07. INTERACTIVE MAP VIEWPORT
+   ================================================== */
+
+.network-map-viewport {
+    position: relative;
+    overflow: hidden;
+    background: #E8F0F8;
+    aspect-ratio: 2 / 1;
+    min-height: 340px;
+    isolation: isolate;
+}
+
+#network-map {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+#network-map.is-dragging,
+.network-map-viewport.is-dragging #network-map {
+    cursor: grabbing;
+}
+
+#network-map-transform {
+    transform-origin: 0 0;
+}
+
+#network-world-map,
+#network-route-layer,
+#network-label-layer {
+    pointer-events: none;
+}
+
+#network-route-layer.is-hidden,
+#network-label-layer.is-hidden {
+    display: none;
+}
+
+
+/* 08. SVG FLIGHT ROUTES
+   ================================================== */
+
+.network-route {
+    fill: none;
+    stroke: #2459A6;
+    stroke-width: 1.35;
+    stroke-linecap: round;
+    stroke-opacity: 0.48;
+    vector-effect: non-scaling-stroke;
+    transition:
+        stroke-opacity var(--transition-fast),
+        stroke-width var(--transition-fast);
+}
+
+.network-route.is-selected {
+    stroke: #102D65;
+    stroke-width: 2.8;
+    stroke-opacity: 1;
+}
+
+.network-route.is-muted {
+    stroke-opacity: 0.12;
+}
+
+.network-route.is-hidden {
+    display: none;
+}
+
+
+/* 09. SVG AIRPORT MARKERS
+   ================================================== */
+
+.network-marker {
+    cursor: pointer;
+    outline: none;
+}
+
+.network-marker-hit {
+    fill: transparent;
+    stroke: none;
+    pointer-events: all;
+}
+
+.network-marker-halo {
+    fill: #2459A6;
+    fill-opacity: 0;
+    stroke: none;
+    pointer-events: none;
+    transition: fill-opacity var(--transition-fast);
+}
+
+.network-marker-dot {
+    fill: #2459A6;
+    stroke: #FFFFFF;
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+    pointer-events: none;
+    transition:
+        fill var(--transition-fast),
+        stroke var(--transition-fast);
+}
+
+.network-marker:hover .network-marker-halo,
+.network-marker:focus-visible .network-marker-halo {
+    fill-opacity: 0.22;
+}
+
+.network-marker:hover .network-marker-dot,
+.network-marker:focus-visible .network-marker-dot {
+    fill: #102D65;
+    stroke: #FFFFFF;
+    stroke-width: 2.5;
+}
+
+.network-marker.is-selected .network-marker-dot {
+    fill: #102D65;
+    stroke: #FFFFFF;
+    stroke-width: 2.5;
+}
+
+.network-marker.is-selected .network-marker-halo {
+    fill-opacity: 0.3;
+}
+
+.network-marker.is-hub .network-marker-dot {
+    fill: #102D65;
+    stroke: #FFFFFF;
+    stroke-width: 2.5;
+}
+
+.network-marker.is-hub .network-marker-halo {
+    fill: #102D65;
+    fill-opacity: 0.2;
+}
+
+.network-marker.is-muted {
+    opacity: 0.35;
+}
+
+.network-marker.is-hidden {
+    display: none;
+}
+
+
+/* 10. SVG AIRPORT LABELS
+   ================================================== */
+
+.network-map-label {
+    fill: #102D65;
+    font-family: var(--font-heading);
+    font-size: 11px;
+    font-weight: 800;
+    paint-order: stroke fill;
+    stroke: #E8F0F8;
+    stroke-width: 3px;
+    stroke-linejoin: round;
+    pointer-events: none;
+    user-select: none;
+}
+
+.network-map-label.is-hub {
+    font-size: 14px;
+    font-weight: 800;
+    fill: #081C42;
+}
+
+.network-map-label.is-selected {
+    font-weight: 800;
+    fill: #081C42;
+}
+
+.network-map-label.is-muted {
+    opacity: 0.3;
+}
+
+.network-map-label.is-hidden {
+    display: none;
+}
+
+
+/* 11. MAP ZOOM CONTROLS
+   ================================================== */
+
+.network-map-controls {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+}
+
+.network-map-controls button {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: none;
+    background: var(--white);
+    color: var(--royal-navy);
+    cursor: pointer;
+    transition: background var(--transition-fast);
+}
+
+.network-map-controls button:not(:last-child) {
+    border-bottom: 1px solid var(--border-light);
+}
+
+.network-map-controls button:hover {
+    background: var(--ice-blue);
+}
+
+.network-map-controls button:focus-visible {
+    outline-offset: -3px;
+}
+
+.network-map-controls button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.network-map-controls button span {
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.network-map-controls .icon {
+    width: 19px;
+    height: 19px;
+}
+
+.network-zoom-level {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    z-index: 5;
+    min-width: 58px;
+    padding: 7px 10px;
+    text-align: center;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--royal-navy);
+    font-size: 12px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* 12. MAP LEGEND
+   ================================================== */
+
+.network-map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 14px 24px;
+    padding: 20px;
+    border-top: 1px solid var(--border-light);
+}
+
+.network-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.network-legend-hub {
+    width: 12px;
+    height: 12px;
+    border: 2px solid var(--white);
+    border-radius: 50%;
+    background: var(--royal-navy);
+    box-shadow: 0 0 0 3px rgba(16, 45, 101, 0.2);
+}
+
+.network-legend-airport {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--royal-blue);
+}
+
+.network-legend-route {
+    width: 25px;
+    height: 2px;
+    background: rgba(36, 89, 166, 0.55);
+}
+
+.network-legend-selected {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--royal-navy);
+    box-shadow: 0 0 0 4px rgba(36, 89, 166, 0.22);
+}
+
+.network-map-instructions {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 16px 20px;
+    background: var(--background-light);
+    border-top: 1px solid var(--border-light);
+}
+
+.network-map-instructions .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+    margin-top: 2px;
+}
+
+.network-map-instructions p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* 13. DESTINATION INFORMATION PANEL
+   ================================================== */
+
+.network-destination-panel {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.network-panel-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 190px;
+    overflow: hidden;
+    isolation: isolate;
+    background: linear-gradient(
+        145deg,
+        #081C42,
+        #102D65 55%,
+        #2459A6
+    );
+    color: var(--white);
+}
+
+.network-panel-visual::before,
+.network-panel-visual::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 220px;
+    height: 220px;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.network-panel-visual::before {
+    top: -110px;
+    right: -70px;
+}
+
+.network-panel-visual::after {
+    bottom: -130px;
+    left: -80px;
+}
+
+.network-panel-visual img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.network-panel-image-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        180deg,
+        rgba(8, 28, 66, 0.15),
+        rgba(8, 28, 66, 0.68)
+    );
+    pointer-events: none;
+}
+
+.network-panel-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    padding: 6px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius-sm);
+    background: rgba(8, 28, 66, 0.58);
+    color: var(--white);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+}
+
+.network-panel-visual > .icon {
+    width: 30px;
+    height: 30px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.network-panel-visual > strong {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 56px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    line-height: 1.2;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.network-panel-content {
+    padding: 24px;
+}
+
+.network-panel-content .eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    margin-bottom: 8px;
+}
+
+.network-panel-content h3 {
+    color: var(--royal-navy);
+    font-size: 27px;
+    line-height: 1.25;
+    margin-bottom: 4px;
+}
+
+.network-panel-content p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.75;
+    margin-bottom: 18px;
+}
+
+.network-panel-content .network-panel-country {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+
+/* 14. HUB INFORMATION
+   ================================================== */
+
+.network-hub-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px 0;
+    margin-bottom: 20px;
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.network-hub-summary > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.network-hub-summary span {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.network-hub-summary strong {
+    color: var(--royal-navy);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+
+/* 15. SELECTED ROUTE DETAILS
+   ================================================== */
+
+.network-selected-route {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 16px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+}
+
+.network-selected-route strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.network-selected-route .icon {
+    color: var(--royal-blue);
+    width: 22px;
+    height: 22px;
+    transform: rotate(90deg);
+}
+
+.network-selected-facts {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0 0 20px;
+}
+
+.network-selected-facts > div {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    align-items: start;
+    gap: 12px;
+}
+
+.network-selected-facts dt {
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.network-selected-facts dd {
+    color: var(--text-primary);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: right;
+    margin: 0;
+}
+
+.network-selected-fare {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 18px 0;
+    margin-bottom: 18px;
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.network-selected-fare > span {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.network-selected-fare strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.network-selected-fare small {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.network-panel-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.network-panel-actions .btn {
+    font-size: 13px;
+}
+
+
+/* 16. MAP DISCLAIMER
+   ================================================== */
+
+.network-map-disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 18px 20px;
+    margin-top: 20px;
+    background: var(--ice-blue);
+    border-radius: var(--radius-md);
+}
+
+.network-map-disclaimer .icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--royal-blue);
+}
+
+.network-map-disclaimer p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* 17. REGIONAL NETWORK CARDS
+   ================================================== */
+
+.network-region-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.network-region-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 28px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.network-region-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--platinum);
+    box-shadow: var(--shadow-md);
+}
+
+.network-region-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.network-region-card-top .icon {
+    box-sizing: content-box;
+    width: 26px;
+    height: 26px;
+    padding: 13px;
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+.network-region-number {
+    color: var(--platinum);
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.network-region-card h3 {
+    color: var(--royal-navy);
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.network-region-card > p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.75;
+    margin-bottom: 20px;
+}
+
+.network-region-card-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    padding: 18px 0;
+    margin-top: auto;
+    margin-bottom: 18px;
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.network-region-card-stats > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.network-region-card-stats > div + div {
+    border-left: 1px solid var(--border-light);
+    padding-left: 16px;
+}
+
+.network-region-card-stats strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.network-region-card-stats span {
+    color: var(--text-muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.network-region-card .network-region-cities {
+    min-height: 44px;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.network-region-card .btn {
+    margin-top: auto;
+}
+
+
+/* 18. DIRECTORY TOOLBAR
+   ================================================== */
+
+#network-directory {
+    scroll-margin-top: 150px;
+}
+
+.network-directory-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) 1fr 1fr;
+    align-items: end;
+    gap: 20px;
+    padding: 24px;
+    margin-bottom: 24px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--background-light);
+}
+
+.network-directory-toolbar .form-label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.network-directory-toolbar .form-control {
+    width: 100%;
+    min-height: 48px;
+    background-color: var(--white);
+}
+
+.network-search-field {
+    position: relative;
+}
+
+.network-search-field > .icon {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    width: 19px;
+    height: 19px;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    pointer-events: none;
+}
+
+.network-search-field .form-control {
+    padding-left: 44px;
+}
+
+.network-directory-results {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.network-directory-results p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+
+/* 19. ROUTE DIRECTORY TABLE
+   ================================================== */
+
+.network-table-wrapper {
+    overflow-x: auto;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+}
+
+.network-route-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+.network-route-table thead {
+    background: var(--ice-blue);
+}
+
+.network-route-table th {
+    padding: 17px 20px;
+    color: var(--royal-navy);
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.network-route-table td {
+    padding: 17px 20px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.network-route-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.network-route-table tbody tr {
+    transition: background var(--transition-fast);
+}
+
+.network-route-table tbody tr:hover {
+    background: var(--background-light);
+}
+
+.network-table-destination {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.network-table-airport-code {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    height: 42px;
+    padding: 6px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 13px;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.network-table-destination > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.network-table-destination strong {
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.network-table-destination small {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.network-table-price {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.network-table-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    white-space: nowrap;
+}
+
+.network-table-map-button,
+.network-table-explore-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 0;
+    background: none;
+    border: none;
+    color: var(--royal-blue);
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.network-table-map-button:hover,
+.network-table-explore-link:hover {
+    color: var(--royal-navy);
+    text-decoration: underline;
+}
+
+
+/* 20. DIRECTORY EMPTY STATE AND PAGINATION
+   ================================================== */
+
+.network-directory-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    padding: 40px 24px;
+    text-align: center;
+    border: 1px dashed var(--platinum);
+    border-radius: var(--radius-lg);
+    background: var(--background-light);
+}
+
+.network-directory-empty > .icon {
+    color: var(--royal-blue);
+    margin-bottom: 18px;
+}
+
+.network-directory-empty h3 {
+    color: var(--royal-navy);
+    margin-bottom: 10px;
+}
+
+.network-directory-empty p {
+    max-width: 420px;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+}
+
+.network-directory-pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 32px;
+}
+
+.network-directory-pagination:has(button[hidden]) {
+    display: none;
+}
+
+.network-directory-note {
+    margin-top: 24px;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* 21. PRIMARY HUB FEATURE
+   ================================================== */
+
+.network-hub-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.network-hub-feature-image {
+    position: relative;
+    min-height: 440px;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.network-hub-feature-image img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.network-hub-feature-image-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        180deg,
+        transparent 25%,
+        rgba(8, 28, 66, 0.8) 100%
+    );
+}
+
+.network-hub-feature-code {
+    position: absolute;
+    left: 32px;
+    bottom: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: var(--white);
+}
+
+.network-hub-feature-code strong {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 76px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0.05em;
+}
+
+.network-hub-feature-code span {
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.network-hub-feature-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 48px;
+}
+
+.network-hub-feature-content .eyebrow {
+    margin-bottom: 14px;
+}
+
+.network-hub-feature-content h2 {
+    color: var(--royal-navy);
+    font-size: clamp(28px, 3vw, 38px);
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.network-hub-feature-content p {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.network-hub-feature-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 10px 0 28px;
+}
+
+.network-hub-feature-benefits > div {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--text-primary);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.network-hub-feature-benefits .icon {
+    flex-shrink: 0;
+    width: 19px;
+    height: 19px;
+    color: var(--royal-blue);
+}
+
+
+/* 22. FLEET FEATURE
+   ================================================== */
+
+.network-fleet-feature {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 64px;
+}
+
+.network-fleet-feature-content .eyebrow {
+    margin-bottom: 14px;
+}
+
+.network-fleet-feature-content h2 {
+    color: var(--royal-navy);
+    font-size: clamp(28px, 3vw, 40px);
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.network-fleet-feature-content p {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.network-fleet-feature-content .btn {
+    margin-top: 12px;
+}
+
+.network-fleet-feature-image {
+    position: relative;
+    overflow: hidden;
+    min-height: 350px;
+    border-radius: var(--radius-xl);
+    background: var(--ice-blue);
+    box-shadow: var(--shadow-sm);
+}
+
+.network-fleet-feature-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* 23. FINAL BOOKING CTA
+   ================================================== */
+
+.network-booking-cta {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 64px 0;
+    background: linear-gradient(
+        115deg,
+        #081C42,
+        #102D65 55%,
+        #2459A6
+    );
+    color: var(--white);
+}
+
+.network-booking-cta::before,
+.network-booking-cta::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 420px;
+    height: 420px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.network-booking-cta::before {
+    right: -130px;
+    top: -200px;
+}
+
+.network-booking-cta::after {
+    right: -50px;
+    bottom: -330px;
+}
+
+.network-booking-cta-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.network-booking-cta .eyebrow {
+    color: var(--platinum);
+    margin-bottom: 14px;
+}
+
+.network-booking-cta h2 {
+    color: var(--white);
+    font-size: clamp(28px, 3vw, 42px);
+    line-height: 1.3;
+    margin-bottom: 14px;
+}
+
+.network-booking-cta p {
+    max-width: 620px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.network-booking-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.network-cta-secondary {
+    color: var(--white);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    background: transparent;
+}
+
+.network-cta-secondary:hover {
+    color: var(--white);
+    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--white);
+}
+
+
+/* 24. KEYBOARD ACCESSIBILITY
+   ================================================== */
+
+.network-filter:focus-visible,
+.network-map-toggle:focus-visible,
+.network-map-controls button:focus-visible,
+.network-table-map-button:focus-visible,
+.network-table-explore-link:focus-visible,
+.network-table-wrapper:focus-visible {
+    outline: 3px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+.network-marker:focus-visible .network-marker-dot {
+    stroke: #081C42;
+    stroke-width: 3px;
+}
+
+
+/* 25. LARGE TABLET RESPONSIVE
+   ================================================== */
+
+@media (max-width: 1200px) {
+
+    .network-map-layout {
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 18px;
+    }
+
+    .network-panel-content {
+        padding: 20px;
+    }
+
+    .network-map-toolbar {
+        padding: 18px;
+    }
+
+    .network-hub-feature-content {
+        padding: 36px;
+    }
+
+    .network-fleet-feature {
+        gap: 40px;
+    }
+
+    .network-booking-cta-inner {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* 26. TABLET RESPONSIVE
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+    .network-hero-content {
+        padding-bottom: 48px;
+    }
+
+    .network-hero-layout {
+        gap: 32px;
+        min-height: 300px;
+    }
+
+    .network-hero-graphic {
+        max-width: 340px;
+    }
+
+    .network-statistic {
+        gap: 12px;
+        padding: 26px 14px;
+    }
+
+    .network-statistic > .icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .network-statistic strong {
+        font-size: 26px;
+    }
+
+    .network-statistic span {
+        font-size: 12px;
+    }
+
+    .network-map-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    #network-hub-panel,
+    #network-selected-panel {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+    }
+
+    .network-panel-visual {
+        height: 100%;
+        min-height: 280px;
+    }
+
+    .network-panel-content {
+        padding: 28px;
+    }
+
+    .network-region-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .network-directory-toolbar {
+        grid-template-columns: minmax(0, 1.5fr) 1fr 1fr;
+        gap: 14px;
+        padding: 20px;
+    }
+
+    .network-hub-feature-image {
+        min-height: 380px;
+    }
+
+    .network-hub-feature-content {
+        padding: 30px;
+    }
+
+    .network-fleet-feature {
+        gap: 32px;
+    }
+
+    .network-fleet-feature-image {
+        min-height: 300px;
+    }
+
+}
+
+
+/* 27. MOBILE RESPONSIVE
+   ================================================== */
+
+@media (max-width: 767px) {
+
+    #interactive-network,
+    #network-directory {
+        scroll-margin-top: 90px;
+    }
+
+    .network-hero-content {
+        padding-top: 20px;
+        padding-bottom: 40px;
+    }
+
+    .network-breadcrumb {
+        margin-bottom: 28px;
+    }
+
+    .network-hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+
+    .network-hero-copy h1 {
+        font-size: clamp(36px, 8vw, 52px);
+        margin-bottom: 18px;
+    }
+
+    .network-hero-copy p {
+        font-size: 15px;
+        margin-bottom: 24px;
+    }
+
+    .network-hero-copy .eyebrow {
+        font-size: 11px;
+    }
+
+    .network-hero-graphic {
+        max-width: 240px;
+        margin-block: 8px;
+    }
+
+    .network-orbit-centre .icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .network-orbit-centre strong {
+        font-size: 30px;
+    }
+
+    .network-orbit-centre span {
+        font-size: 7px;
+    }
+
+    .network-orbit-point {
+        width: 7px;
+        height: 7px;
+    }
+
+    .network-statistics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .network-statistic {
+        justify-content: flex-start;
+        padding: 22px 12px;
+        gap: 12px;
+    }
+
+    .network-statistic:nth-child(2) {
+        border-right: none;
+    }
+
+    .network-statistic:nth-child(-n+2) {
+        border-bottom: 1px solid var(--border-light);
+    }
+
+    .network-statistic strong {
+        font-size: 25px;
+    }
+
+    .network-statistic span {
+        font-size: 11px;
+    }
+
+    .network-statistic > .icon {
+        width: 26px;
+        height: 26px;
+    }
+
+    .network-region-filters {
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .network-filter {
+        min-height: 38px;
+        padding: 8px 13px;
+        font-size: 11px;
+    }
+
+    .network-map-toolbar {
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 16px;
+    }
+
+    .network-map-toolbar h3 {
+        font-size: 15px;
+    }
+
+    .network-map-toolbar-actions {
+        width: 100%;
+    }
+
+    .network-map-toggle {
+        flex: 1;
+    }
+
+    .network-map-viewport {
+        aspect-ratio: 4 / 3;
+        min-height: 280px;
+    }
+
+    .network-map-controls {
+        top: 10px;
+        right: 10px;
+    }
+
+    .network-map-controls button {
+        width: 38px;
+        height: 38px;
+    }
+
+    .network-zoom-level {
+        right: 10px;
+        bottom: 10px;
+    }
+
+    .network-map-legend {
+        justify-content: flex-start;
+        gap: 14px 20px;
+        padding: 16px;
+    }
+
+    .network-legend-item {
+        font-size: 11px;
+    }
+
+    .network-map-instructions {
+        padding: 14px 16px;
+    }
+
+    #network-hub-panel,
+    #network-selected-panel {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .network-panel-visual {
+        height: 190px;
+        min-height: 190px;
+    }
+
+    .network-panel-content {
+        padding: 24px;
+    }
+
+    .network-map-disclaimer {
+        padding: 16px;
+    }
+
+    .network-region-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .network-region-card {
+        padding: 24px;
+    }
+
+    .network-region-card .network-region-cities {
+        min-height: auto;
+    }
+
+    .network-directory-toolbar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        padding: 16px;
+    }
+
+    .network-directory-search {
+        grid-column: 1 / -1;
+    }
+
+    .network-directory-toolbar .form-control {
+        font-size: 13px;
+    }
+
+    .network-directory-results p {
+        font-size: 12px;
+    }
+
+    .network-route-table th,
+    .network-route-table td {
+        padding: 14px 16px;
+    }
+
+    .network-hub-feature {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .network-hub-feature-image {
+        min-height: 280px;
+    }
+
+    .network-hub-feature-code {
+        left: 24px;
+        bottom: 24px;
+    }
+
+    .network-hub-feature-code strong {
+        font-size: 58px;
+    }
+
+    .network-hub-feature-content {
+        padding: 28px 24px;
+    }
+
+    .network-fleet-feature {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .network-fleet-feature-image {
+        min-height: 250px;
+    }
+
+    .network-booking-cta {
+        padding: 44px 0;
+    }
+
+    .network-booking-cta-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 26px;
+    }
+
+    .network-booking-cta-actions {
+        width: 100%;
+    }
+
+    .network-booking-cta-actions .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* 28. SMALL MOBILE RESPONSIVE
+   ================================================== */
+
+@media (max-width: 380px) {
+
+    .network-statistic {
+        gap: 8px;
+        padding: 18px 8px;
+    }
+
+    .network-statistic > .icon {
+        width: 22px;
+        height: 22px;
+    }
+
+    .network-statistic strong {
+        font-size: 22px;
+    }
+
+    .network-statistic span {
+        font-size: 10px;
+    }
+
+    .network-hero-graphic {
+        max-width: 210px;
+    }
+
+    .network-directory-toolbar {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .network-directory-search {
+        grid-column: auto;
+    }
+
+    .network-panel-content {
+        padding: 20px;
+    }
+
+    .network-map-legend {
+        gap: 12px 16px;
+    }
+
+}
+
+
+/* 29. REDUCED MOTION
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .network-orbit-outer,
+    .network-spinner {
+        animation: none;
+    }
+
+    .network-region-card,
+    .network-filter,
+    .network-map-toggle,
+    .network-marker-dot,
+    .network-marker-halo,
+    .network-route {
+        transition: none;
+    }
+
+    .network-region-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* 30. PRINT STYLES
+   ================================================== */
+
+@media print {
+
+    .network-hero-graphic,
+    .network-region-filters,
+    .network-map-controls,
+    .network-map-toolbar-actions,
+    .network-map-instructions,
+    .network-zoom-level,
+    .network-directory-toolbar,
+    .network-directory-pagination,
+    .network-table-actions,
+    .network-panel-actions,
+    .network-booking-cta {
+        display: none !important;
+    }
+
+    .network-hero {
+        background: #FFFFFF;
+        color: #000000;
+    }
+
+    .network-hero-copy h1,
+    .network-hero-copy p,
+    .network-hero-copy .eyebrow {
+        color: #000000;
+    }
+
+    .network-hero-layout,
+    .network-map-layout {
+        display: block;
+    }
+
+    .network-map-panel,
+    .network-destination-panel,
+    .network-region-card {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .network-table-wrapper {
+        overflow: visible;
+    }
+
+    .network-route-table {
+        min-width: 0;
+        font-size: 10px;
+    }
+
+    .network-route-table th,
+    .network-route-table td {
+        padding: 8px;
+    }
+
+}

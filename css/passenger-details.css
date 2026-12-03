@@ -1,0 +1,1147 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Passenger Details Page
+   ================================================== */
+
+
+/* 01. MAIN SECTION
+   ================================================== */
+
+.passenger-main-section {
+    padding: 48px 0 80px;
+    background: var(--background-light);
+    min-height: 600px;
+}
+
+.passenger-page-heading {
+    margin-bottom: 28px;
+}
+
+.passenger-page-heading .eyebrow {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.passenger-page-heading h2 {
+    color: var(--royal-navy);
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    margin-bottom: 10px;
+}
+
+.passenger-page-heading p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+
+/* 02. COMPLETED BOOKING PROGRESS
+   ================================================== */
+
+.booking-progress .progress-step.is-complete
+.progress-number {
+    background: var(--success);
+    border-color: var(--success);
+    color: var(--white);
+}
+
+.booking-progress .progress-step.is-complete
+.progress-label {
+    color: var(--success);
+    font-weight: 600;
+}
+
+.booking-progress .progress-step.is-complete
+.progress-number .icon {
+    width: 20px;
+    height: 20px;
+}
+
+
+/* 03. SIMULATION NOTICE
+   ================================================== */
+
+.passenger-demo-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px 24px;
+    margin-bottom: 32px;
+    background: #edf4fc;
+    border: 1px solid #c9daef;
+    border-radius: var(--radius-lg);
+}
+
+.passenger-demo-notice > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+    width: 28px;
+    height: 28px;
+    margin-top: 2px;
+}
+
+.passenger-demo-notice strong {
+    display: block;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.passenger-demo-notice p {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* 04. MAIN LAYOUT
+   ================================================== */
+
+.passenger-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    align-items: start;
+    gap: 32px;
+}
+
+.passenger-form {
+    min-width: 0;
+}
+
+.passenger-section-heading {
+    margin-bottom: 20px;
+}
+
+.passenger-section-heading h3 {
+    color: var(--royal-navy);
+    font-size: 1.4rem;
+    margin-bottom: 6px;
+}
+
+.passenger-section-heading p {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+#passenger-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+
+/* 05. PASSENGER CARDS
+   ================================================== */
+
+.passenger-card {
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.passenger-form > .passenger-card {
+    margin-bottom: 24px;
+}
+
+.passenger-card-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 24px 28px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.passenger-card-header > .icon {
+    color: var(--royal-blue);
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+}
+
+.passenger-card-header h3 {
+    color: var(--royal-navy);
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.passenger-card-header p {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.passenger-card-body {
+    padding: 28px;
+}
+
+
+/* 06. FORM FIELD GRID
+   ================================================== */
+
+.passenger-fields-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    column-gap: 24px;
+    row-gap: 24px;
+}
+
+.passenger-fields-grid .form-group {
+    min-width: 0;
+    margin: 0;
+}
+
+.passenger-field-full {
+    grid-column: 1 / -1;
+}
+
+.passenger-form .form-label {
+    display: block;
+    color: var(--text-primary);
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 9px;
+}
+
+.passenger-form .required {
+    color: var(--error);
+    margin-left: 2px;
+}
+
+
+/* 07. FORM CONTROLS
+   ================================================== */
+
+.passenger-form .form-control {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 52px;
+    padding: 13px 15px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background-color: var(--white);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    transition:
+        border-color var(--transition-fast),
+        box-shadow var(--transition-fast),
+        background-color var(--transition-fast);
+}
+
+.passenger-form .form-control::placeholder {
+    color: var(--text-muted);
+    opacity: 1;
+}
+
+.passenger-form .form-control:hover:not(:disabled) {
+    border-color: var(--platinum);
+}
+
+.passenger-form .form-control:focus {
+    outline: none;
+    border-color: var(--royal-blue);
+    box-shadow: 0 0 0 3px rgba(36, 89, 166, 0.12);
+}
+
+.passenger-form select.form-control {
+    cursor: pointer;
+    padding-right: 36px;
+}
+
+.passenger-form input[type="date"] {
+    color-scheme: light;
+    min-height: 52px;
+}
+
+.passenger-form input[type="date"]
+::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+}
+
+.passenger-form .form-control:disabled {
+    background-color: var(--background-light);
+    color: var(--text-muted);
+    cursor: not-allowed;
+}
+
+.passenger-form .form-hint {
+    display: block;
+    margin-top: 7px;
+    font-size: 0.78rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+
+
+/* 08. VALIDATION STATES
+   ================================================== */
+
+.passenger-form .form-control.is-invalid,
+.passenger-form .form-control[aria-invalid="true"] {
+    border-color: var(--error);
+    background-color: #fffafa;
+}
+
+.passenger-form .form-control.is-invalid:focus,
+.passenger-form .form-control[aria-invalid="true"]:focus {
+    box-shadow: 0 0 0 3px rgba(180, 35, 24, 0.10);
+}
+
+.passenger-form .form-error {
+    display: block;
+    color: var(--error);
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-top: 7px;
+}
+
+#passenger-form-error {
+    margin: 0 0 24px;
+    padding: 16px 20px;
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+#acknowledgement-error {
+    margin-top: 16px;
+}
+
+
+/* 09. INFORMATION NOTES
+   ================================================== */
+
+.passenger-information-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 24px;
+    padding: 15px 16px;
+    background: var(--ice-blue);
+    border-radius: var(--radius-md);
+}
+
+.passenger-information-note > .icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    color: var(--royal-blue);
+    margin-top: 1px;
+}
+
+.passenger-information-note p {
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* 10. SPECIAL ASSISTANCE
+   ================================================== */
+
+.passenger-assistance-section {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-light);
+}
+
+.passenger-assistance-section h4 {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.passenger-assistance-section > p {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.passenger-assistance-options {
+    margin-top: 18px;
+    padding: 20px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+}
+
+.passenger-assistance-options .form-group {
+    margin-bottom: 0;
+}
+
+.passenger-assistance-options > .form-hint {
+    margin-top: 12px;
+}
+
+
+/* 11. CHECKBOXES
+   ================================================== */
+
+.passenger-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+    color: var(--text-primary);
+    font-size: 0.875rem;
+    line-height: 1.7;
+}
+
+.passenger-checkbox + .passenger-checkbox {
+    margin-top: 18px;
+}
+
+.passenger-checkbox input[type="checkbox"] {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    margin: 2px 0 0;
+    accent-color: var(--royal-blue);
+    cursor: pointer;
+}
+
+.passenger-checkbox input[type="checkbox"]:focus-visible {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+.passenger-checkbox input[aria-invalid="true"] {
+    outline: 2px solid var(--error);
+    outline-offset: 2px;
+}
+
+.passenger-checkbox span {
+    flex: 1;
+}
+
+
+/* 12. JOURNEY SIDEBAR
+   ================================================== */
+
+.passenger-sidebar {
+    position: sticky;
+    top: 150px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.passenger-summary-card {
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.passenger-summary-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 22px 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.passenger-summary-heading > .icon {
+    color: var(--royal-blue);
+    flex-shrink: 0;
+    width: 25px;
+    height: 25px;
+}
+
+.passenger-summary-heading h3 {
+    color: var(--royal-navy);
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin: 0;
+}
+
+
+/* 13. JOURNEY INFORMATION
+   ================================================== */
+
+.passenger-journey-summary {
+    padding: 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.passenger-journey-label {
+    display: inline-block;
+    margin-bottom: 16px;
+    color: var(--royal-blue);
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+}
+
+.passenger-summary-route {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 28px minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.passenger-summary-route > div {
+    min-width: 0;
+}
+
+.passenger-summary-route > div:last-child {
+    text-align: right;
+}
+
+.passenger-summary-route strong {
+    display: block;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+.passenger-summary-route small {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    line-height: 1.4;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+.passenger-summary-route > .icon {
+    width: 24px;
+    height: 24px;
+    color: var(--royal-blue);
+    justify-self: center;
+}
+
+.passenger-journey-content > p {
+    color: var(--text-secondary);
+    font-size: 0.83rem;
+    line-height: 1.6;
+    margin: 5px 0;
+}
+
+.passenger-journey-content
+[data-field="flight-time"] {
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+.passenger-journey-content
+[data-field="flight-number"] {
+    font-size: 0.78rem;
+}
+
+.passenger-summary-fare {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 14px;
+    color: var(--royal-navy);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.passenger-summary-baggage {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 12px;
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+
+.passenger-summary-baggage .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+
+/* 14. PRICE BREAKDOWN
+   ================================================== */
+
+.passenger-price-breakdown {
+    padding: 24px;
+}
+
+.passenger-price-breakdown h4 {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.passenger-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 0.83rem;
+    line-height: 1.5;
+}
+
+.passenger-price-row:last-child {
+    margin-bottom: 0;
+}
+
+.passenger-price-row > span {
+    color: var(--text-secondary);
+}
+
+.passenger-price-row > strong {
+    color: var(--text-primary);
+    font-weight: 700;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* 15. BOOKING TOTAL
+   ================================================== */
+
+.passenger-summary-total {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 24px;
+    background: var(--royal-navy);
+    color: var(--white);
+}
+
+.passenger-summary-total > span {
+    color: #e1e8f3;
+    font-size: 0.82rem;
+    font-weight: 500;
+}
+
+.passenger-summary-total > strong {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(1.6rem, 2.5vw, 2rem);
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.6px;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+.passenger-summary-total > small {
+    color: #d3deef;
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+
+
+/* 16. SUPPORT CARD
+   ================================================== */
+
+.passenger-support-card {
+    padding: 24px;
+    background: var(--ice-blue);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.passenger-support-card > .icon {
+    width: 28px;
+    height: 28px;
+    color: var(--royal-blue);
+    margin-bottom: 14px;
+}
+
+.passenger-support-card h3 {
+    color: var(--royal-navy);
+    font-size: 1rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.passenger-support-card p {
+    color: var(--text-secondary);
+    font-size: 0.83rem;
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+.passenger-support-card .text-link {
+    display: inline-block;
+    color: var(--royal-blue);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+
+/* 17. FORM ACTIONS
+   ================================================== */
+
+.passenger-form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 8px;
+}
+
+.passenger-form-actions .btn {
+    min-height: 52px;
+}
+
+.passenger-form-actions .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.passenger-form-actions .btn-primary .icon {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+}
+
+.passenger-form-actions .btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* 18. LOADING AND ERROR STATES
+   ================================================== */
+
+.passenger-main-section > .container >
+.results-state {
+    max-width: 720px;
+    margin: 32px auto;
+}
+
+.passenger-main-section .results-error-state p {
+    overflow-wrap: anywhere;
+}
+
+
+/* 19. LARGE DESKTOP
+   ================================================== */
+
+@media (min-width: 1440px) {
+
+    .passenger-layout {
+        grid-template-columns: minmax(0, 1fr) 380px;
+        gap: 40px;
+    }
+
+    .passenger-card-header {
+        padding: 26px 32px;
+    }
+
+    .passenger-card-body {
+        padding: 32px;
+    }
+
+}
+
+
+/* 20. SMALL DESKTOP
+   ================================================== */
+
+@media (max-width: 1200px) {
+
+    .passenger-layout {
+        grid-template-columns: minmax(0, 1fr) 320px;
+        gap: 24px;
+    }
+
+    .passenger-card-header {
+        padding: 22px 24px;
+    }
+
+    .passenger-card-body {
+        padding: 24px;
+    }
+
+    .passenger-fields-grid {
+        column-gap: 18px;
+        row-gap: 20px;
+    }
+
+    .passenger-journey-summary,
+    .passenger-price-breakdown,
+    .passenger-summary-total {
+        padding: 20px;
+    }
+
+}
+
+
+/* 21. TABLET
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+    .passenger-main-section {
+        padding: 36px 0 64px;
+    }
+
+    .passenger-layout {
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 20px;
+    }
+
+    .passenger-sidebar {
+        top: 100px;
+    }
+
+    .passenger-card-header {
+        padding: 20px;
+    }
+
+    .passenger-card-body {
+        padding: 20px;
+    }
+
+    .passenger-fields-grid {
+        column-gap: 16px;
+        row-gap: 20px;
+    }
+
+    .passenger-summary-heading {
+        padding: 20px;
+    }
+
+    .passenger-form-actions {
+        align-items: stretch;
+    }
+
+    .passenger-form-actions .btn {
+        flex: 1 1 auto;
+    }
+
+}
+
+
+/* 22. SMALL TABLET
+   ================================================== */
+
+@media (max-width: 900px) {
+
+    .passenger-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .passenger-sidebar {
+        position: static;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .passenger-card-header {
+        padding: 24px;
+    }
+
+    .passenger-card-body {
+        padding: 24px;
+    }
+
+    .passenger-fields-grid {
+        column-gap: 24px;
+        row-gap: 24px;
+    }
+
+    .passenger-summary-heading,
+    .passenger-journey-summary,
+    .passenger-price-breakdown,
+    .passenger-summary-total {
+        padding: 24px;
+    }
+
+}
+
+
+/* 23. MOBILE
+   ================================================== */
+
+@media (max-width: 767px) {
+
+    .passenger-main-section {
+        padding: 28px 0 48px;
+    }
+
+    .passenger-page-heading {
+        margin-bottom: 22px;
+    }
+
+    .passenger-page-heading h2 {
+        font-size: 1.75rem;
+    }
+
+    .passenger-page-heading p {
+        font-size: 0.9rem;
+    }
+
+    .passenger-demo-notice {
+        gap: 12px;
+        padding: 16px;
+        margin-bottom: 24px;
+    }
+
+    .passenger-demo-notice > .icon {
+        width: 23px;
+        height: 23px;
+    }
+
+    .passenger-demo-notice strong {
+        font-size: 0.875rem;
+    }
+
+    .passenger-demo-notice p {
+        font-size: 0.8rem;
+    }
+
+    .passenger-section-heading h3 {
+        font-size: 1.2rem;
+    }
+
+    #passenger-list {
+        gap: 18px;
+        margin-bottom: 18px;
+    }
+
+    .passenger-form > .passenger-card {
+        margin-bottom: 18px;
+    }
+
+    .passenger-card-header {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .passenger-card-header > .icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .passenger-card-header h3 {
+        font-size: 1.05rem;
+    }
+
+    .passenger-card-header p {
+        font-size: 0.8rem;
+    }
+
+    .passenger-card-body {
+        padding: 18px;
+    }
+
+    .passenger-fields-grid {
+        column-gap: 14px;
+        row-gap: 18px;
+    }
+
+    .passenger-form .form-label {
+        font-size: 0.82rem;
+    }
+
+    .passenger-form .form-control {
+        min-height: 50px;
+        padding: 12px;
+        font-size: 1rem;
+    }
+
+    .passenger-form select.form-control {
+        padding-right: 30px;
+    }
+
+    .passenger-information-note {
+        padding: 12px;
+        gap: 9px;
+        margin-top: 20px;
+    }
+
+    .passenger-assistance-section {
+        margin-top: 22px;
+        padding-top: 20px;
+    }
+
+    .passenger-assistance-options {
+        padding: 16px;
+    }
+
+    .passenger-checkbox {
+        font-size: 0.82rem;
+    }
+
+    .passenger-form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .passenger-form-actions .btn {
+        width: 100%;
+    }
+
+    .passenger-summary-heading,
+    .passenger-journey-summary,
+    .passenger-price-breakdown,
+    .passenger-summary-total {
+        padding: 20px;
+    }
+
+    .passenger-support-card {
+        padding: 20px;
+    }
+
+}
+
+
+/* 24. SMALL MOBILE
+   ================================================== */
+
+@media (max-width: 540px) {
+
+    .passenger-fields-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .passenger-field-full {
+        grid-column: auto;
+    }
+
+    .passenger-form .form-control {
+        width: 100%;
+        min-height: 52px;
+    }
+
+    .passenger-summary-route strong {
+        font-size: 1.65rem;
+    }
+
+    .passenger-summary-total > strong {
+        font-size: 1.85rem;
+    }
+
+}
+
+
+/* 25. EXTRA SMALL MOBILE
+   ================================================== */
+
+@media (max-width: 380px) {
+
+    .passenger-card-header,
+    .passenger-card-body {
+        padding: 15px;
+    }
+
+    .passenger-demo-notice {
+        padding: 13px;
+    }
+
+    .passenger-summary-heading,
+    .passenger-journey-summary,
+    .passenger-price-breakdown,
+    .passenger-summary-total {
+        padding: 16px;
+    }
+
+    .passenger-summary-route {
+        gap: 6px;
+    }
+
+    .passenger-form-actions .btn {
+        font-size: 0.85rem;
+    }
+
+}
+
+
+/* 26. ACCESSIBILITY
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .passenger-form .form-control,
+    .passenger-form-actions .btn {
+        transition: none;
+    }
+
+}
+
+
+/* 27. PRINT STYLES
+   ================================================== */
+
+@media print {
+
+    .passenger-main-section {
+        padding: 0;
+        background: #ffffff;
+    }
+
+    .passenger-layout {
+        display: block;
+    }
+
+    .passenger-sidebar {
+        position: static;
+        margin-top: 24px;
+    }
+
+    .passenger-card,
+    .passenger-summary-card {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .passenger-form-actions,
+    .passenger-support-card,
+    #change-flights {
+        display: none !important;
+    }
+
+    .passenger-summary-total {
+        background: #ffffff;
+        border-top: 1px solid #cccccc;
+    }
+
+    .passenger-summary-total > span,
+    .passenger-summary-total > strong,
+    .passenger-summary-total > small {
+        color: #000000;
+    }
+
+}
+
+
+/* ==================================================
+   END OF PASSENGER DETAILS STYLES
+   ================================================== */

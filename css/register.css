@@ -1,0 +1,2038 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   HORIZON MEMBERSHIP REGISTRATION
+   ========================================================= */
+
+
+/* =========================================================
+   01. HERO SECTION
+   ========================================================= */
+
+.register-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    color: #ffffff;
+    background: linear-gradient(
+        120deg,
+        #081c42 0%,
+        #102d65 55%,
+        #2459a6 100%
+    );
+}
+
+.register-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 680px;
+    height: 680px;
+    top: -320px;
+    right: -180px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.register-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 480px;
+    height: 480px;
+    bottom: -340px;
+    right: 80px;
+    border: 1px solid rgba(203, 177, 123, 0.25);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.register-hero-inner {
+    position: relative;
+    padding-top: 24px;
+    padding-bottom: 76px;
+}
+
+.register-breadcrumb,
+.register-breadcrumb a,
+.register-breadcrumb span {
+    color: #d3dfec;
+}
+
+.register-breadcrumb a:hover {
+    color: #ffffff;
+}
+
+.register-hero-layout {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 64px;
+    padding-top: 52px;
+}
+
+.register-hero-content {
+    max-width: 700px;
+}
+
+.register-hero-label {
+    display: inline-block;
+    margin-bottom: 24px;
+    color: #e8d7b3;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.register-hero h1 {
+    margin: 0 0 24px;
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-size: clamp(40px, 4.5vw, 66px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -2px;
+}
+
+.register-hero-content > p {
+    max-width: 580px;
+    margin-bottom: 30px;
+    color: #d3dfec;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.register-hero-benefits {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px 24px;
+}
+
+.register-hero-benefits > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.register-hero-benefits .icon {
+    flex-shrink: 0;
+    color: #cbb17b;
+}
+
+
+/* =========================================================
+   02. DECORATIVE MEMBERSHIP CARD
+   ========================================================= */
+
+.register-hero-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 310px;
+    perspective: 1200px;
+}
+
+.register-membership-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: 100%;
+    max-width: 420px;
+    min-height: 265px;
+    padding: 30px;
+    border: 1px solid rgba(232, 215, 179, 0.55);
+    border-radius: 22px;
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #426db1 0%,
+        #2459a6 35%,
+        #102d65 75%,
+        #081c42 100%
+    );
+    box-shadow: 0 30px 65px rgba(0, 0, 0, 0.35);
+    transform: rotate(-5deg);
+    transition: transform 350ms ease;
+}
+
+.register-membership-card:hover {
+    transform: rotate(0deg) translateY(-5px);
+}
+
+.register-membership-card::before,
+.register-success-membership::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 340px;
+    height: 340px;
+    top: -120px;
+    right: -100px;
+    border: 1px solid rgba(232, 215, 179, 0.3);
+    border-radius: 50%;
+}
+
+.register-membership-card::after,
+.register-success-membership::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 270px;
+    height: 270px;
+    top: -85px;
+    right: -65px;
+    border: 1px solid rgba(232, 215, 179, 0.18);
+    border-radius: 50%;
+}
+
+.register-card-brand,
+.register-success-brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.register-card-brand img,
+.register-success-brand img {
+    width: 135px;
+    max-height: 45px;
+    object-fit: contain;
+}
+
+.register-card-brand > span,
+.register-success-brand > span {
+    color: #e8d7b3;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.register-card-symbol {
+    position: absolute;
+    top: 88px;
+    right: 30px;
+    width: 48px;
+    height: 48px;
+    color: #e8d7b3;
+    stroke-width: 1.2;
+}
+
+.register-card-details {
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.register-card-details > span,
+.register-success-number > span {
+    display: block;
+    margin-bottom: 9px;
+    color: #d3dfec;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.register-card-details > strong,
+.register-success-number > strong {
+    display: block;
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-size: clamp(20px, 2.4vw, 27px);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.register-card-bottom,
+.register-success-card-bottom {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.register-card-bottom > div,
+.register-success-card-bottom > div {
+    min-width: 0;
+}
+
+.register-card-bottom small,
+.register-success-card-bottom small {
+    display: block;
+    margin-bottom: 6px;
+    color: #d3dfec;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.register-card-bottom strong,
+.register-success-card-bottom strong {
+    display: block;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    overflow-wrap: anywhere;
+}
+
+.register-card-bottom > span,
+.register-success-card-bottom > span {
+    flex-shrink: 0;
+    color: #e8d7b3;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+
+/* =========================================================
+   03. EXISTING MEMBER NOTICE
+   ========================================================= */
+
+.register-existing-panel {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 28px;
+    border: 1px solid #e4d7bb;
+    border-radius: 16px;
+    background: linear-gradient(
+        120deg,
+        #ffffff,
+        #f8f5ee
+    );
+}
+
+.register-existing-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    color: #806332;
+    background: #f0e6d2;
+}
+
+.register-existing-copy {
+    flex: 1;
+    min-width: 0;
+}
+
+.register-existing-copy .eyebrow {
+    color: #806332;
+    font-size: 10px;
+}
+
+.register-existing-copy h2 {
+    margin: 8px 0;
+    color: var(--royal-navy);
+    font-size: 23px;
+}
+
+.register-existing-copy p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   04. REGISTRATION LAYOUT
+   ========================================================= */
+
+#registration {
+    scroll-margin-top: 150px;
+}
+
+.register-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.8fr) minmax(280px, 1fr);
+    align-items: start;
+    gap: 32px;
+    max-width: 1160px;
+    margin: 0 auto;
+}
+
+.register-form-card {
+    min-width: 0;
+    padding: 38px;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: var(--shadow-sm);
+}
+
+.register-panel-heading {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding-bottom: 26px;
+    margin-bottom: 26px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.register-panel-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 15px;
+    color: var(--royal-blue);
+    background: #edf3fb;
+}
+
+.register-panel-heading h2 {
+    margin-bottom: 7px;
+    color: var(--royal-navy);
+    font-size: 25px;
+}
+
+.register-panel-heading p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.register-panel-heading a {
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   05. SIMULATION NOTICE
+   ========================================================= */
+
+.register-simulation-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 18px;
+    margin-bottom: 28px;
+    border: 1px solid #e4d7bb;
+    border-radius: 10px;
+    color: #806332;
+    background: #f8f5ee;
+}
+
+.register-simulation-notice > .icon {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    margin-top: 2px;
+}
+
+.register-simulation-notice strong {
+    display: block;
+    margin-bottom: 7px;
+    color: #6b5228;
+    font-size: 14px;
+}
+
+.register-simulation-notice p {
+    margin: 0;
+    color: #65563d;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.register-required-note {
+    margin-bottom: 26px;
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+#register-form .required {
+    color: var(--error);
+}
+
+
+/* =========================================================
+   06. FORM FIELDSETS
+   ========================================================= */
+
+.register-fieldset {
+    min-width: 0;
+    padding: 0 0 28px;
+    margin: 0 0 30px;
+    border: 0;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.register-fieldset legend {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.register-section-number {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    color: var(--royal-blue);
+    background: #edf3fb;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.register-fieldset-description {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.register-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.register-title-field {
+    max-width: 180px;
+}
+
+
+/* =========================================================
+   07. FORM CONTROLS
+   ========================================================= */
+
+#register-form .form-group {
+    min-width: 0;
+    margin-bottom: 22px;
+}
+
+#register-form .form-label {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#register-form .form-control {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 50px;
+    padding: 12px 14px;
+    border: 1px solid #cfd8e4;
+    border-radius: 9px;
+    color: var(--text-primary);
+    background-color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 14px;
+    transition:
+        border-color var(--transition-fast),
+        box-shadow var(--transition-fast);
+}
+
+#register-form select.form-control {
+    padding-right: 34px;
+}
+
+#register-form .form-control::placeholder {
+    color: #778497;
+}
+
+#register-form .form-control:hover {
+    border-color: #9eafc5;
+}
+
+#register-form .form-control:focus {
+    border-color: var(--royal-blue);
+    outline: 2px solid rgba(36, 89, 166, 0.15);
+    outline-offset: 1px;
+}
+
+#register-form .form-control[aria-invalid="true"],
+#register-form .form-control.is-invalid {
+    border-color: var(--error);
+    background-color: #fff8f7;
+}
+
+#register-form .form-control[aria-invalid="true"]:focus {
+    outline-color: rgba(180, 35, 24, 0.15);
+}
+
+#register-form .form-hint {
+    margin: 8px 0 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+#register-form input:disabled,
+#register-form select:disabled,
+#register-form button:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+
+/* =========================================================
+   08. PASSWORD INPUTS
+   ========================================================= */
+
+.register-password-field {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+#register-form .register-password-field .form-control {
+    padding-right: 80px;
+}
+
+.register-password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 8px;
+    min-width: 58px;
+    min-height: 34px;
+    padding: 6px 10px;
+    border: 0;
+    border-radius: 6px;
+    color: var(--royal-blue);
+    background: #edf3fb;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition:
+        color var(--transition-fast),
+        background var(--transition-fast);
+}
+
+.register-password-toggle:hover {
+    color: #ffffff;
+    background: var(--royal-blue);
+}
+
+.register-password-toggle:focus-visible {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+
+/* =========================================================
+   09. PASSWORD STRENGTH INDICATOR
+   ========================================================= */
+
+.register-password-strength {
+    margin-top: 16px;
+}
+
+.register-strength-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.register-strength-heading > span {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+#register-strength-label {
+    color: var(--text-muted);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.register-strength-track {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+}
+
+.register-strength-segment {
+    height: 6px;
+    border-radius: 999px;
+    background: #e5eaf1;
+    transition: background var(--transition-normal);
+}
+
+/* Weak password */
+
+.register-strength-track[data-strength="1"]
+.register-strength-segment:nth-child(-n+1),
+
+.register-strength-track[aria-valuenow="1"]
+.register-strength-segment:nth-child(-n+1) {
+    background: #b42318;
+}
+
+/* Fair password */
+
+.register-strength-track[data-strength="2"]
+.register-strength-segment:nth-child(-n+2),
+
+.register-strength-track[aria-valuenow="2"]
+.register-strength-segment:nth-child(-n+2) {
+    background: #c18b26;
+}
+
+/* Good password */
+
+.register-strength-track[data-strength="3"]
+.register-strength-segment:nth-child(-n+3),
+
+.register-strength-track[aria-valuenow="3"]
+.register-strength-segment:nth-child(-n+3) {
+    background: #2459a6;
+}
+
+/* All requirements satisfied */
+
+.register-strength-track[data-strength="4"]
+.register-strength-segment,
+
+.register-strength-track[aria-valuenow="4"]
+.register-strength-segment {
+    background: #16794a;
+}
+
+#register-strength-label.is-weak {
+    color: #b42318;
+}
+
+#register-strength-label.is-fair {
+    color: #946200;
+}
+
+#register-strength-label.is-good {
+    color: #2459a6;
+}
+
+#register-strength-label.is-strong {
+    color: #16794a;
+}
+
+
+/* =========================================================
+   10. PASSWORD REQUIREMENTS
+   ========================================================= */
+
+.register-password-requirements {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 14px;
+    padding: 16px;
+    margin: 16px 0 0;
+    border-radius: 9px;
+    background: #f8fafd;
+    list-style: none;
+}
+
+.register-password-requirements li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: var(--text-muted);
+    font-size: 11px;
+    line-height: 1.6;
+    transition: color var(--transition-fast);
+}
+
+.register-password-requirements .icon {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    margin-top: 1px;
+    color: #9caabd;
+}
+
+.register-password-requirements li.is-met,
+.register-password-requirements li.is-valid,
+.register-password-requirements li.is-complete {
+    color: var(--success);
+}
+
+.register-password-requirements li.is-met .icon,
+.register-password-requirements li.is-valid .icon,
+.register-password-requirements li.is-complete .icon {
+    color: var(--success);
+}
+
+
+/* =========================================================
+   11. CHECKBOXES AND AGREEMENTS
+   ========================================================= */
+
+.register-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    background: #ffffff;
+    cursor: pointer;
+    transition:
+        border-color var(--transition-fast),
+        background var(--transition-fast);
+}
+
+.register-checkbox:hover {
+    border-color: #a8b9d0;
+    background: #f8fafd;
+}
+
+.register-checkbox:has(input:checked) {
+    border-color: #9eb8dd;
+    background: #f1f5fa;
+}
+
+.register-checkbox:has(input[aria-invalid="true"]) {
+    border-color: var(--error);
+    background: #fff8f7;
+}
+
+.register-checkbox input[type="checkbox"] {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin: 3px 0 0;
+    accent-color: var(--royal-blue);
+    cursor: pointer;
+}
+
+.register-checkbox > span {
+    flex: 1;
+    min-width: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.register-checkbox strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--text-primary);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.register-checkbox small {
+    display: block;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.register-checkbox a {
+    color: var(--royal-blue);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+
+/* =========================================================
+   12. VALIDATION ERROR PANEL
+   ========================================================= */
+
+#register-error {
+    padding: 20px;
+    margin-bottom: 24px;
+    border: 1px solid #efc0bb;
+    border-radius: 10px;
+    color: #912018;
+    background: #fff5f4;
+}
+
+#register-error > strong {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+#register-error-list {
+    padding-left: 20px;
+    margin: 0;
+}
+
+#register-error-list li {
+    margin-bottom: 7px;
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+#register-error-list li:last-child {
+    margin-bottom: 0;
+}
+
+#register-error-list a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   13. SUBMISSION AREA
+   ========================================================= */
+
+.register-submit-area {
+    padding-top: 4px;
+}
+
+#register-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 56px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+#register-submit .icon {
+    flex-shrink: 0;
+}
+
+#register-submit[aria-busy="true"] .icon {
+    display: none;
+}
+
+.register-processing {
+    margin: 16px 0 0;
+    color: var(--royal-blue);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.register-submit-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 18px 0 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.register-submit-note .icon {
+    flex-shrink: 0;
+    color: var(--success);
+}
+
+
+/* =========================================================
+   14. MEMBERSHIP SIDEBAR
+   ========================================================= */
+
+.register-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+.register-sidebar-card {
+    padding: 28px;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: var(--shadow-sm);
+}
+
+.register-sidebar-label {
+    display: block;
+    margin-bottom: 20px;
+    color: var(--royal-blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.register-sidebar-tier {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    border-radius: 12px;
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #2459a6,
+        #102d65
+    );
+}
+
+.register-sidebar-tier > .icon {
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    color: #e8d7b3;
+}
+
+.register-sidebar-tier small {
+    display: block;
+    margin-bottom: 6px;
+    color: #d3dfec;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.7px;
+}
+
+.register-sidebar-tier h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 21px;
+}
+
+.register-membership-price {
+    padding: 24px 0;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.register-membership-price > strong {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.register-membership-price > span {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.register-sidebar-benefits {
+    padding: 0;
+    margin: 0 0 24px;
+    list-style: none;
+}
+
+.register-sidebar-benefits li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 17px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.register-sidebar-benefits .icon {
+    flex-shrink: 0;
+    width: 19px;
+    height: 19px;
+    margin-top: 1px;
+    color: var(--royal-blue);
+}
+
+.register-sidebar-card > .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   15. MEMBERSHIP JOURNEY STEPS
+   ========================================================= */
+
+.register-next-card .eyebrow {
+    margin-bottom: 10px;
+    font-size: 10px;
+}
+
+.register-next-card h3 {
+    margin-bottom: 26px;
+    color: var(--royal-navy);
+    font-size: 22px;
+}
+
+.register-next-steps {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.register-next-steps li {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding-bottom: 28px;
+}
+
+.register-next-steps li:last-child {
+    padding-bottom: 0;
+}
+
+.register-next-steps li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 36px;
+    bottom: 0;
+    left: 17px;
+    width: 1px;
+    background: #dce4ef;
+}
+
+.register-next-steps li > span {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    color: var(--royal-blue);
+    background: #edf3fb;
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.register-next-steps li > div {
+    flex: 1;
+    min-width: 0;
+    padding-top: 4px;
+}
+
+.register-next-steps strong {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--royal-navy);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.register-next-steps p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   16. SIDEBAR DESTINATION CARD
+   ========================================================= */
+
+.register-sidebar-image-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 300px;
+    border-radius: 16px;
+    color: #ffffff;
+    background: #102d65;
+}
+
+.register-sidebar-image-card > img {
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 500ms ease;
+}
+
+.register-sidebar-image-card:hover > img {
+    transform: scale(1.05);
+}
+
+.register-sidebar-image-card::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(8, 28, 66, 0.98),
+        rgba(8, 28, 66, 0.35) 65%,
+        transparent
+    );
+}
+
+.register-sidebar-image-overlay {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: 300px;
+    padding: 28px;
+}
+
+.register-sidebar-image-overlay > span {
+    margin-bottom: 12px;
+    color: #e8d7b3;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.register-sidebar-image-overlay h3 {
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-size: 25px;
+    line-height: 1.35;
+}
+
+.register-sidebar-image-overlay a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.register-sidebar-image-overlay a:hover {
+    color: #e8d7b3;
+}
+
+
+/* =========================================================
+   17. SIDEBAR HELP PANEL
+   ========================================================= */
+
+.register-sidebar-help {
+    padding: 28px;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.register-sidebar-help > .icon {
+    margin: 0 auto 18px;
+    color: var(--royal-blue);
+}
+
+.register-sidebar-help h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 20px;
+}
+
+.register-sidebar-help p {
+    margin-bottom: 22px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   18. REGISTRATION SUCCESS PANEL
+   ========================================================= */
+
+.register-success-card {
+    max-width: 780px;
+    padding: 48px;
+    margin: 0 auto;
+    border: 1px solid var(--border-light);
+    border-radius: 22px;
+    background: #ffffff;
+    box-shadow: var(--shadow-md);
+    text-align: center;
+}
+
+.register-success-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 26px;
+    border-radius: 50%;
+    color: var(--success);
+    background: #eaf7ef;
+}
+
+.register-success-icon .icon {
+    width: 46px;
+    height: 46px;
+    stroke-width: 1.7;
+}
+
+.register-success-card > .eyebrow {
+    margin-bottom: 14px;
+    color: #806332;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.register-success-card > h2 {
+    margin-bottom: 18px;
+    color: var(--royal-navy);
+    font-size: clamp(28px, 3.5vw, 40px);
+    line-height: 1.25;
+}
+
+#register-success-message {
+    max-width: 540px;
+    margin: 0 auto 30px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   19. GENERATED MEMBERSHIP CARD
+   ========================================================= */
+
+.register-success-membership {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: 100%;
+    max-width: 440px;
+    min-height: 265px;
+    padding: 30px;
+    margin: 0 auto 30px;
+    border: 1px solid rgba(232, 215, 179, 0.55);
+    border-radius: 20px;
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #426db1,
+        #2459a6 35%,
+        #102d65 75%,
+        #081c42
+    );
+    box-shadow: 0 18px 35px rgba(8, 28, 66, 0.18);
+    text-align: left;
+}
+
+.register-success-number {
+    margin-top: 52px;
+    margin-bottom: 32px;
+}
+
+#register-success-number {
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+#register-success-name {
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   20. SUCCESS STATISTICS AND ACTIONS
+   ========================================================= */
+
+.register-success-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 22px;
+    margin-bottom: 26px;
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    background: #f8fafd;
+}
+
+.register-success-stats > div {
+    min-width: 0;
+    padding: 4px 12px;
+}
+
+.register-success-stats > div + div {
+    border-left: 1px solid var(--border-light);
+}
+
+.register-success-stats span {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.register-success-stats strong {
+    display: block;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.register-copy-status {
+    margin: 12px 0 0;
+    color: var(--success);
+    font-size: 12px;
+}
+
+.register-copy-status:empty {
+    display: none;
+}
+
+.register-copy-status.is-error {
+    color: var(--error);
+}
+
+.register-success-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.register-success-note {
+    max-width: 560px;
+    padding-top: 24px;
+    margin: 28px auto 0;
+    border-top: 1px solid var(--border-light);
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   21. MEMBERSHIP BENEFIT CARDS
+   ========================================================= */
+
+.register-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.register-benefit-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    background: #ffffff;
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.register-benefit-card:hover {
+    transform: translateY(-5px);
+    border-color: #cbb17b;
+    box-shadow: var(--shadow-md);
+}
+
+.register-benefit-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 24px;
+    border-radius: 16px;
+    color: var(--royal-blue);
+    background: #edf3fb;
+}
+
+.register-benefit-card:last-child .register-benefit-icon {
+    color: #806332;
+    background: #f8f5ee;
+}
+
+.register-benefit-card h3 {
+    margin-bottom: 14px;
+    color: var(--royal-navy);
+    font-size: 21px;
+}
+
+.register-benefit-card p {
+    flex: 1;
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.register-benefit-card > .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   22. GENERAL ACCESSIBILITY
+   ========================================================= */
+
+body[data-horizon="register"] [hidden] {
+    display: none !important;
+}
+
+.register-success-card:focus,
+#register-error:focus {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 4px;
+}
+
+.register-checkbox input:focus-visible {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+
+/* =========================================================
+   23. SMALL DESKTOP RESPONSIVE STYLES
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .register-hero-layout {
+        gap: 40px;
+    }
+
+    .register-layout {
+        gap: 24px;
+    }
+
+    .register-form-card {
+        padding: 30px;
+    }
+
+    .register-sidebar-card {
+        padding: 24px;
+    }
+
+    .register-benefit-card {
+        padding: 26px;
+    }
+
+}
+
+
+/* =========================================================
+   24. TABLET RESPONSIVE STYLES
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    .register-hero-inner {
+        padding-bottom: 60px;
+    }
+
+    .register-hero-layout {
+        gap: 30px;
+    }
+
+    .register-membership-card {
+        min-height: 240px;
+        padding: 24px;
+    }
+
+    .register-card-brand img {
+        width: 115px;
+    }
+
+    .register-card-brand > span {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .register-card-symbol {
+        top: 80px;
+        right: 24px;
+        width: 40px;
+        height: 40px;
+    }
+
+    .register-layout {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 800px;
+    }
+
+    .register-form-card {
+        padding: 36px;
+    }
+
+    .register-sidebar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: stretch;
+    }
+
+    .register-sidebar-help {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .register-sidebar-image-overlay {
+        height: 100%;
+    }
+
+    .register-existing-panel {
+        flex-wrap: wrap;
+    }
+
+    .register-existing-copy {
+        min-width: 200px;
+    }
+
+    #registration {
+        scroll-margin-top: 110px;
+    }
+
+}
+
+
+/* =========================================================
+   25. MOBILE RESPONSIVE STYLES
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .register-hero-inner {
+        padding-top: 18px;
+        padding-bottom: 42px;
+    }
+
+    .register-hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        padding-top: 32px;
+    }
+
+    .register-hero-label {
+        margin-bottom: 18px;
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .register-hero h1 {
+        margin-bottom: 20px;
+        font-size: clamp(34px, 8vw, 48px);
+        letter-spacing: -1px;
+    }
+
+    .register-hero-content > p {
+        margin-bottom: 24px;
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .register-hero-benefits {
+        gap: 12px 18px;
+    }
+
+    .register-hero-benefits > span {
+        font-size: 12px;
+    }
+
+    .register-hero-visual {
+        min-height: 245px;
+        padding: 12px;
+    }
+
+    .register-membership-card {
+        max-width: 350px;
+        min-height: 225px;
+        padding: 24px;
+        border-radius: 18px;
+        transform: rotate(-3deg);
+    }
+
+    .register-card-details {
+        margin-top: 40px;
+        margin-bottom: 24px;
+    }
+
+    .register-card-symbol {
+        top: 76px;
+        right: 24px;
+    }
+
+    .register-card-bottom strong {
+        font-size: 12px;
+    }
+
+    .register-existing-panel {
+        gap: 16px;
+        padding: 22px;
+    }
+
+    .register-existing-icon {
+        width: 52px;
+        height: 52px;
+    }
+
+    .register-existing-copy {
+        flex-basis: calc(100% - 68px);
+        min-width: 0;
+    }
+
+    .register-existing-copy h2 {
+        font-size: 19px;
+    }
+
+    .register-existing-copy p {
+        font-size: 12px;
+    }
+
+    .register-existing-panel > .btn {
+        width: 100%;
+    }
+
+    .register-layout {
+        gap: 24px;
+    }
+
+    .register-form-card {
+        padding: 24px;
+        border-radius: 16px;
+    }
+
+    .register-panel-heading {
+        gap: 14px;
+        padding-bottom: 22px;
+        margin-bottom: 22px;
+    }
+
+    .register-panel-icon {
+        width: 52px;
+        height: 52px;
+    }
+
+    .register-panel-heading h2 {
+        font-size: 21px;
+    }
+
+    .register-panel-heading p {
+        font-size: 12px;
+    }
+
+    .register-fieldset legend {
+        font-size: 17px;
+    }
+
+    .register-form-row {
+        gap: 14px;
+    }
+
+    #register-form .form-control {
+        font-size: 16px;
+    }
+
+    .register-password-requirements {
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .register-sidebar {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .register-sidebar-card,
+    .register-sidebar-help {
+        padding: 24px;
+    }
+
+    .register-sidebar-image-card,
+    .register-sidebar-image-overlay {
+        min-height: 280px;
+    }
+
+    .register-benefits-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .register-benefit-card {
+        padding: 26px;
+    }
+
+    .register-success-card {
+        padding: 30px 22px;
+        border-radius: 16px;
+    }
+
+    .register-success-icon {
+        width: 76px;
+        height: 76px;
+    }
+
+    .register-success-membership {
+        min-height: 235px;
+        padding: 24px;
+    }
+
+    .register-success-brand img {
+        width: 115px;
+    }
+
+    .register-success-brand > span {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .register-success-number {
+        margin-top: 40px;
+        margin-bottom: 28px;
+    }
+
+    .register-success-stats {
+        padding: 18px 8px;
+    }
+
+    .register-success-stats > div {
+        padding: 4px 8px;
+    }
+
+    .register-success-stats span {
+        font-size: 10px;
+    }
+
+    .register-success-stats strong {
+        font-size: 22px;
+    }
+
+    .register-success-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #registration {
+        scroll-margin-top: 100px;
+    }
+
+}
+
+
+/* =========================================================
+   26. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+    .register-form-card {
+        padding: 20px;
+    }
+
+    .register-panel-heading {
+        gap: 12px;
+    }
+
+    .register-panel-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .register-panel-icon .icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    .register-panel-heading h2 {
+        font-size: 19px;
+    }
+
+    .register-form-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .register-title-field {
+        max-width: none;
+    }
+
+    .register-password-requirements {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .register-fieldset legend {
+        gap: 10px;
+        font-size: 16px;
+    }
+
+    .register-section-number {
+        width: 30px;
+        height: 30px;
+    }
+
+    .register-simulation-notice {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .register-checkbox {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    #register-submit {
+        font-size: 13px;
+    }
+
+    .register-membership-card,
+    .register-success-membership {
+        padding: 20px;
+    }
+
+    .register-card-brand img,
+    .register-success-brand img {
+        width: 105px;
+    }
+
+    .register-card-brand > span,
+    .register-success-brand > span {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    .register-card-details > strong,
+    .register-success-number > strong {
+        font-size: 20px;
+        letter-spacing: 1px;
+    }
+
+    .register-success-card-bottom strong {
+        font-size: 11px;
+    }
+
+    .register-success-stats strong {
+        font-size: 19px;
+    }
+
+}
+
+
+/* =========================================================
+   27. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    body[data-horizon="register"] #site-header,
+    body[data-horizon="register"] #site-footer,
+    body[data-horizon="register"] .skip-link,
+    body[data-horizon="register"] .register-hero,
+    body[data-horizon="register"] .horizon-navigation,
+    body[data-horizon="register"] .register-sidebar,
+    body[data-horizon="register"] .register-success-actions,
+    body[data-horizon="register"] #register-copy-number,
+    body[data-horizon="register"] #register-copy-status {
+        display: none !important;
+    }
+
+    body[data-horizon="register"]:has(
+        #register-success:not([hidden])
+    ) main > section:not(#registration) {
+        display: none !important;
+    }
+
+    body[data-horizon="register"]:has(
+        #register-success:not([hidden])
+    ) .register-layout {
+        display: none !important;
+    }
+
+    body[data-horizon="register"]:has(
+        #register-success:not([hidden])
+    ) #registration > .container > .section-heading {
+        display: none !important;
+    }
+
+    body[data-horizon="register"] #registration {
+        padding: 0 !important;
+        background: #ffffff !important;
+    }
+
+    body[data-horizon="register"] #register-form-card {
+        display: none !important;
+    }
+
+    .register-success-card {
+        max-width: none;
+        padding: 24px;
+        border: 1px solid #aaaaaa;
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .register-success-membership {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .register-success-stats {
+        background: #ffffff;
+    }
+
+}
+
+
+/* =========================================================
+   28. REDUCED MOTION ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .register-membership-card,
+    .register-password-toggle,
+    .register-strength-segment,
+    .register-password-requirements li,
+    .register-checkbox,
+    .register-sidebar-image-card > img,
+    .register-benefit-card,
+    #register-form .form-control {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .register-membership-card:hover,
+    .register-benefit-card:hover,
+    .register-sidebar-image-card:hover > img {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   END OF HORIZON MEMBERSHIP REGISTRATION
+   ========================================================= */

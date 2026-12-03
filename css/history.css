@@ -1,0 +1,1565 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   CORPORATE HISTORY PAGE
+   ========================================================= */
+
+
+/* =========================================================
+   01. HISTORY DESIGN VARIABLES
+   ========================================================= */
+
+:root {
+    --history-foundation: #102D65;
+    --history-expansion: #2459A6;
+    --history-transformation: #526174;
+    --history-line: #CBD6E5;
+    --history-radius: 16px;
+}
+
+
+/* =========================================================
+   02. HISTORY HERO
+   ========================================================= */
+
+.history-hero {
+    min-height: 600px;
+}
+
+.history-hero .corporate-hero-copy {
+    max-width: 850px;
+}
+
+.history-hero h1 {
+    font-size: clamp(42px, 5.5vw, 76px);
+    line-height: 1.12;
+}
+
+.history-hero .corporate-hero-image {
+    object-position: center 55%;
+}
+
+.history-hero .corporate-hero-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(8, 28, 66, 0.96) 0%,
+        rgba(8, 28, 66, 0.82) 40%,
+        rgba(8, 28, 66, 0.38) 75%,
+        rgba(8, 28, 66, 0.15) 100%
+    );
+}
+
+
+/* =========================================================
+   03. HISTORICAL STATISTICS
+   ========================================================= */
+
+.history-statistics {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 56px 0;
+    color: #FFFFFF;
+    background: linear-gradient(
+        120deg,
+        #081C42,
+        #102D65 65%,
+        #2459A6
+    );
+}
+
+.history-statistics::before {
+    content: "";
+    position: absolute;
+    top: -220px;
+    right: -120px;
+    width: 550px;
+    height: 550px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.history-statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.history-statistic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 150px;
+    padding: 28px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 14px;
+}
+
+.history-statistic strong {
+    display: block;
+    margin-bottom: 12px;
+    color: #FFFFFF;
+    font-family: var(--font-heading);
+    font-size: clamp(36px, 4.5vw, 58px);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.035em;
+    font-variant-numeric: tabular-nums;
+}
+
+.history-statistic span {
+    color: #DCE6F4;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.history-statistics-note {
+    margin: 24px 0 0;
+    color: #BFCFE5;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   04. TIMELINE FILTER PANEL
+   ========================================================= */
+
+.history-filter-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 28px 32px;
+    margin-bottom: 20px;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: var(--history-radius);
+    box-shadow: var(--corporate-shadow);
+}
+
+.history-filter-heading h3 {
+    margin: 0 0 6px;
+    color: var(--corporate-navy);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.history-filter-heading p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.history-filter-panel .corporate-filter-group {
+    gap: 10px;
+}
+
+.history-filter-panel .corporate-filter {
+    min-height: 44px;
+}
+
+.history-filter-panel
+.corporate-filter[data-history-filter="foundation"].is-active {
+    background: var(--history-foundation);
+    border-color: var(--history-foundation);
+}
+
+.history-filter-panel
+.corporate-filter[data-history-filter="expansion"].is-active {
+    background: var(--history-expansion);
+    border-color: var(--history-expansion);
+}
+
+.history-filter-panel
+.corporate-filter[data-history-filter="transformation"].is-active {
+    background: var(--history-transformation);
+    border-color: var(--history-transformation);
+}
+
+
+/* =========================================================
+   05. QUICK YEAR NAVIGATION
+   ========================================================= */
+
+.history-year-navigation {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 20px 28px;
+    margin-bottom: 24px;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: 12px;
+}
+
+.history-year-navigation-label {
+    flex-shrink: 0;
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.history-year-links {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    min-width: 0;
+}
+
+.history-year-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 66px;
+    min-height: 42px;
+    padding: 10px 14px;
+    color: var(--corporate-navy);
+    background: var(--corporate-light);
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-family: var(--font-heading);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    font-variant-numeric: tabular-nums;
+    transition:
+        color var(--transition-fast),
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.history-year-links a:hover {
+    color: #FFFFFF;
+    background: var(--corporate-blue);
+}
+
+.history-year-links a.is-active,
+.history-year-links a[aria-current="location"] {
+    color: #FFFFFF;
+    background: var(--corporate-navy);
+    border-color: var(--corporate-navy);
+}
+
+.history-year-links a.is-filtered {
+    color: var(--text-muted);
+    background: #F8FAFC;
+    border: 1px dashed var(--corporate-border);
+}
+
+.history-year-links a.is-filtered:hover {
+    color: var(--corporate-navy);
+    border-color: var(--corporate-blue);
+}
+
+
+/* =========================================================
+   06. RESULTS TOOLBAR
+   ========================================================= */
+
+.history-results-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.history-results-toolbar > p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.history-sort-field {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.history-sort-field label {
+    flex-shrink: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.history-sort-field .form-control {
+    width: 180px;
+    min-height: 44px;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   07. VERTICAL TIMELINE
+   ========================================================= */
+
+.history-timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 1120px;
+    margin-inline: auto;
+}
+
+.history-timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 49px;
+    width: 3px;
+    background: var(--history-line);
+    border-radius: 3px;
+}
+
+.history-milestone {
+    --milestone-colour: var(--history-foundation);
+
+    position: relative;
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr);
+    align-items: start;
+    gap: 32px;
+    min-width: 0;
+    scroll-margin-top: 160px;
+}
+
+.history-milestone[data-era="foundation"] {
+    --milestone-colour: var(--history-foundation);
+}
+
+.history-milestone[data-era="expansion"] {
+    --milestone-colour: var(--history-expansion);
+}
+
+.history-milestone[data-era="transformation"] {
+    --milestone-colour: var(--history-transformation);
+}
+
+.history-milestone[hidden] {
+    display: none !important;
+}
+
+
+/* =========================================================
+   08. TIMELINE YEAR MARKERS
+   ========================================================= */
+
+.history-milestone-marker {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    min-height: 62px;
+    margin-top: 32px;
+    padding: 12px;
+    color: #FFFFFF;
+    background: var(--milestone-colour);
+    border: 5px solid var(--corporate-light);
+    border-radius: 12px;
+    box-shadow: 0 0 0 1px var(--history-line);
+}
+
+.history-milestone-marker span {
+    color: #FFFFFF;
+    font-family: var(--font-heading);
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+}
+
+.history-milestone-marker::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    width: 37px;
+    height: 2px;
+    background: var(--history-line);
+    transform: translateY(-50%);
+}
+
+
+/* =========================================================
+   09. MILESTONE CARDS
+   ========================================================= */
+
+.history-milestone-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    overflow: hidden;
+    min-width: 0;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-left: 4px solid var(--milestone-colour);
+    border-radius: var(--history-radius);
+    box-shadow: var(--corporate-shadow);
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.history-milestone-card:hover {
+    box-shadow: 0 14px 36px rgba(8, 28, 66, 0.12);
+}
+
+.history-milestone:target .history-milestone-card,
+.history-milestone.is-highlighted .history-milestone-card {
+    border-color: var(--milestone-colour);
+    box-shadow: 0 0 0 3px rgba(36, 89, 166, 0.12);
+}
+
+.history-milestone-image {
+    position: relative;
+    overflow: hidden;
+    min-height: 290px;
+    background: var(--corporate-light);
+}
+
+.history-milestone-image > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 500ms ease;
+}
+
+.history-milestone-card:hover
+.history-milestone-image > img {
+    transform: scale(1.04);
+}
+
+.history-era-badge {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 14px;
+    color: #FFFFFF;
+    background: var(--milestone-colour);
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.025em;
+    box-shadow: 0 4px 12px rgba(8, 28, 66, 0.15);
+}
+
+.history-milestone-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    padding: 32px;
+}
+
+.history-milestone-content > .eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--milestone-colour);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.history-milestone-content h3 {
+    margin: 0 0 18px;
+    color: var(--corporate-navy);
+    font-size: clamp(22px, 2.3vw, 30px);
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.025em;
+}
+
+.history-milestone-content > p {
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+   10. EXPANDABLE MILESTONE DETAILS
+   ========================================================= */
+
+.history-milestone-details {
+    margin-top: 4px;
+    border-top: 1px solid var(--corporate-border);
+}
+
+.history-milestone-details > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 48px;
+    padding: 16px 0 0;
+    color: var(--corporate-blue);
+    font-size: 14px;
+    font-weight: 700;
+    list-style: none;
+    cursor: pointer;
+}
+
+.history-milestone-details > summary::-webkit-details-marker {
+    display: none;
+}
+
+.history-milestone-details > summary::marker {
+    content: "";
+}
+
+.history-milestone-details > summary:hover {
+    color: var(--corporate-navy);
+}
+
+.history-milestone-details > summary .icon {
+    flex-shrink: 0;
+    transition: transform var(--transition-normal);
+}
+
+.history-milestone-details[open] > summary .icon {
+    transform: rotate(180deg);
+}
+
+.history-milestone-expanded {
+    padding-top: 18px;
+}
+
+.history-milestone-expanded p {
+    margin-bottom: 16px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.history-milestone-expanded p:last-child {
+    margin-bottom: 0;
+}
+
+.history-milestone-expanded .text-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    margin-top: 12px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   11. TIMELINE ENDING
+   ========================================================= */
+
+.history-timeline-ending {
+    position: relative;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 48px 24px 12px 132px;
+    text-align: center;
+}
+
+.history-timeline-ending::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 49px;
+    width: 3px;
+    height: 65px;
+    background: var(--history-line);
+}
+
+.history-timeline-ending::after {
+    content: "";
+    position: absolute;
+    top: 58px;
+    left: 42px;
+    width: 17px;
+    height: 17px;
+    background: var(--corporate-blue);
+    border: 4px solid var(--corporate-light);
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px var(--history-line);
+}
+
+.history-ending-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 24px;
+    color: #FFFFFF;
+    background: var(--corporate-navy);
+    border-radius: 50%;
+    box-shadow: 0 8px 24px rgba(8, 28, 66, 0.15);
+}
+
+.history-timeline-ending h3 {
+    margin-bottom: 12px;
+    color: var(--corporate-navy);
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+}
+
+.history-timeline-ending p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+#history-empty {
+    margin-top: 24px;
+}
+
+#history-empty .btn {
+    margin-top: 12px;
+}
+
+
+/* =========================================================
+   12. HISTORICAL ERA CARDS
+   ========================================================= */
+
+.history-era-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.history-era-card {
+    --era-colour: var(--history-foundation);
+
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-width: 0;
+    padding: 36px 30px;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-top: 5px solid var(--era-colour);
+    border-radius: var(--history-radius);
+    box-shadow: var(--corporate-shadow);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.history-era-card[data-era-card="foundation"] {
+    --era-colour: var(--history-foundation);
+}
+
+.history-era-card[data-era-card="expansion"] {
+    --era-colour: var(--history-expansion);
+}
+
+.history-era-card[data-era-card="transformation"] {
+    --era-colour: var(--history-transformation);
+}
+
+.history-era-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 36px rgba(8, 28, 66, 0.12);
+}
+
+.history-era-number {
+    position: absolute;
+    top: -14px;
+    right: 14px;
+    z-index: -1;
+    color: var(--corporate-light);
+    font-family: var(--font-heading);
+    font-size: 120px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.06em;
+    pointer-events: none;
+    user-select: none;
+}
+
+.history-era-period {
+    display: inline-flex;
+    align-self: flex-start;
+    align-items: center;
+    padding: 8px 14px;
+    margin-bottom: 24px;
+    color: #FFFFFF;
+    background: var(--era-colour);
+    border-radius: 6px;
+    font-family: var(--font-heading);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.history-era-card h3 {
+    margin-bottom: 16px;
+    color: var(--corporate-navy);
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.025em;
+}
+
+.history-era-card p {
+    margin-bottom: 28px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.history-era-link {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 10px;
+    min-height: 44px;
+    padding: 0;
+    margin-top: auto;
+    color: var(--era-colour);
+    background: transparent;
+    border: 0;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+}
+
+.history-era-link .icon {
+    flex-shrink: 0;
+    transition: transform var(--transition-fast);
+}
+
+.history-era-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.history-era-link:hover .icon {
+    transform: translateX(4px);
+}
+
+
+/* =========================================================
+   13. VELORA AIRWAYS TODAY
+   ========================================================= */
+
+.history-today-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 28px 0;
+}
+
+.history-today-grid > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 110px;
+    padding: 18px 10px;
+    text-align: center;
+    background: #FFFFFF;
+    border: 1px solid var(--corporate-border);
+    border-radius: 10px;
+}
+
+.history-today-grid strong {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--corporate-navy);
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+
+.history-today-grid span {
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.history-today-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* =========================================================
+   14. FUTURE ASPIRATIONS
+   ========================================================= */
+
+.history-future-section .corporate-card {
+    border-top: 3px solid var(--corporate-blue);
+}
+
+.history-future-section .corporate-card-content h3 {
+    font-size: 23px;
+}
+
+.history-future-section .corporate-card-content .text-link {
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   15. HISTORY FAQ
+   ========================================================= */
+
+#history-faq {
+    margin-top: 32px;
+}
+
+#history-faq .experience-faq {
+    border-radius: 10px;
+}
+
+#history-faq .experience-faq-answer .text-link {
+    display: inline-flex;
+    margin-top: 10px;
+}
+
+
+/* =========================================================
+   16. ACCESSIBILITY
+   ========================================================= */
+
+.history-year-links a:focus-visible,
+.history-era-link:focus-visible,
+.history-milestone-details > summary:focus-visible {
+    outline: 2px solid var(--corporate-blue);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.history-milestone:focus-visible {
+    outline: 2px solid var(--corporate-blue);
+    outline-offset: 6px;
+    border-radius: var(--history-radius);
+}
+
+
+/* =========================================================
+   17. TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .history-filter-panel {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .history-milestone-content {
+        padding: 28px;
+    }
+
+    .history-era-card {
+        padding: 30px 24px;
+    }
+
+    .history-today-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 1024px) {
+
+    .history-hero {
+        min-height: 540px;
+    }
+
+    .history-statistics-grid {
+        gap: 18px;
+    }
+
+    .history-statistic {
+        padding: 24px 14px;
+    }
+
+    .history-year-navigation {
+        gap: 16px;
+        padding: 20px;
+    }
+
+    .history-year-links {
+        gap: 8px;
+    }
+
+    .history-year-links a {
+        min-width: 58px;
+        padding: 10px 12px;
+    }
+
+    .history-timeline {
+        gap: 32px;
+    }
+
+    .history-timeline::before {
+        left: 39px;
+    }
+
+    .history-milestone {
+        grid-template-columns: 80px minmax(0, 1fr);
+        gap: 24px;
+        scroll-margin-top: 110px;
+    }
+
+    .history-milestone-marker {
+        width: 80px;
+        min-height: 56px;
+    }
+
+    .history-milestone-marker span {
+        font-size: 18px;
+    }
+
+    .history-milestone-marker::after {
+        width: 29px;
+    }
+
+    .history-milestone-card {
+        grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    }
+
+    .history-milestone-content {
+        padding: 24px;
+    }
+
+    .history-milestone-image {
+        min-height: 300px;
+    }
+
+    .history-milestone-content > p {
+        font-size: 14px;
+    }
+
+    .history-timeline-ending {
+        padding-left: 104px;
+    }
+
+    .history-timeline-ending::before {
+        left: 39px;
+    }
+
+    .history-timeline-ending::after {
+        left: 32px;
+    }
+
+    .history-era-grid {
+        gap: 18px;
+    }
+
+    .history-era-card h3 {
+        font-size: 22px;
+    }
+
+    .history-era-card p {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .history-statistics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .history-milestone-card {
+        grid-template-columns: 1fr;
+    }
+
+    .history-milestone-image {
+        min-height: 260px;
+        aspect-ratio: 16 / 8;
+    }
+
+    .history-milestone-content {
+        padding: 28px;
+    }
+
+    .history-era-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .history-era-card {
+        padding: 32px;
+    }
+
+    .history-era-number {
+        font-size: 150px;
+    }
+
+    .history-today-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================================
+   18. MOBILE RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .history-hero {
+        min-height: 500px;
+    }
+
+    .history-hero h1 {
+        font-size: clamp(36px, 8vw, 50px);
+    }
+
+    .history-hero .corporate-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.94),
+            rgba(8, 28, 66, 0.60)
+        );
+    }
+
+    .history-statistics {
+        padding: 40px 0;
+    }
+
+    .history-statistics-grid {
+        gap: 14px;
+    }
+
+    .history-statistic {
+        min-height: 130px;
+        padding: 22px 12px;
+    }
+
+    .history-statistic strong {
+        font-size: 38px;
+    }
+
+    .history-statistic span {
+        font-size: 12px;
+    }
+
+    .history-statistics-note {
+        font-size: 11px;
+    }
+
+    .history-filter-panel {
+        padding: 22px;
+    }
+
+    .history-filter-heading h3 {
+        font-size: 18px;
+    }
+
+    .history-filter-panel .corporate-filter {
+        min-height: 40px;
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    .history-year-navigation {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 14px;
+        padding: 18px;
+    }
+
+    .history-year-links {
+        width: 100%;
+        gap: 8px;
+    }
+
+    .history-year-links a {
+        flex: 1 0 20%;
+        min-width: 0;
+        min-height: 40px;
+        font-size: 12px;
+    }
+
+    .history-results-toolbar {
+        margin-bottom: 28px;
+    }
+
+    .history-results-toolbar > p {
+        font-size: 13px;
+    }
+
+    .history-sort-field {
+        gap: 8px;
+    }
+
+    .history-sort-field .form-control {
+        width: 145px;
+    }
+
+    .history-timeline {
+        gap: 28px;
+    }
+
+    .history-timeline::before {
+        left: 30px;
+        width: 2px;
+    }
+
+    .history-milestone {
+        grid-template-columns: 62px minmax(0, 1fr);
+        gap: 18px;
+        scroll-margin-top: 100px;
+    }
+
+    .history-milestone-marker {
+        width: 62px;
+        min-height: 48px;
+        margin-top: 22px;
+        padding: 8px 4px;
+        border-width: 4px;
+        border-radius: 8px;
+    }
+
+    .history-milestone-marker span {
+        font-size: 15px;
+    }
+
+    .history-milestone-marker::after {
+        width: 22px;
+    }
+
+    .history-milestone-card {
+        border-radius: 12px;
+        border-left-width: 3px;
+    }
+
+    .history-milestone-image {
+        min-height: 200px;
+        aspect-ratio: 16 / 10;
+    }
+
+    .history-era-badge {
+        top: 12px;
+        left: 12px;
+        padding: 7px 10px;
+        font-size: 10px;
+    }
+
+    .history-milestone-content {
+        padding: 22px;
+    }
+
+    .history-milestone-content h3 {
+        margin-bottom: 14px;
+        font-size: 22px;
+    }
+
+    .history-milestone-content > p {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    .history-milestone-details > summary {
+        font-size: 13px;
+    }
+
+    .history-milestone-expanded p {
+        font-size: 13px;
+    }
+
+    .history-timeline-ending {
+        padding: 36px 12px 0 80px;
+    }
+
+    .history-timeline-ending::before {
+        left: 30px;
+        width: 2px;
+        height: 48px;
+    }
+
+    .history-timeline-ending::after {
+        top: 42px;
+        left: 23px;
+        width: 16px;
+        height: 16px;
+    }
+
+    .history-ending-icon {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 18px;
+    }
+
+    .history-timeline-ending h3 {
+        font-size: 24px;
+    }
+
+    .history-timeline-ending p {
+        font-size: 13px;
+    }
+
+    .history-era-grid {
+        gap: 18px;
+    }
+
+    .history-era-card {
+        padding: 28px;
+    }
+
+    .history-era-number {
+        font-size: 120px;
+    }
+
+    .history-era-card h3 {
+        font-size: 23px;
+    }
+
+    .history-today-grid {
+        gap: 10px;
+    }
+
+    .history-today-grid > div {
+        min-height: 95px;
+    }
+
+    .history-today-grid strong {
+        font-size: 28px;
+    }
+
+}
+
+
+/* =========================================================
+   19. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .history-hero {
+        min-height: 480px;
+    }
+
+    .history-hero h1 {
+        font-size: clamp(32px, 8.5vw, 42px);
+    }
+
+    .history-statistic {
+        min-height: 120px;
+    }
+
+    .history-statistic strong {
+        font-size: 34px;
+    }
+
+    .history-filter-panel {
+        padding: 18px;
+    }
+
+    .history-filter-panel .corporate-filter-group {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        gap: 8px;
+    }
+
+    .history-filter-panel .corporate-filter {
+        width: 100%;
+        padding: 10px;
+        white-space: normal;
+    }
+
+    .history-results-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .history-sort-field {
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .history-sort-field .form-control {
+        width: 170px;
+    }
+
+    .history-timeline {
+        gap: 24px;
+        padding-left: 16px;
+    }
+
+    .history-timeline::before {
+        left: 0;
+    }
+
+    .history-milestone {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .history-milestone-marker {
+        width: fit-content;
+        min-width: 76px;
+        min-height: 44px;
+        margin-top: 0;
+        padding: 10px 14px;
+        border-width: 3px;
+    }
+
+    .history-milestone-marker span {
+        font-size: 17px;
+    }
+
+    .history-milestone-marker::after {
+        right: 100%;
+        left: auto;
+        width: 19px;
+    }
+
+    .history-milestone-image {
+        min-height: 180px;
+        aspect-ratio: 16 / 10;
+    }
+
+    .history-milestone-content {
+        padding: 20px;
+    }
+
+    .history-milestone-content h3 {
+        font-size: 21px;
+    }
+
+    .history-milestone-content > p {
+        font-size: 13px;
+    }
+
+    .history-timeline-ending {
+        padding: 36px 12px 0 16px;
+    }
+
+    .history-timeline-ending::before {
+        left: 0;
+        height: 48px;
+    }
+
+    .history-timeline-ending::after {
+        left: -7px;
+    }
+
+    .history-era-card {
+        padding: 24px;
+    }
+
+    .history-era-period {
+        margin-bottom: 20px;
+    }
+
+    .history-today-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .history-today-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .history-today-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+}
+
+
+/* =========================================================
+   20. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .history-year-links a,
+    .history-milestone-card,
+    .history-milestone-image > img,
+    .history-milestone-details > summary .icon,
+    .history-era-card,
+    .history-era-link .icon {
+        transition: none;
+    }
+
+    .history-milestone-card:hover
+    .history-milestone-image > img,
+    .history-era-card:hover,
+    .history-era-link:hover .icon {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   21. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    .history-filter-panel,
+    .history-year-navigation,
+    .history-results-toolbar,
+    .history-era-link,
+    .history-today-actions,
+    .history-timeline-ending,
+    #history-empty {
+        display: none !important;
+    }
+
+    .history-statistics {
+        padding: 20px 0;
+        color: #000000;
+        background: #FFFFFF !important;
+    }
+
+    .history-statistics::before {
+        display: none;
+    }
+
+    .history-statistics-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .history-statistic {
+        min-height: auto;
+        padding: 16px 8px;
+        border: 1px solid #CCCCCC;
+    }
+
+    .history-statistic strong,
+    .history-statistic span,
+    .history-statistics-note {
+        color: #000000 !important;
+    }
+
+    .history-statistic strong {
+        font-size: 26pt;
+    }
+
+    .history-timeline {
+        display: block;
+        padding: 0;
+    }
+
+    .history-timeline::before,
+    .history-milestone-marker::after {
+        display: none;
+    }
+
+    .history-milestone {
+        display: grid !important;
+        grid-template-columns: 65px minmax(0, 1fr);
+        gap: 16px;
+        margin-bottom: 24px;
+        break-inside: avoid;
+    }
+
+    .history-milestone-marker {
+        width: 65px;
+        min-height: auto;
+        margin-top: 12px;
+        padding: 10px;
+        color: #000000;
+        background: #FFFFFF !important;
+        border: 1px solid #CCCCCC;
+        box-shadow: none;
+    }
+
+    .history-milestone-marker span {
+        color: #000000;
+        font-size: 14pt;
+    }
+
+    .history-milestone-card {
+        display: block;
+        border: 1px solid #CCCCCC;
+        box-shadow: none;
+    }
+
+    .history-milestone-image {
+        display: none;
+    }
+
+    .history-milestone-content {
+        padding: 18px;
+    }
+
+    .history-milestone-content h3 {
+        color: #000000;
+        font-size: 16pt;
+    }
+
+    .history-milestone-content > p,
+    .history-milestone-expanded p {
+        color: #000000;
+        font-size: 10pt;
+    }
+
+    .history-milestone-details > summary {
+        display: none;
+    }
+
+    .history-era-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .history-era-card {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+    .history-era-number {
+        display: none;
+    }
+
+    .history-era-period {
+        color: #000000;
+        background: #FFFFFF;
+        border: 1px solid #CCCCCC;
+    }
+
+    .history-today-grid > div {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+}

@@ -1,0 +1,2180 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   TRAVELLING WITH PETS
+   ========================================================= */
+
+
+/* =========================================================
+   01. PAGE VARIABLES
+   ========================================================= */
+
+body[data-travel-info="pets"] {
+    --pets-green: #47765E;
+    --pets-green-dark: #315540;
+    --pets-green-light: #EDF5EF;
+    --pets-green-border: #CBDDD0;
+    --pets-green-muted: #647E6D;
+    --pets-navy: #102D65;
+    --pets-dark: #081C42;
+}
+
+
+/* =========================================================
+   02. HERO SECTION
+   ========================================================= */
+
+.pets-hero {
+    background: linear-gradient(
+        115deg,
+        #081C42 0%,
+        #102D65 48%,
+        #315540 100%
+    );
+}
+
+.pets-hero .travel-hero-icon-ring {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.25);
+}
+
+.pets-hero .travel-hero-icon-ring .icon {
+    color: #D7EBDD;
+}
+
+.pets-hero .travel-hero-label {
+    color: #D7EBDD;
+}
+
+.pets-hero .travel-breadcrumb,
+.pets-hero .travel-breadcrumb a {
+    color: #E3EBF4;
+}
+
+.pets-hero .travel-breadcrumb a:hover {
+    color: #FFFFFF;
+}
+
+
+/* =========================================================
+   03. BENEFITS
+   ========================================================= */
+
+.pets-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.pets-benefit {
+    padding: 32px 24px;
+    text-align: center;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.pets-benefit:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--pets-green-border);
+}
+
+.pets-benefit-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 22px;
+    color: var(--pets-green);
+    background: var(--pets-green-light);
+    border-radius: 50%;
+}
+
+.pets-benefit h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 19px;
+}
+
+.pets-benefit p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.pets-important-notice {
+    margin-top: 32px;
+}
+
+.pets-important-notice p + p {
+    margin-top: 10px;
+}
+
+
+/* =========================================================
+   04. TRANSPORTATION CARDS
+   ========================================================= */
+
+.pets-transport-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.pets-transport-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.pets-transport-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.pets-transport-card.is-selected {
+    border-color: var(--pets-green);
+    box-shadow: 0 0 0 2px var(--pets-green-border);
+}
+
+.pets-transport-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 205px;
+    padding: 28px;
+    overflow: hidden;
+    color: var(--white);
+    background: linear-gradient(
+        135deg,
+        var(--pets-green-dark),
+        var(--pets-green)
+    );
+}
+
+.pets-transport-visual::before,
+.pets-transport-visual::after {
+    position: absolute;
+    content: "";
+    width: 220px;
+    height: 220px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.pets-transport-visual::before {
+    top: -100px;
+    right: -70px;
+}
+
+.pets-transport-visual::after {
+    bottom: -120px;
+    left: -60px;
+}
+
+.pets-transport-visual.is-cargo {
+    background: linear-gradient(
+        135deg,
+        #081C42,
+        #102D65
+    );
+}
+
+.pets-transport-visual.is-assistance {
+    background: linear-gradient(
+        135deg,
+        #102D65,
+        #2459A6
+    );
+}
+
+.pets-transport-visual .icon {
+    position: relative;
+    width: 68px;
+    height: 68px;
+    margin-bottom: 20px;
+    stroke-width: 1.4;
+}
+
+.pets-transport-visual span {
+    position: relative;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+    text-align: center;
+}
+
+.pets-transport-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+}
+
+.pets-status-label {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 16px;
+    padding: 7px 10px;
+    color: var(--pets-green-dark);
+    background: var(--pets-green-light);
+    border-radius: var(--radius-sm);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+}
+
+.pets-transport-content h3 {
+    margin-bottom: 14px;
+    color: var(--royal-navy);
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.pets-transport-content p {
+    margin-bottom: 22px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.pets-information-list {
+    display: grid;
+    gap: 12px;
+    width: 100%;
+    margin: 0 0 28px;
+    padding: 0;
+    list-style: none;
+}
+
+.pets-information-list li {
+    position: relative;
+    padding-left: 22px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.pets-information-list li::before {
+    position: absolute;
+    top: 7px;
+    left: 2px;
+    width: 7px;
+    height: 7px;
+    content: "";
+    background: var(--pets-green);
+    border-radius: 50%;
+}
+
+.pets-transport-content .btn {
+    width: 100%;
+    margin-top: auto;
+}
+
+.pets-transport-content .btn:hover,
+.pets-transport-content .btn[aria-pressed="true"] {
+    color: var(--white);
+    background: var(--pets-green-dark);
+    border-color: var(--pets-green-dark);
+}
+
+.pets-transport-notice {
+    margin-top: 32px;
+}
+
+
+/* =========================================================
+   05. ANIMAL TYPE CARDS
+   ========================================================= */
+
+.pets-animal-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.pets-animal-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 22px;
+    text-align: center;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.pets-animal-card:hover,
+.pets-animal-card.is-selected {
+    border-color: var(--pets-green);
+    box-shadow: var(--shadow-sm);
+}
+
+.pets-animal-card > .icon {
+    margin-bottom: 20px;
+    color: var(--pets-green);
+    stroke-width: 1.5;
+}
+
+.pets-animal-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 19px;
+}
+
+.pets-animal-card p {
+    flex: 1;
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.pets-animal-card .btn {
+    width: 100%;
+    white-space: normal;
+    text-align: center;
+}
+
+.pets-animal-card .btn:hover,
+.pets-animal-card .btn[aria-pressed="true"] {
+    color: var(--white);
+    background: var(--pets-green-dark);
+    border-color: var(--pets-green-dark);
+}
+
+
+/* =========================================================
+   06. FEATURE PANELS
+   ========================================================= */
+
+.pets-feature-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    align-items: stretch;
+    gap: 56px;
+}
+
+.pets-feature-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 420px;
+    padding: 40px;
+    overflow: hidden;
+    color: var(--white);
+    background: linear-gradient(
+        145deg,
+        #315540,
+        #47765E,
+        #72917B
+    );
+    border-radius: var(--radius-xl);
+}
+
+.pets-feature-visual::before,
+.pets-feature-visual::after {
+    position: absolute;
+    width: 360px;
+    height: 360px;
+    content: "";
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.pets-feature-visual::before {
+    top: -160px;
+    right: -100px;
+}
+
+.pets-feature-visual::after {
+    bottom: -190px;
+    left: -110px;
+}
+
+.pets-feature-visual .icon {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin-bottom: 32px;
+    stroke-width: 1.15;
+}
+
+.pets-feature-visual span {
+    position: relative;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.pets-feature-visual.is-assistance {
+    background: linear-gradient(
+        145deg,
+        #081C42,
+        #102D65,
+        #2459A6
+    );
+}
+
+.pets-feature-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 16px 0;
+}
+
+.pets-feature-content .eyebrow {
+    margin-bottom: 12px;
+    color: var(--pets-green-dark);
+}
+
+.pets-feature-content h2 {
+    margin-bottom: 22px;
+    color: var(--royal-navy);
+}
+
+.pets-feature-content p {
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    line-height: 1.85;
+}
+
+.pets-feature-content .experience-feature-list {
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.pets-feature-content .experience-feature-list .icon {
+    color: var(--pets-green);
+}
+
+.pets-feature-content .btn {
+    margin-top: 8px;
+}
+
+
+/* =========================================================
+   07. SPECIAL REVIEW CARDS
+   ========================================================= */
+
+.pets-review-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.pets-review-card {
+    padding: 28px 24px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-top: 3px solid var(--pets-green);
+    border-radius: var(--radius-lg);
+}
+
+.pets-review-card > .icon {
+    margin-bottom: 18px;
+    color: var(--pets-green);
+}
+
+.pets-review-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 18px;
+}
+
+.pets-review-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   08. DOCUMENTATION
+   ========================================================= */
+
+.pets-document-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.pets-document-card {
+    padding: 32px 28px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    transition:
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.pets-document-card:hover {
+    border-color: var(--pets-green-border);
+    box-shadow: var(--shadow-md);
+}
+
+.pets-document-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    margin-bottom: 22px;
+    color: var(--pets-green);
+    background: var(--pets-green-light);
+    border-radius: var(--radius-lg);
+}
+
+.pets-document-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 19px;
+    line-height: 1.45;
+}
+
+.pets-document-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   09. OFFICIAL AUTHORITY LINKS
+   ========================================================= */
+
+.pets-authority-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
+    margin-top: 32px;
+    padding: 32px;
+    background: var(--pets-green-light);
+    border: 1px solid var(--pets-green-border);
+    border-radius: var(--radius-lg);
+}
+
+.pets-authority-panel h3 {
+    margin-bottom: 12px;
+    color: var(--pets-green-dark);
+    font-size: 21px;
+}
+
+.pets-authority-panel p {
+    margin: 0;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.pets-authority-links {
+    display: grid;
+    gap: 12px;
+}
+
+.pets-authority-links .btn {
+    justify-content: center;
+    padding: 12px 18px;
+    color: var(--pets-green-dark);
+    background: var(--white);
+    border-color: var(--pets-green-border);
+    white-space: normal;
+    text-align: center;
+}
+
+.pets-authority-links .btn:hover {
+    color: var(--white);
+    background: var(--pets-green-dark);
+    border-color: var(--pets-green-dark);
+}
+
+
+/* =========================================================
+   10. TRAVEL CARRIER ILLUSTRATION
+   ========================================================= */
+
+.pets-carrier-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 48px;
+    margin-bottom: 40px;
+}
+
+.pets-carrier-illustration {
+    padding: 24px;
+    background: #EDF3F8;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+}
+
+.pets-carrier-illustration > svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.pets-carrier-illustration p {
+    margin: 12px 0 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.pets-carrier-guidelines {
+    display: grid;
+    gap: 20px;
+}
+
+.pets-carrier-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.pets-carrier-item:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.pets-carrier-number {
+    display: flex;
+    flex: 0 0 44px;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    color: var(--pets-green-dark);
+    background: var(--pets-green-light);
+    border-radius: var(--radius-md);
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.pets-carrier-item h3 {
+    margin-bottom: 7px;
+    color: var(--royal-navy);
+    font-size: 17px;
+}
+
+.pets-carrier-item p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   11. PLANNER LAYOUT
+   ========================================================= */
+
+.pets-planner-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    align-items: start;
+    gap: 28px;
+}
+
+.pets-planner-form-card {
+    min-width: 0;
+    padding: 36px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.pets-planner-form-card .experience-card-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--pets-green-dark);
+}
+
+.pets-planner-form-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 26px;
+}
+
+.pets-planner-intro {
+    margin-bottom: 28px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.pets-planner-form-card .form-group {
+    margin-bottom: 22px;
+}
+
+.pets-planner-form-card .form-label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.pets-planner-form-card .form-control {
+    width: 100%;
+    min-height: 50px;
+}
+
+.pets-planner-form-card .form-control:focus {
+    border-color: var(--pets-green);
+    box-shadow: 0 0 0 3px rgba(71, 118, 94, 0.12);
+}
+
+
+/* =========================================================
+   12. PLANNER CHECKBOX OPTIONS
+   ========================================================= */
+
+.pets-options-fieldset {
+    min-width: 0;
+    margin: 30px 0 24px;
+    padding: 0;
+    border: 0;
+}
+
+.pets-options-fieldset legend {
+    padding: 0;
+}
+
+.pets-options-fieldset .form-hint {
+    margin-bottom: 16px;
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+.pets-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 10px;
+    padding: 16px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.pets-option:hover {
+    border-color: var(--pets-green);
+}
+
+.pets-option.is-selected,
+.pets-option:has(input:checked) {
+    background: var(--pets-green-light);
+    border-color: var(--pets-green);
+}
+
+.pets-option input[type="checkbox"],
+.pets-checklist-item input[type="checkbox"],
+.pets-planner-acknowledgement input[type="checkbox"] {
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    margin: 3px 0 0;
+    accent-color: var(--pets-green-dark);
+    cursor: pointer;
+}
+
+.pets-option > span,
+.pets-checklist-item > span {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.pets-option strong {
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.pets-option small {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.pets-planner-acknowledgement {
+    margin: 24px 0;
+    padding: 18px;
+    background: #FFF8E9;
+    border: 1px solid #EBD9AE;
+    border-radius: var(--radius-md);
+}
+
+.pets-planner-acknowledgement label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.pets-planner-acknowledgement span {
+    color: #71551F;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.pets-planner-actions {
+    display: grid;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.pets-planner-actions .btn {
+    min-height: 50px;
+    white-space: normal;
+    text-align: center;
+}
+
+#pet-planner-error {
+    margin-top: 18px;
+}
+
+
+/* =========================================================
+   13. PLANNER RESULT PANEL
+   ========================================================= */
+
+.pets-planner-result {
+    min-width: 0;
+    min-height: 580px;
+    padding: 36px;
+    color: var(--white);
+    background: linear-gradient(
+        145deg,
+        #081C42,
+        #102D65 65%,
+        #234D49
+    );
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.pets-result-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 508px;
+    text-align: center;
+}
+
+.pets-result-placeholder > .icon {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 30px;
+    color: #D7EBDD;
+    stroke-width: 1.2;
+}
+
+.pets-result-placeholder h3 {
+    max-width: 360px;
+    margin-bottom: 18px;
+    color: var(--white);
+    font-size: 27px;
+    line-height: 1.4;
+}
+
+.pets-result-placeholder p {
+    max-width: 340px;
+    margin: 0;
+    color: #D3DFEC;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.pets-result-label {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #C6E0CE;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+#pet-result-title {
+    margin-bottom: 16px;
+    color: var(--white);
+    font-size: 28px;
+    line-height: 1.4;
+}
+
+#pet-result-title:focus {
+    outline: none;
+}
+
+#pet-result-summary {
+    margin-bottom: 26px;
+    color: #D3DFEC;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+   14. RESULT OVERVIEW
+   ========================================================= */
+
+.pets-result-overview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.pets-result-overview > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: var(--radius-md);
+}
+
+.pets-result-overview span {
+    color: #C4D3E5;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.9px;
+}
+
+.pets-result-overview strong {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   15. RESULT NOTICES
+   ========================================================= */
+
+.pets-result-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 28px;
+    padding: 20px;
+    color: #DCEDE0;
+    background: rgba(71, 118, 94, 0.24);
+    border: 1px solid rgba(198, 224, 206, 0.35);
+    border-radius: var(--radius-md);
+}
+
+.pets-result-notice > .icon {
+    flex-shrink: 0;
+    color: #C6E0CE;
+}
+
+.pets-result-notice h4 {
+    margin-bottom: 8px;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+.pets-result-notice p {
+    margin: 0;
+    color: #DCEDE0;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.pets-result-notice.is-warning {
+    color: #FCE8B8;
+    background: rgba(176, 124, 30, 0.18);
+    border-color: rgba(244, 206, 130, 0.45);
+}
+
+.pets-result-notice.is-warning > .icon,
+.pets-result-notice.is-warning h4,
+.pets-result-notice.is-warning p {
+    color: #FCE8B8;
+}
+
+.pets-result-notice.is-error {
+    background: rgba(180, 35, 24, 0.18);
+    border-color: rgba(255, 178, 170, 0.5);
+}
+
+.pets-result-notice.is-error > .icon,
+.pets-result-notice.is-error h4,
+.pets-result-notice.is-error p {
+    color: #FFDAD6;
+}
+
+
+/* =========================================================
+   16. RESULT RECOMMENDATIONS
+   ========================================================= */
+
+.pets-result-section {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.pets-result-section h4 {
+    margin-bottom: 16px;
+    color: var(--white);
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.pets-result-list {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.pets-result-list li {
+    position: relative;
+    padding-left: 21px;
+    color: #D3DFEC;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.pets-result-list li::before {
+    position: absolute;
+    top: 9px;
+    left: 2px;
+    width: 6px;
+    height: 6px;
+    content: "";
+    background: #C6E0CE;
+    border-radius: 50%;
+}
+
+.pets-result-disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 28px;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.07);
+    border-radius: var(--radius-md);
+}
+
+.pets-result-disclaimer > .icon {
+    flex-shrink: 0;
+    color: #C6E0CE;
+}
+
+.pets-result-disclaimer p {
+    margin: 0;
+    color: #D3DFEC;
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+.pets-result-actions {
+    display: grid;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.pets-result-actions .btn {
+    white-space: normal;
+    text-align: center;
+}
+
+.pets-result-secondary {
+    color: var(--white);
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.pets-result-secondary:hover {
+    color: var(--white);
+    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--white);
+}
+
+
+/* =========================================================
+   17. TRANSPORTATION PROCESS
+   ========================================================= */
+
+.pets-process-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.pets-process-card {
+    position: relative;
+    min-width: 0;
+    padding: 30px 22px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.pets-process-number {
+    display: block;
+    margin-bottom: 24px;
+    color: var(--pets-green);
+    font-family: var(--font-heading);
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.pets-process-card > .icon {
+    margin-bottom: 20px;
+    color: var(--royal-navy);
+    stroke-width: 1.5;
+}
+
+.pets-process-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.pets-process-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   18. PRICING INFORMATION
+   ========================================================= */
+
+.pets-pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.pets-pricing-card {
+    padding: 30px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.pets-pricing-card > .icon {
+    margin-bottom: 20px;
+    color: var(--pets-green);
+}
+
+.pets-pricing-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 19px;
+}
+
+.pets-pricing-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.pets-quotation-panel {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 28px;
+    padding: 30px;
+    background: var(--pets-green-light);
+    border: 1px solid var(--pets-green-border);
+    border-radius: var(--radius-lg);
+}
+
+.pets-quotation-panel > .icon {
+    flex-shrink: 0;
+    color: var(--pets-green-dark);
+}
+
+.pets-quotation-panel > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.pets-quotation-panel h3 {
+    margin-bottom: 8px;
+    color: var(--pets-green-dark);
+    font-size: 20px;
+}
+
+.pets-quotation-panel p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.pets-quotation-panel > .btn {
+    flex-shrink: 0;
+}
+
+
+/* =========================================================
+   19. PREPARATION CHECKLIST
+   ========================================================= */
+
+.pets-checklist-panel {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 36px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.pets-checklist-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.pets-checklist-header h3 {
+    margin-bottom: 6px;
+    color: var(--royal-navy);
+    font-size: 21px;
+}
+
+.pets-checklist-header p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.pets-checklist-progress {
+    width: 100%;
+    height: 9px;
+    margin-bottom: 28px;
+    overflow: hidden;
+    background: var(--ice-blue);
+    border-radius: var(--radius-full);
+}
+
+.pets-checklist-progress > span {
+    display: block;
+    width: 0;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        var(--pets-green-dark),
+        var(--pets-green)
+    );
+    border-radius: var(--radius-full);
+    transition: width 350ms ease;
+}
+
+.pets-checklist-progress.is-complete > span {
+    background: var(--success);
+}
+
+.pets-checklist-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.pets-checklist-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 20px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.pets-checklist-item:hover {
+    border-color: var(--pets-green);
+}
+
+.pets-checklist-item.is-complete,
+.pets-checklist-item:has(input:checked) {
+    background: var(--pets-green-light);
+    border-color: var(--pets-green);
+}
+
+.pets-checklist-item strong {
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.pets-checklist-item small {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+#pet-checklist-complete {
+    margin-top: 24px;
+}
+
+.pets-checklist-note {
+    margin: 24px 0 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+#pet-checklist-reset:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   20. SUPPORT PANEL
+   ========================================================= */
+
+.pets-support-panel {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 48px;
+    color: var(--white);
+    background: linear-gradient(
+        120deg,
+        #081C42,
+        #102D65,
+        #315540
+    );
+    border-radius: var(--radius-xl);
+}
+
+.pets-support-icon {
+    display: flex;
+    flex: 0 0 110px;
+    align-items: center;
+    justify-content: center;
+    width: 110px;
+    height: 110px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+}
+
+.pets-support-icon .icon {
+    width: 52px;
+    height: 52px;
+    color: #D7EBDD;
+    stroke-width: 1.5;
+}
+
+.pets-support-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.pets-support-content .eyebrow {
+    color: #C6E0CE;
+}
+
+.pets-support-content h2 {
+    margin: 12px 0 16px;
+    color: var(--white);
+}
+
+.pets-support-content p {
+    max-width: 760px;
+    margin-bottom: 14px;
+    color: #D3DFEC;
+    line-height: 1.8;
+}
+
+.pets-support-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.pets-support-secondary {
+    color: var(--white);
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.pets-support-secondary:hover {
+    color: var(--white);
+    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--white);
+}
+
+
+/* =========================================================
+   21. ACCESSIBILITY
+   ========================================================= */
+
+body[data-travel-info="pets"] .pets-option:focus-within,
+body[data-travel-info="pets"] .pets-checklist-item:focus-within {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+body[data-travel-info="pets"] button:focus-visible,
+body[data-travel-info="pets"] a:focus-visible,
+body[data-travel-info="pets"] input:focus-visible,
+body[data-travel-info="pets"] select:focus-visible {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+.pets-planner-result .btn:focus-visible,
+.pets-support-panel .btn:focus-visible {
+    outline-color: #FFFFFF;
+}
+
+body[data-travel-info="pets"] [hidden] {
+    display: none !important;
+}
+
+
+/* =========================================================
+   22. LARGE TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .pets-benefits-grid,
+    .pets-animal-grid,
+    .pets-review-grid {
+        gap: 18px;
+    }
+
+    .pets-benefit,
+    .pets-animal-card,
+    .pets-review-card {
+        padding: 26px 20px;
+    }
+
+    .pets-transport-content {
+        padding: 24px;
+    }
+
+    .pets-process-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .pets-feature-panel {
+        gap: 36px;
+    }
+
+    .pets-planner-form-card,
+    .pets-planner-result {
+        padding: 28px;
+    }
+
+}
+
+
+/* =========================================================
+   23. TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    .pets-benefits-grid,
+    .pets-animal-grid,
+    .pets-review-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .pets-transport-grid {
+        gap: 16px;
+    }
+
+    .pets-transport-content {
+        padding: 20px;
+    }
+
+    .pets-transport-content h3 {
+        font-size: 19px;
+    }
+
+    .pets-transport-visual {
+        min-height: 180px;
+    }
+
+    .pets-document-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .pets-carrier-layout {
+        gap: 28px;
+    }
+
+    .pets-support-panel {
+        padding: 36px;
+        gap: 28px;
+    }
+
+}
+
+
+/* =========================================================
+   24. SMALL TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .pets-feature-panel,
+    .pets-planner-layout,
+    .pets-carrier-layout,
+    .pets-authority-panel {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .pets-transport-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .pets-transport-card {
+        display: grid;
+        grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr);
+    }
+
+    .pets-transport-visual {
+        min-height: 100%;
+    }
+
+    .pets-transport-content {
+        padding: 28px;
+    }
+
+    .pets-feature-visual {
+        min-height: 320px;
+    }
+
+    .pets-feature-content {
+        padding: 0;
+    }
+
+    .pets-feature-panel {
+        gap: 30px;
+    }
+
+    .pets-carrier-illustration {
+        max-width: 620px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .pets-planner-form-card,
+    .pets-planner-result {
+        padding: 32px;
+    }
+
+    .pets-planner-result {
+        min-height: 350px;
+    }
+
+    .pets-result-placeholder {
+        min-height: 286px;
+    }
+
+    .pets-result-placeholder > .icon {
+        width: 72px;
+        height: 72px;
+    }
+
+    .pets-authority-panel {
+        gap: 24px;
+    }
+
+    .pets-quotation-panel {
+        flex-wrap: wrap;
+    }
+
+    .pets-quotation-panel > .btn {
+        margin-left: 72px;
+    }
+
+}
+
+
+/* =========================================================
+   25. MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .pets-benefits-grid,
+    .pets-animal-grid,
+    .pets-review-grid,
+    .pets-document-grid,
+    .pets-process-grid,
+    .pets-pricing-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .pets-benefit,
+    .pets-animal-card,
+    .pets-review-card,
+    .pets-document-card,
+    .pets-process-card,
+    .pets-pricing-card {
+        padding: 24px 18px;
+    }
+
+    .pets-benefit-icon {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 18px;
+    }
+
+    .pets-benefit h3,
+    .pets-animal-card h3,
+    .pets-review-card h3,
+    .pets-document-card h3,
+    .pets-pricing-card h3 {
+        font-size: 17px;
+    }
+
+    .pets-transport-card {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .pets-transport-visual {
+        min-height: 180px;
+    }
+
+    .pets-transport-visual .icon {
+        width: 58px;
+        height: 58px;
+    }
+
+    .pets-transport-content {
+        padding: 24px;
+    }
+
+    .pets-feature-visual {
+        min-height: 260px;
+        padding: 28px;
+    }
+
+    .pets-feature-visual .icon {
+        width: 90px;
+        height: 90px;
+        margin-bottom: 24px;
+    }
+
+    .pets-feature-visual span {
+        font-size: 10px;
+        letter-spacing: 1.4px;
+    }
+
+    .pets-feature-content .btn {
+        width: 100%;
+    }
+
+    .pets-authority-panel {
+        padding: 24px;
+    }
+
+    .pets-carrier-illustration {
+        padding: 14px;
+    }
+
+    .pets-carrier-item {
+        gap: 14px;
+    }
+
+    .pets-carrier-number {
+        flex-basis: 38px;
+        width: 38px;
+        height: 38px;
+    }
+
+    .pets-planner-form-card,
+    .pets-planner-result {
+        padding: 24px;
+        border-radius: var(--radius-lg);
+    }
+
+    .pets-planner-form-card h3,
+    #pet-result-title {
+        font-size: 24px;
+    }
+
+    .pets-result-placeholder h3 {
+        font-size: 23px;
+    }
+
+    .pets-result-overview > div {
+        padding: 14px;
+    }
+
+    .pets-result-notice {
+        padding: 16px;
+    }
+
+    .pets-process-number {
+        font-size: 28px;
+    }
+
+    .pets-quotation-panel {
+        align-items: flex-start;
+        padding: 24px;
+        gap: 16px;
+    }
+
+    .pets-quotation-panel > .icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .pets-quotation-panel > .btn {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .pets-checklist-panel {
+        padding: 24px;
+    }
+
+    .pets-checklist-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .pets-checklist-item {
+        padding: 16px;
+    }
+
+    .pets-support-panel {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 24px;
+        gap: 24px;
+    }
+
+    .pets-support-icon {
+        flex-basis: 76px;
+        width: 76px;
+        height: 76px;
+    }
+
+    .pets-support-icon .icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .pets-support-actions {
+        display: grid;
+        width: 100%;
+    }
+
+    .pets-support-actions .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   26. SMALL MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .pets-benefits-grid,
+    .pets-animal-grid,
+    .pets-review-grid,
+    .pets-document-grid,
+    .pets-process-grid,
+    .pets-pricing-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .pets-benefit,
+    .pets-animal-card {
+        padding: 28px 24px;
+    }
+
+    .pets-animal-card .btn {
+        max-width: 280px;
+    }
+
+    .pets-document-card,
+    .pets-review-card,
+    .pets-process-card,
+    .pets-pricing-card {
+        padding: 24px;
+    }
+
+    .pets-planner-form-card,
+    .pets-planner-result {
+        padding: 20px;
+    }
+
+    .pets-result-overview {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .pets-result-overview > div {
+        padding: 14px 16px;
+    }
+
+    .pets-result-notice {
+        gap: 10px;
+    }
+
+    .pets-result-notice > .icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .pets-option {
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .pets-checklist-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .pets-checklist-header .btn {
+        width: 100%;
+    }
+
+    .pets-checklist-panel {
+        padding: 20px;
+    }
+
+    .pets-quotation-panel > .icon {
+        display: none;
+    }
+
+    .pets-quotation-panel > div {
+        flex-basis: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   27. EXTRA SMALL DEVICES
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+    .pets-planner-form-card,
+    .pets-planner-result,
+    .pets-checklist-panel {
+        padding: 16px;
+    }
+
+    .pets-transport-content {
+        padding: 20px;
+    }
+
+    .pets-feature-visual {
+        min-height: 220px;
+    }
+
+    .pets-feature-visual .icon {
+        width: 76px;
+        height: 76px;
+    }
+
+    .pets-carrier-item {
+        gap: 10px;
+    }
+
+    .pets-carrier-number {
+        flex-basis: 32px;
+        width: 32px;
+        height: 32px;
+        font-size: 12px;
+    }
+
+    .pets-planner-actions .btn {
+        font-size: 13px;
+    }
+
+}
+
+
+/* =========================================================
+   28. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pets-benefit,
+    .pets-transport-card,
+    .pets-animal-card,
+    .pets-document-card,
+    .pets-option,
+    .pets-checklist-item,
+    .pets-checklist-progress > span {
+        transition: none !important;
+    }
+
+    .pets-benefit:hover,
+    .pets-transport-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   29. HIGH CONTRAST SUPPORT
+   ========================================================= */
+
+@media (forced-colors: active) {
+
+    .pets-option,
+    .pets-checklist-item,
+    .pets-transport-card,
+    .pets-animal-card,
+    .pets-result-overview > div {
+        border: 1px solid CanvasText;
+    }
+
+    .pets-option.is-selected,
+    .pets-checklist-item.is-complete,
+    .pets-transport-card.is-selected,
+    .pets-animal-card.is-selected {
+        border: 2px solid Highlight;
+    }
+
+    .pets-checklist-progress {
+        border: 1px solid CanvasText;
+    }
+
+    .pets-checklist-progress > span {
+        background: Highlight;
+        forced-color-adjust: none;
+    }
+
+}
+
+
+/* =========================================================
+   30. PRINTABLE PREPARATION GUIDE
+   ========================================================= */
+
+@media print {
+
+    body.print-pet-guide {
+        display: block !important;
+        color: #000000 !important;
+        background: #FFFFFF !important;
+    }
+
+    body.print-pet-guide #site-header,
+    body.print-pet-guide #site-footer,
+    body.print-pet-guide .skip-link,
+    body.print-pet-guide .travel-navigation,
+    body.print-pet-guide main > section:not(#pet-planner),
+    body.print-pet-guide #pet-planner > .container > .section-heading,
+    body.print-pet-guide #pet-planner > .container > .experience-section-note,
+    body.print-pet-guide .pets-planner-form-card,
+    body.print-pet-guide .pets-result-placeholder,
+    body.print-pet-guide .pets-result-actions {
+        display: none !important;
+    }
+
+    body.print-pet-guide main {
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    body.print-pet-guide #pet-planner {
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #FFFFFF !important;
+    }
+
+    body.print-pet-guide #pet-planner > .container {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    body.print-pet-guide .pets-planner-layout {
+        display: block !important;
+    }
+
+    body.print-pet-guide .pets-planner-result {
+        display: block !important;
+        min-height: 0 !important;
+        padding: 0 !important;
+        color: #000000 !important;
+        background: #FFFFFF !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+
+    body.print-pet-guide .pets-planner-result::before {
+        display: block;
+        margin-bottom: 20px;
+        padding-bottom: 12px;
+        content: "VELORA AIRWAYS — PET TRAVEL PREPARATION";
+        color: #102D65;
+        border-bottom: 2px solid #102D65;
+        font-family: Arial, sans-serif;
+        font-size: 12pt;
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+    body.print-pet-guide .pets-planner-result h3,
+    body.print-pet-guide .pets-planner-result h4,
+    body.print-pet-guide .pets-planner-result p,
+    body.print-pet-guide .pets-planner-result span,
+    body.print-pet-guide .pets-planner-result strong,
+    body.print-pet-guide .pets-planner-result li {
+        color: #000000 !important;
+    }
+
+    body.print-pet-guide #pet-result-title {
+        font-size: 20pt !important;
+    }
+
+    body.print-pet-guide .pets-result-label {
+        font-size: 9pt !important;
+    }
+
+    body.print-pet-guide #pet-result-summary,
+    body.print-pet-guide .pets-result-list li,
+    body.print-pet-guide .pets-result-notice p {
+        font-size: 10pt !important;
+        line-height: 1.5 !important;
+    }
+
+    body.print-pet-guide .pets-result-overview {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        break-inside: avoid;
+    }
+
+    body.print-pet-guide .pets-result-overview > div,
+    body.print-pet-guide .pets-result-notice,
+    body.print-pet-guide .pets-result-disclaimer {
+        color: #000000 !important;
+        background: #FFFFFF !important;
+        border: 1px solid #BBBBBB !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+    }
+
+    body.print-pet-guide .pets-result-section {
+        margin-top: 16px;
+        padding-top: 16px;
+        border-color: #BBBBBB;
+    }
+
+    body.print-pet-guide .pets-result-section h4 {
+        font-size: 12pt !important;
+        break-after: avoid;
+    }
+
+    body.print-pet-guide .pets-result-list {
+        gap: 6px;
+    }
+
+    body.print-pet-guide .pets-result-list li {
+        break-inside: avoid;
+    }
+
+    body.print-pet-guide .pets-result-list li::before {
+        background: #000000 !important;
+    }
+
+    body.print-pet-guide .pets-result-notice .icon,
+    body.print-pet-guide .pets-result-disclaimer .icon {
+        color: #000000 !important;
+    }
+
+}
+
+
+/* =========================================================
+   END OF TRAVELLING WITH PETS
+   ========================================================= */

@@ -1,0 +1,1756 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   TRAVELLING WITH CHILDREN
+   ========================================================= */
+
+
+/* =========================================================
+   01. PAGE HERO
+   ========================================================= */
+
+.children-hero {
+    background:
+        radial-gradient(
+            circle at 85% 25%,
+            rgba(191, 200, 212, 0.16),
+            transparent 35%
+        ),
+        linear-gradient(
+            125deg,
+            #081C42,
+            #102D65 55%,
+            #2459A6
+        );
+}
+
+.children-hero .travel-hero-copy {
+    max-width: 760px;
+}
+
+body[data-travel-info="children"] section[id] {
+    scroll-margin-top: 160px;
+}
+
+
+/* =========================================================
+   02. PASSENGER AGE CATEGORIES
+   ========================================================= */
+
+.children-age-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 28px;
+}
+
+.children-age-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 28px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    transition:
+        transform var(--transition-normal),
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.children-age-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--royal-blue);
+    box-shadow: var(--shadow-md);
+}
+
+.children-age-card.is-selected {
+    border-color: var(--royal-blue);
+    outline: 2px solid var(--royal-blue);
+    outline-offset: -2px;
+    background: #F5F8FD;
+}
+
+.children-age-icon {
+    display: grid;
+    place-items: center;
+    width: 80px;
+    height: 80px;
+    margin-bottom: 24px;
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    border-radius: 20px;
+}
+
+.children-age-range {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-bottom: 14px;
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+    border-radius: var(--radius-full);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.children-age-card h3 {
+    margin-bottom: 14px;
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.children-age-card p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.children-age-card .btn {
+    width: 100%;
+    margin-top: auto;
+    padding: 12px;
+    font-size: 12px;
+    white-space: normal;
+    text-align: center;
+}
+
+.children-age-card.is-selected .btn {
+    background: var(--royal-blue);
+    color: var(--white);
+    border-color: var(--royal-blue);
+}
+
+
+/* =========================================================
+   03. INFANT TRAVEL FEATURE
+   ========================================================= */
+
+.children-feature-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr)
+                           minmax(0, 1.15fr);
+    align-items: stretch;
+    gap: 56px;
+    margin-bottom: 36px;
+}
+
+.children-feature-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 420px;
+    padding: 40px;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            rgba(255, 255, 255, 0.16),
+            transparent 50%
+        ),
+        linear-gradient(
+            145deg,
+            #102D65,
+            #2459A6
+        );
+    color: var(--white);
+    border-radius: var(--radius-xl);
+}
+
+.children-feature-visual::before,
+.children-feature-visual::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.children-feature-visual::before {
+    width: 320px;
+    height: 320px;
+    top: -110px;
+    right: -100px;
+}
+
+.children-feature-visual::after {
+    width: 280px;
+    height: 280px;
+    bottom: -130px;
+    left: -90px;
+}
+
+.children-feature-visual > .icon {
+    position: relative;
+    z-index: 1;
+    width: 150px;
+    height: 150px;
+    margin-bottom: 32px;
+    color: #E2EAF7;
+    stroke-width: 1.1;
+}
+
+.children-feature-visual > span {
+    position: relative;
+    z-index: 1;
+    color: #DCE5F3;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.children-feature-content {
+    align-self: center;
+    padding: 16px 0;
+}
+
+.children-feature-content h2 {
+    margin: 14px 0 24px;
+    font-size: clamp(28px, 4vw, 42px);
+}
+
+.children-feature-content p {
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.children-feature-content .experience-feature-list {
+    margin: 24px 0 30px;
+}
+
+
+/* =========================================================
+   04. INFANT EQUIPMENT
+   ========================================================= */
+
+.children-equipment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.children-equipment-card {
+    padding: 32px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+}
+
+.children-equipment-card > .icon {
+    display: block;
+    margin-bottom: 24px;
+    color: var(--royal-blue);
+}
+
+.children-equipment-card h3 {
+    margin-bottom: 18px;
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.children-equipment-card p {
+    margin-bottom: 16px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.children-equipment-card p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   05. FAMILY SERVICE CARDS
+   ========================================================= */
+
+.children-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.children-service-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.children-service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.children-service-image {
+    position: relative;
+    height: 230px;
+    overflow: hidden;
+    background: var(--ice-blue);
+}
+
+.children-service-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.children-service-card:hover img {
+    transform: scale(1.045);
+}
+
+.children-service-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+}
+
+.children-service-content .experience-card-label {
+    margin-bottom: 12px;
+}
+
+.children-service-content h3 {
+    margin-bottom: 16px;
+    font-size: 22px;
+}
+
+.children-service-content p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.children-service-content .text-link {
+    margin-top: auto;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   06. FAMILY SEATING PANEL
+   ========================================================= */
+
+.children-seating-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr)
+                           minmax(0, 1fr);
+    align-items: center;
+    gap: 48px;
+    padding: 48px;
+    background:
+        radial-gradient(
+            circle at 100% 0%,
+            rgba(191, 200, 212, 0.15),
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #081C42,
+            #102D65 65%,
+            #2459A6
+        );
+    color: var(--white);
+    border-radius: var(--radius-xl);
+}
+
+.children-seating-panel .eyebrow {
+    color: #BFCFE8;
+}
+
+.children-seating-panel h2 {
+    margin: 14px 0 24px;
+    color: var(--white);
+    font-size: clamp(28px, 4vw, 40px);
+}
+
+.children-seating-panel p {
+    margin-bottom: 20px;
+    color: #DCE5F3;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.children-seating-panel .btn {
+    margin-top: 12px;
+}
+
+.children-seating-illustration {
+    min-width: 0;
+    padding: 36px 24px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: var(--radius-lg);
+}
+
+.children-seat-row {
+    display: grid;
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr))
+        20px
+        repeat(3, minmax(0, 1fr));
+    align-items: center;
+    gap: 8px;
+}
+
+.children-demo-seat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-width: 0;
+    min-height: 96px;
+    padding: 12px 4px;
+    background: rgba(255, 255, 255, 0.09);
+    color: #BFC8D4;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 4px solid rgba(255, 255, 255, 0.22);
+    border-radius: 8px 8px 12px 12px;
+}
+
+.children-demo-seat.is-family {
+    background: #E4EDF9;
+    color: var(--royal-navy);
+    border-color: #BFCFE8;
+    border-bottom-color: #91AED5;
+}
+
+.children-demo-seat span {
+    font-family: var(--font-heading);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.children-demo-seat .icon {
+    max-width: 100%;
+}
+
+.children-seat-aisle {
+    width: 100%;
+}
+
+.children-seating-legend {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 28px;
+    color: #DCE5F3;
+    font-size: 12px;
+    text-align: center;
+}
+
+.children-legend-dot {
+    flex-shrink: 0;
+    width: 14px;
+    height: 14px;
+    background: #E4EDF9;
+    border: 1px solid #BFCFE8;
+    border-radius: 4px;
+}
+
+
+/* =========================================================
+   07. YOUNG PASSENGER POLICY
+   ========================================================= */
+
+.children-minor-policy {
+    max-width: 1100px;
+    margin: 0 auto;
+    overflow: hidden;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.children-minor-policy-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 32px;
+    background: var(--royal-navy);
+    color: var(--white);
+}
+
+.children-minor-policy-header > .icon {
+    flex-shrink: 0;
+    color: #BFCFE8;
+}
+
+.children-minor-policy-header h3 {
+    margin-bottom: 8px;
+    color: var(--white);
+    font-size: 23px;
+}
+
+.children-minor-policy-header p {
+    margin: 0;
+    color: #DCE5F3;
+    font-size: 13px;
+}
+
+.children-minor-policy .table-wrapper {
+    margin: 0;
+    overflow-x: auto;
+    border: 0;
+    border-radius: 0;
+}
+
+.children-policy-table {
+    width: 100%;
+    min-width: 650px;
+    margin: 0;
+}
+
+.children-policy-table thead th {
+    padding: 20px 24px;
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+    font-size: 13px;
+    text-align: left;
+}
+
+.children-policy-table tbody th,
+.children-policy-table tbody td {
+    padding: 24px;
+    border-bottom: 1px solid var(--border-light);
+    font-size: 14px;
+    line-height: 1.7;
+    vertical-align: top;
+    text-align: left;
+}
+
+.children-policy-table tbody th {
+    width: 20%;
+    color: var(--royal-navy);
+    font-weight: 700;
+}
+
+.children-policy-table tbody td {
+    color: var(--text-secondary);
+}
+
+.children-policy-table tbody tr:nth-child(even) {
+    background: var(--background-light);
+}
+
+.children-policy-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 24px 32px;
+    background: var(--ice-blue);
+}
+
+.children-policy-note .icon {
+    flex-shrink: 0;
+    margin-top: 3px;
+    color: var(--royal-blue);
+}
+
+.children-policy-note p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   08. YOUNG PASSENGER JOURNEY PROCESS
+   ========================================================= */
+
+.children-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.children-process-card {
+    position: relative;
+    min-width: 0;
+    padding: 28px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.children-process-number {
+    position: absolute;
+    top: 20px;
+    right: 22px;
+    color: #DCE5F1;
+    font-family: var(--font-heading);
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.children-process-card > .icon {
+    display: block;
+    margin-bottom: 24px;
+    color: var(--royal-blue);
+}
+
+.children-process-card h3 {
+    margin-bottom: 14px;
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.children-process-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   09. FAMILY TRAVEL PLANNER
+   ========================================================= */
+
+.children-planner-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr)
+                           minmax(0, 1.1fr);
+    align-items: stretch;
+    gap: 28px;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.children-planner-form-card {
+    min-width: 0;
+    padding: 36px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.children-planner-form-card h3 {
+    margin: 12px 0 14px;
+    font-size: 25px;
+}
+
+.children-planner-intro {
+    margin-bottom: 28px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.children-planner-form-card .form-group {
+    margin-bottom: 22px;
+}
+
+.children-planner-form-card .form-control {
+    width: 100%;
+    min-height: 52px;
+    font-size: 14px;
+}
+
+.children-planner-form-card .form-hint {
+    margin-top: 8px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.children-planner-actions {
+    display: grid;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+#family-planner-error {
+    margin-top: 20px;
+}
+
+#family-companion-hint.is-warning {
+    color: var(--warning);
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   10. ADDITIONAL TRAVEL OPTIONS
+   ========================================================= */
+
+.children-options-fieldset {
+    min-width: 0;
+    padding: 0;
+    margin: 0 0 24px;
+    border: 0;
+}
+
+.children-options-fieldset legend {
+    width: 100%;
+    padding: 0;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.children-options-fieldset > .form-hint {
+    margin-bottom: 16px;
+}
+
+.children-option {
+    display: grid;
+    grid-template-columns: 22px minmax(0, 1fr);
+    align-items: start;
+    gap: 14px;
+    min-height: 72px;
+    padding: 16px;
+    margin-bottom: 10px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.children-option:hover {
+    background: var(--ice-blue);
+    border-color: var(--platinum);
+}
+
+.children-option:has(input:checked),
+.children-option.is-selected {
+    background: #EEF4FC;
+    border-color: var(--royal-blue);
+}
+
+.children-option input[type="checkbox"] {
+    width: 19px;
+    height: 19px;
+    margin: 3px 0 0;
+    accent-color: var(--royal-blue);
+    cursor: pointer;
+}
+
+.children-option > span {
+    display: grid;
+    gap: 5px;
+}
+
+.children-option strong {
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.children-option small {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.children-option:focus-within {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+.children-option.is-disabled,
+.children-option:has(input:disabled) {
+    background: #F1F3F6;
+    border-color: var(--border-light);
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.children-option input:disabled {
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   11. PLANNER RESULT PANEL
+   ========================================================= */
+
+.children-planner-result {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    min-height: 680px;
+    padding: 36px;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 100% 0%,
+            rgba(255, 255, 255, 0.12),
+            transparent 45%
+        ),
+        linear-gradient(
+            145deg,
+            #081C42,
+            #102D65 65%,
+            #194780
+        );
+    color: var(--white);
+    border-radius: var(--radius-xl);
+}
+
+.children-result-placeholder {
+    width: 100%;
+    max-width: 340px;
+    margin: auto;
+    text-align: center;
+}
+
+.children-result-placeholder > .icon {
+    display: block;
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 28px;
+    color: #BFC8D4;
+    stroke-width: 1.2;
+}
+
+.children-result-placeholder h3 {
+    margin-bottom: 18px;
+    color: var(--white);
+    font-size: 27px;
+    line-height: 1.4;
+}
+
+.children-result-placeholder p {
+    color: #D1DDEF;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+#family-result-content {
+    width: 100%;
+}
+
+.children-result-label {
+    display: block;
+    margin-bottom: 12px;
+    color: #BFCFE8;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+#family-result-title {
+    margin-bottom: 14px;
+    color: var(--white);
+    font-size: 28px;
+    line-height: 1.4;
+}
+
+#family-result-summary {
+    margin-bottom: 28px;
+    color: #D1DDEF;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   12. RESULT OVERVIEW
+   ========================================================= */
+
+.children-result-overview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.children-result-overview > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    min-height: 108px;
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-md);
+}
+
+.children-result-overview span {
+    display: block;
+    margin-bottom: 10px;
+    color: #BFCFE8;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.children-result-overview strong {
+    display: block;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   13. RESULT POLICY NOTICE
+   ========================================================= */
+
+.children-result-notice {
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr);
+    align-items: start;
+    gap: 16px;
+    padding: 20px;
+    margin-bottom: 28px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--radius-lg);
+}
+
+.children-result-notice > .icon {
+    color: #BFCFE8;
+}
+
+.children-result-notice h4 {
+    margin-bottom: 8px;
+    color: var(--white);
+    font-size: 16px;
+}
+
+.children-result-notice p {
+    margin: 0;
+    color: #DCE5F3;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.children-result-notice.is-warning {
+    background: rgba(233, 216, 181, 0.12);
+    border-color: rgba(233, 216, 181, 0.45);
+}
+
+.children-result-notice.is-warning > .icon,
+.children-result-notice.is-warning h4 {
+    color: #F2DEB5;
+}
+
+.children-result-notice.is-restricted {
+    background: rgba(255, 180, 180, 0.1);
+    border-color: rgba(255, 180, 180, 0.5);
+}
+
+.children-result-notice.is-restricted > .icon,
+.children-result-notice.is-restricted h4 {
+    color: #FFD0D0;
+}
+
+
+/* =========================================================
+   14. PERSONALISED RECOMMENDATIONS
+   ========================================================= */
+
+.children-result-section {
+    padding: 24px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.children-result-section h4 {
+    margin-bottom: 18px;
+    color: var(--white);
+    font-size: 18px;
+}
+
+.children-result-list {
+    display: grid;
+    gap: 14px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.children-result-list li {
+    position: relative;
+    padding-left: 24px;
+    color: #E0E8F5;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.children-result-list li::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 2px;
+    width: 7px;
+    height: 7px;
+    background: #BFCFE8;
+    border-radius: 50%;
+}
+
+.children-result-disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px;
+    margin: 8px 0 24px;
+    background: rgba(0, 0, 0, 0.15);
+    border-radius: var(--radius-md);
+}
+
+.children-result-disclaimer > .icon {
+    flex-shrink: 0;
+    margin-top: 3px;
+    color: #BFCFE8;
+}
+
+.children-result-disclaimer p {
+    margin: 0;
+    color: #D1DDEF;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.children-result-actions {
+    display: grid;
+    gap: 12px;
+}
+
+.children-result-secondary {
+    background: transparent;
+    color: var(--white);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.children-result-secondary:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--white);
+    border-color: var(--white);
+}
+
+.children-planner-result :focus-visible {
+    outline: 3px solid #FFFFFF;
+    outline-offset: 4px;
+}
+
+
+/* =========================================================
+   15. FAMILY PACKING CHECKLIST
+   ========================================================= */
+
+.children-checklist-panel {
+    max-width: 1000px;
+    padding: 40px;
+    margin: 0 auto;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.children-checklist-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.children-checklist-header h3 {
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+
+#family-checklist-count {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.children-checklist-progress {
+    width: 100%;
+    height: 10px;
+    margin-bottom: 28px;
+    overflow: hidden;
+    background: var(--ice-blue);
+    border-radius: var(--radius-full);
+}
+
+#family-checklist-progress-fill {
+    display: block;
+    width: 0;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        var(--royal-navy),
+        var(--royal-blue)
+    );
+    border-radius: var(--radius-full);
+    transition: width var(--transition-normal);
+}
+
+.children-checklist-progress.is-complete
+#family-checklist-progress-fill {
+    background: var(--success);
+}
+
+.children-checklist-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.children-checklist-item {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr);
+    align-items: start;
+    gap: 14px;
+    min-height: 105px;
+    padding: 20px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.children-checklist-item:hover {
+    background: var(--ice-blue);
+    border-color: var(--platinum);
+}
+
+.children-checklist-item input[type="checkbox"] {
+    width: 21px;
+    height: 21px;
+    margin: 3px 0 0;
+    accent-color: var(--royal-blue);
+    cursor: pointer;
+}
+
+.children-checklist-item > span {
+    display: grid;
+    gap: 8px;
+}
+
+.children-checklist-item strong {
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.children-checklist-item small {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.children-checklist-item:has(input:checked),
+.children-checklist-item.is-complete,
+.children-checklist-item.is-checked {
+    background: #EFF8F3;
+    border-color: #8BC6A6;
+}
+
+.children-checklist-item:has(input:checked) strong,
+.children-checklist-item.is-complete strong,
+.children-checklist-item.is-checked strong {
+    color: #16643F;
+}
+
+.children-checklist-item:focus-within {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+#family-checklist-complete {
+    margin-top: 28px;
+}
+
+.children-checklist-note {
+    margin: 24px 0 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+
+/* =========================================================
+   16. TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .children-age-grid,
+    .children-process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .children-feature-panel {
+        gap: 36px;
+    }
+
+    .children-equipment-card,
+    .children-service-content {
+        padding: 26px;
+    }
+
+    .children-seating-panel {
+        gap: 32px;
+        padding: 36px;
+    }
+
+    .children-seating-illustration {
+        padding: 28px 18px;
+    }
+
+    .children-seat-row {
+        gap: 6px;
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr))
+            14px
+            repeat(3, minmax(0, 1fr));
+    }
+
+    .children-planner-form-card,
+    .children-planner-result {
+        padding: 28px;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    body[data-travel-info="children"] section[id] {
+        scroll-margin-top: 110px;
+    }
+
+    .children-feature-panel {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .children-feature-visual {
+        min-height: 300px;
+    }
+
+    .children-feature-content {
+        padding: 0;
+    }
+
+    .children-equipment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .children-services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .children-seating-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .children-seating-illustration {
+        max-width: 550px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .children-planner-layout {
+        grid-template-columns: 1fr;
+        max-width: 700px;
+    }
+
+    .children-planner-result {
+        min-height: 360px;
+    }
+
+}
+
+
+/* =========================================================
+   17. MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .children-age-grid,
+    .children-process-grid,
+    .children-services-grid {
+        gap: 16px;
+    }
+
+    .children-age-card,
+    .children-process-card {
+        padding: 22px;
+    }
+
+    .children-age-icon {
+        width: 64px;
+        height: 64px;
+        margin-bottom: 20px;
+        border-radius: var(--radius-lg);
+    }
+
+    .children-age-icon .icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .children-age-card h3 {
+        font-size: 20px;
+    }
+
+    .children-feature-visual {
+        min-height: 250px;
+        padding: 28px;
+    }
+
+    .children-feature-visual > .icon {
+        width: 110px;
+        height: 110px;
+        margin-bottom: 24px;
+    }
+
+    .children-feature-visual > span {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .children-equipment-card,
+    .children-service-content {
+        padding: 24px;
+    }
+
+    .children-service-image {
+        height: 200px;
+    }
+
+    .children-seating-panel {
+        gap: 28px;
+        padding: 28px;
+        border-radius: var(--radius-lg);
+    }
+
+    .children-minor-policy-header {
+        gap: 16px;
+        padding: 24px;
+    }
+
+    .children-minor-policy-header h3 {
+        font-size: 20px;
+    }
+
+    .children-minor-policy-header > .icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .children-policy-note {
+        padding: 20px;
+    }
+
+    .children-planner-form-card,
+    .children-planner-result {
+        padding: 24px;
+        border-radius: var(--radius-lg);
+    }
+
+    .children-planner-form-card h3 {
+        font-size: 22px;
+    }
+
+    .children-result-overview {
+        gap: 12px;
+    }
+
+    .children-result-overview > div {
+        padding: 16px;
+    }
+
+    .children-result-overview strong {
+        font-size: 15px;
+    }
+
+    .children-checklist-panel {
+        padding: 28px;
+    }
+
+    .children-checklist-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .children-checklist-item {
+        min-height: 0;
+    }
+
+}
+
+
+/* =========================================================
+   18. SMALL MOBILE SCREENS
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .children-age-grid,
+    .children-process-grid,
+    .children-services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .children-age-card {
+        padding: 24px;
+    }
+
+    .children-age-card .btn {
+        font-size: 13px;
+    }
+
+    .children-service-image {
+        height: 210px;
+    }
+
+    .children-seating-panel {
+        padding: 22px;
+    }
+
+    .children-seating-illustration {
+        padding: 22px 10px;
+    }
+
+    .children-seat-row {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr))
+            8px
+            repeat(3, minmax(0, 1fr));
+        gap: 4px;
+    }
+
+    .children-demo-seat {
+        min-height: 66px;
+        gap: 6px;
+        padding: 8px 2px;
+        border-radius: 5px 5px 8px 8px;
+    }
+
+    .children-demo-seat .icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .children-demo-seat span {
+        font-size: 10px;
+    }
+
+    .children-seating-legend {
+        margin-top: 20px;
+        font-size: 10px;
+    }
+
+    .children-minor-policy-header {
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .children-minor-policy-header h3 {
+        font-size: 18px;
+    }
+
+    .children-policy-note {
+        padding: 16px;
+    }
+
+    .children-planner-form-card,
+    .children-planner-result {
+        padding: 20px;
+    }
+
+    .children-option {
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .children-option strong {
+        font-size: 13px;
+    }
+
+    #family-result-title {
+        font-size: 24px;
+    }
+
+    .children-result-overview {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .children-result-overview > div {
+        min-height: 0;
+    }
+
+    .children-result-notice {
+        grid-template-columns: 24px minmax(0, 1fr);
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .children-result-notice > .icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .children-result-section h4 {
+        font-size: 17px;
+    }
+
+    .children-result-placeholder h3 {
+        font-size: 23px;
+    }
+
+    .children-checklist-panel {
+        padding: 20px;
+    }
+
+    .children-checklist-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .children-checklist-header h3 {
+        font-size: 21px;
+    }
+
+    .children-checklist-item {
+        padding: 16px;
+        gap: 12px;
+    }
+
+}
+
+
+/* =========================================================
+   19. HIGH CONTRAST SUPPORT
+   ========================================================= */
+
+@media (forced-colors: active) {
+
+    .children-age-card,
+    .children-equipment-card,
+    .children-service-card,
+    .children-process-card,
+    .children-option,
+    .children-checklist-item,
+    .children-result-overview > div,
+    .children-result-notice,
+    .children-demo-seat {
+        border: 1px solid CanvasText;
+    }
+
+    .children-age-card.is-selected,
+    .children-option:has(input:checked),
+    .children-checklist-item:has(input:checked) {
+        outline: 2px solid Highlight;
+    }
+
+    .children-demo-seat.is-family {
+        outline: 2px solid Highlight;
+    }
+
+    .children-result-list li::before {
+        background: CanvasText;
+    }
+
+    .children-checklist-progress {
+        border: 1px solid CanvasText;
+    }
+
+    #family-checklist-progress-fill {
+        background: Highlight;
+        forced-color-adjust: none;
+    }
+
+}
+
+
+/* =========================================================
+   20. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .children-age-card,
+    .children-service-card,
+    .children-service-image img,
+    .children-option,
+    .children-checklist-item,
+    #family-checklist-progress-fill {
+        transition: none;
+    }
+
+    .children-age-card:hover,
+    .children-service-card:hover,
+    .children-service-card:hover img {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   21. PRINT FAMILY TRAVEL GUIDE
+   ========================================================= */
+
+@media print {
+
+    body.print-family-guide {
+        display: block !important;
+        background: #FFFFFF !important;
+        color: #000000 !important;
+    }
+
+    body.print-family-guide > *:not(main) {
+        display: none !important;
+    }
+
+    body.print-family-guide main {
+        display: block !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    body.print-family-guide
+    main > *:not(#family-travel-planner) {
+        display: none !important;
+    }
+
+    body.print-family-guide #family-travel-planner {
+        padding: 0 !important;
+        margin: 0 !important;
+        background: #FFFFFF !important;
+    }
+
+    body.print-family-guide
+    #family-travel-planner .container {
+        width: 100% !important;
+        max-width: none !important;
+        padding: 0 !important;
+    }
+
+    body.print-family-guide
+    #family-travel-planner .section-heading,
+    body.print-family-guide
+    .children-planner-form-card,
+    body.print-family-guide
+    .children-result-actions,
+    body.print-family-guide
+    .children-result-placeholder {
+        display: none !important;
+    }
+
+    body.print-family-guide
+    .children-planner-layout {
+        display: block !important;
+        max-width: none !important;
+    }
+
+    body.print-family-guide
+    .children-planner-result {
+        display: block !important;
+        min-height: 0 !important;
+        padding: 20px !important;
+        overflow: visible !important;
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        border: 1px solid #BBBBBB !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+
+    body.print-family-guide
+    .children-planner-result * {
+        color: #000000 !important;
+        text-shadow: none !important;
+    }
+
+    body.print-family-guide
+    .children-result-label::before {
+        content: "VELORA AIRWAYS — ";
+    }
+
+    body.print-family-guide
+    .children-result-overview {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body.print-family-guide
+    .children-result-overview > div,
+    body.print-family-guide
+    .children-result-notice,
+    body.print-family-guide
+    .children-result-disclaimer {
+        background: #FFFFFF !important;
+        border: 1px solid #BBBBBB !important;
+        break-inside: avoid;
+    }
+
+    body.print-family-guide
+    .children-result-section {
+        border-top: 1px solid #BBBBBB !important;
+    }
+
+    body.print-family-guide
+    .children-result-section h4 {
+        break-after: avoid;
+    }
+
+    body.print-family-guide
+    .children-result-list li {
+        break-inside: avoid;
+    }
+
+    body.print-family-guide
+    .children-result-list li::before {
+        background: #000000 !important;
+    }
+
+    body.print-family-guide
+    .experience-section-note {
+        color: #333333 !important;
+        font-size: 10px !important;
+    }
+
+}
+
+
+/* =========================================================
+   END OF TRAVELLING WITH CHILDREN
+   ========================================================= */

@@ -1,0 +1,1862 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   INFLIGHT CONNECTIVITY STYLESHEET
+   ========================================================= */
+
+
+/* =========================================================
+   01. CONNECTIVITY VARIABLES
+   ========================================================= */
+
+body[data-experience="connectivity"] {
+
+    --wifi-navy: #102D65;
+    --wifi-blue: #2459A6;
+    --wifi-light: #F1F5FA;
+    --wifi-gold: #927344;
+    --wifi-gold-light: #F7F3EA;
+    --wifi-border: #DDE4ED;
+    --wifi-success: #16794A;
+
+}
+
+
+/* =========================================================
+   02. SECTION ANCHORS
+   ========================================================= */
+
+#wifi-packages,
+#wifi-recommendation,
+#wifi-estimator {
+
+    scroll-margin-top: 150px;
+
+}
+
+
+/* =========================================================
+   03. CONNECTIVITY HERO
+   ========================================================= */
+
+body[data-experience="connectivity"] .experience-hero-image {
+
+    object-position: center 50%;
+
+}
+
+body[data-experience="connectivity"] .experience-hero-overlay {
+
+    background: linear-gradient(
+        90deg,
+        rgba(8, 28, 66, 0.94) 0%,
+        rgba(16, 45, 101, 0.78) 38%,
+        rgba(16, 45, 101, 0.28) 75%,
+        rgba(8, 28, 66, 0.15) 100%
+    );
+
+}
+
+
+/* =========================================================
+   04. WI-FI PACKAGE GRID
+   ========================================================= */
+
+.wifi-package-grid {
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 28px;
+    margin-top: 48px;
+
+}
+
+.wifi-package-card {
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--white);
+    border: 1px solid var(--wifi-border);
+    border-radius: 16px;
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+
+}
+
+.wifi-package-card:hover {
+
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+
+}
+
+.wifi-package-card.is-featured {
+
+    border: 2px solid var(--wifi-blue);
+    box-shadow: 0 12px 35px rgba(36, 89, 166, 0.12);
+
+}
+
+.wifi-package-recommendation {
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 8px 22px;
+    border-radius: 999px;
+    background: var(--wifi-blue);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   05. PACKAGE CARD HEADER
+   ========================================================= */
+
+.wifi-package-header {
+
+    padding: 36px 30px 28px;
+    border-bottom: 1px solid var(--wifi-border);
+
+}
+
+.wifi-package-icon {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 24px;
+    border-radius: 16px;
+    background: var(--wifi-light);
+    color: var(--wifi-blue);
+
+}
+
+.wifi-package-card.is-featured .wifi-package-icon {
+
+    background: var(--wifi-blue);
+    color: var(--white);
+
+}
+
+.wifi-package-card.is-premium .wifi-package-icon {
+
+    background: var(--wifi-gold-light);
+    color: var(--wifi-gold);
+
+}
+
+.wifi-package-label {
+
+    display: block;
+    margin-bottom: 10px;
+    color: var(--wifi-blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+}
+
+.wifi-package-card.is-premium .wifi-package-label {
+
+    color: var(--wifi-gold);
+
+}
+
+.wifi-package-header h3 {
+
+    margin: 0 0 12px;
+    color: var(--wifi-navy);
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.2;
+
+}
+
+.wifi-package-header p {
+
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.75;
+
+}
+
+
+/* =========================================================
+   06. PACKAGE PRICING
+   ========================================================= */
+
+.wifi-package-body {
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 30px;
+
+}
+
+.wifi-package-price {
+
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 4px;
+    color: var(--wifi-navy);
+
+}
+
+.wifi-price-currency {
+
+    font-size: 17px;
+    font-weight: 700;
+
+}
+
+.wifi-package-price strong {
+
+    font-family: var(--font-heading);
+    font-size: clamp(42px, 4vw, 56px);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    font-variant-numeric: tabular-nums;
+
+}
+
+.wifi-price-unit {
+
+    display: block;
+    margin-bottom: 28px;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.6;
+
+}
+
+
+/* =========================================================
+   07. PACKAGE FEATURES
+   ========================================================= */
+
+.wifi-package-features {
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin: 0 0 32px;
+    padding: 0;
+    list-style: none;
+
+}
+
+.wifi-package-features li {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--text-primary);
+    font-size: 14px;
+    line-height: 1.6;
+
+}
+
+.wifi-package-features li .icon {
+
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--wifi-success);
+
+}
+
+.wifi-package-features li.is-unavailable {
+
+    color: var(--text-muted);
+
+}
+
+.wifi-package-features li.is-unavailable > span {
+
+    display: inline-flex;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 18px;
+    color: var(--text-muted);
+
+}
+
+.wifi-package-body > .btn {
+
+    width: 100%;
+    margin-top: auto;
+
+}
+
+
+/* =========================================================
+   08. COMPARISON TABLE
+   ========================================================= */
+
+.wifi-comparison-wrapper {
+
+    overflow-x: auto;
+    background: var(--white);
+    border: 1px solid var(--wifi-border);
+    border-radius: 16px;
+    box-shadow: var(--shadow-sm);
+    scrollbar-width: thin;
+    scrollbar-color: var(--platinum) var(--wifi-light);
+
+}
+
+.wifi-comparison-table {
+
+    width: 100%;
+    min-width: 740px;
+    border-collapse: collapse;
+    font-size: 14px;
+
+}
+
+.wifi-comparison-table thead {
+
+    background: var(--wifi-navy);
+    color: var(--white);
+
+}
+
+.wifi-comparison-table thead th {
+
+    padding: 24px 20px;
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+
+}
+
+.wifi-comparison-table thead th:first-child {
+
+    width: 34%;
+    text-align: left;
+
+}
+
+.wifi-comparison-table thead th:nth-child(3) {
+
+    background: var(--wifi-blue);
+
+}
+
+.wifi-comparison-table tbody th,
+.wifi-comparison-table tbody td {
+
+    padding: 20px;
+    border-bottom: 1px solid var(--wifi-border);
+    vertical-align: middle;
+
+}
+
+.wifi-comparison-table tbody th {
+
+    color: var(--text-primary);
+    font-weight: 600;
+    text-align: left;
+
+}
+
+.wifi-comparison-table tbody td {
+
+    color: var(--text-secondary);
+    text-align: center;
+
+}
+
+.wifi-comparison-table tbody td:nth-child(3) {
+
+    background: rgba(36, 89, 166, 0.045);
+
+}
+
+.wifi-comparison-table tbody tr:hover {
+
+    background: var(--background-light);
+
+}
+
+.wifi-comparison-table tbody tr:first-child td {
+
+    color: var(--wifi-navy);
+    font-family: var(--font-heading);
+    font-weight: 800;
+
+}
+
+.wifi-comparison-table tbody tr:last-child th,
+.wifi-comparison-table tbody tr:last-child td {
+
+    border-bottom: 0;
+
+}
+
+.wifi-comparison-table td.wifi-included {
+
+    color: var(--wifi-success);
+    font-weight: 600;
+
+}
+
+.wifi-comparison-table td.wifi-excluded {
+
+    color: var(--text-muted);
+
+}
+
+
+/* =========================================================
+   09. RECOMMENDATION TOOL LAYOUT
+   ========================================================= */
+
+.wifi-recommender {
+
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    overflow: hidden;
+    border: 1px solid var(--wifi-border);
+    border-radius: 20px;
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+
+}
+
+.wifi-recommender-form {
+
+    padding: 42px;
+
+}
+
+.wifi-question {
+
+    min-width: 0;
+    margin: 0 0 32px;
+    padding: 0;
+    border: 0;
+
+}
+
+.wifi-question legend {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    margin-bottom: 18px;
+    padding: 0;
+    color: var(--wifi-navy);
+    font-family: var(--font-heading);
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.5;
+
+}
+
+.wifi-question-number {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--wifi-light);
+    color: var(--wifi-blue);
+    font-size: 12px;
+    font-weight: 800;
+
+}
+
+
+/* =========================================================
+   10. RECOMMENDATION CHOICES
+   ========================================================= */
+
+.wifi-choice {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 10px;
+    padding: 16px 18px;
+    border: 1px solid var(--wifi-border);
+    border-radius: 10px;
+    background: var(--white);
+    cursor: pointer;
+    transition:
+        border-color var(--transition-fast),
+        background var(--transition-fast);
+
+}
+
+.wifi-choice:last-child {
+
+    margin-bottom: 0;
+
+}
+
+.wifi-choice:hover {
+
+    border-color: var(--wifi-blue);
+    background: var(--background-light);
+
+}
+
+.wifi-choice:has(input:checked) {
+
+    border-color: var(--wifi-blue);
+    background: var(--wifi-light);
+    box-shadow: inset 0 0 0 1px var(--wifi-blue);
+
+}
+
+.wifi-choice:focus-within {
+
+    outline: 2px solid var(--wifi-blue);
+    outline-offset: 3px;
+
+}
+
+.wifi-choice input[type="radio"] {
+
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin: 3px 0 0;
+    accent-color: var(--wifi-blue);
+    cursor: pointer;
+
+}
+
+.wifi-choice-content {
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+}
+
+.wifi-choice-content strong {
+
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+
+}
+
+.wifi-choice-content small {
+
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.6;
+
+}
+
+.wifi-recommender-actions {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+
+}
+
+
+/* =========================================================
+   11. RECOMMENDATION RESULT PANEL
+   ========================================================= */
+
+.wifi-recommender-result {
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    min-width: 0;
+    padding: 42px;
+    background: linear-gradient(
+        145deg,
+        #081C42,
+        #102D65 55%,
+        #2459A6
+    );
+    color: var(--white);
+
+}
+
+.wifi-recommender-result::before,
+.wifi-recommender-result::after {
+
+    position: absolute;
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    content: "";
+    pointer-events: none;
+
+}
+
+.wifi-recommender-result::before {
+
+    top: -180px;
+    right: -180px;
+
+}
+
+.wifi-recommender-result::after {
+
+    bottom: -200px;
+    left: -180px;
+
+}
+
+.wifi-result-placeholder {
+
+    position: relative;
+    z-index: 1;
+    max-width: 340px;
+    text-align: center;
+
+}
+
+.wifi-result-placeholder > .icon {
+
+    width: 92px;
+    height: 92px;
+    margin: 0 auto 30px;
+    color: var(--platinum);
+    stroke-width: 1.2;
+
+}
+
+.wifi-result-placeholder h3 {
+
+    margin-bottom: 16px;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.35;
+
+}
+
+.wifi-result-placeholder p {
+
+    margin: 0;
+    color: #D7E1EF;
+    font-size: 15px;
+    line-height: 1.8;
+
+}
+
+
+/* =========================================================
+   12. GENERATED RECOMMENDATION
+   ========================================================= */
+
+.wifi-result-content {
+
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 420px;
+
+}
+
+.wifi-result-label {
+
+    display: block;
+    margin-bottom: 28px;
+    color: #D7E1EF;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+
+}
+
+.wifi-result-icon {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.12);
+
+}
+
+.wifi-result-icon .icon {
+
+    width: 38px;
+    height: 38px;
+    color: var(--white);
+
+}
+
+.wifi-result-content h3 {
+
+    margin: 0 0 18px;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 800;
+
+}
+
+.wifi-result-price {
+
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+
+}
+
+.wifi-result-price > span {
+
+    font-size: 18px;
+    font-weight: 700;
+
+}
+
+.wifi-result-price strong {
+
+    font-family: var(--font-heading);
+    font-size: 60px;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    font-variant-numeric: tabular-nums;
+
+}
+
+.wifi-result-unit {
+
+    margin: 8px 0 24px;
+    color: #D7E1EF;
+    font-size: 12px;
+
+}
+
+#wifi-result-description {
+
+    margin-bottom: 24px;
+    color: #E2EAF5;
+    font-size: 15px;
+    line-height: 1.8;
+
+}
+
+.wifi-result-reasons {
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0 0 32px;
+    padding: 24px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    list-style: none;
+
+}
+
+.wifi-result-reasons li {
+
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #E2EAF5;
+    font-size: 14px;
+    line-height: 1.6;
+
+}
+
+.wifi-result-reasons li::before {
+
+    flex-shrink: 0;
+    color: #B5DCC9;
+    font-weight: 700;
+    content: "\2713";
+
+}
+
+.wifi-result-content > .btn {
+
+    width: 100%;
+    margin-bottom: 12px;
+
+}
+
+.wifi-result-content > .btn:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* =========================================================
+   13. WI-FI COST ESTIMATOR
+   ========================================================= */
+
+.wifi-estimator {
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    max-width: 1050px;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 1px solid var(--wifi-border);
+    border-radius: 20px;
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+
+}
+
+.wifi-estimator-form {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 26px;
+    padding: 42px;
+
+}
+
+.wifi-estimator-form .form-group {
+
+    margin: 0;
+
+}
+
+.wifi-estimator-form .form-label {
+
+    display: block;
+    margin-bottom: 10px;
+    color: var(--wifi-navy);
+    font-weight: 700;
+
+}
+
+.wifi-estimator-form .form-control {
+
+    width: 100%;
+    min-height: 54px;
+
+}
+
+.wifi-estimator-form .form-hint {
+
+    display: block;
+    margin-top: 8px;
+
+}
+
+
+/* =========================================================
+   14. ESTIMATOR SUMMARY
+   ========================================================= */
+
+.wifi-estimator-summary {
+
+    padding: 42px;
+    background: var(--wifi-navy);
+    color: var(--white);
+
+}
+
+.wifi-estimator-label {
+
+    display: block;
+    margin-bottom: 20px;
+    color: #D7E1EF;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+}
+
+.wifi-estimator-total {
+
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+
+}
+
+.wifi-estimator-total > span {
+
+    font-size: 18px;
+    font-weight: 700;
+
+}
+
+.wifi-estimator-total strong {
+
+    font-family: var(--font-heading);
+    font-size: clamp(36px, 4vw, 52px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    font-variant-numeric: tabular-nums;
+
+}
+
+.wifi-estimator-breakdown {
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin: 0 0 24px;
+    padding: 24px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+
+}
+
+.wifi-estimator-breakdown > div {
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+
+.wifi-estimator-breakdown dt {
+
+    color: #D7E1EF;
+    font-size: 13px;
+    line-height: 1.6;
+
+}
+
+.wifi-estimator-breakdown dd {
+
+    flex-shrink: 0;
+    margin: 0;
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 700;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+
+}
+
+.wifi-estimator-note {
+
+    margin: 0 0 26px;
+    color: #D7E1EF;
+    font-size: 12px;
+    line-height: 1.7;
+
+}
+
+.wifi-estimator-summary > .btn {
+
+    width: 100%;
+
+}
+
+
+/* =========================================================
+   15. CONNECTION INSTRUCTIONS
+   ========================================================= */
+
+.wifi-connection-grid {
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 36px;
+
+}
+
+.wifi-connection-step {
+
+    position: relative;
+    min-width: 0;
+    padding: 30px 26px;
+    border: 1px solid var(--wifi-border);
+    border-radius: 14px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+
+}
+
+.wifi-step-number {
+
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    color: #657286;
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1;
+
+}
+
+.wifi-connection-step > .icon {
+
+    margin-bottom: 28px;
+    color: var(--wifi-blue);
+    stroke-width: 1.6;
+
+}
+
+.wifi-connection-step h3 {
+
+    margin-bottom: 12px;
+    color: var(--wifi-navy);
+    font-family: var(--font-heading);
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.4;
+
+}
+
+.wifi-connection-step p {
+
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.75;
+
+}
+
+.wifi-network-name {
+
+    display: inline-block;
+    margin-top: 16px;
+    padding: 8px 12px;
+    border: 1px solid var(--wifi-border);
+    border-radius: 6px;
+    background: var(--wifi-light);
+    color: var(--wifi-navy);
+    font-size: 12px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+
+}
+
+
+/* =========================================================
+   16. PACKAGE SELECTION DIALOG
+   ========================================================= */
+
+.wifi-package-dialog {
+
+    position: fixed;
+    inset: 0;
+    width: min(540px, calc(100% - 32px));
+    max-width: 540px;
+    max-height: calc(100dvh - 40px);
+    margin: auto;
+    padding: 0;
+    overflow-y: auto;
+    border: 0;
+    border-radius: 20px;
+    background: var(--white);
+    color: var(--text-primary);
+    box-shadow: 0 24px 80px rgba(8, 28, 66, 0.3);
+    overscroll-behavior: contain;
+
+}
+
+.wifi-package-dialog:not([open]) {
+
+    display: none;
+
+}
+
+.wifi-package-dialog::backdrop {
+
+    background: rgba(8, 28, 66, 0.72);
+    backdrop-filter: blur(4px);
+
+}
+
+body:has(.wifi-package-dialog[open]) {
+
+    overflow: hidden;
+
+}
+
+.wifi-dialog-inner {
+
+    position: relative;
+    padding: 40px;
+
+}
+
+.wifi-dialog-close {
+
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid var(--wifi-border);
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--wifi-navy);
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        color var(--transition-fast);
+
+}
+
+.wifi-dialog-close:hover {
+
+    background: var(--wifi-navy);
+    color: var(--white);
+
+}
+
+.wifi-dialog-icon {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin-bottom: 24px;
+    border-radius: 18px;
+    background: var(--wifi-light);
+    color: var(--wifi-blue);
+
+}
+
+.wifi-dialog-icon .icon {
+
+    width: 36px;
+    height: 36px;
+
+}
+
+.wifi-dialog-inner > .eyebrow {
+
+    display: block;
+    margin-bottom: 12px;
+
+}
+
+.wifi-dialog-inner h2 {
+
+    margin: 0 0 18px;
+    color: var(--wifi-navy);
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.25;
+
+}
+
+.wifi-dialog-price {
+
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    color: var(--wifi-navy);
+
+}
+
+.wifi-dialog-price > span {
+
+    font-size: 16px;
+    font-weight: 700;
+
+}
+
+.wifi-dialog-price strong {
+
+    font-family: var(--font-heading);
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    font-variant-numeric: tabular-nums;
+
+}
+
+.wifi-dialog-unit {
+
+    margin: 6px 0 20px;
+    color: var(--text-muted);
+    font-size: 12px;
+
+}
+
+#wifi-dialog-description {
+
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.75;
+
+}
+
+
+/* =========================================================
+   17. DIALOG INFORMATION AND ACTIONS
+   ========================================================= */
+
+.wifi-dialog-information {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 26px;
+    padding: 18px;
+    border: 1px solid #D5E2F2;
+    border-radius: 10px;
+    background: var(--wifi-light);
+
+}
+
+.wifi-dialog-information > .icon {
+
+    flex-shrink: 0;
+    margin-top: 3px;
+    color: var(--wifi-blue);
+
+}
+
+.wifi-dialog-information strong {
+
+    display: block;
+    margin-bottom: 8px;
+    color: var(--wifi-navy);
+    font-size: 14px;
+    font-weight: 700;
+
+}
+
+.wifi-dialog-information p {
+
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+
+}
+
+.wifi-dialog-actions {
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+}
+
+.wifi-dialog-actions .btn {
+
+    width: 100%;
+
+}
+
+
+/* =========================================================
+   18. LOADING AND ERROR STATES
+   ========================================================= */
+
+#wifi-loading {
+
+    min-height: 220px;
+
+}
+
+#wifi-error {
+
+    max-width: 760px;
+    margin: 32px auto;
+
+}
+
+#wifi-error p {
+
+    margin: 8px 0 16px;
+
+}
+
+body[data-experience="connectivity"] button:disabled {
+
+    cursor: not-allowed;
+
+}
+
+.wifi-recommender button:disabled,
+.wifi-estimator select:disabled,
+.wifi-package-card button:disabled {
+
+    opacity: 0.55;
+
+}
+
+
+/* =========================================================
+   19. KEYBOARD ACCESSIBILITY
+   ========================================================= */
+
+.wifi-comparison-wrapper:focus-visible,
+.wifi-package-dialog button:focus-visible,
+.wifi-recommender button:focus-visible,
+.wifi-estimator select:focus-visible {
+
+    outline: 3px solid var(--wifi-blue);
+    outline-offset: 4px;
+
+}
+
+.wifi-recommender-result .btn:focus-visible,
+.wifi-estimator-summary .btn:focus-visible {
+
+    outline: 3px solid var(--white);
+    outline-offset: 4px;
+
+}
+
+
+/* =========================================================
+   20. LARGE TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .wifi-package-grid {
+
+        gap: 20px;
+
+    }
+
+    .wifi-package-header {
+
+        padding: 32px 24px 24px;
+
+    }
+
+    .wifi-package-body {
+
+        padding: 24px;
+
+    }
+
+    .wifi-recommender-form,
+    .wifi-recommender-result,
+    .wifi-estimator-form,
+    .wifi-estimator-summary {
+
+        padding: 32px;
+
+    }
+
+    .wifi-connection-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* =========================================================
+   21. TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .wifi-package-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 20px;
+
+    }
+
+    .wifi-package-card:last-child {
+
+        grid-column: 1 / -1;
+        width: 100%;
+        max-width: 480px;
+        justify-self: center;
+
+    }
+
+    .wifi-recommender {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .wifi-recommender-result {
+
+        min-height: 340px;
+        padding: 40px;
+
+    }
+
+    .wifi-result-content {
+
+        max-width: 520px;
+
+    }
+
+    .wifi-estimator {
+
+        grid-template-columns: 1fr;
+        max-width: 640px;
+
+    }
+
+    .wifi-estimator-form,
+    .wifi-estimator-summary {
+
+        padding: 36px;
+
+    }
+
+    #wifi-packages,
+    #wifi-recommendation,
+    #wifi-estimator {
+
+        scroll-margin-top: 100px;
+
+    }
+
+}
+
+
+/* =========================================================
+   22. MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    body[data-experience="connectivity"] .experience-hero-overlay {
+
+        background: linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.94),
+            rgba(16, 45, 101, 0.65)
+        );
+
+    }
+
+    .wifi-package-grid {
+
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin-top: 36px;
+
+    }
+
+    .wifi-package-card:last-child {
+
+        grid-column: auto;
+        max-width: none;
+
+    }
+
+    .wifi-package-card:hover {
+
+        transform: none;
+
+    }
+
+    .wifi-package-header {
+
+        padding: 30px 24px 24px;
+
+    }
+
+    .wifi-package-body {
+
+        padding: 24px;
+
+    }
+
+    .wifi-package-header h3 {
+
+        font-size: 27px;
+
+    }
+
+    .wifi-package-price strong {
+
+        font-size: 48px;
+
+    }
+
+    .wifi-package-recommendation {
+
+        padding: 7px 18px;
+        font-size: 10px;
+
+    }
+
+    .wifi-comparison-wrapper {
+
+        border-radius: 12px;
+
+    }
+
+    .wifi-comparison-table {
+
+        min-width: 680px;
+        font-size: 13px;
+
+    }
+
+    .wifi-comparison-table thead th,
+    .wifi-comparison-table tbody th,
+    .wifi-comparison-table tbody td {
+
+        padding: 16px;
+
+    }
+
+    .wifi-recommender,
+    .wifi-estimator {
+
+        border-radius: 14px;
+
+    }
+
+    .wifi-recommender-form,
+    .wifi-recommender-result,
+    .wifi-estimator-form,
+    .wifi-estimator-summary {
+
+        padding: 24px;
+
+    }
+
+    .wifi-question {
+
+        margin-bottom: 28px;
+
+    }
+
+    .wifi-question legend {
+
+        font-size: 15px;
+
+    }
+
+    .wifi-question-number {
+
+        width: 30px;
+        height: 30px;
+
+    }
+
+    .wifi-choice {
+
+        gap: 10px;
+        padding: 14px;
+
+    }
+
+    .wifi-choice-content strong {
+
+        font-size: 13px;
+
+    }
+
+    .wifi-choice-content small {
+
+        font-size: 12px;
+
+    }
+
+    .wifi-recommender-actions {
+
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+
+    }
+
+    .wifi-recommender-actions .btn {
+
+        width: 100%;
+
+    }
+
+    .wifi-recommender-result {
+
+        min-height: 300px;
+
+    }
+
+    .wifi-result-placeholder > .icon {
+
+        width: 70px;
+        height: 70px;
+        margin-bottom: 22px;
+
+    }
+
+    .wifi-result-placeholder h3 {
+
+        font-size: 24px;
+
+    }
+
+    .wifi-result-price strong {
+
+        font-size: 48px;
+
+    }
+
+    .wifi-result-content h3 {
+
+        font-size: 30px;
+
+    }
+
+    .wifi-estimator-total strong {
+
+        font-size: 40px;
+
+    }
+
+    .wifi-estimator-breakdown > div {
+
+        gap: 12px;
+
+    }
+
+    .wifi-connection-grid {
+
+        grid-template-columns: 1fr;
+        gap: 16px;
+
+    }
+
+    .wifi-connection-step {
+
+        padding: 26px;
+
+    }
+
+    .wifi-dialog-inner {
+
+        padding: 30px 24px;
+
+    }
+
+    .wifi-dialog-inner h2 {
+
+        font-size: 27px;
+
+    }
+
+    .wifi-dialog-price strong {
+
+        font-size: 42px;
+
+    }
+
+    .wifi-dialog-information {
+
+        padding: 14px;
+
+    }
+
+}
+
+
+/* =========================================================
+   23. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+    .wifi-package-header,
+    .wifi-package-body,
+    .wifi-recommender-form,
+    .wifi-recommender-result,
+    .wifi-estimator-form,
+    .wifi-estimator-summary {
+
+        padding: 20px;
+
+    }
+
+    .wifi-choice {
+
+        padding: 12px;
+
+    }
+
+    .wifi-estimator-total strong {
+
+        font-size: 34px;
+
+    }
+
+    .wifi-estimator-breakdown dt,
+    .wifi-estimator-breakdown dd {
+
+        font-size: 12px;
+
+    }
+
+    .wifi-dialog-inner {
+
+        padding: 26px 20px;
+
+    }
+
+}
+
+
+/* =========================================================
+   24. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .wifi-package-card,
+    .wifi-choice,
+    .wifi-dialog-close {
+
+        transition: none;
+
+    }
+
+    .wifi-package-card:hover {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* =========================================================
+   25. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    .wifi-package-grid {
+
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+
+    }
+
+    .wifi-package-card:last-child {
+
+        grid-column: auto;
+        max-width: none;
+
+    }
+
+    .wifi-package-card,
+    .wifi-connection-step,
+    .wifi-comparison-wrapper {
+
+        break-inside: avoid;
+        box-shadow: none;
+
+    }
+
+    .wifi-package-card .btn,
+    .wifi-recommender-actions,
+    .wifi-result-content > .btn,
+    .wifi-estimator-summary > .btn,
+    .wifi-package-dialog {
+
+        display: none !important;
+
+    }
+
+    .wifi-comparison-wrapper {
+
+        overflow: visible;
+
+    }
+
+    .wifi-comparison-table {
+
+        min-width: 0;
+        font-size: 10px;
+
+    }
+
+    .wifi-comparison-table thead th,
+    .wifi-comparison-table tbody th,
+    .wifi-comparison-table tbody td {
+
+        padding: 8px;
+
+    }
+
+    .wifi-estimator-summary,
+    .wifi-recommender-result {
+
+        background: #FFFFFF;
+        color: #17243A;
+
+    }
+
+    .wifi-estimator-summary *,
+    .wifi-recommender-result * {
+
+        color: #17243A !important;
+
+    }
+
+    .wifi-estimator-breakdown,
+    .wifi-result-reasons {
+
+        border-color: #DDE4ED;
+
+    }
+
+}
+
+
+/* =========================================================
+   END OF INFLIGHT CONNECTIVITY STYLESHEET
+   ========================================================= */

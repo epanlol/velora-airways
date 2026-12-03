@@ -1,0 +1,2098 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Special Offers
+   ================================================== */
+
+
+/* 01. PROMOTIONAL HERO
+   ================================================== */
+
+.offers-hero {
+    position: relative;
+    min-height: 580px;
+    display: flex;
+    align-items: stretch;
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--navy-dark);
+    color: var(--white);
+}
+
+.offers-hero-image,
+.offers-hero-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.offers-hero-image {
+    object-fit: cover;
+    object-position: center;
+    z-index: -3;
+}
+
+.offers-hero-overlay {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.95) 0%,
+            rgba(8, 28, 66, 0.78) 40%,
+            rgba(8, 28, 66, 0.20) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(8, 28, 66, 0.45),
+            transparent 50%
+        );
+    z-index: -2;
+}
+
+.offers-hero-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.offers-breadcrumb {
+    position: absolute;
+    top: 24px;
+    left: var(--container-padding);
+    right: var(--container-padding);
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.offers-breadcrumb a,
+.offers-breadcrumb span {
+    color: inherit;
+}
+
+.offers-breadcrumb a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+.offers-breadcrumb [aria-current="page"] {
+    color: var(--white);
+    font-weight: 600;
+}
+
+.offers-hero-copy {
+    max-width: 780px;
+}
+
+.offers-campaign-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--radius-full);
+    background: rgba(255, 255, 255, 0.10);
+    color: var(--white);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.offers-hero h1 {
+    margin: 0 0 24px;
+    color: var(--white);
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -2px;
+}
+
+.offers-hero-copy > p {
+    max-width: 620px;
+    margin-bottom: 32px;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 1.125rem;
+    line-height: 1.8;
+}
+
+.offers-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.offers-hero-secondary,
+.offers-horizon-secondary,
+.offers-cta-secondary {
+    color: var(--white);
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+}
+
+.offers-hero-secondary:hover,
+.offers-horizon-secondary:hover,
+.offers-cta-secondary:hover {
+    color: var(--white);
+    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--white);
+}
+
+.offers-hero-caption {
+    position: absolute;
+    right: var(--container-padding);
+    bottom: 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.offers-hero-caption span {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.offers-hero-caption strong {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+}
+
+
+/* 02. BOOKING BENEFITS
+   ================================================== */
+
+.offers-benefits {
+    background: var(--white);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.offers-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.offers-benefit {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 30px 24px;
+    border-right: 1px solid var(--border-light);
+}
+
+.offers-benefit:first-child {
+    padding-left: 0;
+}
+
+.offers-benefit:last-child {
+    padding-right: 0;
+    border-right: 0;
+}
+
+.offers-benefit > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.offers-benefit > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.offers-benefit strong {
+    color: var(--royal-navy);
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.offers-benefit span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+
+/* 03. FEATURED DESTINATION
+   ================================================== */
+
+.offers-featured {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.offers-featured-image {
+    position: relative;
+    min-height: 540px;
+    overflow: hidden;
+    background: var(--royal-navy);
+}
+
+.offers-featured-image > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 600ms ease;
+}
+
+.offers-featured:hover .offers-featured-image > img {
+    transform: scale(1.035);
+}
+
+.offers-featured-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(8, 28, 66, 0.88),
+        transparent 65%
+    );
+}
+
+.offers-featured-badge {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    padding: 10px 16px;
+    border-radius: var(--radius-sm);
+    background: var(--white);
+    color: var(--royal-navy);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.offers-featured-image-caption {
+    position: absolute;
+    left: 36px;
+    right: 36px;
+    bottom: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: var(--white);
+}
+
+.offers-featured-image-caption span {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.offers-featured-image-caption strong {
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.offers-featured-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(28px, 4vw, 56px);
+}
+
+.offers-featured-content h2 {
+    margin: 12px 0 20px;
+    color: var(--royal-navy);
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    line-height: 1.25;
+}
+
+.offers-featured-content > p {
+    margin-bottom: 16px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.offers-featured-route {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 12px 0 24px;
+    padding: 20px 0;
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.offers-featured-route > div:not(.offers-featured-route-line) {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.offers-featured-route strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.offers-featured-route span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.offers-featured-route-line {
+    position: relative;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    max-width: 140px;
+    color: var(--royal-blue);
+}
+
+.offers-featured-route-line::before,
+.offers-featured-route-line::after {
+    content: "";
+    flex: 1;
+    border-top: 1px dashed var(--platinum);
+}
+
+.offers-featured-route-line .icon {
+    margin: 0 8px;
+    flex-shrink: 0;
+}
+
+.offers-featured-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 28px;
+}
+
+.offers-featured-price > span {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+.offers-featured-price > strong {
+    color: var(--royal-blue);
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.25;
+}
+
+.offers-featured-price small {
+    color: var(--text-muted);
+    font-size: 0.78rem;
+}
+
+.offers-featured-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* 04. DEPARTURE AIRPORT NOTICE
+   ================================================== */
+
+#flight-offers {
+    scroll-margin-top: 150px;
+}
+
+.offers-departure-notice {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 32px;
+    padding: 20px 24px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+}
+
+.offers-departure-notice > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.offers-departure-notice > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.offers-departure-notice span {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.offers-departure-notice strong {
+    color: var(--royal-navy);
+    font-size: 0.95rem;
+}
+
+.offers-departure-notice > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+
+/* 05. CATEGORY FILTERS
+   ================================================== */
+
+.offers-category-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.offers-filter {
+    min-height: 44px;
+    padding: 12px 24px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-full);
+    background: var(--white);
+    color: var(--text-secondary);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        color var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.offers-filter:hover {
+    border-color: var(--royal-blue);
+    color: var(--royal-blue);
+}
+
+.offers-filter.is-active {
+    border-color: var(--royal-navy);
+    background: var(--royal-navy);
+    color: var(--white);
+}
+
+
+/* 06. SEARCH AND SORT TOOLBAR
+   ================================================== */
+
+.offers-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 250px;
+    align-items: end;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.offers-search-field {
+    position: relative;
+}
+
+.offers-search-field > .icon {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    pointer-events: none;
+}
+
+.offers-search-field .form-control {
+    padding-left: 48px;
+}
+
+.offers-toolbar .form-control {
+    min-height: 50px;
+    background-color: var(--white);
+}
+
+.offers-results-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 36px;
+    margin-bottom: 20px;
+}
+
+.offers-results-bar p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+#offers-clear-filters {
+    color: var(--royal-blue);
+}
+
+
+/* 07. LOADING AND EMPTY STATES
+   ================================================== */
+
+.offers-loading,
+.offers-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 280px;
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.offers-loading h3,
+.offers-empty h3 {
+    margin: 8px 0 0;
+    color: var(--royal-navy);
+    font-size: 1.3rem;
+}
+
+.offers-loading p,
+.offers-empty p {
+    max-width: 440px;
+    margin: 0;
+    color: var(--text-secondary);
+}
+
+.offers-empty > .icon {
+    color: var(--royal-blue);
+}
+
+.offers-empty > .btn {
+    margin-top: 12px;
+}
+
+.offers-spinner {
+    display: block;
+    width: 44px;
+    height: 44px;
+    border: 4px solid var(--border-light);
+    border-top-color: var(--royal-blue);
+    border-radius: 50%;
+    animation: offers-spin 800ms linear infinite;
+}
+
+@keyframes offers-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#offers-error {
+    margin-bottom: 24px;
+}
+
+#offers-error p {
+    margin: 8px 0 16px;
+}
+
+
+/* 08. FLIGHT OFFER GRID
+   ================================================== */
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.offer-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.offer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+
+/* 09. OFFER CARD VISUAL
+   ================================================== */
+
+.offer-card-visual {
+    position: relative;
+    height: 235px;
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--royal-navy);
+}
+
+.offer-card-image,
+.offer-card-placeholder,
+.offer-card-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.offer-card-image {
+    object-fit: cover;
+    transition: transform 600ms ease;
+    z-index: -3;
+}
+
+.offer-card:hover .offer-card-image {
+    transform: scale(1.06);
+}
+
+.offer-card-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(255, 255, 255, 0.15),
+            transparent 50%
+        ),
+        linear-gradient(
+            135deg,
+            var(--royal-navy),
+            var(--royal-blue)
+        );
+    z-index: -3;
+}
+
+.offer-card-placeholder::before,
+.offer-card-placeholder::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+}
+
+.offer-card-placeholder::before {
+    top: -100px;
+    right: -70px;
+}
+
+.offer-card-placeholder::after {
+    bottom: -160px;
+    left: -80px;
+}
+
+.offer-card-placeholder > .icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 80px;
+    height: 80px;
+    transform: translate(-50%, -65%) rotate(-15deg);
+    color: rgba(255, 255, 255, 0.24);
+}
+
+.offer-card-placeholder > strong {
+    position: absolute;
+    right: -8px;
+    bottom: 8px;
+    color: rgba(255, 255, 255, 0.09);
+    font-family: var(--font-heading);
+    font-size: 7rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -6px;
+}
+
+.offer-card-overlay {
+    background: linear-gradient(
+        0deg,
+        rgba(8, 28, 66, 0.92),
+        rgba(8, 28, 66, 0.15) 55%,
+        transparent
+    );
+    z-index: -2;
+}
+
+.offer-card-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    max-width: calc(100% - 100px);
+    padding: 8px 12px;
+    border-radius: var(--radius-sm);
+    background: var(--white);
+    color: var(--royal-navy);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.offer-card-code {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    padding: 7px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--radius-sm);
+    background: rgba(8, 28, 66, 0.7);
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.offer-card-location {
+    position: absolute;
+    right: 24px;
+    bottom: 24px;
+    left: 24px;
+}
+
+.offer-card-location > span {
+    display: block;
+    margin-bottom: 5px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.offer-card-location h3 {
+    margin: 0;
+    color: var(--white);
+    font-size: clamp(1.7rem, 2.5vw, 2.2rem);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+
+/* 10. OFFER CARD CONTENT
+   ================================================== */
+
+.offer-card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.offer-card-route {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    color: var(--royal-blue);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.offer-card-route > .icon {
+    flex-shrink: 0;
+}
+
+.offer-card-description {
+    flex: 1;
+    min-height: 72px;
+    margin: 0 0 20px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.offer-card-details {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 16px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.offer-card-details > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+}
+
+.offer-card-details .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.offer-card-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 22px 0;
+}
+
+.offer-card-price > span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.offer-card-price > strong {
+    color: var(--royal-blue);
+    font-family: var(--font-heading);
+    font-size: clamp(1.65rem, 2.5vw, 2rem);
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    line-height: 1.3;
+}
+
+.offer-card-price > small {
+    color: var(--text-muted);
+    font-size: 0.75rem;
+}
+
+.offer-card-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: auto;
+}
+
+.offer-card-actions .btn {
+    justify-content: center;
+    gap: 12px;
+}
+
+.offer-card-destination-link {
+    display: block;
+    padding: 5px;
+    color: var(--royal-blue);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+}
+
+.offer-card-destination-link:hover {
+    text-decoration: underline;
+}
+
+
+/* 11. PREMIUM OFFER VARIATIONS
+   ================================================== */
+
+.offer-card.is-premium .offer-card-badge {
+    background: var(--royal-navy);
+    color: var(--white);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.offer-card.is-first .offer-card-badge {
+    background: var(--platinum);
+    color: var(--navy-dark);
+}
+
+.offer-card.is-premium .offer-card-placeholder {
+    background:
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(191, 200, 212, 0.28),
+            transparent 50%
+        ),
+        linear-gradient(
+            135deg,
+            var(--navy-dark),
+            var(--royal-navy)
+        );
+}
+
+.offer-card.is-first {
+    border-color: var(--platinum);
+}
+
+
+/* 12. PAGINATION AND FARE NOTE
+   ================================================== */
+
+.offers-load-more {
+    display: flex;
+    justify-content: center;
+    margin-top: 36px;
+}
+
+.offers-load-more:has(> [hidden]) {
+    margin-top: 0;
+}
+
+.offers-fare-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 36px;
+    padding: 20px 24px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--white);
+}
+
+.offers-fare-note > .icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--royal-blue);
+}
+
+.offers-fare-note p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.8;
+}
+
+
+/* 13. PREMIUM TRAVEL GRID
+   ================================================== */
+
+.offers-premium-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.offers-premium-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.offers-premium-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.offers-premium-image {
+    position: relative;
+    height: 240px;
+    overflow: hidden;
+    background: var(--royal-navy);
+}
+
+.offers-premium-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 600ms ease;
+}
+
+.offers-premium-card:hover .offers-premium-image > img {
+    transform: scale(1.05);
+}
+
+.offers-premium-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(8, 28, 66, 0.75),
+        transparent 65%
+    );
+    pointer-events: none;
+}
+
+.offers-premium-label {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    z-index: 1;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: var(--radius-sm);
+    background: rgba(8, 28, 66, 0.8);
+    color: var(--white);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.offers-premium-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 28px;
+}
+
+.offers-premium-content > .eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 1.2px;
+}
+
+.offers-premium-content h3 {
+    margin: 12px 0 16px;
+    color: var(--royal-navy);
+    font-size: 1.5rem;
+    line-height: 1.3;
+}
+
+.offers-premium-content > p {
+    flex: 1;
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.offers-premium-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0 0 24px;
+    padding: 20px 0;
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+    list-style: none;
+}
+
+.offers-premium-benefits li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+.offers-premium-benefits .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.offers-premium-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: auto;
+}
+
+
+/* 14. HORIZON MEMBERSHIP BANNER
+   ================================================== */
+
+.offers-horizon-banner {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 48px;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 64px;
+    border-radius: var(--radius-xl);
+    background: linear-gradient(
+        125deg,
+        var(--navy-dark),
+        var(--royal-navy) 65%,
+        var(--royal-blue)
+    );
+    color: var(--white);
+}
+
+.offers-horizon-decoration {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.offers-horizon-decoration::before,
+.offers-horizon-decoration::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.offers-horizon-decoration::before {
+    width: 600px;
+    height: 600px;
+    top: -260px;
+    right: -160px;
+}
+
+.offers-horizon-decoration::after {
+    width: 800px;
+    height: 800px;
+    bottom: -560px;
+    right: -260px;
+}
+
+.offers-horizon-content .eyebrow {
+    color: var(--platinum);
+}
+
+.offers-horizon-content h2 {
+    max-width: 640px;
+    margin: 16px 0 20px;
+    color: var(--white);
+    font-size: clamp(1.8rem, 3.2vw, 2.8rem);
+    line-height: 1.25;
+}
+
+.offers-horizon-content p {
+    max-width: 600px;
+    margin-bottom: 28px;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.8;
+}
+
+.offers-horizon-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* 15. DECORATIVE MEMBERSHIP CARD
+   ================================================== */
+
+.offers-horizon-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 24px 0;
+}
+
+.offers-membership-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    max-width: 360px;
+    aspect-ratio: 1.65;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 28px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 18px;
+    background: linear-gradient(
+        135deg,
+        #53667F,
+        #A6B4C5 50%,
+        #52647E
+    );
+    color: var(--white);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    transform: rotate(-7deg);
+    transition: transform var(--transition-normal);
+}
+
+.offers-horizon-banner:hover .offers-membership-card {
+    transform: rotate(-3deg) translateY(-4px);
+}
+
+.offers-membership-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        125deg,
+        transparent 20%,
+        rgba(255, 255, 255, 0.16) 50%,
+        transparent 80%
+    );
+}
+
+.offers-membership-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: auto;
+}
+
+.offers-membership-card-top > img {
+    width: 145px;
+    max-width: 65%;
+    height: auto;
+}
+
+.offers-membership-card-top > .icon {
+    flex-shrink: 0;
+}
+
+.offers-membership-card > span {
+    margin-top: 20px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.offers-membership-card > strong {
+    margin: 4px 0 20px;
+    font-family: var(--font-heading);
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.offers-membership-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: auto;
+    font-size: 0.55rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* 16. FARE PACKAGE FEATURE
+   ================================================== */
+
+.offers-fare-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+}
+
+.offers-fare-feature-content h2 {
+    margin: 16px 0 20px;
+    color: var(--royal-navy);
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    line-height: 1.3;
+}
+
+.offers-fare-feature-content > p {
+    max-width: 540px;
+    margin-bottom: 28px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.offers-fare-package-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.offers-fare-package {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--background-light);
+    transition:
+        border-color var(--transition-fast),
+        background var(--transition-fast);
+}
+
+.offers-fare-package:hover {
+    border-color: var(--platinum);
+    background: var(--ice-blue);
+}
+
+.offers-fare-package-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+.offers-fare-package h3 {
+    margin: 0 0 6px;
+    color: var(--royal-navy);
+    font-size: 1.1rem;
+}
+
+.offers-fare-package p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+
+/* 17. OFFER CONDITIONS
+   ================================================== */
+
+.offers-conditions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.offers-condition {
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    transition: border-color var(--transition-fast);
+}
+
+.offers-condition:hover {
+    border-color: var(--platinum);
+}
+
+.offers-condition[open] {
+    border-color: var(--royal-blue);
+}
+
+.offers-condition summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 70px;
+    padding: 22px 24px;
+    color: var(--royal-navy);
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.6;
+    list-style: none;
+    cursor: pointer;
+}
+
+.offers-condition summary::-webkit-details-marker {
+    display: none;
+}
+
+.offers-condition summary::marker {
+    content: "";
+}
+
+.offers-condition summary > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+    transition: transform var(--transition-normal);
+}
+
+.offers-condition[open] summary > .icon {
+    transform: rotate(180deg);
+}
+
+.offers-condition[open] summary {
+    background: var(--ice-blue);
+}
+
+.offers-condition-content {
+    padding: 22px 24px;
+    border-top: 1px solid var(--border-light);
+}
+
+.offers-condition-content p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.9;
+}
+
+.offers-condition-content a {
+    display: inline-block;
+    margin-top: 16px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+
+/* 18. FINAL BOOKING CTA
+   ================================================== */
+
+.offers-booking-cta {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 72px 0;
+    background: linear-gradient(
+        120deg,
+        var(--royal-navy),
+        var(--royal-blue)
+    );
+    color: var(--white);
+}
+
+.offers-booking-cta::after {
+    content: "";
+    position: absolute;
+    top: -220px;
+    right: -180px;
+    width: 600px;
+    height: 600px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.offers-booking-cta-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.offers-booking-cta-inner > div:first-child {
+    max-width: 650px;
+}
+
+.offers-booking-cta .eyebrow {
+    color: var(--platinum);
+}
+
+.offers-booking-cta h2 {
+    margin: 12px 0 16px;
+    color: var(--white);
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+
+.offers-booking-cta p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.8;
+}
+
+.offers-booking-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+
+/* 19. LARGE TABLET RESPONSIVE
+   ================================================== */
+
+@media (max-width: 1200px) {
+
+    .offers-benefit {
+        gap: 12px;
+        padding: 24px 18px;
+    }
+
+    .offers-benefit > .icon {
+        width: 28px;
+        height: 28px;
+    }
+
+    .offers-horizon-banner {
+        gap: 32px;
+        padding: 48px;
+    }
+
+    .offers-booking-cta-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 28px;
+    }
+
+}
+
+
+/* 20. TABLET RESPONSIVE
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+    .offers-hero {
+        min-height: 520px;
+    }
+
+    .offers-benefits-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .offers-benefit {
+        padding: 24px;
+    }
+
+    .offers-benefit:first-child,
+    .offers-benefit:nth-child(3) {
+        padding-left: 0;
+    }
+
+    .offers-benefit:nth-child(2),
+    .offers-benefit:nth-child(4) {
+        border-right: 0;
+    }
+
+    .offers-benefit:nth-child(-n+2) {
+        border-bottom: 1px solid var(--border-light);
+    }
+
+    .offers-featured {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .offers-featured-image {
+        min-height: 500px;
+    }
+
+    .offers-featured-content {
+        padding: 28px;
+    }
+
+    .offers-featured-actions {
+        flex-direction: column;
+    }
+
+    .offers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .offers-premium-grid {
+        gap: 16px;
+    }
+
+    .offers-premium-content {
+        padding: 20px;
+    }
+
+    .offers-premium-image {
+        height: 200px;
+    }
+
+    .offers-premium-content h3 {
+        font-size: 1.3rem;
+    }
+
+    .offers-premium-actions .btn {
+        padding-right: 12px;
+        padding-left: 12px;
+        font-size: 0.8rem;
+    }
+
+    .offers-horizon-banner {
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 24px;
+        padding: 36px;
+    }
+
+    .offers-horizon-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .offers-fare-feature {
+        gap: 32px;
+    }
+
+    #flight-offers {
+        scroll-margin-top: 100px;
+    }
+
+}
+
+
+/* 21. MOBILE RESPONSIVE
+   ================================================== */
+
+@media (max-width: 767px) {
+
+    .offers-hero {
+        min-height: 500px;
+    }
+
+    .offers-hero-image {
+        object-position: 60% center;
+    }
+
+    .offers-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.94),
+            rgba(8, 28, 66, 0.55)
+        );
+    }
+
+    .offers-hero-content {
+        padding-top: 100px;
+        padding-bottom: 60px;
+    }
+
+    .offers-breadcrumb {
+        top: 20px;
+        font-size: 0.75rem;
+    }
+
+    .offers-campaign-label {
+        margin-bottom: 20px;
+        padding: 8px 12px;
+        font-size: 0.65rem;
+        letter-spacing: 0.8px;
+    }
+
+    .offers-hero h1 {
+        margin-bottom: 20px;
+        font-size: clamp(2.2rem, 7vw, 3.2rem);
+        letter-spacing: -1px;
+    }
+
+    .offers-hero-copy > p {
+        margin-bottom: 24px;
+        font-size: 1rem;
+    }
+
+    .offers-hero-actions {
+        gap: 12px;
+    }
+
+    .offers-hero-caption {
+        display: none;
+    }
+
+    .offers-benefit {
+        align-items: flex-start;
+        gap: 10px;
+        padding: 20px 16px;
+    }
+
+    .offers-benefit strong {
+        font-size: 0.8rem;
+    }
+
+    .offers-benefit span {
+        font-size: 0.72rem;
+    }
+
+    .offers-benefit > .icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .offers-featured {
+        grid-template-columns: 1fr;
+    }
+
+    .offers-featured-image {
+        min-height: 340px;
+    }
+
+    .offers-featured-image-caption {
+        right: 24px;
+        bottom: 24px;
+        left: 24px;
+    }
+
+    .offers-featured-badge {
+        top: 20px;
+        left: 20px;
+    }
+
+    .offers-featured-content {
+        padding: 28px 24px;
+    }
+
+    .offers-featured-actions {
+        flex-direction: row;
+    }
+
+    .offers-departure-notice {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .offers-departure-notice > div {
+        flex-basis: calc(100% - 40px);
+    }
+
+    .offers-departure-notice > a {
+        margin-left: 36px;
+    }
+
+    .offers-category-filters {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        margin-right: calc(-1 * var(--container-padding));
+        padding-right: var(--container-padding);
+        padding-bottom: 8px;
+        scrollbar-width: thin;
+    }
+
+    .offers-filter {
+        flex-shrink: 0;
+        padding: 10px 18px;
+        font-size: 0.8rem;
+        white-space: nowrap;
+    }
+
+    .offers-toolbar {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .offers-grid {
+        gap: 16px;
+    }
+
+    .offer-card-visual {
+        height: 200px;
+    }
+
+    .offer-card-content {
+        padding: 20px;
+    }
+
+    .offer-card-location {
+        right: 20px;
+        bottom: 20px;
+        left: 20px;
+    }
+
+    .offers-premium-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .offers-premium-image {
+        height: 280px;
+    }
+
+    .offers-premium-content {
+        padding: 24px;
+    }
+
+    .offers-premium-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .offers-premium-actions .btn {
+        font-size: 0.9rem;
+    }
+
+    .offers-horizon-banner {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 32px 24px;
+    }
+
+    .offers-horizon-actions {
+        flex-direction: row;
+    }
+
+    .offers-horizon-visual {
+        padding: 16px 24px 28px;
+    }
+
+    .offers-membership-card {
+        max-width: 320px;
+    }
+
+    .offers-fare-feature {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .offers-fare-package {
+        gap: 16px;
+        padding: 20px;
+    }
+
+    .offers-condition summary {
+        min-height: 64px;
+        padding: 18px 20px;
+        font-size: 0.9rem;
+    }
+
+    .offers-condition-content {
+        padding: 20px;
+    }
+
+    .offers-booking-cta {
+        padding: 48px 0;
+    }
+
+    .offers-booking-cta-actions {
+        flex-shrink: 1;
+    }
+
+    #flight-offers {
+        scroll-margin-top: 90px;
+    }
+
+}
+
+
+/* 22. SMALL MOBILE RESPONSIVE
+   ================================================== */
+
+@media (max-width: 540px) {
+
+    .offers-hero {
+        min-height: 540px;
+    }
+
+    .offers-hero-actions,
+    .offers-featured-actions,
+    .offers-horizon-actions,
+    .offers-booking-cta-actions {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .offers-hero-actions > .btn,
+    .offers-featured-actions > .btn,
+    .offers-horizon-actions > .btn,
+    .offers-booking-cta-actions > .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .offers-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .offer-card-visual {
+        height: 240px;
+    }
+
+    .offer-card-content {
+        padding: 24px;
+    }
+
+    .offer-card-description {
+        min-height: auto;
+    }
+
+    .offer-card-price > strong {
+        font-size: 2rem;
+    }
+
+    .offers-premium-image {
+        height: 230px;
+    }
+
+    .offers-fare-note {
+        padding: 16px;
+    }
+
+    .offers-results-bar p {
+        font-size: 0.8rem;
+    }
+
+    .offers-featured-route {
+        gap: 12px;
+    }
+
+    .offers-featured-route strong {
+        font-size: 1.5rem;
+    }
+
+    .offers-featured-route span {
+        font-size: 0.75rem;
+    }
+
+    .offers-membership-card {
+        padding: 20px;
+    }
+
+    .offers-membership-card-top > img {
+        width: 120px;
+    }
+
+    .offers-membership-card > strong {
+        font-size: 1.4rem;
+    }
+
+    .offers-fare-package-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .offers-fare-package-icon > .icon {
+        width: 26px;
+        height: 26px;
+    }
+
+}
+
+
+/* 23. EXTRA SMALL DEVICES
+   ================================================== */
+
+@media (max-width: 380px) {
+
+    .offers-hero h1 {
+        font-size: 2rem;
+    }
+
+    .offers-campaign-label {
+        font-size: 0.58rem;
+    }
+
+    .offers-benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .offers-benefit,
+    .offers-benefit:first-child,
+    .offers-benefit:nth-child(3) {
+        padding: 18px 0;
+        border-right: 0;
+        border-bottom: 1px solid var(--border-light);
+    }
+
+    .offers-benefit:last-child {
+        border-bottom: 0;
+    }
+
+    .offers-featured-image {
+        min-height: 280px;
+    }
+
+    .offers-featured-content,
+    .offer-card-content,
+    .offers-premium-content {
+        padding: 20px;
+    }
+
+    .offer-card-visual {
+        height: 210px;
+    }
+
+    .offers-horizon-visual {
+        padding-right: 8px;
+        padding-left: 8px;
+    }
+
+    .offers-membership-card > span {
+        font-size: 0.55rem;
+        letter-spacing: 2px;
+    }
+
+    .offers-membership-card-bottom {
+        font-size: 0.45rem;
+    }
+
+}
+
+
+/* 24. ACCESSIBILITY
+   ================================================== */
+
+.offers-filter:focus-visible,
+.offers-condition summary:focus-visible,
+.offer-card-destination-link:focus-visible {
+    outline: 3px solid var(--royal-blue);
+    outline-offset: 4px;
+}
+
+.offers-condition summary:focus-visible {
+    outline-offset: -4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .offers-spinner {
+        animation: none;
+    }
+
+    .offer-card,
+    .offer-card-image,
+    .offers-featured-image > img,
+    .offers-premium-card,
+    .offers-premium-image > img,
+    .offers-membership-card,
+    .offers-condition summary > .icon {
+        transition: none;
+    }
+
+    .offer-card:hover,
+    .offers-premium-card:hover {
+        transform: none;
+    }
+
+    .offer-card:hover .offer-card-image,
+    .offers-featured:hover .offers-featured-image > img,
+    .offers-premium-card:hover .offers-premium-image > img {
+        transform: none;
+    }
+
+    .offers-horizon-banner:hover .offers-membership-card {
+        transform: rotate(-7deg);
+    }
+
+}
+
+
+/* 25. PRINT STYLES
+   ================================================== */
+
+@media print {
+
+    .offers-hero,
+    .offers-benefits,
+    .offers-category-filters,
+    .offers-toolbar,
+    .offers-results-bar button,
+    .offers-load-more,
+    .offers-horizon-banner,
+    .offers-booking-cta,
+    .offer-card-actions,
+    .offers-featured-actions,
+    .offers-premium-actions {
+        display: none !important;
+    }
+
+    .offers-grid,
+    .offers-premium-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .offer-card,
+    .offers-premium-card,
+    .offers-featured,
+    .offers-condition {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+    .offer-card:hover,
+    .offers-premium-card:hover {
+        transform: none;
+    }
+
+    .offers-condition-content {
+        display: block;
+    }
+
+}

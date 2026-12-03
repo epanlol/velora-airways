@@ -1,0 +1,1297 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   INFLIGHT ENTERTAINMENT STYLESHEET
+   ========================================================= */
+
+
+/* =========================================================
+   01. ENTERTAINMENT VARIABLES
+   ========================================================= */
+
+body[data-experience="entertainment"] {
+    --entertainment-dark: #081C42;
+    --entertainment-blue: #2459A6;
+    --entertainment-surface: #152D4F;
+}
+
+
+/* =========================================================
+   02. FEATURED ENTERTAINMENT
+   ========================================================= */
+
+.entertainment-featured {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 440px;
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+    background: #081C42;
+    color: var(--white);
+    box-shadow: var(--shadow-lg);
+}
+
+.entertainment-featured-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 440px;
+    overflow: hidden;
+    isolation: isolate;
+    background: linear-gradient(135deg, #2459A6, #081C42);
+}
+
+.entertainment-featured-decoration {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        radial-gradient(
+            circle at 25% 25%,
+            rgba(255, 255, 255, 0.18),
+            transparent 45%
+        ),
+        repeating-linear-gradient(
+            135deg,
+            transparent 0,
+            transparent 48px,
+            rgba(255, 255, 255, 0.035) 49px,
+            rgba(255, 255, 255, 0.035) 50px
+        );
+}
+
+.entertainment-featured-visual::before,
+.entertainment-featured-visual::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.entertainment-featured-visual::before {
+    width: 320px;
+    height: 320px;
+}
+
+.entertainment-featured-visual::after {
+    width: 420px;
+    height: 420px;
+}
+
+.entertainment-featured-visual > .icon {
+    width: 120px;
+    height: 120px;
+    color: rgba(255, 255, 255, 0.85);
+    stroke-width: 1.2;
+}
+
+.entertainment-featured-brand {
+    position: absolute;
+    bottom: 28px;
+    left: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.entertainment-featured-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    padding: 48px;
+}
+
+.entertainment-featured-label {
+    display: inline-block;
+    margin-bottom: 24px;
+    color: #B7CFF2;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.entertainment-featured-content h3 {
+    margin: 18px 0 20px;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.entertainment-featured-content > p {
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+.entertainment-featured-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.entertainment-featured-controls {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 32px;
+}
+
+.entertainment-control {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--white);
+    font-size: 21px;
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.entertainment-control:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--white);
+}
+
+#featured-position {
+    min-width: 48px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+/* =========================================================
+   03. CATALOGUE NOTICE
+   ========================================================= */
+
+.entertainment-catalogue-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 24px;
+    padding: 18px 22px;
+    border: 1px solid #CBD9ED;
+    border-radius: var(--radius-md);
+    background: #EAF1FB;
+}
+
+.entertainment-catalogue-notice > .icon {
+    flex-shrink: 0;
+    margin-top: 3px;
+    color: var(--royal-blue);
+}
+
+.entertainment-catalogue-notice p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   04. SEARCH AND FILTER CONTROLS
+   ========================================================= */
+
+.entertainment-search-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr)
+                           minmax(0, 1fr)
+                           minmax(0, 1fr);
+    gap: 20px;
+}
+
+.entertainment-search-controls .form-group {
+    min-width: 0;
+    margin-bottom: 24px;
+}
+
+.entertainment-search-controls .form-control {
+    width: 100%;
+    min-height: 52px;
+}
+
+#entertainment-filters {
+    padding-top: 22px;
+    border-top: 1px solid var(--border-light);
+}
+
+#entertainment-count {
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================================
+   05. ENTERTAINMENT GRID
+   ========================================================= */
+
+.entertainment-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 24px;
+}
+
+.entertainment-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.entertainment-card:hover {
+    transform: translateY(-5px);
+    border-color: #BFCDE0;
+    box-shadow: var(--shadow-md);
+}
+
+
+/* =========================================================
+   06. CSS-GENERATED ENTERTAINMENT POSTERS
+   ========================================================= */
+
+.entertainment-poster {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    aspect-ratio: 3 / 4;
+    min-height: 280px;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 22px;
+    background: linear-gradient(145deg, #2459A6, #081C42);
+    color: var(--white);
+}
+
+.entertainment-poster-decoration {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        radial-gradient(
+            circle at 25% 20%,
+            rgba(255, 255, 255, 0.18),
+            transparent 48%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(0, 0, 0, 0.42),
+            transparent 60%
+        );
+}
+
+.entertainment-poster::before,
+.entertainment-poster::after {
+    content: "";
+    position: absolute;
+    top: 42%;
+    left: 50%;
+    z-index: -1;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.entertainment-poster::before {
+    width: 65%;
+    aspect-ratio: 1;
+}
+
+.entertainment-poster::after {
+    width: 92%;
+    aspect-ratio: 1;
+}
+
+.entertainment-poster-category {
+    align-self: flex-start;
+    padding: 6px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--radius-sm);
+    background: rgba(0, 0, 0, 0.15);
+    color: var(--white);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.entertainment-poster-icon {
+    position: absolute;
+    top: 42%;
+    left: 50%;
+    width: 72px;
+    height: 72px;
+    color: rgba(255, 255, 255, 0.88);
+    stroke-width: 1.3;
+    transform: translate(-50%, -50%);
+    transition: transform 400ms ease;
+}
+
+.entertainment-card:hover
+.entertainment-poster-icon {
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.entertainment-poster-title {
+    position: relative;
+    z-index: 1;
+    margin-top: auto;
+}
+
+.entertainment-poster-title > span {
+    display: block;
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.entertainment-poster-title > strong {
+    display: block;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(22px, 2vw, 30px);
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -0.6px;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   07. POSTER COLOUR THEMES
+   ========================================================= */
+
+[data-theme="ocean"] {
+    background: linear-gradient(
+        145deg, #3275A6, #102D65, #081C42
+    );
+}
+
+[data-theme="forest"] {
+    background: linear-gradient(
+        145deg, #477B60, #234B3B, #102F2C
+    );
+}
+
+[data-theme="sunset"] {
+    background: linear-gradient(
+        145deg, #B47746, #854638, #412435
+    );
+}
+
+[data-theme="midnight"] {
+    background: linear-gradient(
+        145deg, #655189, #392A60, #201735
+    );
+}
+
+[data-theme="gold"] {
+    background: linear-gradient(
+        145deg, #A57C3E, #70522E, #342A20
+    );
+}
+
+[data-theme="rose"] {
+    background: linear-gradient(
+        145deg, #A65C79, #703B61, #38223E
+    );
+}
+
+[data-theme="slate"] {
+    background: linear-gradient(
+        145deg, #637B91, #35495F, #182739
+    );
+}
+
+[data-theme="teal"] {
+    background: linear-gradient(
+        145deg, #368B91, #205B67, #12323D
+    );
+}
+
+
+/* =========================================================
+   08. ENTERTAINMENT CARD CONTENT
+   ========================================================= */
+
+.entertainment-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    padding: 22px;
+}
+
+.entertainment-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+}
+
+.entertainment-meta > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-muted);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.entertainment-meta > span + span::before {
+    content: "";
+    width: 4px;
+    height: 4px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: currentColor;
+    opacity: 0.6;
+}
+
+.entertainment-featured-content
+.entertainment-meta > span {
+    color: #C8D9F3;
+}
+
+.entertainment-card-content h3 {
+    margin: 12px 0;
+    font-family: var(--font-heading);
+    font-size: 20px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.entertainment-card-content > p {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.entertainment-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 18px;
+    border-top: 1px solid var(--border-light);
+}
+
+.entertainment-language {
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.entertainment-card-footer .btn {
+    min-height: 36px;
+    padding: 8px 12px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   09. LOAD MORE BUTTON
+   ========================================================= */
+
+#entertainment-load-more-wrapper {
+    margin-top: 40px;
+}
+
+#entertainment-load-more {
+    min-width: 240px;
+}
+
+
+/* =========================================================
+   10. FAMILY ENTERTAINMENT ACTIONS
+   ========================================================= */
+
+.entertainment-family-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 32px;
+}
+
+
+/* =========================================================
+   11. ENTERTAINMENT DETAILS DIALOG
+   ========================================================= */
+
+.entertainment-dialog {
+    position: fixed;
+    inset: 0;
+    width: min(880px, calc(100% - 40px));
+    max-width: 880px;
+    max-height: calc(100dvh - 48px);
+    padding: 0;
+    margin: auto;
+    overflow: auto;
+    border: 0;
+    border-radius: var(--radius-xl);
+    background: var(--white);
+    color: var(--text-primary);
+    box-shadow: 0 24px 80px rgba(8, 28, 66, 0.35);
+}
+
+.entertainment-dialog::backdrop {
+    background: rgba(8, 20, 42, 0.76);
+    backdrop-filter: blur(4px);
+}
+
+.entertainment-dialog[open] {
+    animation: entertainment-dialog-enter 200ms ease-out;
+}
+
+@keyframes entertainment-dialog-enter {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.entertainment-dialog-inner {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr)
+                           minmax(0, 1.15fr);
+}
+
+.entertainment-dialog-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 5;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--border-light);
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--text-primary);
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        color var(--transition-fast);
+}
+
+.entertainment-dialog-close:hover {
+    background: var(--royal-navy);
+    color: var(--white);
+}
+
+.entertainment-dialog-poster {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100%;
+    overflow: hidden;
+    isolation: isolate;
+    background: linear-gradient(145deg, #2459A6, #081C42);
+    color: var(--white);
+}
+
+.entertainment-dialog-poster::before,
+.entertainment-dialog-poster::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: -1;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.entertainment-dialog-poster::before {
+    width: 70%;
+    aspect-ratio: 1;
+}
+
+.entertainment-dialog-poster::after {
+    width: 100%;
+    aspect-ratio: 1;
+}
+
+.entertainment-dialog-poster > .icon {
+    width: 100px;
+    height: 100px;
+    color: rgba(255, 255, 255, 0.9);
+    stroke-width: 1.2;
+}
+
+.entertainment-dialog-poster > span {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    right: 24px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-align: center;
+}
+
+.entertainment-dialog-content {
+    min-width: 0;
+    padding: 48px 36px 36px;
+}
+
+.entertainment-dialog-content h2 {
+    margin: 6px 0 16px;
+    font-family: var(--font-heading);
+    font-size: 32px;
+    line-height: 1.25;
+    letter-spacing: -0.6px;
+    overflow-wrap: anywhere;
+}
+
+#entertainment-dialog-description {
+    margin: 22px 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.entertainment-dialog-specifications {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 24px 0;
+    margin: 0 0 24px;
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.entertainment-dialog-specifications dt {
+    margin-bottom: 6px;
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.entertainment-dialog-specifications dd {
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.entertainment-dialog-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 16px;
+    margin-bottom: 24px;
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+}
+
+.entertainment-dialog-notice > .icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--royal-blue);
+}
+
+.entertainment-dialog-notice p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   12. POSTER THEME SPECIFICITY
+   ========================================================= */
+
+.entertainment-poster[data-theme="ocean"],
+.entertainment-featured-visual[data-theme="ocean"],
+.entertainment-dialog-poster[data-theme="ocean"] {
+    background: linear-gradient(
+        145deg, #3275A6, #102D65, #081C42
+    );
+}
+
+.entertainment-poster[data-theme="forest"],
+.entertainment-featured-visual[data-theme="forest"],
+.entertainment-dialog-poster[data-theme="forest"] {
+    background: linear-gradient(
+        145deg, #477B60, #234B3B, #102F2C
+    );
+}
+
+.entertainment-poster[data-theme="sunset"],
+.entertainment-featured-visual[data-theme="sunset"],
+.entertainment-dialog-poster[data-theme="sunset"] {
+    background: linear-gradient(
+        145deg, #B47746, #854638, #412435
+    );
+}
+
+.entertainment-poster[data-theme="midnight"],
+.entertainment-featured-visual[data-theme="midnight"],
+.entertainment-dialog-poster[data-theme="midnight"] {
+    background: linear-gradient(
+        145deg, #655189, #392A60, #201735
+    );
+}
+
+.entertainment-poster[data-theme="gold"],
+.entertainment-featured-visual[data-theme="gold"],
+.entertainment-dialog-poster[data-theme="gold"] {
+    background: linear-gradient(
+        145deg, #A57C3E, #70522E, #342A20
+    );
+}
+
+.entertainment-poster[data-theme="rose"],
+.entertainment-featured-visual[data-theme="rose"],
+.entertainment-dialog-poster[data-theme="rose"] {
+    background: linear-gradient(
+        145deg, #A65C79, #703B61, #38223E
+    );
+}
+
+.entertainment-poster[data-theme="slate"],
+.entertainment-featured-visual[data-theme="slate"],
+.entertainment-dialog-poster[data-theme="slate"] {
+    background: linear-gradient(
+        145deg, #637B91, #35495F, #182739
+    );
+}
+
+.entertainment-poster[data-theme="teal"],
+.entertainment-featured-visual[data-theme="teal"],
+.entertainment-dialog-poster[data-theme="teal"] {
+    background: linear-gradient(
+        145deg, #368B91, #205B67, #12323D
+    );
+}
+
+
+/* =========================================================
+   13. SMALL DESKTOP
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .entertainment-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .entertainment-featured-content {
+        padding: 40px;
+    }
+
+    .entertainment-card-content {
+        padding: 20px;
+    }
+
+    .entertainment-poster-title > strong {
+        font-size: 27px;
+    }
+
+}
+
+
+/* =========================================================
+   14. TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    .entertainment-featured,
+    .entertainment-featured-visual {
+        min-height: 390px;
+    }
+
+    .entertainment-featured-content {
+        padding: 32px;
+    }
+
+    .entertainment-featured-content h3 {
+        font-size: 36px;
+    }
+
+    .entertainment-featured-content > p {
+        font-size: 15px;
+    }
+
+    .entertainment-featured-visual > .icon {
+        width: 100px;
+        height: 100px;
+    }
+
+    .entertainment-grid {
+        gap: 18px;
+    }
+
+    .entertainment-search-controls {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .entertainment-search-controls
+    .form-group:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .entertainment-search-controls .form-group {
+        margin-bottom: 0;
+    }
+
+    #entertainment-filters {
+        margin-top: 22px;
+    }
+
+    .entertainment-poster {
+        min-height: 260px;
+        padding: 18px;
+    }
+
+    .entertainment-poster-title > strong {
+        font-size: 24px;
+    }
+
+    .entertainment-card-content h3 {
+        font-size: 18px;
+    }
+
+    .entertainment-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .entertainment-card-footer .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   15. MOBILE RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .entertainment-featured {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0;
+    }
+
+    .entertainment-featured-visual {
+        min-height: 280px;
+    }
+
+    .entertainment-featured-visual::before {
+        width: 220px;
+        height: 220px;
+    }
+
+    .entertainment-featured-visual::after {
+        width: 300px;
+        height: 300px;
+    }
+
+    .entertainment-featured-visual > .icon {
+        width: 82px;
+        height: 82px;
+    }
+
+    .entertainment-featured-brand {
+        bottom: 18px;
+        left: 22px;
+        font-size: 9px;
+    }
+
+    .entertainment-featured-content {
+        padding: 28px;
+    }
+
+    .entertainment-featured-label {
+        margin-bottom: 18px;
+    }
+
+    .entertainment-featured-content h3 {
+        font-size: 32px;
+    }
+
+    .entertainment-featured-content > p {
+        font-size: 14px;
+    }
+
+    .entertainment-featured-controls {
+        margin-top: 24px;
+    }
+
+    .entertainment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .entertainment-poster {
+        min-height: 220px;
+        padding: 16px;
+    }
+
+    .entertainment-poster-icon {
+        width: 54px;
+        height: 54px;
+    }
+
+    .entertainment-poster-title > strong {
+        font-size: 22px;
+    }
+
+    .entertainment-poster-title > span {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .entertainment-poster-category {
+        font-size: 9px;
+    }
+
+    .entertainment-card-content {
+        padding: 16px;
+    }
+
+    .entertainment-card-content h3 {
+        font-size: 17px;
+    }
+
+    .entertainment-card-content > p {
+        font-size: 12px;
+        margin-bottom: 18px;
+    }
+
+    .entertainment-meta {
+        gap: 6px 8px;
+    }
+
+    .entertainment-meta > span {
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .entertainment-card-footer {
+        padding-top: 14px;
+    }
+
+    .entertainment-dialog {
+        width: calc(100% - 28px);
+        max-height: calc(100dvh - 28px);
+    }
+
+    .entertainment-dialog-inner {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .entertainment-dialog-poster {
+        min-height: 200px;
+    }
+
+    .entertainment-dialog-poster > .icon {
+        width: 70px;
+        height: 70px;
+    }
+
+    .entertainment-dialog-poster::before {
+        width: 180px;
+    }
+
+    .entertainment-dialog-poster::after {
+        width: 250px;
+    }
+
+    .entertainment-dialog-poster > span {
+        bottom: 16px;
+        font-size: 9px;
+    }
+
+    .entertainment-dialog-content {
+        padding: 26px;
+    }
+
+    .entertainment-dialog-content h2 {
+        font-size: 28px;
+    }
+
+    .entertainment-dialog-close {
+        top: 12px;
+        right: 12px;
+    }
+
+    .entertainment-family-actions {
+        gap: 12px;
+    }
+
+}
+
+
+/* =========================================================
+   16. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .entertainment-search-controls {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .entertainment-grid {
+        gap: 12px;
+    }
+
+    .entertainment-poster {
+        min-height: 190px;
+        padding: 12px;
+    }
+
+    .entertainment-poster-category {
+        padding: 4px 6px;
+        font-size: 8px;
+        letter-spacing: 0.5px;
+    }
+
+    .entertainment-poster-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .entertainment-poster-title > strong {
+        font-size: 19px;
+    }
+
+    .entertainment-card-content {
+        padding: 14px;
+    }
+
+    .entertainment-card-content h3 {
+        font-size: 16px;
+    }
+
+    .entertainment-card-content > p {
+        -webkit-line-clamp: 3;
+    }
+
+    .entertainment-featured-content {
+        padding: 24px;
+    }
+
+    .entertainment-featured-content h3 {
+        font-size: 28px;
+    }
+
+    .entertainment-featured-actions .btn {
+        width: 100%;
+    }
+
+    .entertainment-family-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .entertainment-family-actions .btn {
+        width: 100%;
+    }
+
+    .entertainment-catalogue-notice {
+        padding: 16px;
+    }
+
+    .entertainment-dialog-content {
+        padding: 22px;
+    }
+
+    .entertainment-dialog-content h2 {
+        font-size: 25px;
+    }
+
+    #entertainment-load-more {
+        width: 100%;
+        min-width: 0;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .entertainment-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .entertainment-poster {
+        min-height: 0;
+        aspect-ratio: 4 / 5;
+        padding: 22px;
+    }
+
+    .entertainment-poster-title > strong {
+        font-size: 28px;
+    }
+
+    .entertainment-poster-icon {
+        width: 68px;
+        height: 68px;
+    }
+
+    .entertainment-card-content {
+        padding: 22px;
+    }
+
+}
+
+
+/* =========================================================
+   17. ACCESSIBILITY
+   ========================================================= */
+
+.entertainment-control:focus-visible {
+    outline: 3px solid #B7CFF2;
+    outline-offset: 4px;
+}
+
+.entertainment-dialog-close:focus-visible,
+.entertainment-card button:focus-visible,
+.entertainment-dialog button:focus-visible {
+    outline: 3px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .entertainment-card,
+    .entertainment-poster-icon,
+    .entertainment-control,
+    .entertainment-dialog-close {
+        transition: none;
+    }
+
+    .entertainment-card:hover {
+        transform: none;
+    }
+
+    .entertainment-card:hover
+    .entertainment-poster-icon {
+        transform: translate(-50%, -50%);
+    }
+
+    .entertainment-dialog[open] {
+        animation: none;
+    }
+
+}
+
+
+/* =========================================================
+   18. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    .entertainment-featured-controls,
+    .entertainment-featured-actions,
+    .entertainment-card-footer button,
+    .entertainment-family-actions,
+    #entertainment-load-more-wrapper,
+    #entertainment-reset,
+    .entertainment-dialog {
+        display: none !important;
+    }
+
+    .entertainment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .entertainment-card {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+    .entertainment-poster {
+        display: none;
+    }
+
+    .entertainment-card-content > p {
+        display: block;
+        overflow: visible;
+    }
+
+    .entertainment-featured {
+        display: block;
+        min-height: 0;
+        border: 1px solid #DDE4ED;
+        background: #FFFFFF !important;
+        box-shadow: none;
+    }
+
+    .entertainment-featured-visual {
+        display: none;
+    }
+
+    .entertainment-featured-content {
+        padding: 24px;
+    }
+
+    .entertainment-featured-content h3,
+    .entertainment-featured-content p,
+    .entertainment-featured-label,
+    .entertainment-featured-content
+    .entertainment-meta > span {
+        color: #17243A !important;
+    }
+
+}
+
+
+/* =========================================================
+   END OF ENTERTAINMENT STYLESHEET
+   ========================================================= */

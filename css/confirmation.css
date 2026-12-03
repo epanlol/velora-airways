@@ -1,0 +1,1603 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Booking Confirmation Page
+   ================================================== */
+
+
+/* 01. LOADING AND ERROR STATES
+   ============================================== */
+
+.confirmation-state-section {
+    padding: 64px 0;
+    background: var(--background-light);
+}
+
+.confirmation-state-section .results-state {
+    min-height: 360px;
+}
+
+.confirmation-error-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+
+/* 02. CONFIRMATION HERO
+   ============================================== */
+
+.confirmation-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 64px 0 80px;
+    background: linear-gradient(
+        120deg,
+        var(--navy-dark),
+        var(--royal-navy) 60%,
+        var(--royal-blue)
+    );
+    color: var(--white);
+}
+
+.confirmation-hero::before {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    right: -220px;
+    top: -280px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.confirmation-hero::after {
+    content: "";
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    right: -180px;
+    top: -220px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.confirmation-hero-inner {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    gap: 64px;
+    align-items: center;
+}
+
+.confirmation-hero-content {
+    min-width: 0;
+}
+
+.confirmation-success-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    margin-bottom: 28px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    animation: confirmation-success-enter 500ms ease both;
+}
+
+.confirmation-success-icon .icon {
+    width: 44px;
+    height: 44px;
+    color: var(--white);
+}
+
+.confirmation-hero-eyebrow {
+    display: block;
+    color: var(--platinum);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    margin-bottom: 16px;
+}
+
+.confirmation-hero h1 {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.confirmation-hero-content > p {
+    max-width: 620px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+.confirmation-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: var(--radius-full);
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+
+@keyframes confirmation-success-enter {
+
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+/* 03. BOOKING REFERENCE CARD
+   ============================================== */
+
+.confirmation-reference-card {
+    padding: 32px;
+    background: var(--white);
+    color: var(--text-primary);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+    min-width: 0;
+}
+
+.confirmation-reference-card > .eyebrow {
+    display: block;
+    color: var(--royal-blue);
+    font-size: 0.6875rem;
+    margin-bottom: 20px;
+}
+
+.confirmation-reference-number {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    color: var(--royal-navy);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3;
+    margin-bottom: 16px;
+    overflow-wrap: anywhere;
+    user-select: all;
+}
+
+.confirmation-reference-card > p {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.confirmation-reference-card > .btn {
+    width: 100%;
+    font-size: 0.875rem;
+}
+
+.confirmation-copy-status {
+    display: block;
+    min-height: 20px;
+    margin-top: 10px;
+    color: var(--success);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.confirmation-reference-date {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 20px;
+    margin-top: 12px;
+    border-top: 1px solid var(--border-light);
+}
+
+.confirmation-reference-date > span {
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+.confirmation-reference-date > strong {
+    color: var(--text-primary);
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+
+/* 04. QUICK ACTIONS
+   ============================================== */
+
+.confirmation-quick-actions-section {
+    position: relative;
+    z-index: 2;
+    margin-top: -28px;
+}
+
+.confirmation-quick-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.confirmation-action-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    padding: 24px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    text-decoration: none;
+    text-align: left;
+    font-family: var(--font-body);
+    color: var(--text-primary);
+    cursor: pointer;
+    transition:
+        transform var(--transition-normal),
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.confirmation-action-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--royal-blue);
+    box-shadow: var(--shadow-lg);
+}
+
+.confirmation-action-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    border-radius: var(--radius-md);
+    flex-shrink: 0;
+}
+
+.confirmation-action-card > div:nth-child(2) {
+    flex: 1;
+    min-width: 0;
+}
+
+.confirmation-action-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--royal-navy);
+    margin-bottom: 6px;
+}
+
+.confirmation-action-card p {
+    color: var(--text-secondary);
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.confirmation-action-arrow {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    color: var(--royal-blue);
+    transition: transform var(--transition-fast);
+}
+
+.confirmation-action-card:hover .confirmation-action-arrow {
+    transform: translateX(3px);
+}
+
+
+/* 05. MAIN CONFIRMATION LAYOUT
+   ============================================== */
+
+.confirmation-main-section {
+    padding: 56px 0 80px;
+    background: var(--background-light);
+}
+
+.confirmation-page-heading {
+    margin-bottom: 28px;
+}
+
+.confirmation-page-heading .eyebrow {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.confirmation-page-heading h2 {
+    color: var(--royal-navy);
+    margin-bottom: 12px;
+}
+
+.confirmation-page-heading p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.confirmation-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    gap: 32px;
+    align-items: start;
+    margin-top: 32px;
+}
+
+.confirmation-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+.confirmation-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    position: sticky;
+    top: 150px;
+    min-width: 0;
+}
+
+
+/* 06. ACADEMIC SIMULATION NOTICE
+   ============================================== */
+
+.confirmation-demo-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px 24px;
+    background: var(--ice-blue);
+    border: 1px solid var(--platinum);
+    border-left: 4px solid var(--royal-blue);
+    border-radius: var(--radius-md);
+}
+
+.confirmation-demo-notice > .icon {
+    color: var(--royal-blue);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.confirmation-demo-notice strong {
+    display: block;
+    font-size: 0.9375rem;
+    color: var(--royal-navy);
+    margin-bottom: 8px;
+}
+
+.confirmation-demo-notice p {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* 07. CONFIRMED FLIGHT STATUS
+   ============================================== */
+
+.confirmation-flight-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    border: 1px solid rgba(22, 121, 74, 0.2);
+    border-radius: var(--radius-full);
+    background: #EAF6EF;
+    color: var(--success);
+    font-size: 0.75rem;
+    font-weight: 700;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.confirmation-page .summary-card-header {
+    align-items: flex-start;
+}
+
+.confirmation-page .summary-journey-footer {
+    align-items: center;
+}
+
+
+/* 08. PASSENGER CARDS
+   ============================================== */
+
+.confirmation-passenger-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.confirmation-passenger-card {
+    padding: 24px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.confirmation-passenger-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.confirmation-passenger-name {
+    flex: 1;
+    min-width: 0;
+}
+
+.confirmation-passenger-name .eyebrow {
+    display: block;
+    font-size: 0.6875rem;
+    margin-bottom: 6px;
+}
+
+.confirmation-passenger-name h4 {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--royal-navy);
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.confirmation-passenger-name p {
+    color: var(--text-secondary);
+    font-size: 0.8125rem;
+    margin: 0;
+}
+
+
+/* 09. DEMONSTRATION TICKETS
+   ============================================== */
+
+.confirmation-demo-ticket {
+    position: relative;
+    overflow: hidden;
+    margin-top: 24px;
+    border: 1px solid var(--platinum);
+    border-radius: var(--radius-md);
+    background: var(--white);
+}
+
+.confirmation-ticket-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px;
+    background: var(--ice-blue);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.confirmation-ticket-logo {
+    display: block;
+    width: 160px;
+    max-width: 50%;
+    height: auto;
+    object-fit: contain;
+}
+
+.confirmation-ticket-label {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    background: var(--white);
+    border: 1px solid var(--platinum);
+    border-radius: var(--radius-sm);
+    color: var(--royal-navy);
+    font-size: 0.625rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+
+.confirmation-ticket-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    padding: 24px 20px;
+}
+
+.confirmation-ticket-details > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.confirmation-ticket-details span {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.confirmation-ticket-details strong {
+    font-family: var(--font-heading);
+    font-size: 0.9375rem;
+    font-weight: 800;
+    color: var(--royal-navy);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.confirmation-ticket-details
+[data-field="ticket-number"] {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.025em;
+}
+
+.confirmation-ticket-disclaimer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 20px;
+    border-top: 1px dashed var(--platinum);
+    background: var(--background-light);
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.confirmation-ticket-disclaimer .icon {
+    color: var(--royal-blue);
+    flex-shrink: 0;
+}
+
+
+/* 10. PREPARING FOR THE JOURNEY
+   ============================================== */
+
+.confirmation-step-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.confirmation-travel-step {
+    position: relative;
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 20px;
+    padding-bottom: 32px;
+}
+
+.confirmation-travel-step:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 40px;
+    bottom: 0;
+    left: 19px;
+    width: 2px;
+    background: var(--border-light);
+}
+
+.confirmation-travel-step:last-child {
+    padding-bottom: 0;
+}
+
+.confirmation-step-number {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--ice-blue);
+    border: 1px solid var(--platinum);
+    color: var(--royal-blue);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.confirmation-step-content {
+    min-width: 0;
+    padding-top: 4px;
+}
+
+.confirmation-step-content h4 {
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--royal-navy);
+    margin-bottom: 8px;
+}
+
+.confirmation-step-content p {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.confirmation-step-content .text-link {
+    display: inline-block;
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.confirmation-checkin-time {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px 14px;
+    margin: 12px 0;
+    border-radius: var(--radius-sm);
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.confirmation-checkin-time .icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+
+/* 11. BOOKING OVERVIEW SIDEBAR
+   ============================================== */
+
+.confirmation-sidebar .passenger-summary-card {
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.confirmation-sidebar-reference {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.confirmation-sidebar-reference > span:first-child {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.confirmation-sidebar-reference > strong {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    color: var(--royal-navy);
+    font-variant-numeric: tabular-nums;
+    user-select: all;
+}
+
+.confirmation-sidebar .passenger-price-breakdown {
+    padding: 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.confirmation-sidebar .passenger-price-breakdown h4 {
+    font-family: var(--font-heading);
+    font-size: 0.9375rem;
+    font-weight: 800;
+    color: var(--royal-navy);
+    margin-bottom: 16px;
+}
+
+.confirmation-sidebar .passenger-price-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 12px 0;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+}
+
+.confirmation-sidebar .passenger-price-row > span {
+    color: var(--text-secondary);
+    flex: 1;
+    min-width: 0;
+}
+
+.confirmation-sidebar .passenger-price-row > strong {
+    color: var(--text-primary);
+    font-weight: 700;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+}
+
+.confirmation-sidebar .passenger-summary-total {
+    padding: 24px;
+    background: var(--ice-blue);
+}
+
+.confirmation-sidebar .passenger-summary-total > span {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 0.8125rem;
+    margin-bottom: 8px;
+}
+
+.confirmation-sidebar .passenger-summary-total > strong {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 1.875rem;
+    font-weight: 800;
+    color: var(--royal-navy);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.confirmation-sidebar .passenger-summary-total > small {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+
+/* 12. SIMULATED PAYMENT STATUS
+   ============================================== */
+
+.confirmation-payment-status {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 24px;
+    border-top: 1px solid var(--border-light);
+    background: var(--white);
+}
+
+.confirmation-payment-status > .icon {
+    color: var(--success);
+    flex-shrink: 0;
+}
+
+.confirmation-payment-status > div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.confirmation-payment-status strong {
+    color: var(--success);
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.confirmation-payment-status span {
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+
+
+/* 13. VELORA HORIZON PROMOTION
+   ============================================== */
+
+.confirmation-horizon-card {
+    position: relative;
+    overflow: hidden;
+    padding: 28px;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(
+        145deg,
+        var(--royal-navy),
+        var(--royal-blue)
+    );
+    color: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.confirmation-horizon-card::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    top: -100px;
+    right: -100px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.confirmation-horizon-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--white);
+}
+
+.confirmation-horizon-card .eyebrow {
+    display: block;
+    color: var(--platinum);
+    font-size: 0.6875rem;
+    margin-bottom: 12px;
+}
+
+.confirmation-horizon-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1.35;
+    margin-bottom: 12px;
+}
+
+.confirmation-horizon-card p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.875rem;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.confirmation-horizon-card .btn {
+    width: 100%;
+    font-size: 0.8125rem;
+    justify-content: space-between;
+}
+
+
+/* 14. EXPLORE DESTINATIONS BANNER
+   ============================================== */
+
+.confirmation-explore-section {
+    padding: 0 0 80px;
+    background: var(--background-light);
+}
+
+.confirmation-explore-banner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 320px;
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.96) 0%,
+            rgba(8, 28, 66, 0.85) 40%,
+            rgba(8, 28, 66, 0.2) 100%
+        ),
+        url("../assets/images/hero/hero-02.webp")
+        center 45% / cover no-repeat;
+    color: var(--white);
+}
+
+.confirmation-explore-content {
+    position: relative;
+    z-index: 1;
+    max-width: 650px;
+    padding: 48px;
+}
+
+.confirmation-explore-content .eyebrow {
+    display: block;
+    color: var(--platinum);
+    margin-bottom: 16px;
+}
+
+.confirmation-explore-content h2 {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.confirmation-explore-content p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.confirmation-explore-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.confirmation-home-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--white);
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.confirmation-home-link:hover {
+    color: var(--platinum);
+}
+
+.confirmation-home-link .icon {
+    width: 18px;
+    height: 18px;
+}
+
+
+/* 15. LARGE TABLET RESPONSIVENESS
+   ============================================== */
+
+@media (max-width: 1200px) {
+
+    .confirmation-hero-inner {
+        grid-template-columns: minmax(0, 1fr) 320px;
+        gap: 40px;
+    }
+
+    .confirmation-layout {
+        grid-template-columns: minmax(0, 1fr) 320px;
+        gap: 24px;
+    }
+
+    .confirmation-reference-card {
+        padding: 28px;
+    }
+
+    .confirmation-action-card {
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .confirmation-action-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .confirmation-action-icon .icon {
+        width: 26px;
+        height: 26px;
+    }
+
+    .confirmation-sidebar .passenger-price-breakdown,
+    .confirmation-sidebar .passenger-summary-total,
+    .confirmation-payment-status {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+}
+
+
+/* 16. TABLET RESPONSIVENESS
+   ============================================== */
+
+@media (max-width: 1024px) {
+
+    .confirmation-hero {
+        padding: 48px 0 64px;
+    }
+
+    .confirmation-hero-inner {
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 32px;
+    }
+
+    .confirmation-layout {
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 20px;
+    }
+
+    .confirmation-sidebar {
+        top: 100px;
+    }
+
+    .confirmation-quick-actions {
+        gap: 12px;
+    }
+
+    .confirmation-action-card {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .confirmation-action-card h3 {
+        font-size: 0.875rem;
+    }
+
+    .confirmation-action-card p {
+        font-size: 0.75rem;
+    }
+
+    .confirmation-action-arrow {
+        width: 16px;
+        height: 16px;
+    }
+
+    .confirmation-main-section {
+        padding: 48px 0 64px;
+    }
+
+}
+
+
+/* 17. SINGLE COLUMN LAYOUT
+   ============================================== */
+
+@media (max-width: 900px) {
+
+    .confirmation-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .confirmation-sidebar {
+        position: static;
+    }
+
+    .confirmation-content {
+        gap: 20px;
+    }
+
+    .confirmation-horizon-card {
+        padding: 32px;
+    }
+
+    .confirmation-horizon-card .btn {
+        width: auto;
+        gap: 24px;
+    }
+
+}
+
+
+/* 18. MOBILE RESPONSIVENESS
+   ============================================== */
+
+@media (max-width: 767px) {
+
+    .confirmation-hero {
+        padding: 40px 0 56px;
+    }
+
+    .confirmation-hero-inner {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .confirmation-hero-content {
+        text-align: center;
+    }
+
+    .confirmation-success-icon {
+        width: 64px;
+        height: 64px;
+        margin: 0 auto 24px;
+    }
+
+    .confirmation-success-icon .icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .confirmation-hero h1 {
+        font-size: 2.25rem;
+    }
+
+    .confirmation-hero-content > p {
+        font-size: 0.9375rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .confirmation-reference-card {
+        width: 100%;
+        max-width: 440px;
+        margin: 0 auto;
+        padding: 24px;
+    }
+
+    .confirmation-reference-number {
+        font-size: 2.25rem;
+    }
+
+    .confirmation-quick-actions {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .confirmation-action-card {
+        padding: 18px;
+        gap: 16px;
+    }
+
+    .confirmation-action-card h3 {
+        font-size: 0.9375rem;
+    }
+
+    .confirmation-action-card p {
+        font-size: 0.8125rem;
+    }
+
+    .confirmation-action-arrow {
+        width: 20px;
+        height: 20px;
+    }
+
+    .confirmation-main-section {
+        padding: 36px 0 48px;
+    }
+
+    .confirmation-page-heading h2 {
+        font-size: 1.75rem;
+        line-height: 1.3;
+    }
+
+    .confirmation-page-heading p {
+        font-size: 0.875rem;
+    }
+
+    .confirmation-demo-notice {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .confirmation-demo-notice p {
+        font-size: 0.8125rem;
+    }
+
+    .confirmation-layout {
+        margin-top: 24px;
+    }
+
+    .confirmation-passenger-card {
+        padding: 18px;
+    }
+
+    .confirmation-explore-section {
+        padding-bottom: 48px;
+    }
+
+    .confirmation-explore-banner {
+        min-height: 340px;
+    }
+
+    .confirmation-explore-content {
+        padding: 32px;
+    }
+
+}
+
+
+/* 19. SMALL MOBILE DEVICES
+   ============================================== */
+
+@media (max-width: 540px) {
+
+    .confirmation-hero h1 {
+        font-size: 2rem;
+    }
+
+    .confirmation-hero-eyebrow {
+        font-size: 0.6875rem;
+    }
+
+    .confirmation-status-badge {
+        font-size: 0.75rem;
+    }
+
+    .confirmation-reference-card {
+        padding: 24px 20px;
+    }
+
+    .confirmation-reference-number {
+        font-size: 2rem;
+        letter-spacing: 0.1em;
+    }
+
+    .confirmation-page .summary-card-header
+    > .confirmation-flight-badge {
+        margin-left: 36px;
+    }
+
+    .confirmation-passenger-card {
+        padding: 16px;
+    }
+
+    .confirmation-passenger-header {
+        gap: 12px;
+    }
+
+    .confirmation-passenger-name h4 {
+        font-size: 1rem;
+    }
+
+    .confirmation-ticket-header {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .confirmation-ticket-logo {
+        width: 120px;
+    }
+
+    .confirmation-ticket-label {
+        font-size: 0.5625rem;
+        padding: 5px 8px;
+        letter-spacing: 0.03em;
+    }
+
+    .confirmation-ticket-details {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 20px 16px;
+        gap: 16px;
+    }
+
+    .confirmation-ticket-details > div {
+        gap: 5px;
+    }
+
+    .confirmation-ticket-details strong {
+        font-size: 0.875rem;
+    }
+
+    .confirmation-ticket-disclaimer {
+        padding: 12px;
+        font-size: 0.6875rem;
+    }
+
+    .confirmation-travel-step {
+        grid-template-columns: 32px minmax(0, 1fr);
+        gap: 14px;
+        padding-bottom: 24px;
+    }
+
+    .confirmation-step-number {
+        width: 32px;
+        height: 32px;
+        font-size: 0.875rem;
+    }
+
+    .confirmation-travel-step:not(:last-child)::before {
+        left: 15px;
+        top: 32px;
+    }
+
+    .confirmation-step-content h4 {
+        font-size: 0.9375rem;
+    }
+
+    .confirmation-step-content p,
+    .confirmation-step-content .text-link {
+        font-size: 0.8125rem;
+    }
+
+    .confirmation-sidebar .passenger-summary-total
+    > strong {
+        font-size: 1.625rem;
+    }
+
+    .confirmation-horizon-card {
+        padding: 24px;
+    }
+
+    .confirmation-horizon-card .btn {
+        width: 100%;
+    }
+
+    .confirmation-explore-banner {
+        min-height: 360px;
+        background:
+            linear-gradient(
+                90deg,
+                rgba(8, 28, 66, 0.92),
+                rgba(8, 28, 66, 0.65)
+            ),
+            url("../assets/images/hero/hero-02.webp")
+            center / cover no-repeat;
+    }
+
+    .confirmation-explore-content {
+        padding: 24px;
+    }
+
+    .confirmation-explore-content h2 {
+        font-size: 2rem;
+    }
+
+    .confirmation-explore-content p {
+        font-size: 0.875rem;
+    }
+
+    .confirmation-explore-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .confirmation-explore-actions > .btn {
+        width: 100%;
+    }
+
+    .confirmation-error-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+}
+
+
+/* 20. EXTRA SMALL DEVICES
+   ============================================== */
+
+@media (max-width: 380px) {
+
+    .confirmation-hero h1 {
+        font-size: 1.75rem;
+    }
+
+    .confirmation-reference-number {
+        font-size: 1.75rem;
+    }
+
+    .confirmation-action-card {
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .confirmation-action-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .confirmation-action-card p {
+        font-size: 0.75rem;
+    }
+
+    .confirmation-ticket-header {
+        flex-wrap: wrap;
+    }
+
+    .confirmation-ticket-logo {
+        max-width: 100%;
+    }
+
+    .confirmation-explore-content {
+        padding: 20px;
+    }
+
+}
+
+
+/* 21. REDUCED MOTION
+   ============================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .confirmation-success-icon {
+        animation: none;
+    }
+
+    .confirmation-action-card,
+    .confirmation-action-arrow {
+        transition: none;
+    }
+
+    .confirmation-action-card:hover,
+    .confirmation-action-card:hover
+    .confirmation-action-arrow {
+        transform: none;
+    }
+
+}
+
+
+/* 22. PRINT CONFIRMATION
+   ============================================== */
+
+@media print {
+
+    @page {
+        margin: 15mm;
+    }
+
+    .confirmation-page {
+        background: #ffffff;
+        color: #000000;
+    }
+
+    .confirmation-page #site-header,
+    .confirmation-page #site-footer,
+    .confirmation-page .booking-progress-section,
+    .confirmation-page .confirmation-quick-actions-section,
+    .confirmation-page .confirmation-explore-section,
+    .confirmation-page .confirmation-horizon-card,
+    .confirmation-page .passenger-support-card,
+    .confirmation-page .confirmation-next-steps,
+    .confirmation-page .confirmation-success-icon,
+    .confirmation-page #copy-reference,
+    .confirmation-page #copy-reference-status {
+        display: none !important;
+    }
+
+    .confirmation-page .container {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+    }
+
+    .confirmation-hero {
+        padding: 0 0 24px;
+        background: #ffffff !important;
+        color: #000000;
+        border-bottom: 2px solid #102D65;
+    }
+
+    .confirmation-hero::before,
+    .confirmation-hero::after {
+        display: none;
+    }
+
+    .confirmation-hero-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 200px;
+        gap: 20px;
+    }
+
+    .confirmation-hero-content {
+        text-align: left;
+    }
+
+    .confirmation-hero h1 {
+        color: #102D65;
+        font-size: 24pt;
+    }
+
+    .confirmation-hero-eyebrow,
+    .confirmation-hero-content > p {
+        color: #333333;
+    }
+
+    .confirmation-status-badge {
+        color: #16794A;
+        background: none;
+        border-color: #cccccc;
+    }
+
+    .confirmation-reference-card {
+        padding: 16px;
+        border: 1px solid #cccccc;
+        box-shadow: none;
+    }
+
+    .confirmation-reference-number {
+        font-size: 22pt;
+    }
+
+    .confirmation-reference-card > p {
+        font-size: 9pt;
+    }
+
+    .confirmation-main-section {
+        padding: 24px 0;
+        background: #ffffff;
+    }
+
+    .confirmation-page-heading {
+        margin-bottom: 16px;
+    }
+
+    .confirmation-page-heading h2 {
+        font-size: 18pt;
+    }
+
+    .confirmation-demo-notice {
+        border: 1px solid #102D65;
+        background: #ffffff;
+        break-inside: avoid;
+    }
+
+    .confirmation-layout {
+        display: block;
+        margin-top: 20px;
+    }
+
+    .confirmation-content {
+        display: block;
+    }
+
+    .confirmation-sidebar {
+        position: static;
+        display: block;
+        margin-top: 20px;
+    }
+
+    .confirmation-page .summary-card,
+    .confirmation-sidebar .passenger-summary-card {
+        box-shadow: none;
+        margin-bottom: 16px;
+        border-color: #cccccc;
+    }
+
+    .confirmation-page .summary-card-header {
+        break-after: avoid;
+    }
+
+    .confirmation-page .summary-segment,
+    .confirmation-page .summary-journey-overview,
+    .confirmation-page .summary-seat-item,
+    .confirmation-page .summary-extra-item,
+    .confirmation-page .summary-contact-grid,
+    .confirmation-passenger-header,
+    .confirmation-demo-ticket,
+    .confirmation-ticket-details,
+    .confirmation-payment-status {
+        break-inside: avoid;
+    }
+
+    .confirmation-passenger-card {
+        margin-bottom: 16px;
+    }
+
+    .confirmation-ticket-disclaimer {
+        color: #000000;
+        font-weight: 700;
+        border-top: 1px dashed #777777;
+    }
+
+    .confirmation-sidebar .passenger-summary-card {
+        break-inside: avoid;
+    }
+
+    .confirmation-page a {
+        text-decoration: none;
+        color: #102D65;
+    }
+
+}
+
+
+/* ==================================================
+   END OF BOOKING CONFIRMATION STYLES
+   ================================================== */

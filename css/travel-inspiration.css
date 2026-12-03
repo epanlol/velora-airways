@@ -1,0 +1,2034 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Travel Inspiration
+   ================================================== */
+
+
+/* 01. HERO BANNER
+   ================================================== */
+
+.inspiration-hero {
+    position: relative;
+    display: flex;
+    min-height: 600px;
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--navy-dark);
+    color: var(--white);
+}
+
+.inspiration-hero-image,
+.inspiration-hero-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.inspiration-hero-image {
+    object-fit: cover;
+    object-position: center;
+    z-index: -3;
+}
+
+.inspiration-hero-overlay {
+    z-index: -2;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.94),
+            rgba(8, 28, 66, 0.65) 48%,
+            rgba(8, 28, 66, 0.12)
+        ),
+        linear-gradient(
+            0deg,
+            rgba(8, 28, 66, 0.45),
+            transparent 45%
+        );
+}
+
+.inspiration-hero-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.inspiration-breadcrumb {
+    position: absolute;
+    top: 24px;
+    left: var(--container-padding);
+    right: var(--container-padding);
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.inspiration-breadcrumb a,
+.inspiration-breadcrumb span {
+    color: inherit;
+}
+
+.inspiration-breadcrumb a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+.inspiration-breadcrumb [aria-current="page"] {
+    color: var(--white);
+    font-weight: 600;
+}
+
+.inspiration-hero-copy {
+    max-width: 780px;
+}
+
+.inspiration-hero-label {
+    display: inline-flex;
+    padding: 10px 16px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: var(--radius-full);
+    background: rgba(255, 255, 255, 0.10);
+    color: var(--white);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.inspiration-hero h1 {
+    margin: 0 0 24px;
+    color: var(--white);
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -2.5px;
+}
+
+.inspiration-hero-copy > p {
+    max-width: 620px;
+    margin-bottom: 32px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.125rem;
+    line-height: 1.85;
+}
+
+.inspiration-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.inspiration-hero-secondary,
+.inspiration-cta-secondary {
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    background: transparent;
+    color: var(--white);
+}
+
+.inspiration-hero-secondary:hover,
+.inspiration-cta-secondary:hover {
+    border-color: var(--white);
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--white);
+}
+
+.inspiration-hero-location {
+    position: absolute;
+    right: var(--container-padding);
+    bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--white);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+
+/* 02. INTRODUCTION
+   ================================================== */
+
+.inspiration-intro {
+    padding-top: 72px;
+    padding-bottom: 72px;
+}
+
+.inspiration-intro .section-heading {
+    margin-bottom: 0;
+}
+
+.inspiration-intro .section-heading h2 {
+    max-width: 760px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.inspiration-intro .section-heading p {
+    max-width: 780px;
+    margin-right: auto;
+    margin-left: auto;
+    line-height: 1.9;
+}
+
+#find-inspiration {
+    scroll-margin-top: 150px;
+}
+
+
+/* 03. TRAVEL CATEGORY GRID
+   ================================================== */
+
+.inspiration-category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.inspiration-category {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 240px;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 0;
+    border: 3px solid transparent;
+    border-radius: var(--radius-lg);
+    background: var(--royal-navy);
+    color: var(--white);
+    font-family: var(--font-body);
+    text-align: left;
+    cursor: pointer;
+    transition:
+        transform var(--transition-normal),
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.inspiration-category:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.inspiration-category.is-active {
+    border-color: var(--royal-blue);
+    box-shadow:
+        0 0 0 3px var(--white),
+        0 0 0 5px var(--royal-blue);
+}
+
+.inspiration-category.is-active::after {
+    content: "\2713";
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--royal-blue);
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.inspiration-category-image {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    z-index: -3;
+}
+
+.inspiration-category-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 600ms ease;
+}
+
+.inspiration-category:hover img {
+    transform: scale(1.06);
+}
+
+.inspiration-category::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        0deg,
+        rgba(8, 28, 66, 0.96),
+        rgba(8, 28, 66, 0.42) 55%,
+        rgba(8, 28, 66, 0.05)
+    );
+}
+
+.inspiration-category-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    padding: 24px;
+}
+
+.inspiration-category-number {
+    color: var(--platinum);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.inspiration-category-content > strong {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 1.45rem;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.inspiration-category-content > span:last-child {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+
+/* 04. DECORATIVE CATEGORY BACKGROUNDS
+   ================================================== */
+
+.inspiration-category-nature {
+    background:
+        radial-gradient(
+            circle at 75% 15%,
+            rgba(191, 200, 212, 0.3),
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #214B50,
+            #102D65
+        );
+}
+
+.inspiration-category-adventure {
+    background:
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(255, 255, 255, 0.15),
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            var(--royal-blue),
+            var(--navy-dark)
+        );
+}
+
+.inspiration-category-nature::before,
+.inspiration-category-adventure::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    right: -80px;
+    width: 340px;
+    height: 340px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+}
+
+.inspiration-category-nature::after,
+.inspiration-category-adventure::after {
+    content: "";
+    position: absolute;
+    right: -130px;
+    bottom: -220px;
+    width: 440px;
+    height: 440px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+}
+
+.inspiration-category-image > .icon {
+    position: absolute;
+    top: 24px;
+    right: 40px;
+    width: 110px;
+    height: 110px;
+    color: rgba(255, 255, 255, 0.22);
+    transform: rotate(-12deg);
+}
+
+
+/* 05. RECOMMENDATION SECTION
+   ================================================== */
+
+.inspiration-recommendations {
+    margin-top: 64px;
+    padding-top: 48px;
+    border-top: 1px solid var(--border-light);
+}
+
+.inspiration-recommendations-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.inspiration-recommendations-heading > div {
+    max-width: 780px;
+}
+
+.inspiration-recommendations-heading h2 {
+    margin: 12px 0 16px;
+    color: var(--royal-navy);
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    line-height: 1.3;
+}
+
+.inspiration-recommendations-heading p {
+    margin: 0;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.inspiration-result-count {
+    flex-shrink: 0;
+    padding: 10px 16px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-full);
+    background: var(--white);
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.inspiration-result-count:empty {
+    display: none;
+}
+
+
+/* 06. LOADING AND ERROR STATES
+   ================================================== */
+
+.inspiration-loading,
+.inspiration-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 300px;
+    padding: 40px 24px;
+    text-align: center;
+}
+
+.inspiration-loading h3,
+.inspiration-empty h3 {
+    margin: 8px 0 0;
+    color: var(--royal-navy);
+    font-size: 1.3rem;
+}
+
+.inspiration-loading p,
+.inspiration-empty p {
+    max-width: 460px;
+    margin: 0;
+    color: var(--text-secondary);
+}
+
+.inspiration-empty > .icon {
+    color: var(--royal-blue);
+}
+
+.inspiration-empty > .btn {
+    margin-top: 12px;
+}
+
+.inspiration-spinner {
+    display: block;
+    width: 44px;
+    height: 44px;
+    border: 4px solid var(--border-light);
+    border-top-color: var(--royal-blue);
+    border-radius: 50%;
+    animation: inspiration-spin 800ms linear infinite;
+}
+
+@keyframes inspiration-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#inspiration-error {
+    margin-bottom: 24px;
+}
+
+#inspiration-error p {
+    margin: 8px 0 16px;
+}
+
+.inspiration-category:disabled {
+    cursor: wait;
+    opacity: 0.75;
+}
+
+.inspiration-category:disabled:hover {
+    transform: none;
+}
+
+
+/* 07. DESTINATION RECOMMENDATION GRID
+   ================================================== */
+
+.inspiration-destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.inspiration-destination-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.inspiration-destination-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+
+/* 08. DESTINATION CARD VISUAL
+   ================================================== */
+
+.inspiration-destination-visual {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--royal-navy);
+}
+
+.inspiration-destination-image,
+.inspiration-destination-placeholder,
+.inspiration-destination-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.inspiration-destination-image {
+    z-index: -3;
+    object-fit: cover;
+    transition: transform 600ms ease;
+}
+
+.inspiration-destination-card:hover
+.inspiration-destination-image {
+    transform: scale(1.06);
+}
+
+.inspiration-destination-placeholder {
+    z-index: -4;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 80% 15%,
+            rgba(255, 255, 255, 0.18),
+            transparent 50%
+        ),
+        linear-gradient(
+            135deg,
+            var(--royal-navy),
+            var(--royal-blue)
+        );
+}
+
+.inspiration-destination-placeholder::before,
+.inspiration-destination-placeholder::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+}
+
+.inspiration-destination-placeholder::before {
+    top: -140px;
+    right: -70px;
+}
+
+.inspiration-destination-placeholder::after {
+    bottom: -180px;
+    left: -80px;
+}
+
+.inspiration-destination-placeholder > .icon {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    width: 80px;
+    height: 80px;
+    color: rgba(255, 255, 255, 0.25);
+    transform: translate(-50%, -50%) rotate(-15deg);
+}
+
+.inspiration-destination-placeholder > strong {
+    position: absolute;
+    right: -8px;
+    bottom: 8px;
+    color: rgba(255, 255, 255, 0.10);
+    font-family: var(--font-heading);
+    font-size: 7rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -6px;
+}
+
+.inspiration-destination-overlay {
+    z-index: -2;
+    background: linear-gradient(
+        0deg,
+        rgba(8, 28, 66, 0.94),
+        rgba(8, 28, 66, 0.15) 60%,
+        transparent
+    );
+}
+
+.inspiration-destination-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    max-width: calc(100% - 100px);
+    padding: 8px 12px;
+    border-radius: var(--radius-sm);
+    background: var(--white);
+    color: var(--royal-navy);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.inspiration-destination-code {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: var(--radius-sm);
+    background: rgba(8, 28, 66, 0.75);
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.inspiration-destination-location {
+    position: absolute;
+    right: 24px;
+    bottom: 24px;
+    left: 24px;
+}
+
+.inspiration-destination-location > span {
+    display: block;
+    margin-bottom: 6px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.inspiration-destination-location h3 {
+    margin: 0;
+    color: var(--white);
+    font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+
+/* 09. DESTINATION CARD CONTENT
+   ================================================== */
+
+.inspiration-destination-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.inspiration-destination-description {
+    flex: 1;
+    min-height: 80px;
+    margin: 0 0 24px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.inspiration-destination-highlights {
+    padding: 20px 0;
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.inspiration-highlights-label {
+    display: block;
+    margin-bottom: 14px;
+    color: var(--royal-navy);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1.1px;
+}
+
+.inspiration-destination-highlights ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.inspiration-destination-highlights li {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding-left: 20px;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.inspiration-destination-highlights li::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--royal-blue);
+}
+
+.inspiration-destination-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 24px 0;
+}
+
+.inspiration-destination-price > span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.inspiration-destination-price > strong {
+    color: var(--royal-blue);
+    font-family: var(--font-heading);
+    font-size: clamp(1.6rem, 2.5vw, 2rem);
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    line-height: 1.3;
+}
+
+.inspiration-destination-price > small {
+    color: var(--text-muted);
+    font-size: 0.75rem;
+}
+
+.inspiration-destination-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: auto;
+}
+
+.inspiration-destination-actions .btn {
+    justify-content: center;
+}
+
+.inspiration-destination-book-link {
+    display: block;
+    padding: 5px;
+    color: var(--royal-blue);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+}
+
+.inspiration-destination-book-link:hover {
+    text-decoration: underline;
+}
+
+
+/* 10. DIRECTORY LINK AND FARE NOTE
+   ================================================== */
+
+.inspiration-directory-link {
+    display: flex;
+    justify-content: center;
+    margin-top: 36px;
+}
+
+.inspiration-fare-note {
+    max-width: 800px;
+    margin: 24px auto 0;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+
+/* 11. FEATURED JAPAN EXPERIENCE
+   ================================================== */
+
+.inspiration-featured {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.inspiration-featured-image {
+    position: relative;
+    min-height: 580px;
+    overflow: hidden;
+    background: var(--royal-navy);
+}
+
+.inspiration-featured-image > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 700ms ease;
+}
+
+.inspiration-featured:hover
+.inspiration-featured-image > img {
+    transform: scale(1.04);
+}
+
+.inspiration-featured-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(8, 28, 66, 0.85),
+        transparent 65%
+    );
+}
+
+.inspiration-featured-caption {
+    position: absolute;
+    right: 36px;
+    bottom: 36px;
+    left: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--white);
+}
+
+.inspiration-featured-caption > span {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.inspiration-featured-caption > strong {
+    font-family: var(--font-heading);
+    font-size: clamp(3.5rem, 7vw, 6rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.inspiration-featured-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(28px, 4vw, 56px);
+}
+
+.inspiration-featured-content h2 {
+    margin: 16px 0 24px;
+    color: var(--royal-navy);
+    font-size: clamp(1.8rem, 3vw, 2.7rem);
+    line-height: 1.25;
+}
+
+.inspiration-featured-content > p {
+    margin-bottom: 16px;
+    color: var(--text-secondary);
+    line-height: 1.85;
+}
+
+.inspiration-featured-destinations {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 12px 0 28px;
+}
+
+.inspiration-featured-destination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 20px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--background-light);
+    color: var(--royal-navy);
+    text-decoration: none;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.inspiration-featured-destination:hover {
+    border-color: var(--royal-blue);
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+.inspiration-featured-destination > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.inspiration-featured-destination strong {
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 800;
+}
+
+.inspiration-featured-destination span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.inspiration-featured-destination > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.inspiration-featured-content > .btn {
+    align-self: flex-start;
+}
+
+
+/* 12. CURATED TRAVEL IDEAS
+   ================================================== */
+
+.inspiration-ideas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.inspiration-idea-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.inspiration-idea-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.inspiration-idea-image {
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+    background: var(--royal-navy);
+}
+
+.inspiration-idea-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 600ms ease;
+}
+
+.inspiration-idea-card:hover
+.inspiration-idea-image > img {
+    transform: scale(1.06);
+}
+
+.inspiration-idea-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(8, 28, 66, 0.7),
+        transparent 60%
+    );
+    pointer-events: none;
+}
+
+.inspiration-idea-label {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 1;
+    padding: 8px 12px;
+    border-radius: var(--radius-sm);
+    background: var(--white);
+    color: var(--royal-navy);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.inspiration-idea-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 28px;
+}
+
+.inspiration-idea-duration {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.inspiration-idea-duration > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.inspiration-idea-content h3 {
+    margin: 0 0 16px;
+    color: var(--royal-navy);
+    font-size: 1.45rem;
+    line-height: 1.4;
+}
+
+.inspiration-idea-content > p {
+    flex: 1;
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.inspiration-idea-content > a {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 10px;
+    color: var(--royal-blue);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+
+/* 13. DISCOVER MALAYSIA BANNER
+   ================================================== */
+
+.inspiration-malaysia-banner {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 64px;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 64px;
+    border-radius: var(--radius-xl);
+    background: linear-gradient(
+        125deg,
+        var(--navy-dark),
+        var(--royal-navy) 60%,
+        var(--royal-blue)
+    );
+    color: var(--white);
+}
+
+.inspiration-malaysia-banner::before,
+.inspiration-malaysia-banner::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.inspiration-malaysia-banner::before {
+    top: -280px;
+    right: -140px;
+    width: 620px;
+    height: 620px;
+}
+
+.inspiration-malaysia-banner::after {
+    right: -300px;
+    bottom: -540px;
+    width: 800px;
+    height: 800px;
+}
+
+.inspiration-malaysia-content .eyebrow {
+    color: var(--platinum);
+}
+
+.inspiration-malaysia-content h2 {
+    margin: 16px 0 24px;
+    color: var(--white);
+    font-size: clamp(1.9rem, 3.5vw, 3rem);
+    line-height: 1.25;
+}
+
+.inspiration-malaysia-content > p {
+    margin-bottom: 28px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.85;
+}
+
+.inspiration-malaysia-destinations {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.inspiration-malaysia-destination {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--white);
+    text-decoration: none;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast),
+        transform var(--transition-fast);
+}
+
+.inspiration-malaysia-destination:hover {
+    transform: translateX(4px);
+    border-color: rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.15);
+    color: var(--white);
+}
+
+.inspiration-malaysia-destination > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 54px;
+    height: 54px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.10);
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.inspiration-malaysia-destination > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.inspiration-malaysia-destination strong {
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.inspiration-malaysia-destination small {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.75rem;
+}
+
+.inspiration-malaysia-destination > .icon {
+    flex-shrink: 0;
+    color: var(--platinum);
+}
+
+
+/* 14. CABIN EXPERIENCE FEATURE
+   ================================================== */
+
+.inspiration-experience {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+}
+
+.inspiration-experience-image {
+    position: relative;
+    min-height: 480px;
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+    background: var(--royal-navy);
+    box-shadow: var(--shadow-md);
+}
+
+.inspiration-experience-image > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.inspiration-experience-content h2 {
+    margin: 16px 0 24px;
+    color: var(--royal-navy);
+    font-size: clamp(1.8rem, 3vw, 2.7rem);
+    line-height: 1.3;
+}
+
+.inspiration-experience-content > p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    line-height: 1.85;
+}
+
+.inspiration-experience-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.inspiration-experience-links > a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    min-height: 60px;
+    padding: 16px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    color: var(--royal-navy);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.inspiration-experience-links > a:hover {
+    border-color: var(--royal-blue);
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+.inspiration-experience-links .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+
+/* 15. TRAVEL PLANNING GRID
+   ================================================== */
+
+.inspiration-planning-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.inspiration-planning-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 28px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    color: var(--text-primary);
+    text-decoration: none;
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.inspiration-planning-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--royal-blue);
+    color: var(--text-primary);
+    box-shadow: var(--shadow-md);
+}
+
+.inspiration-planning-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 24px;
+    border-radius: var(--radius-lg);
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+.inspiration-planning-card h3 {
+    margin: 0 0 14px;
+    color: var(--royal-navy);
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+
+.inspiration-planning-card > p {
+    flex: 1;
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.8;
+}
+
+.inspiration-planning-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--royal-blue);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+
+/* 16. FINAL BOOKING CTA
+   ================================================== */
+
+.inspiration-booking-cta {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 88px 0;
+    background: linear-gradient(
+        125deg,
+        var(--navy-dark),
+        var(--royal-navy),
+        var(--royal-blue)
+    );
+    color: var(--white);
+}
+
+.inspiration-booking-cta::before,
+.inspiration-booking-cta::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.inspiration-booking-cta::before {
+    top: -280px;
+    right: -140px;
+    width: 640px;
+    height: 640px;
+}
+
+.inspiration-booking-cta::after {
+    bottom: -450px;
+    left: -180px;
+    width: 720px;
+    height: 720px;
+}
+
+.inspiration-booking-cta-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.inspiration-booking-cta .eyebrow {
+    color: var(--platinum);
+}
+
+.inspiration-booking-cta h2 {
+    margin: 16px 0 20px;
+    color: var(--white);
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.inspiration-booking-cta p {
+    max-width: 650px;
+    margin-bottom: 32px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 1rem;
+    line-height: 1.85;
+}
+
+.inspiration-booking-cta-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+
+/* 17. LARGE TABLET RESPONSIVE
+   ================================================== */
+
+@media (max-width: 1200px) {
+
+    .inspiration-malaysia-banner {
+        gap: 40px;
+        padding: 48px;
+    }
+
+    .inspiration-experience {
+        gap: 40px;
+    }
+
+    .inspiration-planning-grid {
+        gap: 16px;
+    }
+
+    .inspiration-planning-card {
+        padding: 24px;
+    }
+
+}
+
+
+/* 18. TABLET RESPONSIVE
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+    .inspiration-hero {
+        min-height: 540px;
+    }
+
+    .inspiration-category-grid {
+        gap: 16px;
+    }
+
+    .inspiration-category {
+        min-height: 220px;
+    }
+
+    .inspiration-category-content {
+        padding: 20px;
+    }
+
+    .inspiration-category-content > strong {
+        font-size: 1.2rem;
+    }
+
+    .inspiration-category-content > span:last-child {
+        font-size: 0.8rem;
+    }
+
+    .inspiration-destination-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .inspiration-featured {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .inspiration-featured-image {
+        min-height: 540px;
+    }
+
+    .inspiration-featured-content {
+        padding: 28px;
+    }
+
+    .inspiration-featured-content > .btn {
+        width: 100%;
+    }
+
+    .inspiration-ideas-grid {
+        gap: 16px;
+    }
+
+    .inspiration-idea-image {
+        height: 200px;
+    }
+
+    .inspiration-idea-content {
+        padding: 20px;
+    }
+
+    .inspiration-idea-content h3 {
+        font-size: 1.2rem;
+    }
+
+    .inspiration-malaysia-banner {
+        gap: 28px;
+        padding: 36px;
+    }
+
+    .inspiration-malaysia-destination {
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .inspiration-malaysia-destination > span {
+        width: 46px;
+        height: 46px;
+    }
+
+    .inspiration-experience {
+        gap: 32px;
+    }
+
+    .inspiration-experience-image {
+        min-height: 440px;
+    }
+
+    .inspiration-experience-links {
+        grid-template-columns: 1fr;
+    }
+
+    .inspiration-planning-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    #find-inspiration {
+        scroll-margin-top: 100px;
+    }
+
+}
+
+
+/* 19. MOBILE RESPONSIVE
+   ================================================== */
+
+@media (max-width: 767px) {
+
+    .inspiration-hero {
+        min-height: 520px;
+    }
+
+    .inspiration-hero-image {
+        object-position: 65% center;
+    }
+
+    .inspiration-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.92),
+            rgba(8, 28, 66, 0.48)
+        );
+    }
+
+    .inspiration-hero-content {
+        padding-top: 100px;
+        padding-bottom: 64px;
+    }
+
+    .inspiration-breadcrumb {
+        top: 20px;
+        font-size: 0.75rem;
+    }
+
+    .inspiration-hero-label {
+        padding: 8px 12px;
+        margin-bottom: 20px;
+        font-size: 0.62rem;
+        letter-spacing: 0.8px;
+    }
+
+    .inspiration-hero h1 {
+        font-size: clamp(2.4rem, 7vw, 3.5rem);
+        letter-spacing: -1.5px;
+    }
+
+    .inspiration-hero-copy > p {
+        margin-bottom: 24px;
+        font-size: 1rem;
+    }
+
+    .inspiration-hero-actions {
+        gap: 12px;
+    }
+
+    .inspiration-hero-location {
+        bottom: 20px;
+        font-size: 0.75rem;
+    }
+
+    .inspiration-intro {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+
+    .inspiration-category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .inspiration-category {
+        min-height: 220px;
+    }
+
+    .inspiration-category-content {
+        padding: 18px;
+    }
+
+    .inspiration-category.is-active::after {
+        top: 12px;
+        right: 12px;
+        width: 26px;
+        height: 26px;
+        font-size: 0.85rem;
+    }
+
+    .inspiration-category-image > .icon {
+        top: 24px;
+        right: 24px;
+        width: 80px;
+        height: 80px;
+    }
+
+    .inspiration-recommendations {
+        margin-top: 48px;
+        padding-top: 32px;
+    }
+
+    .inspiration-recommendations-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 24px;
+    }
+
+    .inspiration-destination-grid {
+        gap: 16px;
+    }
+
+    .inspiration-destination-visual {
+        height: 210px;
+    }
+
+    .inspiration-destination-content {
+        padding: 20px;
+    }
+
+    .inspiration-destination-location {
+        right: 20px;
+        bottom: 20px;
+        left: 20px;
+    }
+
+    .inspiration-featured {
+        grid-template-columns: 1fr;
+    }
+
+    .inspiration-featured-image {
+        min-height: 360px;
+    }
+
+    .inspiration-featured-caption {
+        right: 24px;
+        bottom: 24px;
+        left: 24px;
+    }
+
+    .inspiration-featured-content {
+        padding: 28px 24px;
+    }
+
+    .inspiration-ideas-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .inspiration-idea-image {
+        height: 280px;
+    }
+
+    .inspiration-idea-content {
+        padding: 24px;
+    }
+
+    .inspiration-idea-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .inspiration-malaysia-banner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 32px 24px;
+    }
+
+    .inspiration-experience {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .inspiration-experience-image {
+        min-height: 360px;
+    }
+
+    .inspiration-experience-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .inspiration-planning-grid {
+        gap: 16px;
+    }
+
+    .inspiration-planning-card {
+        padding: 20px;
+    }
+
+    .inspiration-booking-cta {
+        padding: 56px 0;
+    }
+
+    #find-inspiration {
+        scroll-margin-top: 90px;
+    }
+
+}
+
+
+/* 20. SMALL MOBILE RESPONSIVE
+   ================================================== */
+
+@media (max-width: 540px) {
+
+    .inspiration-hero {
+        min-height: 560px;
+    }
+
+    .inspiration-hero-actions,
+    .inspiration-booking-cta-actions {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .inspiration-hero-actions > .btn,
+    .inspiration-booking-cta-actions > .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .inspiration-category {
+        min-height: 200px;
+    }
+
+    .inspiration-category-content {
+        gap: 6px;
+        padding: 14px;
+    }
+
+    .inspiration-category-number {
+        font-size: 0.65rem;
+    }
+
+    .inspiration-category-content > strong {
+        font-size: 1.05rem;
+    }
+
+    .inspiration-category-content > span:last-child {
+        font-size: 0.72rem;
+        line-height: 1.5;
+    }
+
+    .inspiration-destination-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .inspiration-destination-visual {
+        height: 250px;
+    }
+
+    .inspiration-destination-content {
+        padding: 24px;
+    }
+
+    .inspiration-destination-description {
+        min-height: auto;
+    }
+
+    .inspiration-destination-price > strong {
+        font-size: 2rem;
+    }
+
+    .inspiration-directory-link > .btn {
+        width: 100%;
+        justify-content: center;
+        font-size: 0.85rem;
+        text-align: center;
+    }
+
+    .inspiration-featured-image {
+        min-height: 300px;
+    }
+
+    .inspiration-featured-content > .btn {
+        font-size: 0.85rem;
+    }
+
+    .inspiration-idea-image {
+        height: 230px;
+    }
+
+    .inspiration-malaysia-content > .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .inspiration-experience-image {
+        min-height: 280px;
+    }
+
+    .inspiration-experience-links > a {
+        padding: 14px;
+        font-size: 0.78rem;
+    }
+
+    .inspiration-planning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .inspiration-planning-card {
+        padding: 24px;
+    }
+
+    .inspiration-planning-icon {
+        width: 56px;
+        height: 56px;
+        margin-bottom: 20px;
+    }
+
+}
+
+
+/* 21. EXTRA SMALL DEVICES
+   ================================================== */
+
+@media (max-width: 380px) {
+
+    .inspiration-hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .inspiration-hero-label {
+        font-size: 0.55rem;
+    }
+
+    .inspiration-category-grid {
+        gap: 12px;
+    }
+
+    .inspiration-category {
+        min-height: 190px;
+    }
+
+    .inspiration-category-content {
+        padding: 12px;
+    }
+
+    .inspiration-category-content > strong {
+        font-size: 0.95rem;
+    }
+
+    .inspiration-category-content > span:last-child {
+        font-size: 0.68rem;
+    }
+
+    .inspiration-destination-visual {
+        height: 220px;
+    }
+
+    .inspiration-destination-content,
+    .inspiration-featured-content,
+    .inspiration-idea-content {
+        padding: 20px;
+    }
+
+    .inspiration-malaysia-banner {
+        padding: 28px 20px;
+    }
+
+    .inspiration-malaysia-destination {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .inspiration-malaysia-destination strong {
+        font-size: 0.9rem;
+    }
+
+    .inspiration-malaysia-destination small {
+        font-size: 0.7rem;
+    }
+
+    .inspiration-experience-links {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* 22. ACCESSIBILITY
+   ================================================== */
+
+.inspiration-category:focus-visible,
+.inspiration-featured-destination:focus-visible,
+.inspiration-experience-links > a:focus-visible,
+.inspiration-planning-card:focus-visible,
+.inspiration-destination-book-link:focus-visible {
+    outline: 3px solid var(--royal-blue);
+    outline-offset: 5px;
+}
+
+.inspiration-malaysia-destination:focus-visible,
+.inspiration-hero-secondary:focus-visible,
+.inspiration-cta-secondary:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .inspiration-spinner {
+        animation: none;
+    }
+
+    .inspiration-category,
+    .inspiration-category-image > img,
+    .inspiration-destination-card,
+    .inspiration-destination-image,
+    .inspiration-featured-image > img,
+    .inspiration-idea-card,
+    .inspiration-idea-image > img,
+    .inspiration-malaysia-destination,
+    .inspiration-planning-card {
+        transition: none;
+    }
+
+    .inspiration-category:hover,
+    .inspiration-category:hover img,
+    .inspiration-destination-card:hover,
+    .inspiration-destination-card:hover
+    .inspiration-destination-image,
+    .inspiration-featured:hover
+    .inspiration-featured-image > img,
+    .inspiration-idea-card:hover,
+    .inspiration-idea-card:hover
+    .inspiration-idea-image > img,
+    .inspiration-malaysia-destination:hover,
+    .inspiration-planning-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* 23. PRINT STYLES
+   ================================================== */
+
+@media print {
+
+    .inspiration-hero,
+    .inspiration-category-grid,
+    .inspiration-directory-link,
+    .inspiration-malaysia-banner,
+    .inspiration-booking-cta,
+    .inspiration-destination-actions,
+    .inspiration-featured-content > .btn,
+    .inspiration-experience-content > .btn {
+        display: none !important;
+    }
+
+    .inspiration-recommendations {
+        margin-top: 0;
+        padding-top: 0;
+        border-top: 0;
+    }
+
+    .inspiration-destination-grid,
+    .inspiration-ideas-grid,
+    .inspiration-planning-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .inspiration-destination-card,
+    .inspiration-idea-card,
+    .inspiration-featured,
+    .inspiration-planning-card {
+        break-inside: avoid;
+        box-shadow: none;
+        transform: none !important;
+    }
+
+    .inspiration-destination-visual,
+    .inspiration-idea-image {
+        height: 180px;
+    }
+
+}

@@ -1,0 +1,2018 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   HORIZON POINTS CALCULATOR
+   ========================================================= */
+
+
+/* =========================================================
+   01. HERO SECTION
+   ========================================================= */
+
+.points-hero {
+    position: relative;
+    overflow: hidden;
+    color: #ffffff;
+    background: linear-gradient(
+        120deg,
+        #081c42 0%,
+        #102d65 55%,
+        #2459a6 100%
+    );
+}
+
+.points-hero::before {
+    content: "";
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    right: -180px;
+    top: -280px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.points-hero::after {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    right: -100px;
+    bottom: -350px;
+    border: 1px solid rgba(203, 177, 123, 0.25);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.points-hero-inner {
+    position: relative;
+    z-index: 1;
+    padding-top: 24px;
+    padding-bottom: 72px;
+}
+
+.points-hero .breadcrumb,
+.points-hero .breadcrumb a,
+.points-hero .breadcrumb span {
+    color: #d3dfec;
+}
+
+.points-hero .breadcrumb a:hover {
+    color: #ffffff;
+}
+
+.points-hero-layout {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 64px;
+    padding-top: 52px;
+}
+
+.points-hero-content {
+    max-width: 700px;
+}
+
+.points-hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 24px;
+    color: #e8d7b3;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.points-hero h1 {
+    margin: 0 0 24px;
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-size: clamp(38px, 4.5vw, 66px);
+    font-weight: 800;
+    line-height: 1.13;
+    letter-spacing: -2px;
+}
+
+.points-hero-content > p {
+    max-width: 580px;
+    margin-bottom: 32px;
+    color: #d3dfec;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.points-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+
+/* =========================================================
+   02. HERO MEMBERSHIP CARD
+   ========================================================= */
+
+.points-hero-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    perspective: 1200px;
+}
+
+.points-hero-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: 100%;
+    max-width: 420px;
+    min-height: 255px;
+    padding: 32px;
+    border: 1px solid rgba(232, 215, 179, 0.55);
+    border-radius: 24px;
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #32496c,
+        #102d65 45%,
+        #081c42
+    );
+    box-shadow: 0 30px 65px rgba(0, 0, 0, 0.35);
+    transform: rotate(-5deg);
+    transition: transform 350ms ease;
+}
+
+.points-hero-card:hover {
+    transform: rotate(0deg) translateY(-5px);
+}
+
+.points-hero-card::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 340px;
+    height: 340px;
+    right: -110px;
+    top: -100px;
+    border: 1px solid rgba(203, 177, 123, 0.35);
+    border-radius: 50%;
+}
+
+.points-hero-card::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 280px;
+    height: 280px;
+    right: -80px;
+    top: -70px;
+    border: 1px solid rgba(203, 177, 123, 0.18);
+    border-radius: 50%;
+}
+
+.points-hero-card-brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 68px;
+}
+
+.points-hero-card-brand img {
+    width: 135px;
+    max-height: 45px;
+    object-fit: contain;
+}
+
+.points-hero-card-brand span {
+    color: #e8d7b3;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.points-hero-card-icon {
+    position: absolute;
+    right: 30px;
+    top: 88px;
+    width: 54px;
+    height: 54px;
+    color: #cbb17b;
+    stroke-width: 1;
+}
+
+.points-hero-card-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #e8d7b3;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.points-hero-card > strong {
+    display: block;
+    margin-bottom: 8px;
+    font-family: var(--font-heading);
+    font-size: clamp(21px, 2.4vw, 30px);
+    font-weight: 800;
+}
+
+.points-hero-card-caption {
+    color: #d3dfec;
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   03. EARNING FACTORS
+   ========================================================= */
+
+.points-factors-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.points-factor-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    background: #ffffff;
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.points-factor-card:hover {
+    transform: translateY(-5px);
+    border-color: #cbb17b;
+    box-shadow: var(--shadow-md);
+}
+
+.points-factor-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 24px;
+    border-radius: 16px;
+    color: #2459a6;
+    background: #edf3fb;
+}
+
+.points-factor-number {
+    position: absolute;
+    top: 30px;
+    right: 26px;
+    color: #dce3ec;
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.points-factor-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 19px;
+}
+
+.points-factor-card p {
+    flex: 1;
+    margin-bottom: 22px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.points-factor-card > strong {
+    color: var(--royal-blue);
+    font-family: var(--font-heading);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   04. MEMBER ACCOUNT PANEL
+   ========================================================= */
+
+.points-member-panel {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 28px;
+    border: 1px solid #e4d7bb;
+    border-radius: 16px;
+    background: linear-gradient(
+        120deg,
+        #ffffff,
+        #f8f5ee
+    );
+}
+
+.points-member-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    color: #806332;
+    background: #f0e6d2;
+}
+
+.points-member-copy {
+    flex: 1;
+    min-width: 220px;
+}
+
+.points-member-copy .eyebrow {
+    color: #806332;
+    font-size: 10px;
+}
+
+.points-member-copy h2 {
+    margin: 6px 0;
+    color: var(--royal-navy);
+    font-size: 23px;
+}
+
+.points-member-copy p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.points-member-stat {
+    padding: 4px 20px;
+    border-left: 1px solid #e4d7bb;
+}
+
+.points-member-stat > span {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--text-secondary);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+
+.points-member-stat > strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   05. CALCULATOR LAYOUT
+   ========================================================= */
+
+#calculator,
+#tier-comparison,
+#earning-rates,
+#reward-potential {
+    scroll-margin-top: 160px;
+}
+
+.points-calculator-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 32px;
+}
+
+.points-form-card,
+.points-results-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: var(--shadow-sm);
+}
+
+.points-form-card {
+    padding: 36px;
+}
+
+.points-panel-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 26px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.points-panel-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+    color: var(--royal-blue);
+    background: #edf3fb;
+}
+
+.points-panel-heading h3 {
+    margin-bottom: 5px;
+    color: var(--royal-navy);
+    font-size: 22px;
+}
+
+.points-panel-heading p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   06. CALCULATOR FORM
+   ========================================================= */
+
+#points-calculator-form .form-group {
+    margin-bottom: 24px;
+}
+
+#points-calculator-form .form-label {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#points-calculator-form .form-control {
+    width: 100%;
+    min-height: 52px;
+    border: 1px solid #cfd8e4;
+    border-radius: 9px;
+    background-color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 15px;
+}
+
+#points-calculator-form .form-control:focus {
+    border-color: var(--royal-blue);
+    outline: 2px solid rgba(36, 89, 166, 0.15);
+    outline-offset: 1px;
+}
+
+#points-calculator-form .form-control[aria-invalid="true"] {
+    border-color: var(--error);
+    background-color: #fff8f7;
+}
+
+#points-calculator-form .form-hint {
+    margin-top: 9px;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.points-currency-input {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.points-currency-input > span {
+    position: absolute;
+    z-index: 1;
+    left: 16px;
+    padding-right: 12px;
+    border-right: 1px solid var(--border-light);
+    color: var(--royal-navy);
+    font-size: 13px;
+    font-weight: 700;
+    pointer-events: none;
+}
+
+#points-calculator-form .points-currency-input input {
+    padding-left: 76px;
+    font-family: var(--font-heading);
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.points-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.points-form-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    margin-bottom: 24px;
+    border-radius: 10px;
+    color: var(--royal-blue);
+    background: #edf3fb;
+}
+
+.points-form-notice .icon {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+}
+
+.points-form-notice p {
+    margin: 0;
+    color: #405775;
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.points-form-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.points-form-actions .btn {
+    min-height: 52px;
+}
+
+#points-validation-error {
+    margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   07. RESULT HEADER
+   ========================================================= */
+
+.points-result-header {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 36px 24px;
+    color: #ffffff;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #081c42,
+        #102d65 55%,
+        #2459a6
+    );
+}
+
+.points-result-header::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 300px;
+    height: 300px;
+    top: -150px;
+    right: -70px;
+    border: 1px solid rgba(203, 177, 123, 0.25);
+    border-radius: 50%;
+}
+
+.points-result-header::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 220px;
+    height: 220px;
+    bottom: -160px;
+    left: -50px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 50%;
+}
+
+.points-result-label {
+    margin-bottom: 20px;
+    color: #e8d7b3;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.points-result-header > .icon {
+    margin-bottom: 16px;
+    color: #cbb17b;
+    stroke-width: 1.5;
+}
+
+#points-result-total {
+    display: block;
+    max-width: 100%;
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-size: clamp(36px, 4.5vw, 58px);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    overflow-wrap: anywhere;
+}
+
+.points-result-unit {
+    margin-top: 8px;
+    color: #e8d7b3;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.points-result-header p {
+    margin: 16px 0 0;
+    color: #d3dfec;
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   08. CALCULATION BREAKDOWN
+   ========================================================= */
+
+.points-result-content {
+    padding: 30px;
+}
+
+.points-result-content > h3 {
+    margin-bottom: 22px;
+    color: var(--royal-navy);
+    font-size: 21px;
+}
+
+.points-breakdown {
+    margin: 0;
+}
+
+.points-breakdown > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 13px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.points-breakdown dt {
+    flex: 1;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.points-breakdown dd {
+    margin: 0;
+    color: var(--text-primary);
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.points-breakdown > .points-breakdown-highlight {
+    padding: 14px 12px;
+    margin-top: 8px;
+    border: 0;
+    border-radius: 8px;
+    background: #f1f5fa;
+}
+
+.points-breakdown-highlight dt,
+.points-breakdown-highlight dd {
+    color: var(--royal-navy);
+    font-weight: 700;
+}
+
+.points-breakdown > .points-breakdown-total {
+    padding-top: 20px;
+    padding-bottom: 18px;
+    border-bottom: 0;
+}
+
+.points-breakdown-total dt {
+    color: var(--royal-navy);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.points-breakdown-total dd {
+    color: var(--royal-blue);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   09. FORMULA AND RESULT ACTIONS
+   ========================================================= */
+
+.points-formula-box {
+    padding: 18px;
+    margin-top: 8px;
+    border: 1px solid #e4d7bb;
+    border-radius: 10px;
+    background: #f8f5ee;
+}
+
+.points-formula-box > span {
+    display: block;
+    margin-bottom: 10px;
+    color: #806332;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.points-formula-box p {
+    margin: 0;
+    color: #5e4b2c;
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.points-result-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.points-result-actions .btn {
+    font-size: 13px;
+}
+
+.points-action-status {
+    margin: 12px 0 0;
+    color: var(--success);
+    font-size: 12px;
+    text-align: center;
+}
+
+.points-action-status:empty {
+    display: none;
+}
+
+.points-action-status.is-error {
+    color: var(--error);
+}
+
+.points-result-disclaimer {
+    margin: 20px 0 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.65;
+    text-align: center;
+}
+
+
+/* =========================================================
+   10. MEMBERSHIP COMPARISON
+   ========================================================= */
+
+.points-comparison-panel {
+    padding: 30px;
+    border: 1px solid var(--border-light);
+    border-radius: 18px;
+    background: #ffffff;
+}
+
+.points-comparison-context {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    margin-bottom: 28px;
+    border-radius: 10px;
+    color: var(--royal-blue);
+    background: #f1f5fa;
+}
+
+.points-comparison-context .icon {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+}
+
+.points-comparison-context p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+.points-comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.points-tier-comparison {
+    position: relative;
+    min-width: 0;
+    padding: 24px;
+    border: 1px solid var(--border-light);
+    border-top: 4px solid #2459a6;
+    border-radius: 12px;
+    background: #ffffff;
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.points-tier-comparison[data-tier="silver"] {
+    border-top-color: #a5b1c0;
+}
+
+.points-tier-comparison[data-tier="gold"] {
+    border-top-color: #cbb17b;
+}
+
+.points-tier-comparison[data-tier="platinum"] {
+    border-top-color: #202b3d;
+}
+
+.points-tier-comparison.is-selected {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 2px;
+    box-shadow: var(--shadow-sm);
+}
+
+.points-tier-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.points-tier-heading > span:last-child {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.points-tier-comparison > strong {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: clamp(22px, 2.3vw, 32px);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+.points-tier-comparison > span {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.points-comparison-track {
+    height: 9px;
+    overflow: hidden;
+    margin: 22px 0 16px;
+    border-radius: 999px;
+    background: #e9eef5;
+}
+
+.points-comparison-fill {
+    width: 0;
+    height: 100%;
+    border-radius: 999px;
+    background: #2459a6;
+    transition: width 500ms ease;
+}
+
+.points-tier-comparison[data-tier="silver"]
+.points-comparison-fill {
+    background: #a5b1c0;
+}
+
+.points-tier-comparison[data-tier="gold"]
+.points-comparison-fill {
+    background: #cbb17b;
+}
+
+.points-tier-comparison[data-tier="platinum"]
+.points-comparison-fill {
+    background: #202b3d;
+}
+
+.points-tier-comparison > p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.points-comparison-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 26px;
+    margin-top: 28px;
+    border-top: 1px solid var(--border-light);
+}
+
+.points-comparison-footer p {
+    flex: 1;
+    min-width: 220px;
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   11. EARNING MULTIPLIER TABLES
+   ========================================================= */
+
+.points-rates-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.points-rates-card {
+    display: flex;
+    flex-direction: column;
+    padding: 28px;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    background: #ffffff;
+}
+
+.points-rates-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.points-rates-heading .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.points-rates-heading h3 {
+    margin: 0;
+    color: var(--royal-navy);
+    font-size: 19px;
+}
+
+.points-rates-list {
+    flex: 1;
+    margin: 12px 0 24px;
+}
+
+.points-rates-list > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.points-rates-list dt {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.points-rates-list dd {
+    margin: 0;
+    color: var(--royal-blue);
+    font-family: var(--font-heading);
+    font-size: 18px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.points-rates-card > .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   12. EXAMPLE JOURNEY CARDS
+   ========================================================= */
+
+.points-examples-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.points-example-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    background: #ffffff;
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.points-example-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.points-example-image {
+    position: relative;
+    overflow: hidden;
+    height: 210px;
+    background: #102d65;
+}
+
+.points-example-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 500ms ease;
+}
+
+.points-example-card:hover .points-example-image img {
+    transform: scale(1.04);
+}
+
+.points-example-image > span {
+    position: absolute;
+    left: 18px;
+    bottom: 18px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    color: #ffffff;
+    background: rgba(8, 28, 66, 0.9);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.points-example-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 26px;
+}
+
+.points-example-content h3 {
+    margin-bottom: 20px;
+    color: var(--royal-navy);
+    font-size: 21px;
+}
+
+.points-example-content dl {
+    flex: 1;
+    margin: 0 0 22px;
+}
+
+.points-example-content dl > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.points-example-content dt {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.points-example-content dd {
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 13px;
+    font-weight: 700;
+    text-align: right;
+}
+
+.points-example-total {
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background: #f1f5fa;
+    text-align: center;
+}
+
+.points-example-total strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--royal-blue);
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+.points-example-total span {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.points-example-card:last-child .points-example-total {
+    background: #f8f5ee;
+}
+
+.points-example-card:last-child .points-example-total strong {
+    color: #806332;
+}
+
+
+/* =========================================================
+   13. REWARD POTENTIAL SUMMARY
+   ========================================================= */
+
+.points-rewards-summary {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 28px;
+    margin-bottom: 28px;
+    border: 1px solid var(--border-light);
+    border-radius: 14px;
+    background: #ffffff;
+}
+
+.points-rewards-summary > div {
+    flex: 1;
+    min-width: 180px;
+}
+
+.points-rewards-summary > div + div {
+    padding-left: 28px;
+    border-left: 1px solid var(--border-light);
+}
+
+.points-rewards-summary > div > span {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-secondary);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.points-rewards-summary strong {
+    display: block;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================================
+   14. DYNAMIC REWARD CARDS
+   ========================================================= */
+
+.points-rewards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.points-reward-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    background: #ffffff;
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.points-reward-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.points-reward-image {
+    position: relative;
+    overflow: hidden;
+    height: 190px;
+    background: #102d65;
+}
+
+.points-reward-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.points-reward-image-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    color: #e8d7b3;
+    background: linear-gradient(
+        135deg,
+        #081c42,
+        #2459a6
+    );
+}
+
+.points-reward-image-icon .icon {
+    width: 58px;
+    height: 58px;
+    stroke-width: 1.3;
+}
+
+.points-reward-category {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    padding: 7px 10px;
+    border-radius: 5px;
+    color: #ffffff;
+    background: rgba(8, 28, 66, 0.92);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+
+.points-reward-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.points-reward-content h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 19px;
+}
+
+.points-reward-content > p {
+    flex: 1;
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.points-reward-price {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.points-reward-price strong {
+    color: var(--royal-blue);
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.points-reward-price span {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.points-reward-affordable {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 12px;
+    margin-bottom: 18px;
+    border-radius: 7px;
+    color: #16794a;
+    background: #edf8f2;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.points-reward-affordable .icon {
+    flex-shrink: 0;
+    width: 17px;
+    height: 17px;
+}
+
+#points-rewards-empty {
+    padding: 48px 24px;
+    border: 1px dashed #c8d3e2;
+    border-radius: 16px;
+    background: #ffffff;
+}
+
+#points-rewards-empty > .icon {
+    color: #cbb17b;
+}
+
+
+/* =========================================================
+   15. HORIZON POINTS AND TIER POINTS
+   ========================================================= */
+
+.points-types-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.points-type-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 36px;
+    border: 1px solid var(--border-light);
+    border-radius: 18px;
+    background: #f8fafd;
+}
+
+.points-type-card:last-child {
+    border-color: #e4d7bb;
+    background: #f8f5ee;
+}
+
+.points-type-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    margin-bottom: 26px;
+    border-radius: 20px;
+    color: var(--royal-blue);
+    background: #e8eff9;
+}
+
+.points-type-card:last-child .points-type-icon {
+    color: #806332;
+    background: #eee2c9;
+}
+
+.points-type-card .eyebrow {
+    margin-bottom: 12px;
+    font-size: 11px;
+}
+
+.points-type-card:last-child .eyebrow {
+    color: #806332;
+}
+
+.points-type-card h3 {
+    margin-bottom: 16px;
+    color: var(--royal-navy);
+    font-size: 28px;
+}
+
+.points-type-card > p {
+    margin-bottom: 22px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.points-type-list {
+    flex: 1;
+    padding: 0;
+    margin: 0 0 28px;
+    list-style: none;
+}
+
+.points-type-list li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 14px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+.points-type-list li::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 2px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--royal-blue);
+}
+
+.points-type-card:last-child .points-type-list li::before {
+    background: #b79b61;
+}
+
+
+/* =========================================================
+   16. LOADING AND ERROR STATES
+   ========================================================= */
+
+#points-loading,
+#points-rewards-loading {
+    min-height: 180px;
+}
+
+#points-error,
+#points-rewards-error {
+    padding: 24px;
+    border-radius: 12px;
+}
+
+#points-error p,
+#points-rewards-error p {
+    margin-bottom: 16px;
+}
+
+body[data-horizon="points-calculator"] [hidden] {
+    display: none !important;
+}
+
+
+/* =========================================================
+   17. TABLET RESPONSIVE STYLES
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .points-hero-layout {
+        gap: 40px;
+    }
+
+    .points-factor-card {
+        padding: 24px;
+    }
+
+    .points-comparison-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .points-member-panel {
+        gap: 18px;
+    }
+
+    .points-member-stat {
+        padding-left: 16px;
+        padding-right: 12px;
+    }
+
+}
+
+@media (max-width: 1024px) {
+
+    .points-hero-inner {
+        padding-bottom: 60px;
+    }
+
+    .points-hero-layout {
+        gap: 32px;
+    }
+
+    .points-hero-card {
+        min-height: 230px;
+        padding: 26px;
+    }
+
+    .points-hero-card-brand {
+        margin-bottom: 60px;
+    }
+
+    .points-factors-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .points-calculator-layout {
+        gap: 24px;
+    }
+
+    .points-form-card {
+        padding: 26px;
+    }
+
+    .points-result-content {
+        padding: 24px;
+    }
+
+    .points-rates-grid {
+        gap: 16px;
+    }
+
+    .points-rates-card {
+        padding: 22px;
+    }
+
+    .points-examples-grid,
+    .points-rewards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .points-type-card {
+        padding: 28px;
+    }
+
+    #calculator,
+    #tier-comparison,
+    #earning-rates,
+    #reward-potential {
+        scroll-margin-top: 110px;
+    }
+
+}
+
+
+/* =========================================================
+   18. MOBILE RESPONSIVE STYLES
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .points-hero-inner {
+        padding-top: 18px;
+        padding-bottom: 44px;
+    }
+
+    .points-hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+        padding-top: 32px;
+    }
+
+    .points-hero h1 {
+        margin-bottom: 20px;
+        font-size: clamp(34px, 8vw, 48px);
+        letter-spacing: -1px;
+    }
+
+    .points-hero-label {
+        margin-bottom: 18px;
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .points-hero-content > p {
+        margin-bottom: 26px;
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .points-hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .points-hero-actions .btn {
+        width: 100%;
+    }
+
+    .points-hero-visual {
+        min-height: 230px;
+        padding: 12px;
+    }
+
+    .points-hero-card {
+        max-width: 350px;
+        min-height: 215px;
+        padding: 24px;
+        border-radius: 18px;
+        transform: rotate(-3deg);
+    }
+
+    .points-hero-card-brand {
+        margin-bottom: 54px;
+    }
+
+    .points-hero-card-brand img {
+        width: 115px;
+    }
+
+    .points-hero-card-icon {
+        top: 76px;
+        right: 24px;
+        width: 44px;
+        height: 44px;
+    }
+
+    .points-hero-card-brand span {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .points-factors-grid {
+        gap: 14px;
+    }
+
+    .points-factor-card {
+        padding: 20px;
+    }
+
+    .points-factor-icon {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 18px;
+        border-radius: 12px;
+    }
+
+    .points-factor-icon .icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    .points-factor-number {
+        top: 22px;
+        right: 18px;
+        font-size: 22px;
+    }
+
+    .points-factor-card h3 {
+        font-size: 16px;
+    }
+
+    .points-factor-card p {
+        font-size: 12px;
+    }
+
+    .points-factor-card > strong {
+        font-size: 16px;
+    }
+
+    .points-member-panel {
+        padding: 22px;
+    }
+
+    .points-member-icon {
+        width: 52px;
+        height: 52px;
+    }
+
+    .points-member-icon .icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .points-member-copy {
+        flex-basis: calc(100% - 76px);
+        min-width: 0;
+    }
+
+    .points-member-copy h2 {
+        font-size: 19px;
+    }
+
+    .points-member-stat {
+        flex: 1;
+        padding: 14px 0;
+        border-left: 0;
+        border-top: 1px solid #e4d7bb;
+    }
+
+    .points-member-stat > strong {
+        font-size: 17px;
+    }
+
+    .points-member-panel > .btn {
+        width: 100%;
+    }
+
+    .points-calculator-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .points-form-card {
+        padding: 24px;
+    }
+
+    .points-panel-heading h3 {
+        font-size: 20px;
+    }
+
+    .points-form-row {
+        gap: 14px;
+    }
+
+    .points-result-header {
+        padding: 30px 20px;
+    }
+
+    .points-result-content {
+        padding: 24px;
+    }
+
+    .points-comparison-panel {
+        padding: 20px;
+    }
+
+    .points-comparison-grid {
+        gap: 14px;
+    }
+
+    .points-tier-comparison {
+        padding: 18px;
+    }
+
+    .points-tier-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 18px;
+    }
+
+    .points-tier-comparison > strong {
+        font-size: 25px;
+    }
+
+    .points-comparison-footer {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .points-comparison-footer p {
+        min-width: 0;
+    }
+
+    .points-rates-grid,
+    .points-examples-grid,
+    .points-rewards-grid,
+    .points-types-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .points-example-image {
+        height: 220px;
+    }
+
+    .points-reward-image {
+        height: 210px;
+    }
+
+    .points-rewards-summary {
+        gap: 20px;
+        padding: 22px;
+    }
+
+    .points-rewards-summary > div {
+        min-width: 0;
+    }
+
+    .points-rewards-summary > div + div {
+        padding-left: 20px;
+    }
+
+    .points-rewards-summary > div > span {
+        font-size: 9px;
+        line-height: 1.5;
+    }
+
+    .points-rewards-summary strong {
+        font-size: 25px;
+    }
+
+    .points-rewards-summary > .btn {
+        width: 100%;
+    }
+
+    .points-type-card {
+        padding: 26px;
+    }
+
+    .points-type-card h3 {
+        font-size: 24px;
+    }
+
+    #calculator,
+    #tier-comparison,
+    #earning-rates,
+    #reward-potential {
+        scroll-margin-top: 100px;
+    }
+
+}
+
+
+/* =========================================================
+   19. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+    .points-factors-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .points-form-card,
+    .points-result-content {
+        padding: 20px;
+    }
+
+    .points-form-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .points-form-actions,
+    .points-result-actions {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .points-panel-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .points-panel-heading h3 {
+        font-size: 18px;
+    }
+
+    .points-panel-heading p {
+        font-size: 12px;
+    }
+
+    .points-comparison-panel {
+        padding: 16px;
+    }
+
+    .points-comparison-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .points-tier-heading {
+        align-items: center;
+        flex-direction: row;
+    }
+
+    .points-breakdown dt,
+    .points-breakdown dd {
+        font-size: 12px;
+    }
+
+    .points-breakdown-total dd {
+        font-size: 20px;
+    }
+
+    .points-hero-card-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .points-rewards-summary strong {
+        font-size: 22px;
+    }
+
+}
+
+
+/* =========================================================
+   20. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    body[data-horizon="points-calculator"] {
+        background: #ffffff !important;
+    }
+
+    body[data-horizon="points-calculator"] #site-header,
+    body[data-horizon="points-calculator"] #site-footer,
+    body[data-horizon="points-calculator"] .skip-link,
+    body[data-horizon="points-calculator"] .horizon-navigation,
+    body[data-horizon="points-calculator"] main > section:not(#calculator),
+    body[data-horizon="points-calculator"] .points-form-card,
+    body[data-horizon="points-calculator"] .points-result-actions,
+    body[data-horizon="points-calculator"] .points-action-status {
+        display: none !important;
+    }
+
+    body[data-horizon="points-calculator"] #calculator {
+        padding: 0 !important;
+        margin: 0 !important;
+        background: #ffffff !important;
+    }
+
+    #calculator > .container {
+        width: 100% !important;
+        max-width: none !important;
+        padding: 0 !important;
+    }
+
+    #calculator .section-heading {
+        margin-bottom: 20px;
+    }
+
+    .points-calculator-layout {
+        display: block;
+    }
+
+    .points-results-card {
+        width: 100%;
+        border: 1px solid #aaaaaa;
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .points-result-header {
+        padding: 24px;
+        border-bottom: 1px solid #aaaaaa;
+        color: #000000 !important;
+        background: #ffffff !important;
+    }
+
+    .points-result-header *,
+    #points-result-total {
+        color: #000000 !important;
+    }
+
+    .points-result-header::before,
+    .points-result-header::after {
+        display: none;
+    }
+
+    .points-result-content {
+        padding: 24px;
+    }
+
+    .points-formula-box {
+        border-color: #aaaaaa;
+        background: #ffffff;
+    }
+
+    .points-formula-box *,
+    .points-breakdown *,
+    .points-result-disclaimer {
+        color: #000000 !important;
+    }
+
+}
+
+
+/* =========================================================
+   21. REDUCED MOTION ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .points-hero-card,
+    .points-factor-card,
+    .points-tier-comparison,
+    .points-comparison-fill,
+    .points-example-card,
+    .points-example-image img,
+    .points-reward-card {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .points-hero-card:hover,
+    .points-factor-card:hover,
+    .points-example-card:hover,
+    .points-example-card:hover .points-example-image img,
+    .points-reward-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   END OF HORIZON POINTS CALCULATOR
+   ========================================================= */

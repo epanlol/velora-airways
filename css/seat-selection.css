@@ -1,0 +1,2416 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Seat Selection & Additional Services
+   ================================================== */
+
+
+/* 01. MAIN SECTION
+   ================================================== */
+
+.seat-main-section {
+    padding: 48px 0 80px;
+    background: var(--background-light);
+    min-height: 600px;
+}
+
+.seat-page-heading {
+    margin-bottom: 28px;
+}
+
+.seat-page-heading .eyebrow {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.seat-page-heading h2 {
+    color: var(--royal-navy);
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    margin-bottom: 10px;
+}
+
+.seat-page-heading p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+
+/* 02. SECTION TABS
+   ================================================== */
+
+.seat-section-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 6px;
+    margin-bottom: 28px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.seat-section-tab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 58px;
+    padding: 14px 20px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: var(--text-secondary);
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.seat-section-tab:hover {
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+}
+
+.seat-section-tab.is-active {
+    background: var(--royal-navy);
+    color: var(--white);
+}
+
+.seat-section-tab .icon {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+}
+
+.seat-tab-status:empty {
+    display: none;
+}
+
+.seat-tab-status {
+    padding: 3px 8px;
+    background: rgba(128, 128, 128, 0.15);
+    border-radius: var(--radius-full);
+    font-size: 0.7rem;
+    white-space: nowrap;
+}
+
+.seat-section-tab.is-active .seat-tab-status {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+
+/* 03. BOOKING LAYOUT
+   ================================================== */
+
+.seat-booking-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    align-items: start;
+    gap: 32px;
+}
+
+.seat-booking-content {
+    min-width: 0;
+}
+
+.seat-booking-sidebar {
+    position: sticky;
+    top: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+    max-height: calc(100dvh - 280px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.seat-booking-sidebar .passenger-summary-card,
+.seat-booking-sidebar .passenger-support-card {
+    flex-shrink: 0;
+}
+
+.seat-booking-sidebar .passenger-support-card
+.text-link {
+    display: block;
+    margin-top: 10px;
+}
+
+
+/* 04. GENERAL CARDS
+   ================================================== */
+
+.seat-card {
+    margin-bottom: 24px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.seat-card-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 24px 28px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.seat-card-header > .icon {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    color: var(--royal-blue);
+}
+
+.seat-card-header h3 {
+    color: var(--royal-navy);
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.seat-card-header p {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.seat-card-body {
+    padding: 24px 28px;
+}
+
+
+/* 05. FLIGHT SEGMENT SELECTOR
+   ================================================== */
+
+.seat-segment-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.seat-segment-button {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    min-width: 0;
+    padding: 18px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    text-align: left;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.seat-segment-button:hover {
+    border-color: var(--royal-blue);
+    background: var(--background-light);
+}
+
+.seat-segment-button.is-active,
+.seat-segment-button[aria-pressed="true"] {
+    border-color: var(--royal-blue);
+    background: var(--ice-blue);
+    box-shadow: inset 0 0 0 1px var(--royal-blue);
+}
+
+.seat-segment-direction {
+    color: var(--royal-blue);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+.seat-segment-route {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 3px 0;
+}
+
+.seat-segment-route strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.45rem;
+    font-weight: 800;
+}
+
+.seat-segment-route .icon {
+    color: var(--royal-blue);
+    width: 19px;
+    height: 19px;
+}
+
+.seat-segment-flight {
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.seat-segment-date,
+.seat-segment-aircraft {
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+
+.seat-segment-status {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 4px 9px;
+    background: #e9edf3;
+    color: var(--text-secondary);
+    border-radius: var(--radius-full);
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.seat-segment-status.is-complete {
+    background: #e5f5ec;
+    color: var(--success);
+}
+
+
+/* 06. PASSENGER SELECTOR
+   ================================================== */
+
+.seat-passenger-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.seat-passenger-button {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 15px 18px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    color: var(--text-primary);
+    text-align: left;
+    font-family: var(--font-body);
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.seat-passenger-button:hover {
+    background: var(--background-light);
+    border-color: var(--royal-blue);
+}
+
+.seat-passenger-button.is-active,
+.seat-passenger-button[aria-pressed="true"] {
+    background: var(--ice-blue);
+    border-color: var(--royal-blue);
+    box-shadow: inset 0 0 0 1px var(--royal-blue);
+}
+
+.seat-passenger-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    border-radius: var(--radius-full);
+}
+
+.seat-passenger-button.is-active
+.seat-passenger-icon,
+.seat-passenger-button[aria-pressed="true"]
+.seat-passenger-icon {
+    background: var(--royal-navy);
+    color: var(--white);
+}
+
+.seat-passenger-information {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    gap: 4px;
+}
+
+.seat-passenger-information strong {
+    color: var(--royal-navy);
+    font-size: 0.9rem;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.seat-passenger-information small {
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+.seat-passenger-assignment {
+    flex-shrink: 0;
+    max-width: 120px;
+    padding: 6px 10px;
+    background: var(--background-light);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.seat-passenger-assignment.is-assigned {
+    background: #e5f5ec;
+    border-color: #c7e7d5;
+    color: var(--success);
+}
+
+
+/* 07. AIRCRAFT INFORMATION
+   ================================================== */
+
+.seat-aircraft-information {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 24px 28px;
+    background: var(--ice-blue);
+}
+
+.seat-aircraft-information > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.seat-aircraft-information .eyebrow {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.seat-aircraft-information h4 {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 6px;
+}
+
+.seat-aircraft-information p {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.seat-aircraft-image {
+    width: 170px;
+    height: 100px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+}
+
+
+/* 08. FARE BENEFITS NOTICE
+   ================================================== */
+
+.seat-fare-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 24px 28px;
+    padding: 16px;
+    border: 1px solid #c9daef;
+    border-radius: var(--radius-md);
+    background: #edf4fc;
+}
+
+.seat-fare-notice > .icon {
+    flex-shrink: 0;
+    width: 23px;
+    height: 23px;
+    color: var(--royal-blue);
+}
+
+.seat-fare-notice strong {
+    display: block;
+    color: var(--royal-navy);
+    font-size: 0.875rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.seat-fare-notice p {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* 09. SEAT MAP LEGEND
+   ================================================== */
+
+.seat-map-legend {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px 20px;
+    padding: 0 28px 24px;
+}
+
+.seat-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+.seat-legend-symbol {
+    display: block;
+    width: 19px;
+    height: 19px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.seat-legend-symbol.is-available {
+    background: #dce7f5;
+    border-color: #9cb8dc;
+}
+
+.seat-legend-symbol.is-preferred {
+    background: #f3e4bd;
+    border-color: #c5a455;
+}
+
+.seat-legend-symbol.is-selected {
+    background: var(--royal-blue);
+    border-color: var(--royal-navy);
+}
+
+.seat-legend-symbol.is-occupied {
+    background: #d1d5db;
+    border-color: #a1a8b2;
+}
+
+.seat-legend-symbol.is-assigned {
+    background: #d7eee2;
+    border-color: #69ad87;
+}
+
+
+/* 10. SEAT PRICE GUIDE
+   ================================================== */
+
+.seat-map-price-guide {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0 28px 24px;
+}
+
+.seat-map-price-guide > div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 16px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--background-light);
+}
+
+.seat-map-price-guide span {
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+}
+
+.seat-map-price-guide strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+
+/* 11. SEAT MAP CONTAINER
+   ================================================== */
+
+.seat-map-scroll {
+    overflow-x: auto;
+    overflow-y: auto;
+    max-height: 720px;
+    margin: 0 28px;
+    padding: 24px 18px;
+    background: #f4f7fb;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    scrollbar-width: thin;
+    scrollbar-color: var(--platinum) transparent;
+    overscroll-behavior: contain;
+}
+
+.aircraft-seat-map {
+    --seat-width: 40px;
+    --seat-height: 46px;
+    --seat-gap: 5px;
+    --aisle-width: 24px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: max-content;
+    min-width: 260px;
+    margin: 0 auto;
+}
+
+
+/* 12. AIRCRAFT NOSE
+   ================================================== */
+
+.aircraft-nose {
+    position: relative;
+    width: 100%;
+    height: 100px;
+    min-width: 260px;
+}
+
+.aircraft-nose svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.aircraft-nose-outline {
+    fill: #ffffff;
+    stroke: #aebed2;
+    stroke-width: 2;
+}
+
+.aircraft-cockpit-window {
+    fill: var(--royal-navy);
+}
+
+.aircraft-nose > span {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* 13. AIRCRAFT CABIN
+   ================================================== */
+
+.aircraft-cabin {
+    width: 100%;
+    min-width: 260px;
+    padding: 14px 12px 20px;
+    border-left: 2px solid #aebed2;
+    border-right: 2px solid #aebed2;
+    background: var(--white);
+}
+
+.seat-cabin-label {
+    margin: 0 0 18px;
+    padding: 10px 14px;
+    background: var(--royal-navy);
+    border-radius: var(--radius-sm);
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+}
+
+
+/* 14. COLUMN LABELS AND SEAT GROUPS
+   ================================================== */
+
+.seat-column-labels {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--seat-gap);
+    margin-bottom: 12px;
+    padding: 0 24px;
+}
+
+.seat-column-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--seat-width);
+    height: 22px;
+    flex-shrink: 0;
+    color: var(--text-secondary);
+    font-size: 0.72rem;
+    font-weight: 800;
+}
+
+.seat-group,
+.aircraft-seat-group {
+    display: flex;
+    align-items: center;
+    gap: var(--seat-gap);
+    flex-shrink: 0;
+}
+
+.seat-aisle,
+.aircraft-aisle {
+    display: block;
+    width: var(--aisle-width);
+    min-width: var(--aisle-width);
+    flex-shrink: 0;
+}
+
+
+/* 15. AIRCRAFT ROWS
+   ================================================== */
+
+.seat-map-rows {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.aircraft-seat-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: max-content;
+    min-height: var(--seat-height);
+}
+
+.aircraft-row-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 19px;
+    flex-shrink: 0;
+    color: var(--text-muted);
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.aircraft-row-seats {
+    display: flex;
+    align-items: center;
+    gap: var(--seat-gap);
+}
+
+.aircraft-seat-placeholder,
+.seat-placeholder {
+    display: block;
+    width: var(--seat-width);
+    height: var(--seat-height);
+    flex-shrink: 0;
+}
+
+
+/* 16. INDIVIDUAL SEATS
+   ================================================== */
+
+.aircraft-seat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    width: var(--seat-width);
+    height: var(--seat-height);
+    min-width: var(--seat-width);
+    padding: 3px;
+    background: #dce7f5;
+    border: 1px solid #9cb8dc;
+    border-bottom-width: 3px;
+    border-radius: 7px 7px 4px 4px;
+    color: #31567e;
+    font-family: var(--font-body);
+    cursor: pointer;
+    transition:
+        background-color var(--transition-fast),
+        border-color var(--transition-fast),
+        transform var(--transition-fast);
+}
+
+.aircraft-seat .icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.aircraft-seat-label {
+    font-size: 0.6rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.aircraft-seat:hover:not(:disabled) {
+    border-color: var(--royal-blue);
+    background: #c4d8f0;
+    transform: translateY(-2px);
+}
+
+.aircraft-seat:focus-visible {
+    outline: 3px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+
+/* 17. SEAT STATES
+   ================================================== */
+
+.aircraft-seat.is-available {
+    background: #dce7f5;
+    border-color: #9cb8dc;
+    color: #31567e;
+}
+
+.aircraft-seat.is-preferred {
+    background: #f3e4bd;
+    border-color: #c5a455;
+    color: #765619;
+}
+
+.aircraft-seat.is-preferred:hover:not(:disabled) {
+    background: #ead49b;
+    border-color: #a6812c;
+}
+
+.aircraft-seat.is-occupied {
+    background: #d1d5db;
+    border-color: #a1a8b2;
+    color: #69717d;
+    cursor: not-allowed;
+}
+
+.aircraft-seat.is-occupied .icon {
+    opacity: 0.65;
+}
+
+.aircraft-seat.is-assigned {
+    background: #d7eee2;
+    border-color: #69ad87;
+    color: #216440;
+    cursor: not-allowed;
+}
+
+.aircraft-seat.is-selected,
+.aircraft-seat[aria-pressed="true"] {
+    background: var(--royal-blue);
+    border-color: var(--royal-navy);
+    color: var(--white);
+}
+
+.aircraft-seat.is-selected:hover:not(:disabled),
+.aircraft-seat[aria-pressed="true"]:hover:not(:disabled) {
+    background: var(--blue-hover);
+}
+
+.aircraft-seat:disabled {
+    opacity: 1;
+    transform: none;
+    cursor: not-allowed;
+}
+
+
+/* 18. CABIN CLASS SEAT SIZES
+   ================================================== */
+
+.aircraft-seat-map[data-cabin="premium-economy"] {
+    --seat-width: 44px;
+    --seat-height: 51px;
+    --seat-gap: 6px;
+    --aisle-width: 28px;
+}
+
+.aircraft-seat-map[data-cabin="business"] {
+    --seat-width: 56px;
+    --seat-height: 65px;
+    --seat-gap: 9px;
+    --aisle-width: 32px;
+}
+
+.aircraft-seat-map[data-cabin="first"] {
+    --seat-width: 68px;
+    --seat-height: 78px;
+    --seat-gap: 12px;
+    --aisle-width: 36px;
+}
+
+.aircraft-seat-map[data-cabin="business"]
+.aircraft-seat .icon,
+.aircraft-seat-map[data-cabin="first"]
+.aircraft-seat .icon {
+    width: 28px;
+    height: 28px;
+}
+
+.aircraft-seat-map[data-cabin="business"]
+.aircraft-seat-label,
+.aircraft-seat-map[data-cabin="first"]
+.aircraft-seat-label {
+    font-size: 0.75rem;
+}
+
+
+/* 19. AIRCRAFT REAR
+   ================================================== */
+
+.aircraft-rear {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px;
+    border: 2px solid #aebed2;
+    border-top: 1px dashed #c8d3e0;
+    border-radius: 0 0 40px 40px;
+    background: var(--white);
+}
+
+.aircraft-rear span {
+    color: var(--text-muted);
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+.seat-map-disclaimer {
+    margin: 16px 28px 24px;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+
+/* 20. SELECTED SEAT PANEL
+   ================================================== */
+
+.selected-seat-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 24px;
+    margin: 0 28px 20px;
+    padding: 20px;
+    background: var(--ice-blue);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+}
+
+.selected-seat-details {
+    min-width: 0;
+}
+
+.selected-seat-details .eyebrow {
+    display: block;
+    font-size: 0.65rem;
+    margin-bottom: 7px;
+}
+
+.selected-seat-details h4 {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+    margin-bottom: 5px;
+}
+
+.selected-seat-details p {
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+
+.selected-seat-number,
+.selected-seat-cost {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: right;
+}
+
+.selected-seat-number span,
+.selected-seat-cost span {
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+.selected-seat-number strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 800;
+}
+
+.selected-seat-cost strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+
+/* 21. SEAT MAP ACTIONS
+   ================================================== */
+
+.seat-map-actions {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0 28px 28px;
+}
+
+.seat-map-actions .btn {
+    min-height: 44px;
+    font-size: 0.85rem;
+}
+
+.seat-map-actions .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* 22. AUTOMATIC ASSIGNMENT
+   ================================================== */
+
+.seat-auto-assignment {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    background: var(--ice-blue);
+    border: 1px solid #c9daef;
+    border-radius: var(--radius-lg);
+}
+
+.seat-auto-assignment > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.seat-auto-assignment h3 {
+    color: var(--royal-navy);
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+.seat-auto-assignment p {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.seat-auto-assignment .btn {
+    font-size: 0.85rem;
+}
+
+
+/* 23. ADDITIONAL SERVICES IMAGES
+   ================================================== */
+
+.extras-service-image {
+    height: 190px;
+    overflow: hidden;
+    background: var(--ice-blue);
+}
+
+.extras-service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* 24. INCLUDED BENEFITS
+   ================================================== */
+
+.extras-included-benefit {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    margin-bottom: 24px;
+    border: 1px solid #c7e7d5;
+    border-radius: var(--radius-md);
+    background: #edf8f2;
+}
+
+.extras-included-benefit > .icon {
+    color: var(--success);
+    flex-shrink: 0;
+    width: 23px;
+    height: 23px;
+}
+
+.extras-included-benefit strong {
+    display: block;
+    color: var(--success);
+    font-size: 0.85rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.extras-included-benefit p {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+/* 25. EXTRAS FIELDSETS
+   ================================================== */
+
+.extras-fieldset {
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+.extras-fieldset legend {
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+
+/* 26. BAGGAGE OPTIONS
+   ================================================== */
+
+.extras-option-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.extras-option-card {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    min-width: 0;
+    padding: 16px 12px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.extras-option-card:hover {
+    border-color: var(--royal-blue);
+    background: var(--background-light);
+}
+
+.extras-option-card:has(input:checked),
+.extras-option-card.is-selected {
+    border-color: var(--royal-blue);
+    background: var(--ice-blue);
+    box-shadow: inset 0 0 0 1px var(--royal-blue);
+}
+
+.extras-option-card input[type="radio"] {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    margin: 3px 0 0;
+    accent-color: var(--royal-blue);
+}
+
+.extras-option-content {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.extras-option-content > strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.extras-option-content > small {
+    color: var(--text-secondary);
+    font-size: 0.7rem;
+    line-height: 1.5;
+}
+
+.extras-option-price {
+    color: var(--royal-blue);
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+
+/* 27. MEAL PREFERENCES
+   ================================================== */
+
+.extras-service-card .form-label {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--text-primary);
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.extras-service-card .form-control {
+    width: 100%;
+    min-height: 52px;
+    padding: 12px 36px 12px 15px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background-color: var(--white);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+}
+
+.extras-service-card .form-control:focus {
+    outline: none;
+    border-color: var(--royal-blue);
+    box-shadow: 0 0 0 3px rgba(36, 89, 166, 0.12);
+}
+
+.extras-meal-description {
+    margin-top: 12px;
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+    line-height: 1.7;
+}
+
+.extras-meal-description:empty {
+    display: none;
+}
+
+
+/* 28. WI-FI OPTIONS
+   ================================================== */
+
+.extras-wifi-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.extras-wifi-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 18px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.extras-wifi-option:hover {
+    background: var(--background-light);
+    border-color: var(--royal-blue);
+}
+
+.extras-wifi-option:has(input:checked),
+.extras-wifi-option.is-selected {
+    background: var(--ice-blue);
+    border-color: var(--royal-blue);
+    box-shadow: inset 0 0 0 1px var(--royal-blue);
+}
+
+.extras-wifi-option input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    margin: 3px 0 0;
+    accent-color: var(--royal-blue);
+    flex-shrink: 0;
+}
+
+.extras-wifi-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.extras-wifi-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 7px;
+}
+
+.extras-wifi-heading strong {
+    color: var(--royal-navy);
+    font-size: 0.9rem;
+    font-weight: 800;
+}
+
+.extras-wifi-heading strong:last-child {
+    color: var(--royal-blue);
+    text-align: right;
+    white-space: nowrap;
+}
+
+.extras-wifi-content > small {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+    line-height: 1.6;
+}
+
+
+/* 29. ADDITIONAL SERVICE TOTALS
+   ================================================== */
+
+.extras-service-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 24px;
+    padding: 18px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+}
+
+.extras-service-total > div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.extras-service-total > div:last-child {
+    text-align: right;
+}
+
+.extras-service-total span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.extras-service-total strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.extras-service-card .form-hint {
+    display: block;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+.extras-reset-section {
+    margin-bottom: 24px;
+}
+
+.extras-reset-section .btn {
+    font-size: 0.85rem;
+}
+
+
+/* 30. SIDEBAR FLIGHT INFORMATION
+   ================================================== */
+
+.seat-sidebar-journey {
+    padding: 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.seat-sidebar-flight + .seat-sidebar-flight {
+    padding-top: 18px;
+    margin-top: 18px;
+    border-top: 1px solid var(--border-light);
+}
+
+.seat-sidebar-direction {
+    display: block;
+    color: var(--royal-blue);
+    font-size: 0.68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.seat-sidebar-route {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 10px;
+}
+
+.seat-sidebar-route strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.seat-sidebar-route .icon {
+    width: 20px;
+    height: 20px;
+    color: var(--royal-blue);
+}
+
+.seat-sidebar-flight-content p {
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+    line-height: 1.6;
+    margin: 4px 0;
+}
+
+#sidebar-passenger-count {
+    margin-top: 16px;
+    color: var(--text-primary);
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+
+/* 31. SIDEBAR SECTIONS
+   ================================================== */
+
+.seat-sidebar-section {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.seat-sidebar-section h4 {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.seat-sidebar-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.seat-sidebar-section-heading h4 {
+    margin: 0;
+}
+
+#seat-completion-count {
+    color: var(--royal-blue);
+    font-size: 0.78rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+
+/* 32. SEAT COMPLETION PROGRESS
+   ================================================== */
+
+.seat-completion-progress {
+    display: block;
+    width: 100%;
+    height: 7px;
+    margin-bottom: 14px;
+    overflow: hidden;
+    border: 0;
+    border-radius: var(--radius-full);
+    background: var(--border-light);
+    color: var(--royal-blue);
+    appearance: none;
+}
+
+.seat-completion-progress::-webkit-progress-bar {
+    background: var(--border-light);
+    border-radius: var(--radius-full);
+}
+
+.seat-completion-progress::-webkit-progress-value {
+    background: var(--royal-blue);
+    border-radius: var(--radius-full);
+    transition: width var(--transition-normal);
+}
+
+.seat-completion-progress::-moz-progress-bar {
+    background: var(--royal-blue);
+    border-radius: var(--radius-full);
+}
+
+
+/* 33. SEAT ASSIGNMENT SUMMARY
+   ================================================== */
+
+.seat-assignment-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: 240px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.seat-assignment-summary > p,
+.extras-selection-summary > p {
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    line-height: 1.6;
+}
+
+.seat-assignment-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.seat-assignment-row:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.seat-assignment-row > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.seat-assignment-row strong {
+    color: var(--text-primary);
+    font-size: 0.78rem;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.seat-assignment-row small {
+    color: var(--text-muted);
+    font-size: 0.7rem;
+    line-height: 1.5;
+}
+
+.seat-assignment-value {
+    flex-shrink: 0;
+    text-align: right;
+}
+
+.seat-assignment-value strong {
+    color: var(--royal-blue);
+    font-size: 0.9rem;
+    font-weight: 800;
+}
+
+
+/* 34. EXTRAS SUMMARY
+   ================================================== */
+
+.extras-selection-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: 240px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.extras-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.extras-summary-row:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.extras-summary-row > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.extras-summary-row strong {
+    color: var(--text-primary);
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.extras-summary-row > strong {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+    text-align: right;
+}
+
+.extras-summary-row small {
+    color: var(--text-muted);
+    font-size: 0.7rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+
+/* 35. PAGE ACTIONS
+   ================================================== */
+
+.seat-panel-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 8px 0 24px;
+}
+
+.seat-panel-actions .btn {
+    min-height: 50px;
+}
+
+.seat-panel-actions .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.seat-bottom-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 24px;
+    margin-top: 24px;
+    border-top: 1px solid var(--border-light);
+}
+
+.seat-text-button {
+    padding: 8px 0;
+    border: 0;
+    background: transparent;
+    color: var(--royal-blue);
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.seat-text-button:hover {
+    color: var(--royal-navy);
+    text-decoration: underline;
+}
+
+#seat-form-error {
+    margin-top: 24px;
+}
+
+
+/* 36. STICKY BOOKING BAR
+   ================================================== */
+
+.seat-selection-page .booking-selection-bar {
+    z-index: 150;
+}
+
+.seat-selection-page .seat-main-section {
+    padding-bottom: 140px;
+}
+
+.seat-selection-page .booking-selection-price strong {
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* 37. AUTOMATIC ASSIGNMENT DIALOG
+   ================================================== */
+
+.seat-dialog {
+    width: min(480px, calc(100% - 32px));
+    max-height: calc(100dvh - 32px);
+    padding: 0;
+    margin: auto;
+    overflow-y: auto;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    background: var(--white);
+    color: var(--text-primary);
+    box-shadow: var(--shadow-lg);
+}
+
+.seat-dialog::backdrop {
+    background: rgba(8, 28, 66, 0.65);
+    backdrop-filter: blur(3px);
+}
+
+.seat-dialog-content {
+    padding: 32px;
+    text-align: center;
+}
+
+.seat-dialog-content > .icon {
+    width: 44px;
+    height: 44px;
+    color: var(--royal-blue);
+    margin-bottom: 18px;
+}
+
+.seat-dialog-content h2 {
+    color: var(--royal-navy);
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+}
+
+.seat-dialog-content p {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+.seat-dialog-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.seat-dialog-actions .btn {
+    flex: 1;
+    min-width: 120px;
+}
+
+
+/* 38. LOADING AND ERROR STATES
+   ================================================== */
+
+.seat-main-section > .container > .results-state {
+    max-width: 720px;
+    margin: 32px auto;
+}
+
+.seat-main-section .results-error-state .btn {
+    margin: 5px;
+}
+
+.seat-main-section .results-error-state p {
+    overflow-wrap: anywhere;
+}
+
+
+/* 39. LARGE DESKTOP
+   ================================================== */
+
+@media (min-width: 1440px) {
+
+    .seat-booking-layout {
+        grid-template-columns: minmax(0, 1fr) 380px;
+        gap: 40px;
+    }
+
+    .seat-card-header {
+        padding: 26px 32px;
+    }
+
+    .seat-card-body {
+        padding: 28px 32px;
+    }
+
+    .aircraft-seat-map {
+        --seat-width: 44px;
+        --seat-height: 50px;
+    }
+
+}
+
+
+/* 40. SMALL DESKTOP
+   ================================================== */
+
+@media (max-width: 1200px) {
+
+    .seat-booking-layout {
+        grid-template-columns: minmax(0, 1fr) 320px;
+        gap: 24px;
+    }
+
+    .seat-card-header,
+    .seat-card-body {
+        padding: 22px;
+    }
+
+    .seat-aircraft-information {
+        padding: 22px;
+    }
+
+    .seat-fare-notice,
+    .seat-map-price-guide,
+    .seat-map-scroll,
+    .selected-seat-panel {
+        margin-left: 22px;
+        margin-right: 22px;
+    }
+
+    .seat-map-actions {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    .seat-sidebar-journey,
+    .seat-sidebar-section {
+        padding: 20px;
+    }
+
+    .extras-option-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* 41. TABLET
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+    .seat-main-section {
+        padding-top: 36px;
+    }
+
+    .seat-booking-layout {
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 20px;
+    }
+
+    .seat-booking-sidebar {
+        top: 100px;
+        max-height: calc(100dvh - 230px);
+    }
+
+    .seat-segment-button {
+        padding: 14px;
+    }
+
+    .seat-segment-route {
+        gap: 8px;
+    }
+
+    .seat-segment-route strong {
+        font-size: 1.25rem;
+    }
+
+    .selected-seat-panel {
+        gap: 16px;
+    }
+
+    .seat-aircraft-image {
+        width: 140px;
+        height: 90px;
+    }
+
+}
+
+
+/* 42. SMALL TABLET
+   ================================================== */
+
+@media (max-width: 900px) {
+
+    .seat-booking-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .seat-booking-sidebar {
+        position: static;
+        max-height: none;
+        overflow: visible;
+    }
+
+    .seat-card-header,
+    .seat-card-body {
+        padding: 24px;
+    }
+
+    .seat-segment-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .extras-option-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .seat-aircraft-image {
+        width: 170px;
+        height: 100px;
+    }
+
+}
+
+
+/* 43. MOBILE
+   ================================================== */
+
+@media (max-width: 767px) {
+
+    .seat-main-section {
+        padding-top: 28px;
+    }
+
+    .seat-selection-page .seat-main-section {
+        padding-bottom: 190px;
+    }
+
+    .seat-page-heading {
+        margin-bottom: 22px;
+    }
+
+    .seat-page-heading h2 {
+        font-size: 1.75rem;
+    }
+
+    .seat-page-heading p {
+        font-size: 0.9rem;
+    }
+
+    .seat-section-tabs {
+        gap: 5px;
+        padding: 5px;
+        margin-bottom: 20px;
+    }
+
+    .seat-section-tab {
+        min-height: 52px;
+        gap: 8px;
+        padding: 10px;
+        font-size: 0.8rem;
+    }
+
+    .seat-section-tab .icon {
+        width: 19px;
+        height: 19px;
+    }
+
+    .seat-card {
+        margin-bottom: 18px;
+    }
+
+    .seat-card-header {
+        gap: 12px;
+        padding: 18px;
+    }
+
+    .seat-card-header > .icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .seat-card-header h3 {
+        font-size: 1.05rem;
+    }
+
+    .seat-card-header p {
+        font-size: 0.8rem;
+    }
+
+    .seat-card-body {
+        padding: 18px;
+    }
+
+    .seat-segment-list {
+        gap: 10px;
+    }
+
+    .seat-segment-button {
+        padding: 14px;
+    }
+
+    .seat-segment-route strong {
+        font-size: 1.2rem;
+    }
+
+    .seat-passenger-button {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .seat-passenger-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .seat-passenger-information strong {
+        font-size: 0.82rem;
+    }
+
+    .seat-passenger-assignment {
+        font-size: 0.7rem;
+    }
+
+    .seat-aircraft-information {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .seat-aircraft-information h4 {
+        font-size: 1.15rem;
+    }
+
+    .seat-aircraft-image {
+        width: 120px;
+        height: 80px;
+    }
+
+    .seat-fare-notice {
+        margin: 18px;
+        padding: 14px;
+    }
+
+    .seat-map-legend {
+        gap: 10px 14px;
+        padding: 0 18px 18px;
+    }
+
+    .seat-legend-item {
+        font-size: 0.7rem;
+    }
+
+    .seat-legend-symbol {
+        width: 16px;
+        height: 16px;
+    }
+
+    .seat-map-price-guide {
+        margin: 0 18px 18px;
+        gap: 10px;
+    }
+
+    .seat-map-price-guide > div {
+        padding: 12px;
+    }
+
+    .seat-map-scroll {
+        max-height: 580px;
+        margin: 0 12px;
+        padding: 18px 10px;
+    }
+
+    .aircraft-seat-map {
+        --seat-width: 36px;
+        --seat-height: 44px;
+        --seat-gap: 4px;
+        --aisle-width: 20px;
+    }
+
+    .aircraft-cabin {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .seat-map-disclaimer {
+        margin: 14px 18px 20px;
+        font-size: 0.7rem;
+    }
+
+    .selected-seat-panel {
+        margin: 0 18px 18px;
+        padding: 16px;
+        gap: 14px;
+    }
+
+    .selected-seat-number strong {
+        font-size: 1.35rem;
+    }
+
+    .selected-seat-cost strong {
+        font-size: 0.9rem;
+    }
+
+    .seat-map-actions {
+        padding: 0 18px 18px;
+    }
+
+    .seat-map-actions .btn {
+        flex: 1 1 auto;
+    }
+
+    .seat-auto-assignment {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .extras-service-image {
+        height: 160px;
+    }
+
+    .extras-option-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .extras-wifi-option {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .seat-panel-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .seat-panel-actions .btn {
+        width: 100%;
+    }
+
+    .seat-bottom-navigation {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .seat-bottom-navigation .btn {
+        width: 100%;
+    }
+
+    .seat-text-button {
+        text-align: center;
+    }
+
+}
+
+
+/* 44. SMALL MOBILE
+   ================================================== */
+
+@media (max-width: 540px) {
+
+    .seat-section-tab {
+        flex-wrap: wrap;
+        font-size: 0.75rem;
+        gap: 6px;
+    }
+
+    .seat-tab-status {
+        font-size: 0.65rem;
+    }
+
+    .seat-segment-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .seat-segment-button {
+        padding: 16px;
+    }
+
+    .seat-segment-route strong {
+        font-size: 1.4rem;
+    }
+
+    .seat-passenger-assignment {
+        max-width: 80px;
+    }
+
+    .seat-aircraft-image {
+        width: 95px;
+        height: 72px;
+    }
+
+    .seat-map-legend {
+        justify-content: flex-start;
+    }
+
+    .seat-map-scroll {
+        max-height: 500px;
+        padding: 14px 8px;
+    }
+
+    .aircraft-seat-map {
+        --seat-width: 32px;
+        --seat-height: 42px;
+        --seat-gap: 4px;
+        --aisle-width: 18px;
+    }
+
+    .aircraft-seat .icon {
+        width: 17px;
+        height: 17px;
+    }
+
+    .aircraft-row-number {
+        width: 16px;
+        font-size: 0.65rem;
+    }
+
+    .seat-column-labels {
+        padding-left: 21px;
+        padding-right: 21px;
+    }
+
+    .aircraft-seat-map[data-cabin="premium-economy"] {
+        --seat-width: 36px;
+        --seat-height: 46px;
+        --aisle-width: 22px;
+    }
+
+    .aircraft-seat-map[data-cabin="business"] {
+        --seat-width: 48px;
+        --seat-height: 58px;
+        --aisle-width: 26px;
+    }
+
+    .aircraft-seat-map[data-cabin="first"] {
+        --seat-width: 58px;
+        --seat-height: 68px;
+        --aisle-width: 28px;
+    }
+
+    .selected-seat-panel {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .selected-seat-details {
+        grid-column: 1 / -1;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--border-light);
+    }
+
+    .selected-seat-number {
+        text-align: left;
+    }
+
+    .seat-map-actions {
+        flex-direction: column;
+    }
+
+    .seat-map-actions .btn {
+        width: 100%;
+    }
+
+    .seat-auto-assignment .btn {
+        width: 100%;
+        white-space: normal;
+    }
+
+    .extras-option-card {
+        padding: 14px 10px;
+    }
+
+    .extras-option-content > strong {
+        font-size: 0.9rem;
+    }
+
+    .extras-option-price {
+        font-size: 0.75rem;
+    }
+
+    .extras-service-card .form-control {
+        font-size: 1rem;
+    }
+
+    .extras-wifi-heading {
+        gap: 8px;
+    }
+
+    .extras-wifi-heading strong {
+        font-size: 0.8rem;
+    }
+
+    .extras-service-total {
+        padding: 14px;
+    }
+
+    .extras-service-total strong {
+        font-size: 1rem;
+    }
+
+    .seat-dialog-content {
+        padding: 24px;
+    }
+
+    .seat-dialog-actions {
+        flex-direction: column-reverse;
+    }
+
+}
+
+
+/* 45. EXTRA SMALL MOBILE
+   ================================================== */
+
+@media (max-width: 380px) {
+
+    .seat-card-header,
+    .seat-card-body {
+        padding: 15px;
+    }
+
+    .seat-section-tab {
+        font-size: 0.7rem;
+    }
+
+    .seat-section-tab .icon {
+        width: 17px;
+        height: 17px;
+    }
+
+    .seat-aircraft-information {
+        padding: 15px;
+    }
+
+    .seat-aircraft-image {
+        width: 80px;
+        height: 64px;
+    }
+
+    .seat-map-scroll {
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+
+    .extras-option-grid {
+        gap: 8px;
+    }
+
+    .extras-option-card {
+        gap: 6px;
+    }
+
+    .seat-sidebar-journey,
+    .seat-sidebar-section {
+        padding: 16px;
+    }
+
+}
+
+
+/* 46. ACCESSIBILITY
+   ================================================== */
+
+.seat-section-tab:focus-visible,
+.seat-segment-button:focus-visible,
+.seat-passenger-button:focus-visible,
+.seat-text-button:focus-visible,
+.seat-map-scroll:focus-visible {
+    outline: 3px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+.extras-option-card:has(input:focus-visible),
+.extras-wifi-option:has(input:focus-visible) {
+    outline: 3px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .seat-section-tab,
+    .seat-segment-button,
+    .seat-passenger-button,
+    .aircraft-seat,
+    .extras-option-card,
+    .extras-wifi-option,
+    .seat-completion-progress::-webkit-progress-value {
+        transition: none;
+    }
+
+    .aircraft-seat:hover:not(:disabled) {
+        transform: none;
+    }
+
+}
+
+
+/* 47. PRINT STYLES
+   ================================================== */
+
+@media print {
+
+    .seat-main-section {
+        background: #ffffff;
+        padding: 0 !important;
+    }
+
+    .seat-booking-layout {
+        display: block;
+    }
+
+    .seat-booking-sidebar {
+        position: static;
+        max-height: none;
+        overflow: visible;
+    }
+
+    .seat-map-scroll {
+        max-height: none;
+        overflow: visible;
+    }
+
+    .seat-card,
+    .passenger-summary-card {
+        box-shadow: none;
+    }
+
+    .seat-section-tabs,
+    .seat-map-actions,
+    .seat-auto-assignment,
+    .seat-panel-actions,
+    .seat-bottom-navigation,
+    .seat-booking-sidebar .passenger-support-card,
+    #seat-booking-bar,
+    .extras-reset-section {
+        display: none !important;
+    }
+
+}
+
+
+/* ==================================================
+   END OF SEAT SELECTION STYLES
+   ================================================== */

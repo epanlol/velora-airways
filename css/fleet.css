@@ -1,0 +1,1549 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   OUR FLEET STYLESHEET
+   ========================================================= */
+
+
+/* =========================================================
+   01. FLEET VARIABLES
+   ========================================================= */
+
+body[data-experience="fleet"] {
+    --fleet-navy: #102D65;
+    --fleet-blue: #2459A6;
+    --fleet-light: #F1F5FA;
+    --fleet-border: #DDE4ED;
+    --fleet-gold: #927344;
+    --fleet-gold-light: #F7F3EA;
+    --fleet-airbus: #2459A6;
+    --fleet-boeing: #8298B5;
+}
+
+#fleet-directory,
+#fleet-comparison {
+    scroll-margin-top: 150px;
+}
+
+
+/* =========================================================
+   02. FLEET HERO
+   ========================================================= */
+
+.fleet-hero {
+    min-height: 640px;
+}
+
+.fleet-hero .experience-hero-image {
+    object-position: center 50%;
+}
+
+.fleet-hero .experience-hero-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(8, 28, 66, 0.94) 0%,
+        rgba(16, 45, 101, 0.76) 38%,
+        rgba(16, 45, 101, 0.30) 72%,
+        rgba(8, 28, 66, 0.12) 100%
+    );
+}
+
+.fleet-hero .experience-hero-copy {
+    max-width: 760px;
+}
+
+.fleet-hero .experience-hero-copy h1 {
+    font-size: clamp(40px, 5vw, 68px);
+    letter-spacing: -2px;
+    line-height: 1.12;
+}
+
+
+/* =========================================================
+   03. FLEET STATISTICS
+   ========================================================= */
+
+.fleet-statistics {
+    position: relative;
+    padding: 42px 0;
+    background: var(--white);
+    border-bottom: 1px solid var(--fleet-border);
+}
+
+.fleet-statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.fleet-statistic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px;
+    border-right: 1px solid var(--fleet-border);
+    text-align: center;
+}
+
+.fleet-statistic:last-child {
+    border-right: 0;
+}
+
+.fleet-statistic > .icon {
+    color: var(--fleet-blue);
+    stroke-width: 1.5;
+}
+
+.fleet-statistic > strong {
+    color: var(--fleet-navy);
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    font-variant-numeric: tabular-nums;
+}
+
+.fleet-statistic > span {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   04. FLAGSHIP AIRCRAFT SHOWCASE
+   ========================================================= */
+
+.fleet-flagship {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    background: var(--fleet-navy);
+    color: var(--white);
+}
+
+.fleet-flagship-image {
+    position: relative;
+    min-height: 560px;
+    overflow: hidden;
+    background: var(--navy-dark);
+}
+
+.fleet-flagship-image > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.fleet-flagship-image::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(8, 28, 66, 0.55),
+        transparent 35%
+    );
+    content: "";
+    pointer-events: none;
+}
+
+.fleet-flagship-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 24px;
+    z-index: 1;
+    color: #FFFFFF;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.fleet-flagship-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    padding: clamp(36px, 5vw, 80px);
+    background: linear-gradient(
+        145deg,
+        #081C42,
+        #102D65 60%,
+        #194780
+    );
+}
+
+.fleet-flagship-label {
+    display: block;
+    margin-bottom: 20px;
+    color: #DCC9A5;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.fleet-flagship-content h2 {
+    margin: 0 0 16px;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+}
+
+.fleet-flagship-content > p {
+    margin-bottom: 20px;
+    color: #D7E1EF;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.fleet-flagship-content .fleet-flagship-lead {
+    color: var(--white);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   05. FLAGSHIP SPECIFICATIONS
+   ========================================================= */
+
+.fleet-flagship-specifications {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 12px 0 28px;
+    padding: 26px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.fleet-flagship-specifications > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.fleet-flagship-specifications strong {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+
+.fleet-flagship-specifications span {
+    color: #D7E1EF;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.fleet-flagship-cabins {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.fleet-flagship-cabins > span {
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.fleet-flagship-cabins .fleet-first-class-label {
+    border-color: rgba(220, 201, 165, 0.5);
+    background: rgba(220, 201, 165, 0.12);
+    color: #F0DFC0;
+}
+
+.fleet-flagship-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* =========================================================
+   06. AIRCRAFT FILTER PANEL
+   ========================================================= */
+
+.fleet-filter-panel {
+    margin-bottom: 30px;
+    padding: 28px;
+    border: 1px solid var(--fleet-border);
+    border-radius: 14px;
+    background: var(--background-light);
+}
+
+.fleet-filter-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr)
+                           minmax(0, 1fr)
+                           minmax(0, 1fr);
+    align-items: end;
+    gap: 20px;
+}
+
+.fleet-filter-panel .form-group {
+    min-width: 0;
+    margin: 0;
+}
+
+.fleet-filter-panel .form-label {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--fleet-navy);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.fleet-filter-panel .form-control {
+    width: 100%;
+    min-height: 50px;
+    background-color: var(--white);
+}
+
+.fleet-search-field {
+    position: relative;
+}
+
+.fleet-search-field > .icon {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    pointer-events: none;
+}
+
+.fleet-search-field > input {
+    padding-left: 44px;
+}
+
+.fleet-filter-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid var(--fleet-border);
+}
+
+.fleet-filter-label {
+    color: var(--fleet-navy);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.fleet-filter-bottom .experience-filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+}
+
+
+/* =========================================================
+   07. AIRCRAFT DIRECTORY GRID
+   ========================================================= */
+
+.fleet-aircraft-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 26px;
+}
+
+.fleet-aircraft-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--fleet-border);
+    border-radius: 14px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.fleet-aircraft-card:hover {
+    transform: translateY(-5px);
+    border-color: #B7C9DF;
+    box-shadow: var(--shadow-md);
+}
+
+.fleet-aircraft-card.is-flagship {
+    border-color: #CDBB9B;
+}
+
+
+/* =========================================================
+   08. AIRCRAFT CARD IMAGES
+   ========================================================= */
+
+.fleet-aircraft-image {
+    position: relative;
+    height: 230px;
+    overflow: hidden;
+    background: var(--fleet-light);
+}
+
+.fleet-aircraft-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform var(--transition-slow);
+}
+
+.fleet-aircraft-card:hover .fleet-aircraft-image > img {
+    transform: scale(1.045);
+}
+
+.fleet-aircraft-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        145deg,
+        #E3EAF4,
+        #C6D4E5
+    );
+    color: var(--fleet-blue);
+}
+
+.fleet-aircraft-placeholder .icon {
+    width: 80px;
+    height: 80px;
+    stroke-width: 1.1;
+}
+
+.fleet-aircraft-category {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    padding: 7px 12px;
+    border-radius: 5px;
+    background: rgba(8, 28, 66, 0.92);
+    color: var(--white);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+}
+
+.fleet-aircraft-flagship {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    padding: 8px 12px;
+    border: 1px solid #E0D0B3;
+    border-radius: 5px;
+    background: #F7F3EA;
+    color: #70542C;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+
+/* =========================================================
+   09. AIRCRAFT CARD CONTENT
+   ========================================================= */
+
+.fleet-aircraft-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    padding: 26px;
+}
+
+.fleet-aircraft-manufacturer {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--fleet-blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.fleet-aircraft-content h3 {
+    margin: 0 0 14px;
+    color: var(--fleet-navy);
+    font-family: var(--font-heading);
+    font-size: clamp(20px, 2vw, 25px);
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.fleet-aircraft-description {
+    min-height: 76px;
+    margin: 0 0 24px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   10. AIRCRAFT CARD SPECIFICATIONS
+   ========================================================= */
+
+.fleet-aircraft-specifications {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+    padding: 20px 0;
+    border-top: 1px solid var(--fleet-border);
+    border-bottom: 1px solid var(--fleet-border);
+}
+
+.fleet-aircraft-specifications > div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.fleet-aircraft-specifications span {
+    color: var(--text-muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.fleet-aircraft-specifications strong {
+    color: var(--fleet-navy);
+    font-family: var(--font-heading);
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================================
+   11. AIRCRAFT CABIN LABELS
+   ========================================================= */
+
+.fleet-aircraft-cabin-section {
+    margin-bottom: 28px;
+}
+
+.fleet-aircraft-cabin-label {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--text-muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.fleet-aircraft-cabins {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.fleet-aircraft-cabins > span,
+.fleet-cabin-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border: 1px solid #D9E3EF;
+    border-radius: 5px;
+    background: var(--fleet-light);
+    color: var(--fleet-navy);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.fleet-aircraft-cabins .is-first,
+.fleet-aircraft-cabins [data-cabin="first"] {
+    border-color: #E0D0B3;
+    background: var(--fleet-gold-light);
+    color: #70542C;
+}
+
+.fleet-aircraft-footer {
+    margin-top: auto;
+}
+
+.fleet-aircraft-footer .btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 12px;
+}
+
+
+/* =========================================================
+   12. FLEET COMPOSITION GRID
+   ========================================================= */
+
+.fleet-composition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 26px;
+}
+
+.fleet-composition-card {
+    min-width: 0;
+    padding: 34px;
+    border: 1px solid var(--fleet-border);
+    border-radius: 16px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.fleet-composition-card .experience-card-label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.fleet-composition-card > h3 {
+    margin: 0 0 14px;
+    color: var(--fleet-navy);
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+.fleet-composition-card > p {
+    margin: 0 0 28px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   13. MANUFACTURER DISTRIBUTION CHART
+   ========================================================= */
+
+.fleet-manufacturer-bar {
+    display: flex;
+    width: 100%;
+    height: 36px;
+    margin: 36px 0 30px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: var(--fleet-light);
+}
+
+.fleet-airbus-bar,
+.fleet-boeing-bar {
+    flex-shrink: 0;
+    width: 50%;
+    height: 100%;
+    transition: width 500ms ease;
+}
+
+.fleet-airbus-bar {
+    background: var(--fleet-airbus);
+}
+
+.fleet-boeing-bar {
+    background: var(--fleet-boeing);
+}
+
+.fleet-manufacturer-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.fleet-manufacturer-item {
+    display: grid;
+    grid-template-columns: 14px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    border: 1px solid var(--fleet-border);
+    border-radius: 10px;
+    background: var(--background-light);
+}
+
+.fleet-legend-dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.fleet-legend-dot.is-airbus {
+    background: var(--fleet-airbus);
+}
+
+.fleet-legend-dot.is-boeing {
+    background: var(--fleet-boeing);
+}
+
+.fleet-manufacturer-item > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.fleet-manufacturer-item > div > strong {
+    color: var(--fleet-navy);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.fleet-manufacturer-item > div > span {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.fleet-manufacturer-item > strong {
+    color: var(--fleet-navy);
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================================
+   14. DISTRIBUTION BAR CHARTS
+   ========================================================= */
+
+.fleet-distribution-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.fleet-distribution-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.fleet-distribution-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.fleet-distribution-heading > span {
+    color: var(--text-primary);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.fleet-distribution-heading > strong {
+    flex-shrink: 0;
+    color: var(--fleet-navy);
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+.fleet-distribution-track {
+    width: 100%;
+    height: 9px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #E6ECF4;
+}
+
+.fleet-distribution-fill {
+    width: 0;
+    height: 100%;
+    border-radius: 999px;
+    background: var(--fleet-blue);
+    transition: width 500ms ease;
+}
+
+.fleet-distribution-fill.is-airbus {
+    background: var(--fleet-airbus);
+}
+
+.fleet-distribution-fill.is-boeing {
+    background: var(--fleet-boeing);
+}
+
+.fleet-distribution-fill.is-economy {
+    background: #2459A6;
+}
+
+.fleet-distribution-fill.is-premium-economy {
+    background: #527E9B;
+}
+
+.fleet-distribution-fill.is-business {
+    background: #102D65;
+}
+
+.fleet-distribution-fill.is-first {
+    background: #927344;
+}
+
+.fleet-distribution-percentage {
+    color: var(--text-muted);
+    font-size: 11px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================================
+   15. OPERATIONAL DISTRIBUTION
+   ========================================================= */
+
+.fleet-operational-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.fleet-operational-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 30px 18px;
+    border: 1px solid var(--fleet-border);
+    border-radius: 12px;
+    background: var(--fleet-light);
+    text-align: center;
+}
+
+.fleet-operational-item > .icon {
+    margin-bottom: 22px;
+    color: var(--fleet-blue);
+    stroke-width: 1.4;
+}
+
+.fleet-operational-item > strong {
+    margin-bottom: 12px;
+    color: var(--fleet-navy);
+    font-family: var(--font-heading);
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+
+.fleet-operational-item h4 {
+    margin: 0 0 10px;
+    color: var(--fleet-navy);
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.fleet-operational-item p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   16. AIRCRAFT COMPARISON TABLE
+   ========================================================= */
+
+.fleet-comparison-wrapper {
+    overflow-x: auto;
+    border: 1px solid var(--fleet-border);
+    border-radius: 14px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    scrollbar-width: thin;
+    scrollbar-color: var(--platinum) var(--fleet-light);
+}
+
+.fleet-comparison-table {
+    width: 100%;
+    min-width: 1080px;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.fleet-comparison-table thead {
+    background: var(--fleet-navy);
+    color: var(--white);
+}
+
+.fleet-comparison-table thead th {
+    padding: 22px 16px;
+    color: var(--white);
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.fleet-comparison-table thead th:first-child {
+    min-width: 200px;
+    text-align: left;
+}
+
+.fleet-comparison-table tbody th,
+.fleet-comparison-table tbody td {
+    padding: 22px 16px;
+    border-bottom: 1px solid var(--fleet-border);
+    vertical-align: middle;
+}
+
+.fleet-comparison-table tbody th {
+    color: var(--fleet-navy);
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 800;
+    text-align: left;
+}
+
+.fleet-comparison-table tbody td {
+    color: var(--text-secondary);
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.fleet-comparison-table tbody tr:nth-child(even) {
+    background: var(--background-light);
+}
+
+.fleet-comparison-table tbody tr:hover {
+    background: var(--fleet-light);
+}
+
+.fleet-comparison-table tbody tr.is-flagship {
+    background: #FAF7F0;
+}
+
+.fleet-comparison-table tbody tr:last-child th,
+.fleet-comparison-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.fleet-comparison-table td.is-unavailable {
+    color: var(--text-muted);
+}
+
+.fleet-comparison-table td.is-available {
+    color: var(--fleet-navy);
+    font-weight: 700;
+}
+
+.fleet-comparison-table .text-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   17. LOADING AND ERROR STATES
+   ========================================================= */
+
+#fleet-loading {
+    min-height: 280px;
+}
+
+#fleet-composition-loading,
+#fleet-comparison-loading {
+    min-height: 180px;
+}
+
+#fleet-error,
+#fleet-composition-error,
+#fleet-comparison-error {
+    max-width: 780px;
+    margin: 28px auto;
+}
+
+#fleet-error p {
+    margin: 8px 0 16px;
+}
+
+#fleet-empty {
+    min-height: 300px;
+}
+
+.fleet-filter-panel button:disabled,
+.fleet-filter-panel input:disabled,
+.fleet-filter-panel select:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   18. KEYBOARD ACCESSIBILITY
+   ========================================================= */
+
+.fleet-comparison-wrapper:focus-visible,
+.fleet-aircraft-footer .btn:focus-visible,
+.fleet-filter-panel .form-control:focus-visible,
+.fleet-filter-panel button:focus-visible {
+    outline: 3px solid var(--fleet-blue);
+    outline-offset: 3px;
+}
+
+.fleet-flagship-actions .btn:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 4px;
+}
+
+
+/* =========================================================
+   19. LARGE TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .fleet-aircraft-grid {
+        gap: 20px;
+    }
+
+    .fleet-aircraft-content {
+        padding: 22px;
+    }
+
+    .fleet-aircraft-image {
+        height: 210px;
+    }
+
+    .fleet-flagship-content {
+        padding: 40px;
+    }
+
+    .fleet-composition-card {
+        padding: 28px;
+    }
+
+}
+
+
+/* =========================================================
+   20. TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    .fleet-hero {
+        min-height: 560px;
+    }
+
+    .fleet-aircraft-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .fleet-aircraft-image {
+        height: 240px;
+    }
+
+    .fleet-aircraft-description {
+        min-height: 0;
+    }
+
+    .fleet-flagship {
+        grid-template-columns: 1fr;
+    }
+
+    .fleet-flagship-image {
+        min-height: 420px;
+    }
+
+    .fleet-flagship-content {
+        padding: 48px;
+    }
+
+    .fleet-flagship-specifications {
+        max-width: 600px;
+    }
+
+    .fleet-filter-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .fleet-search-group {
+        grid-column: 1 / -1;
+    }
+
+    #fleet-directory,
+    #fleet-comparison {
+        scroll-margin-top: 100px;
+    }
+
+}
+
+
+/* =========================================================
+   21. SMALL TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .fleet-hero {
+        min-height: 520px;
+    }
+
+    .fleet-hero .experience-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.94),
+            rgba(16, 45, 101, 0.62)
+        );
+    }
+
+    .fleet-hero .experience-hero-copy h1 {
+        font-size: clamp(34px, 7vw, 48px);
+        letter-spacing: -1px;
+    }
+
+    .fleet-statistics {
+        padding: 20px 0;
+    }
+
+    .fleet-statistics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .fleet-statistic {
+        padding: 24px 12px;
+    }
+
+    .fleet-statistic:nth-child(2) {
+        border-right: 0;
+    }
+
+    .fleet-statistic:nth-child(-n+2) {
+        border-bottom: 1px solid var(--fleet-border);
+    }
+
+    .fleet-statistic > strong {
+        font-size: 36px;
+    }
+
+    .fleet-statistic > span {
+        font-size: 12px;
+    }
+
+    .fleet-flagship-image {
+        min-height: 340px;
+    }
+
+    .fleet-flagship-content {
+        padding: 36px 24px;
+    }
+
+    .fleet-composition-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .fleet-aircraft-image {
+        height: 200px;
+    }
+
+    .fleet-aircraft-content {
+        padding: 20px;
+    }
+
+    .fleet-aircraft-specifications strong {
+        font-size: 24px;
+    }
+
+}
+
+
+/* =========================================================
+   22. MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 560px) {
+
+    .fleet-hero {
+        min-height: 500px;
+    }
+
+    .fleet-hero .experience-hero-copy h1 {
+        font-size: 36px;
+    }
+
+    .fleet-hero .experience-hero-copy h1 br {
+        display: none;
+    }
+
+    .fleet-statistic > strong {
+        font-size: 32px;
+    }
+
+    .fleet-statistic > .icon {
+        width: 28px;
+        height: 28px;
+    }
+
+    .fleet-flagship-image {
+        min-height: 270px;
+    }
+
+    .fleet-flagship-content {
+        padding: 32px 20px;
+    }
+
+    .fleet-flagship-content h2 {
+        font-size: 34px;
+    }
+
+    .fleet-flagship-content .fleet-flagship-lead {
+        font-size: 18px;
+    }
+
+    .fleet-flagship-specifications {
+        gap: 12px;
+        padding: 22px 0;
+    }
+
+    .fleet-flagship-specifications strong {
+        font-size: 27px;
+    }
+
+    .fleet-flagship-specifications span {
+        font-size: 11px;
+    }
+
+    .fleet-flagship-actions {
+        flex-direction: column;
+    }
+
+    .fleet-flagship-actions .btn {
+        width: 100%;
+    }
+
+    .fleet-filter-panel {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .fleet-filter-top {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .fleet-search-group {
+        grid-column: auto;
+    }
+
+    .fleet-filter-bottom {
+        margin-top: 20px;
+        padding-top: 20px;
+    }
+
+    .fleet-filter-bottom .experience-filter-group {
+        gap: 8px;
+    }
+
+    .fleet-filter-bottom .experience-filter {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+
+    .fleet-aircraft-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .fleet-aircraft-card:hover {
+        transform: none;
+    }
+
+    .fleet-aircraft-image {
+        height: 230px;
+    }
+
+    .fleet-aircraft-content {
+        padding: 24px;
+    }
+
+    .fleet-aircraft-content h3 {
+        font-size: 24px;
+    }
+
+    .fleet-aircraft-description {
+        margin-bottom: 20px;
+    }
+
+    .fleet-aircraft-specifications strong {
+        font-size: 28px;
+    }
+
+    .fleet-composition-card {
+        padding: 24px;
+        border-radius: 12px;
+    }
+
+    .fleet-composition-card > h3 {
+        font-size: 22px;
+    }
+
+    .fleet-manufacturer-bar {
+        height: 28px;
+        margin-top: 26px;
+    }
+
+    .fleet-manufacturer-item {
+        padding: 14px;
+    }
+
+    .fleet-manufacturer-item > strong {
+        font-size: 26px;
+    }
+
+    .fleet-operational-grid {
+        gap: 12px;
+    }
+
+    .fleet-operational-item {
+        padding: 24px 12px;
+    }
+
+    .fleet-operational-item > strong {
+        font-size: 38px;
+    }
+
+    .fleet-operational-item h4 {
+        font-size: 13px;
+    }
+
+    .fleet-operational-item p {
+        font-size: 11px;
+    }
+
+    .fleet-comparison-wrapper {
+        border-radius: 10px;
+    }
+
+    .fleet-comparison-table {
+        min-width: 1000px;
+    }
+
+    .fleet-comparison-table thead th,
+    .fleet-comparison-table tbody th,
+    .fleet-comparison-table tbody td {
+        padding: 16px 12px;
+    }
+
+}
+
+
+/* =========================================================
+   23. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+    .fleet-hero .experience-hero-copy h1 {
+        font-size: 32px;
+    }
+
+    .fleet-statistic > strong {
+        font-size: 28px;
+    }
+
+    .fleet-statistic > span {
+        font-size: 11px;
+    }
+
+    .fleet-flagship-image {
+        min-height: 230px;
+    }
+
+    .fleet-flagship-content h2 {
+        font-size: 29px;
+    }
+
+    .fleet-flagship-specifications strong {
+        font-size: 24px;
+    }
+
+    .fleet-aircraft-image {
+        height: 200px;
+    }
+
+    .fleet-aircraft-content,
+    .fleet-composition-card,
+    .fleet-filter-panel {
+        padding: 18px;
+    }
+
+    .fleet-aircraft-specifications {
+        gap: 8px;
+    }
+
+    .fleet-aircraft-specifications strong {
+        font-size: 24px;
+    }
+
+    .fleet-aircraft-specifications span {
+        font-size: 10px;
+    }
+
+    .fleet-operational-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fleet-distribution-heading > span {
+        font-size: 12px;
+    }
+
+}
+
+
+/* =========================================================
+   24. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .fleet-aircraft-card,
+    .fleet-aircraft-image > img,
+    .fleet-distribution-fill,
+    .fleet-airbus-bar,
+    .fleet-boeing-bar {
+        transition: none;
+    }
+
+    .fleet-aircraft-card:hover {
+        transform: none;
+    }
+
+    .fleet-aircraft-card:hover .fleet-aircraft-image > img {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   25. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    .fleet-filter-panel,
+    #fleet-reset,
+    .fleet-aircraft-footer,
+    .fleet-flagship-actions,
+    .fleet-hero .experience-hero-actions,
+    [data-fleet-category-link] {
+        display: none !important;
+    }
+
+    .fleet-statistics-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .fleet-aircraft-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .fleet-composition-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .fleet-aircraft-card,
+    .fleet-composition-card,
+    .fleet-statistic,
+    .fleet-operational-item {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+    .fleet-aircraft-image {
+        height: 150px;
+    }
+
+    .fleet-aircraft-content,
+    .fleet-composition-card {
+        padding: 16px;
+    }
+
+    .fleet-comparison-wrapper {
+        overflow: visible;
+        box-shadow: none;
+    }
+
+    .fleet-comparison-table {
+        min-width: 0;
+        font-size: 9px;
+    }
+
+    .fleet-comparison-table thead th,
+    .fleet-comparison-table tbody th,
+    .fleet-comparison-table tbody td {
+        min-width: 0;
+        padding: 8px 5px;
+        font-size: 9px;
+    }
+
+    .fleet-comparison-table .text-link {
+        font-size: 9px;
+        white-space: normal;
+    }
+
+    .fleet-flagship-content {
+        background: #FFFFFF;
+        color: #17243A;
+    }
+
+    .fleet-flagship-content * {
+        color: #17243A !important;
+    }
+
+    .fleet-flagship-specifications {
+        border-color: #DDE4ED;
+    }
+
+    .fleet-manufacturer-bar,
+    .fleet-distribution-track,
+    .fleet-distribution-fill,
+    .fleet-legend-dot {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+}
+
+
+/* =========================================================
+   END OF OUR FLEET STYLESHEET
+   ========================================================= */

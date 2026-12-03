@@ -1,0 +1,2107 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   VELORA LOUNGE STYLESHEET
+   ========================================================= */
+
+
+/* =========================================================
+   01. PAGE CONFIGURATION
+   ========================================================= */
+
+body[data-experience="lounge"] {
+
+    --lounge-gold: #C4A46A;
+    --lounge-gold-light: #F5EFE3;
+    --lounge-gold-dark: #806332;
+    --lounge-navy: #081C42;
+
+}
+
+#lounge-access,
+#lounge-facilities,
+#lounge-checker,
+#lounge-location {
+
+    scroll-margin-top: 150px;
+
+}
+
+
+/* =========================================================
+   02. LOUNGE HERO
+   ========================================================= */
+
+.lounge-hero {
+
+    min-height: 540px;
+    background: var(--lounge-navy);
+
+}
+
+.lounge-hero .experience-hero-image {
+
+    object-position: center 55%;
+
+}
+
+.lounge-hero .experience-hero-overlay {
+
+    background: linear-gradient(
+        90deg,
+        rgba(8, 28, 66, 0.94) 0%,
+        rgba(8, 28, 66, 0.78) 35%,
+        rgba(8, 28, 66, 0.30) 75%,
+        rgba(8, 28, 66, 0.15) 100%
+    );
+
+}
+
+.lounge-hero .experience-hero-copy {
+
+    max-width: 720px;
+
+}
+
+.lounge-hero .experience-hero-label {
+
+    color: #E4CCA0;
+
+}
+
+.lounge-hero .experience-breadcrumb,
+.lounge-hero .experience-breadcrumb a,
+.lounge-hero .experience-breadcrumb span {
+
+    color: rgba(255, 255, 255, 0.85);
+
+}
+
+.lounge-hero .experience-breadcrumb
+[aria-current="page"] {
+
+    color: var(--white);
+
+}
+
+
+/* =========================================================
+   03. LOUNGE HIGHLIGHTS
+   ========================================================= */
+
+.lounge-highlights {
+
+    padding: 40px 0;
+
+    background: linear-gradient(
+        120deg,
+        var(--navy-dark),
+        var(--royal-navy)
+    );
+
+    color: var(--white);
+
+}
+
+.lounge-highlights-grid {
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+}
+
+.lounge-highlight {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 12px;
+    padding: 20px 16px;
+
+    text-align: center;
+
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+
+}
+
+.lounge-highlight:last-child {
+
+    border-right: none;
+
+}
+
+.lounge-highlight .icon {
+
+    color: var(--lounge-gold);
+
+    width: 36px;
+    height: 36px;
+
+}
+
+.lounge-highlight strong {
+
+    font-family: var(--font-heading);
+    font-size: clamp(21px, 2.3vw, 30px);
+    font-weight: 800;
+
+    color: var(--white);
+
+}
+
+.lounge-highlight span {
+
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.75);
+
+}
+
+
+/* =========================================================
+   04. FACILITIES GRID
+   ========================================================= */
+
+.lounge-facilities-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+
+}
+
+.lounge-facility-card {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 32px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+
+    overflow: hidden;
+
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+
+}
+
+.lounge-facility-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background: var(--lounge-gold);
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition: transform var(--transition-normal);
+
+}
+
+.lounge-facility-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: var(--shadow-md);
+
+    border-color: var(--lounge-gold);
+
+}
+
+.lounge-facility-card:hover::before {
+
+    transform: scaleX(1);
+
+}
+
+.lounge-facility-icon {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 68px;
+    height: 68px;
+
+    margin-bottom: 24px;
+
+    background: var(--lounge-gold-light);
+    color: var(--lounge-gold-dark);
+
+    border-radius: var(--radius-lg);
+
+}
+
+.lounge-facility-icon .icon {
+
+    width: 32px;
+    height: 32px;
+
+}
+
+.lounge-facility-card h3 {
+
+    margin-bottom: 12px;
+
+    font-size: 21px;
+    color: var(--royal-navy);
+
+}
+
+.lounge-facility-card p {
+
+    flex: 1;
+
+    margin-bottom: 24px;
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+    line-height: 1.8;
+
+}
+
+.lounge-facility-label {
+
+    display: inline-block;
+
+    padding-top: 16px;
+
+    border-top: 1px solid var(--border-light);
+
+    width: 100%;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    color: var(--lounge-gold-dark);
+
+}
+
+
+/* =========================================================
+   05. LOUNGE ACCESS CARDS
+   ========================================================= */
+
+.lounge-access-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+
+}
+
+.lounge-access-card {
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow-sm);
+
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+
+}
+
+.lounge-access-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: var(--shadow-md);
+
+}
+
+.lounge-access-card.is-first {
+
+    border-color: var(--lounge-gold);
+
+}
+
+.lounge-access-card-image {
+
+    position: relative;
+
+    height: 235px;
+
+    background: var(--ice-blue);
+
+    overflow: hidden;
+
+}
+
+.lounge-access-card-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 600ms ease;
+
+}
+
+.lounge-access-card:hover
+.lounge-access-card-image img {
+
+    transform: scale(1.045);
+
+}
+
+.lounge-access-card-content {
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 28px;
+
+}
+
+.lounge-access-card-content h3 {
+
+    margin-top: 10px;
+    margin-bottom: 14px;
+
+    font-size: 25px;
+    color: var(--royal-navy);
+
+}
+
+.lounge-access-card-content p {
+
+    flex: 1;
+
+    color: var(--text-secondary);
+
+    line-height: 1.8;
+
+    margin-bottom: 24px;
+
+}
+
+.lounge-access-card.is-first
+.experience-card-label {
+
+    color: var(--lounge-gold-dark);
+
+}
+
+.lounge-access-status {
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 12px 14px;
+
+    margin-bottom: 24px;
+
+    background: #EDF7F1;
+    color: #16794A;
+
+    border-radius: var(--radius-sm);
+
+    font-size: 13px;
+    font-weight: 700;
+
+}
+
+.lounge-access-status .icon {
+
+    flex-shrink: 0;
+
+}
+
+.lounge-access-card-content .text-link {
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    align-self: flex-start;
+
+}
+
+
+/* =========================================================
+   06. HORIZON MEMBERSHIP VISUAL
+   ========================================================= */
+
+.lounge-membership-visual {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    height: 235px;
+
+    padding: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #0B214B 0%,
+        #183A70 55%,
+        #0A1B38 100%
+    );
+
+    color: var(--white);
+
+    overflow: hidden;
+
+}
+
+.lounge-membership-visual::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    top: -140px;
+    right: -100px;
+
+    border: 1px solid rgba(196, 164, 106, 0.35);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 24px rgba(196, 164, 106, 0.06),
+        0 0 0 48px rgba(196, 164, 106, 0.04);
+
+}
+
+.lounge-membership-visual::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background: linear-gradient(
+        90deg,
+        #A17B40,
+        #E6D3AD,
+        #BFC8D4
+    );
+
+}
+
+.lounge-membership-visual img {
+
+    position: relative;
+
+    width: 155px;
+    max-height: 52px;
+
+    object-fit: contain;
+    object-position: left center;
+
+    margin-bottom: 30px;
+
+}
+
+.lounge-membership-visual span {
+
+    position: relative;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+}
+
+.lounge-membership-visual strong {
+
+    position: relative;
+
+    margin-top: 8px;
+
+    color: #E4CCA0;
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(17px, 1.8vw, 24px);
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+.lounge-membership-visual > .icon {
+
+    position: absolute;
+
+    bottom: 25px;
+    right: 24px;
+
+    width: 40px;
+    height: 40px;
+
+    color: var(--lounge-gold);
+
+    opacity: 0.45;
+
+}
+
+
+/* =========================================================
+   07. ACCESS COMPARISON TABLE
+   ========================================================= */
+
+.lounge-access-table {
+
+    margin-bottom: 32px;
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+
+    overflow-x: auto;
+
+}
+
+.lounge-access-table .table {
+
+    width: 100%;
+    min-width: 760px;
+
+    margin: 0;
+
+    border-collapse: collapse;
+
+}
+
+.lounge-access-table thead th {
+
+    padding: 20px 18px;
+
+    background: var(--royal-navy);
+    color: var(--white);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-align: center;
+
+}
+
+.lounge-access-table thead th:first-child {
+
+    text-align: left;
+
+}
+
+.lounge-access-table thead th:nth-child(4) {
+
+    background: #806332;
+
+}
+
+.lounge-access-table thead th:nth-child(5) {
+
+    background: #536275;
+
+}
+
+.lounge-access-table tbody th,
+.lounge-access-table tbody td {
+
+    padding: 20px 18px;
+
+    border-bottom: 1px solid var(--border-light);
+
+    font-size: 14px;
+
+}
+
+.lounge-access-table tbody th {
+
+    text-align: left;
+
+    font-weight: 700;
+
+    color: var(--royal-navy);
+
+}
+
+.lounge-access-table tbody td {
+
+    text-align: center;
+
+    color: var(--text-secondary);
+
+}
+
+.lounge-access-table tbody tr:nth-child(even) {
+
+    background: var(--background-light);
+
+}
+
+.lounge-access-table tbody tr:last-child th,
+.lounge-access-table tbody tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+.lounge-access-table tbody td.lounge-included {
+
+    color: var(--success);
+
+    font-weight: 800;
+
+}
+
+
+/* =========================================================
+   08. ACCESS CHECKER LAYOUT
+   ========================================================= */
+
+.lounge-checker-layout {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    gap: 28px;
+
+    max-width: 1080px;
+
+    margin: 0 auto;
+
+    align-items: stretch;
+
+}
+
+.lounge-checker-form-card {
+
+    padding: 36px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+
+    box-shadow: var(--shadow-sm);
+
+}
+
+.lounge-checker-form-card h3 {
+
+    margin-top: 10px;
+    margin-bottom: 28px;
+
+    color: var(--royal-navy);
+
+    font-size: 25px;
+
+}
+
+.lounge-checker-form-card .form-group {
+
+    margin-bottom: 22px;
+
+}
+
+.lounge-checker-form-card .form-label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    color: var(--text-primary);
+
+}
+
+.lounge-checker-form-card .form-control {
+
+    width: 100%;
+
+    min-height: 52px;
+
+    background-color: var(--white);
+
+    font-family: var(--font-body);
+
+    font-size: 15px;
+
+}
+
+.lounge-checker-form-card select {
+
+    cursor: pointer;
+
+}
+
+.lounge-checker-checkbox {
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 12px;
+
+    margin: 24px 0;
+
+    padding: 16px;
+
+    background: var(--background-light);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+
+    font-size: 14px;
+    line-height: 1.6;
+
+    color: var(--text-secondary);
+
+    cursor: pointer;
+
+}
+
+.lounge-checker-checkbox input {
+
+    flex-shrink: 0;
+
+    width: 18px;
+    height: 18px;
+
+    margin-top: 2px;
+
+    accent-color: var(--royal-blue);
+
+    cursor: pointer;
+
+}
+
+.lounge-checker-actions {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+}
+
+.lounge-checker-actions .btn {
+
+    min-height: 50px;
+
+}
+
+.lounge-checker-actions
+.btn[type="reset"] {
+
+    color: var(--text-secondary);
+
+}
+
+
+/* =========================================================
+   09. CHECKER RESULT CARD
+   ========================================================= */
+
+.lounge-checker-result-card {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    min-width: 0;
+    min-height: 560px;
+
+    padding: 36px;
+
+    background: linear-gradient(
+        145deg,
+        var(--royal-navy),
+        var(--navy-dark)
+    );
+
+    border: 1px solid transparent;
+    border-radius: var(--radius-xl);
+
+    color: var(--white);
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+}
+
+.lounge-checker-result-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    z-index: -1;
+
+    top: -120px;
+    right: -120px;
+
+    width: 340px;
+    height: 340px;
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 30px rgba(255, 255, 255, 0.025),
+        0 0 0 60px rgba(255, 255, 255, 0.015);
+
+    pointer-events: none;
+
+}
+
+.lounge-checker-result-card.is-eligible {
+
+    border-color: var(--lounge-gold);
+
+    background: linear-gradient(
+        145deg,
+        #102D65,
+        #0A253D
+    );
+
+}
+
+.lounge-checker-result-card.is-ineligible {
+
+    background: linear-gradient(
+        145deg,
+        #263B5A,
+        #14243D
+    );
+
+}
+
+.lounge-result-placeholder {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 20px;
+
+    text-align: center;
+
+}
+
+.lounge-result-placeholder > .icon {
+
+    width: 76px;
+    height: 76px;
+
+    padding: 17px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: var(--radius-xl);
+
+    color: var(--lounge-gold);
+
+}
+
+.lounge-result-placeholder h3 {
+
+    font-size: 25px;
+
+    color: var(--white);
+
+}
+
+.lounge-result-placeholder p {
+
+    max-width: 320px;
+
+    margin: 0 auto;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    font-size: 15px;
+    line-height: 1.8;
+
+}
+
+
+/* =========================================================
+   10. ELIGIBILITY RESULT CONTENT
+   ========================================================= */
+
+#lounge-result-content {
+
+    width: 100%;
+
+}
+
+.lounge-result-icon {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 64px;
+    height: 64px;
+
+    margin-bottom: 20px;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    border-radius: 50%;
+
+    color: var(--white);
+
+}
+
+.lounge-result-icon .icon {
+
+    width: 32px;
+    height: 32px;
+
+}
+
+.is-eligible .lounge-result-icon {
+
+    background: rgba(196, 164, 106, 0.15);
+
+    border-color: rgba(196, 164, 106, 0.40);
+
+    color: #E4CCA0;
+
+}
+
+.is-ineligible .lounge-result-icon {
+
+    color: #E2E8F0;
+
+}
+
+.lounge-result-label {
+
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    color: #E4CCA0;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+}
+
+.is-ineligible .lounge-result-label {
+
+    color: #CBD5E1;
+
+}
+
+#lounge-result-title {
+
+    margin-bottom: 16px;
+
+    font-size: clamp(25px, 3vw, 34px);
+
+    line-height: 1.25;
+
+    color: var(--white);
+
+}
+
+#lounge-result-description {
+
+    margin-bottom: 24px;
+
+    color: rgba(255, 255, 255, 0.85);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+}
+
+.lounge-result-details {
+
+    margin: 0 0 24px;
+
+    padding: 8px 18px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: var(--radius-md);
+
+}
+
+.lounge-result-details > div {
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 16px;
+
+    padding: 14px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
+}
+
+.lounge-result-details > div:last-child {
+
+    border-bottom: none;
+
+}
+
+.lounge-result-details dt {
+
+    flex: 1;
+
+    font-size: 13px;
+
+    color: rgba(255, 255, 255, 0.70);
+
+}
+
+.lounge-result-details dd {
+
+    flex: 1;
+
+    margin: 0;
+
+    text-align: right;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    color: var(--white);
+
+    overflow-wrap: anywhere;
+
+}
+
+.lounge-result-benefits {
+
+    margin-bottom: 26px;
+
+}
+
+.lounge-result-benefits h4 {
+
+    margin-bottom: 14px;
+
+    color: var(--white);
+
+    font-size: 15px;
+
+}
+
+.lounge-result-benefits ul {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 12px 18px;
+
+    list-style: none;
+
+    padding: 0;
+    margin: 0;
+
+}
+
+.lounge-result-benefits li {
+
+    position: relative;
+
+    padding-left: 20px;
+
+    font-size: 13px;
+
+    color: rgba(255, 255, 255, 0.85);
+
+}
+
+.lounge-result-benefits li::before {
+
+    content: "\2713";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    color: var(--lounge-gold);
+
+    font-weight: 800;
+
+}
+
+#lounge-result-link {
+
+    min-height: 50px;
+
+    white-space: normal;
+
+    text-align: center;
+
+}
+
+
+/* =========================================================
+   11. LOUNGE LOCATION
+   ========================================================= */
+
+.lounge-location-layout {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.1fr)
+        minmax(0, 1fr);
+
+    gap: 0;
+
+    margin-bottom: 32px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow-sm);
+
+}
+
+.lounge-location-image {
+
+    position: relative;
+
+    min-height: 500px;
+
+    background: var(--navy-dark);
+
+    overflow: hidden;
+
+}
+
+.lounge-location-image > img {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+.lounge-location-image-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+
+    padding: 40px;
+
+    background: linear-gradient(
+        180deg,
+        rgba(8, 28, 66, 0.05),
+        rgba(8, 28, 66, 0.92)
+    );
+
+    color: var(--white);
+
+}
+
+.lounge-location-image-overlay > .icon {
+
+    margin-bottom: 20px;
+
+    color: var(--lounge-gold);
+
+    width: 40px;
+    height: 40px;
+
+}
+
+.lounge-location-image-overlay span {
+
+    font-size: 12px;
+    font-weight: 800;
+
+    letter-spacing: 4px;
+
+    color: #E4CCA0;
+
+}
+
+.lounge-location-image-overlay h3 {
+
+    margin-top: 8px;
+
+    color: var(--white);
+
+    font-size: clamp(28px, 3.5vw, 42px);
+
+}
+
+.lounge-location-image-overlay strong {
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(64px, 8vw, 100px);
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: 4px;
+
+    color: rgba(255, 255, 255, 0.85);
+
+}
+
+.lounge-location-details {
+
+    padding: 36px;
+
+}
+
+.lounge-location-details > h3 {
+
+    margin-top: 10px;
+    margin-bottom: 24px;
+
+    font-size: 30px;
+
+    color: var(--royal-navy);
+
+}
+
+.lounge-location-row {
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 16px;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid var(--border-light);
+
+}
+
+.lounge-location-row > .icon {
+
+    flex-shrink: 0;
+
+    width: 24px;
+    height: 24px;
+
+    color: var(--royal-blue);
+
+}
+
+.lounge-location-row strong {
+
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: var(--royal-navy);
+
+    font-size: 15px;
+
+}
+
+.lounge-location-row p {
+
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+}
+
+.lounge-location-details > .btn {
+
+    margin-top: 26px;
+
+}
+
+
+/* =========================================================
+   12. ADDITIONAL PAGE REFINEMENTS
+   ========================================================= */
+
+body[data-experience="lounge"]
+.experience-section-note {
+
+    max-width: 1080px;
+
+    margin: 28px auto 0;
+
+    font-size: 13px;
+
+    text-align: center;
+
+    color: var(--text-muted);
+
+    line-height: 1.7;
+
+}
+
+body[data-experience="lounge"]
+.experience-information-box {
+
+    margin-top: 24px;
+
+}
+
+body[data-experience="lounge"]
+.experience-booking-cta {
+
+    position: relative;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        115deg,
+        #081C42,
+        #102D65 65%,
+        #2459A6
+    );
+
+}
+
+body[data-experience="lounge"]
+.experience-booking-cta .eyebrow {
+
+    color: #E4CCA0;
+
+}
+
+body[data-experience="lounge"]
+.experience-booking-cta-inner {
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+body[data-experience="lounge"]
+.experience-booking-cta::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: -200px;
+    right: -150px;
+
+    width: 500px;
+    height: 500px;
+
+    border: 1px solid rgba(196, 164, 106, 0.20);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 35px rgba(196, 164, 106, 0.035),
+        0 0 0 70px rgba(196, 164, 106, 0.025);
+
+    pointer-events: none;
+
+}
+
+
+/* =========================================================
+   13. TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    .lounge-hero {
+
+        min-height: 480px;
+
+    }
+
+    .lounge-facilities-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+
+    }
+
+    .lounge-facility-card {
+
+        padding: 28px;
+
+    }
+
+    .lounge-access-grid {
+
+        gap: 18px;
+
+    }
+
+    .lounge-access-card-content {
+
+        padding: 22px;
+
+    }
+
+    .lounge-access-card-image,
+    .lounge-membership-visual {
+
+        height: 205px;
+
+    }
+
+    .lounge-access-card-content h3 {
+
+        font-size: 22px;
+
+    }
+
+    .lounge-membership-visual {
+
+        padding: 24px;
+
+    }
+
+    .lounge-checker-layout {
+
+        gap: 20px;
+
+    }
+
+    .lounge-checker-form-card,
+    .lounge-checker-result-card {
+
+        padding: 28px;
+
+    }
+
+    .lounge-location-details {
+
+        padding: 28px;
+
+    }
+
+    .lounge-location-image-overlay {
+
+        padding: 30px;
+
+    }
+
+}
+
+
+/* =========================================================
+   14. SMALL TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .lounge-access-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .lounge-access-card:last-child {
+
+        grid-column: 1 / -1;
+
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+    .lounge-access-card:last-child
+    .lounge-membership-visual {
+
+        height: 100%;
+        min-height: 260px;
+
+    }
+
+    .lounge-result-benefits ul {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+/* =========================================================
+   15. MOBILE RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    #lounge-access,
+    #lounge-facilities,
+    #lounge-checker,
+    #lounge-location {
+
+        scroll-margin-top: 100px;
+
+    }
+
+    .lounge-hero {
+
+        min-height: 460px;
+
+    }
+
+    .lounge-hero .experience-hero-overlay {
+
+        background: linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.90),
+            rgba(8, 28, 66, 0.60)
+        );
+
+    }
+
+    .lounge-hero .experience-hero-image {
+
+        object-position: 60% center;
+
+    }
+
+    .lounge-highlights {
+
+        padding: 24px 0;
+
+    }
+
+    .lounge-highlights-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .lounge-highlight {
+
+        padding: 24px 12px;
+
+    }
+
+    .lounge-highlight:nth-child(2) {
+
+        border-right: none;
+
+    }
+
+    .lounge-highlight:nth-child(-n+2) {
+
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+
+    }
+
+    .lounge-highlight strong {
+
+        font-size: 21px;
+
+    }
+
+    .lounge-highlight span {
+
+        font-size: 12px;
+
+    }
+
+    .lounge-facilities-grid {
+
+        gap: 16px;
+
+    }
+
+    .lounge-facility-card {
+
+        padding: 24px;
+
+    }
+
+    .lounge-facility-card h3 {
+
+        font-size: 19px;
+
+    }
+
+    .lounge-facility-card p {
+
+        font-size: 14px;
+
+    }
+
+    .lounge-facility-icon {
+
+        width: 58px;
+        height: 58px;
+
+        margin-bottom: 20px;
+
+    }
+
+    .lounge-access-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .lounge-access-card:last-child {
+
+        display: flex;
+
+        grid-column: auto;
+
+    }
+
+    .lounge-access-card-image,
+    .lounge-access-card:last-child
+    .lounge-membership-visual {
+
+        height: 240px;
+
+        min-height: 0;
+
+    }
+
+    .lounge-access-card-content {
+
+        padding: 26px;
+
+    }
+
+    .lounge-checker-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .lounge-checker-form-card,
+    .lounge-checker-result-card {
+
+        padding: 26px;
+
+        border-radius: var(--radius-lg);
+
+    }
+
+    .lounge-checker-result-card {
+
+        min-height: 340px;
+
+    }
+
+    .lounge-result-benefits ul {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .lounge-location-layout {
+
+        grid-template-columns: 1fr;
+
+        border-radius: var(--radius-lg);
+
+    }
+
+    .lounge-location-image {
+
+        min-height: 320px;
+
+    }
+
+    .lounge-location-image-overlay {
+
+        padding: 28px;
+
+    }
+
+    .lounge-location-details {
+
+        padding: 26px;
+
+    }
+
+    .lounge-access-table thead th,
+    .lounge-access-table tbody th,
+    .lounge-access-table tbody td {
+
+        padding: 16px;
+
+        font-size: 13px;
+
+    }
+
+}
+
+
+/* =========================================================
+   16. SMALL MOBILE RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .lounge-hero {
+
+        min-height: 440px;
+
+    }
+
+    .lounge-highlights-grid {
+
+        gap: 0;
+
+    }
+
+    .lounge-highlight {
+
+        padding: 20px 8px;
+
+    }
+
+    .lounge-highlight .icon {
+
+        width: 30px;
+        height: 30px;
+
+    }
+
+    .lounge-highlight strong {
+
+        font-size: 18px;
+
+    }
+
+    .lounge-facilities-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .lounge-facility-card {
+
+        padding: 24px;
+
+    }
+
+    .lounge-facility-card h3 {
+
+        font-size: 21px;
+
+    }
+
+    .lounge-access-card-image,
+    .lounge-access-card:last-child
+    .lounge-membership-visual {
+
+        height: 210px;
+
+    }
+
+    .lounge-access-card-content {
+
+        padding: 22px;
+
+    }
+
+    .lounge-checker-form-card,
+    .lounge-checker-result-card {
+
+        padding: 22px;
+
+    }
+
+    .lounge-checker-form-card h3 {
+
+        font-size: 22px;
+
+    }
+
+    .lounge-result-details {
+
+        padding: 6px 12px;
+
+    }
+
+    .lounge-result-details > div {
+
+        gap: 10px;
+
+    }
+
+    .lounge-result-benefits ul {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .lounge-location-image {
+
+        min-height: 280px;
+
+    }
+
+    .lounge-location-details {
+
+        padding: 22px;
+
+    }
+
+    .lounge-location-image-overlay {
+
+        padding: 24px;
+
+    }
+
+    .lounge-location-image-overlay strong {
+
+        font-size: 64px;
+
+    }
+
+    .lounge-location-details > h3 {
+
+        font-size: 26px;
+
+    }
+
+}
+
+
+/* =========================================================
+   17. KEYBOARD ACCESSIBILITY
+   ========================================================= */
+
+.lounge-checker-form-card select:focus-visible,
+.lounge-checker-checkbox input:focus-visible,
+.lounge-checker-actions .btn:focus-visible,
+.lounge-access-card .text-link:focus-visible,
+.lounge-location-details .btn:focus-visible {
+
+    outline: 3px solid var(--royal-blue);
+
+    outline-offset: 4px;
+
+}
+
+.lounge-checker-result-card .btn:focus-visible {
+
+    outline: 3px solid var(--lounge-gold);
+
+    outline-offset: 4px;
+
+}
+
+
+/* =========================================================
+   18. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .lounge-facility-card,
+    .lounge-facility-card::before,
+    .lounge-access-card,
+    .lounge-access-card-image img {
+
+        transition: none;
+
+    }
+
+    .lounge-facility-card:hover,
+    .lounge-access-card:hover,
+    .lounge-access-card:hover
+    .lounge-access-card-image img {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* =========================================================
+   19. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    .lounge-hero,
+    .experience-navigation,
+    .lounge-highlights,
+    .experience-booking-cta,
+    .experience-related-grid,
+    .lounge-checker-actions,
+    #lounge-result-link {
+
+        display: none !important;
+
+    }
+
+    .lounge-checker-layout {
+
+        display: block;
+
+    }
+
+    .lounge-checker-form-card,
+    .lounge-checker-result-card,
+    .lounge-access-card,
+    .lounge-facility-card,
+    .lounge-location-layout {
+
+        box-shadow: none;
+
+        break-inside: avoid;
+
+    }
+
+    .lounge-checker-result-card {
+
+        min-height: 0;
+
+        background: #FFFFFF !important;
+
+        color: #000000 !important;
+
+        border: 1px solid #CCCCCC;
+
+        margin-top: 20px;
+
+    }
+
+    .lounge-checker-result-card * {
+
+        color: #000000 !important;
+
+    }
+
+    .lounge-checker-result-card::before {
+
+        display: none;
+
+    }
+
+    .lounge-result-details {
+
+        background: #FFFFFF;
+
+        border: 1px solid #CCCCCC;
+
+    }
+
+    .lounge-access-table {
+
+        overflow: visible;
+
+    }
+
+    .lounge-access-table .table {
+
+        min-width: 0;
+
+    }
+
+    .lounge-access-table thead th {
+
+        background: #EEEEEE !important;
+
+        color: #000000 !important;
+
+    }
+
+}
+
+
+/* =========================================================
+   END OF VELORA LOUNGE STYLESHEET
+   ========================================================= */

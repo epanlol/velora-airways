@@ -1,0 +1,3026 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   VELORA HORIZON — SHARED STYLESHEET
+   ========================================================= */
+
+
+/* =========================================================
+   01. HORIZON DESIGN VARIABLES
+   ========================================================= */
+
+:root {
+    --horizon-navy: #081C42;
+    --horizon-blue: #2459A6;
+    --horizon-gold: #CBB17B;
+    --horizon-gold-light: #E8D7B3;
+    --horizon-gold-dark: #806332;
+    --horizon-gold-hover: #DCC38F;
+    --horizon-silver: #C4CDD7;
+    --horizon-platinum: #202B3D;
+    --horizon-cream: #F8F5EE;
+    --horizon-dark-text: #17243A;
+    --horizon-light-text: #D3DFEC;
+    --horizon-card-radius: 16px;
+    --horizon-card-shadow:
+        0 12px 32px rgba(8, 28, 66, 0.10);
+}
+
+[data-horizon] {
+    background: var(--white);
+}
+
+[data-horizon] section[id] {
+    scroll-margin-top: 150px;
+}
+
+
+/* =========================================================
+   02. HORIZON BUTTONS
+   ========================================================= */
+
+.btn.horizon-btn-gold {
+    background: var(--horizon-gold);
+    color: var(--horizon-navy);
+    border: 1px solid var(--horizon-gold);
+    font-weight: 700;
+    transition:
+        background var(--transition-normal),
+        border-color var(--transition-normal),
+        transform var(--transition-normal);
+}
+
+.btn.horizon-btn-gold:hover {
+    background: var(--horizon-gold-hover);
+    border-color: var(--horizon-gold-hover);
+    color: var(--horizon-navy);
+    transform: translateY(-2px);
+}
+
+.btn.horizon-btn-transparent {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    color: var(--white);
+}
+
+.btn.horizon-btn-transparent:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--white);
+    color: var(--white);
+}
+
+.horizon-btn-gold:focus-visible,
+.horizon-btn-transparent:focus-visible {
+    outline: 3px solid var(--horizon-gold-light);
+    outline-offset: 4px;
+}
+
+
+/* =========================================================
+   03. MAIN HERO
+   ========================================================= */
+
+.horizon-hero {
+    position: relative;
+    min-height: 610px;
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--horizon-navy);
+    color: var(--white);
+}
+
+.horizon-hero-image,
+.horizon-hero-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.horizon-hero-image {
+    object-fit: cover;
+    object-position: center;
+    z-index: -3;
+}
+
+.horizon-hero-overlay {
+    z-index: -2;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.98) 0%,
+            rgba(8, 28, 66, 0.94) 35%,
+            rgba(8, 28, 66, 0.76) 70%,
+            rgba(8, 28, 66, 0.60) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(8, 28, 66, 0.65),
+            transparent
+        );
+}
+
+.horizon-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 650px;
+    height: 650px;
+    right: -180px;
+    bottom: -350px;
+    border: 1px solid rgba(203, 177, 123, 0.22);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 55px rgba(203, 177, 123, 0.04),
+        0 0 0 110px rgba(203, 177, 123, 0.03);
+    pointer-events: none;
+}
+
+.horizon-hero-inner {
+    position: relative;
+    padding-top: 24px;
+    padding-bottom: 72px;
+}
+
+.horizon-breadcrumb {
+    color: var(--horizon-light-text);
+    margin-bottom: 48px;
+}
+
+.horizon-breadcrumb a,
+.horizon-breadcrumb span {
+    color: var(--horizon-light-text);
+}
+
+.horizon-breadcrumb a:hover {
+    color: var(--white);
+}
+
+.horizon-breadcrumb [aria-current="page"] {
+    color: var(--white);
+}
+
+.horizon-hero-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 64px;
+    min-height: 420px;
+}
+
+.horizon-hero-content {
+    max-width: 680px;
+}
+
+.horizon-brand {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+
+.horizon-brand img {
+    width: 185px;
+    height: auto;
+}
+
+.horizon-brand span {
+    color: var(--horizon-gold-light);
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 0.55em;
+}
+
+.horizon-hero-label {
+    display: block;
+    color: var(--horizon-gold-light);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    margin-bottom: 16px;
+}
+
+.horizon-hero-content h1 {
+    color: var(--white);
+    font-size: clamp(2.5rem, 4.4vw, 4.4rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.045em;
+    margin-bottom: 24px;
+}
+
+.horizon-hero-content > p {
+    max-width: 570px;
+    color: var(--horizon-light-text);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 32px;
+}
+
+.horizon-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.horizon-hero-actions .btn {
+    min-height: 52px;
+    padding-inline: 24px;
+}
+
+.horizon-hero-note {
+    display: block;
+    margin-top: 20px;
+    color: var(--horizon-light-text);
+    font-size: 0.82rem;
+}
+
+
+/* =========================================================
+   04. DECORATIVE MEMBERSHIP CARDS
+   ========================================================= */
+
+.horizon-hero-visual {
+    position: relative;
+    min-height: 410px;
+    perspective: 1200px;
+}
+
+.horizon-display-card {
+    position: absolute;
+    width: min(82%, 365px);
+    aspect-ratio: 1.62;
+    padding: 25px;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.30);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    isolation: isolate;
+    transition: transform 400ms ease;
+}
+
+.horizon-display-card::before,
+.horizon-display-card::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.horizon-display-card::before {
+    width: 250px;
+    height: 250px;
+    right: -100px;
+    bottom: -120px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow:
+        0 0 0 25px rgba(255, 255, 255, 0.04),
+        0 0 0 50px rgba(255, 255, 255, 0.03);
+}
+
+.horizon-display-card::after {
+    width: 280px;
+    height: 280px;
+    left: -160px;
+    top: -180px;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.horizon-display-card > span {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    margin-bottom: 14px;
+}
+
+.horizon-display-card img {
+    width: 140px;
+    height: auto;
+}
+
+.horizon-display-card > strong {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    letter-spacing: 0.14em;
+    margin-top: auto;
+    align-self: flex-end;
+}
+
+.horizon-display-card > small {
+    font-size: 0.58rem;
+    letter-spacing: 0.14em;
+    margin-top: auto;
+}
+
+.horizon-display-card-blue {
+    top: 18px;
+    left: 0;
+    color: var(--white);
+    background: linear-gradient(
+        135deg,
+        #3476CC,
+        #102D65
+    );
+    transform: rotate(-12deg);
+    z-index: 1;
+}
+
+.horizon-display-card-gold {
+    top: 90px;
+    left: 13%;
+    color: #302619;
+    background: linear-gradient(
+        135deg,
+        #9C793D,
+        #E6D1A4 48%,
+        #B69A62
+    );
+    transform: rotate(5deg);
+    z-index: 2;
+}
+
+.horizon-display-card-platinum {
+    top: 165px;
+    left: 22%;
+    color: #F0F3F7;
+    background: linear-gradient(
+        135deg,
+        #111827,
+        #3D4A5F 55%,
+        #202B3D
+    );
+    transform: rotate(-5deg);
+    z-index: 3;
+}
+
+.horizon-display-card-platinum > strong {
+    margin-top: 6px;
+}
+
+.horizon-display-card-symbol {
+    position: absolute;
+    right: 28px;
+    top: 60px;
+    color: var(--horizon-gold-light);
+}
+
+.horizon-display-card-symbol .icon {
+    width: 58px;
+    height: 58px;
+}
+
+.horizon-hero-visual:hover
+.horizon-display-card-blue {
+    transform: translate(-8px, -10px) rotate(-15deg);
+}
+
+.horizon-hero-visual:hover
+.horizon-display-card-gold {
+    transform: translateY(-5px) rotate(8deg);
+}
+
+.horizon-hero-visual:hover
+.horizon-display-card-platinum {
+    transform: translate(8px, 5px) rotate(-2deg);
+}
+
+
+/* =========================================================
+   05. HORIZON SECTION NAVIGATION
+   ========================================================= */
+
+.horizon-navigation {
+    background: var(--white);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.horizon-navigation-inner {
+    display: flex;
+    align-items: stretch;
+    gap: 36px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--platinum) transparent;
+}
+
+.horizon-navigation-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    min-height: 68px;
+    padding: 18px 4px;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.horizon-navigation-link:hover {
+    color: var(--royal-blue);
+}
+
+.horizon-navigation-link.is-active {
+    color: var(--royal-navy);
+    font-weight: 700;
+}
+
+.horizon-navigation-link.is-active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--horizon-gold-dark);
+}
+
+
+/* =========================================================
+   06. QUICK ACCESS CARDS
+   ========================================================= */
+
+.horizon-quick-section {
+    padding: 36px 0;
+    background: var(--background-light);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.horizon-quick-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.horizon-quick-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 22px 18px;
+    min-width: 0;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    text-decoration: none;
+    color: var(--text-primary);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.horizon-quick-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--horizon-gold);
+    box-shadow: var(--horizon-card-shadow);
+}
+
+.horizon-quick-icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    background: var(--horizon-cream);
+    border-radius: 12px;
+    color: var(--horizon-gold-dark);
+}
+
+.horizon-quick-icon .icon {
+    width: 25px;
+    height: 25px;
+}
+
+.horizon-quick-card h3 {
+    font-size: 0.94rem;
+    color: var(--royal-navy);
+    margin-bottom: 5px;
+}
+
+.horizon-quick-card p {
+    font-size: 0.78rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.horizon-quick-arrow {
+    flex-shrink: 0;
+    margin-left: auto;
+    color: var(--royal-blue);
+}
+
+
+/* =========================================================
+   07. EXISTING MEMBER PANEL
+   ========================================================= */
+
+.horizon-member-section {
+    padding: 32px 0 0;
+}
+
+.horizon-member-panel {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 28px 32px;
+    background: linear-gradient(
+        120deg,
+        var(--horizon-cream),
+        var(--white)
+    );
+    border: 1px solid var(--horizon-gold-light);
+    border-radius: var(--horizon-card-radius);
+}
+
+.horizon-member-icon {
+    display: grid;
+    place-items: center;
+    width: 66px;
+    height: 66px;
+    flex-shrink: 0;
+    color: var(--horizon-gold-dark);
+    background: var(--white);
+    border: 1px solid var(--horizon-gold-light);
+    border-radius: 50%;
+}
+
+.horizon-member-icon .icon {
+    width: 30px;
+    height: 30px;
+}
+
+.horizon-member-copy {
+    flex: 1 1 230px;
+    min-width: 0;
+}
+
+.horizon-member-copy .eyebrow {
+    color: var(--horizon-gold-dark);
+    font-size: 0.68rem;
+}
+
+.horizon-member-copy h2 {
+    color: var(--royal-navy);
+    font-size: 1.45rem;
+    margin: 5px 0;
+    overflow-wrap: anywhere;
+}
+
+.horizon-member-copy p {
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+    margin: 0;
+}
+
+.horizon-member-stat {
+    min-width: 110px;
+    padding-left: 24px;
+    border-left: 1px solid var(--horizon-gold-light);
+}
+
+.horizon-member-stat span {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: 6px;
+}
+
+.horizon-member-stat strong {
+    display: block;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.65rem;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   08. PROGRAMME INTRODUCTION
+   ========================================================= */
+
+.horizon-introduction {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 72px;
+}
+
+.horizon-introduction-content .eyebrow {
+    color: var(--horizon-gold-dark);
+}
+
+.horizon-introduction-content h2 {
+    color: var(--royal-navy);
+    font-size: clamp(2rem, 3.2vw, 3rem);
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+    margin-bottom: 20px;
+}
+
+.horizon-introduction-content .lead {
+    color: var(--royal-blue);
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.horizon-introduction-content p {
+    color: var(--text-secondary);
+    line-height: 1.85;
+    margin-bottom: 18px;
+}
+
+.horizon-introduction-content .btn {
+    margin-top: 12px;
+}
+
+.horizon-introduction-image {
+    position: relative;
+    min-height: 420px;
+    overflow: hidden;
+    border-radius: var(--horizon-card-radius);
+    box-shadow: var(--horizon-card-shadow);
+}
+
+.horizon-introduction-image > img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    object-fit: cover;
+}
+
+.horizon-image-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 65px 28px 28px;
+    color: var(--white);
+    background: linear-gradient(
+        transparent,
+        rgba(8, 28, 66, 0.94)
+    );
+}
+
+.horizon-image-caption span {
+    display: block;
+    color: var(--horizon-gold-light);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    margin-bottom: 8px;
+}
+
+.horizon-image-caption strong {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   09. PROGRAMME BENEFITS
+   ========================================================= */
+
+.horizon-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.horizon-benefit-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px 24px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--horizon-card-radius);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.horizon-benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--horizon-card-shadow);
+}
+
+.horizon-benefit-icon {
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    color: var(--horizon-gold-dark);
+    background: var(--horizon-cream);
+    margin-bottom: 24px;
+}
+
+.horizon-benefit-card h3 {
+    color: var(--royal-navy);
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+}
+
+.horizon-benefit-card p {
+    color: var(--text-secondary);
+    font-size: 0.93rem;
+    line-height: 1.75;
+    margin-bottom: 24px;
+}
+
+.horizon-benefit-card .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-top: auto;
+}
+
+
+/* =========================================================
+   10. MEMBERSHIP TIER GRID
+   ========================================================= */
+
+.horizon-tier-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.horizon-tier-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--horizon-card-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.horizon-tier-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--horizon-card-shadow);
+}
+
+.horizon-tier-card[data-tier="gold"] {
+    border-color: var(--horizon-gold);
+}
+
+.horizon-tier-card[data-tier="platinum"] {
+    border-color: #A4ADBA;
+}
+
+.horizon-tier-card.is-selected {
+    outline: 2px solid var(--royal-blue);
+    outline-offset: 4px;
+}
+
+
+/* =========================================================
+   11. MEMBERSHIP CARD VISUALS
+   ========================================================= */
+
+.horizon-tier-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 180px;
+    aspect-ratio: 1.65;
+    padding: 22px;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.horizon-tier-visual::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 240px;
+    height: 240px;
+    bottom: -145px;
+    right: -70px;
+    border-radius: 50%;
+    border: 1px solid currentColor;
+    opacity: 0.16;
+    box-shadow:
+        0 0 0 24px rgba(255, 255, 255, 0.12),
+        0 0 0 48px rgba(255, 255, 255, 0.08);
+}
+
+.horizon-tier-visual::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        125deg,
+        transparent 25%,
+        rgba(255, 255, 255, 0.10) 50%,
+        transparent 75%
+    );
+    pointer-events: none;
+}
+
+.tier-blue {
+    color: #FFFFFF;
+    background: linear-gradient(
+        135deg,
+        #3476CC,
+        #2459A6 45%,
+        #102D65
+    );
+}
+
+.tier-silver {
+    color: #243247;
+    background: linear-gradient(
+        135deg,
+        #A6B3C4,
+        #E5EAF0 45%,
+        #B5C0CE
+    );
+}
+
+.tier-gold {
+    color: #3C301D;
+    background: linear-gradient(
+        135deg,
+        #B99A5E,
+        #E8D7B3 48%,
+        #C3A46A
+    );
+}
+
+.tier-platinum {
+    color: #E4E9EF;
+    background: linear-gradient(
+        135deg,
+        #111827,
+        #3D4A5F 50%,
+        #202B3D
+    );
+}
+
+.horizon-tier-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.horizon-tier-brand img {
+    width: 110px;
+    height: auto;
+}
+
+.horizon-tier-brand span {
+    font-family: var(--font-heading);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.4em;
+}
+
+.horizon-tier-visual > .icon {
+    position: absolute;
+    right: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    opacity: 0.85;
+}
+
+.tier-platinum > .icon {
+    color: var(--horizon-gold-light);
+}
+
+.horizon-tier-card-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 24px;
+}
+
+.horizon-tier-card-bottom small {
+    font-size: 0.58rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+}
+
+.horizon-tier-card-bottom strong {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+}
+
+
+/* =========================================================
+   12. MEMBERSHIP TIER CONTENT
+   ========================================================= */
+
+.horizon-tier-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    padding: 26px 22px;
+}
+
+.horizon-tier-label {
+    color: var(--horizon-gold-dark);
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.10em;
+    margin-bottom: 10px;
+}
+
+.horizon-tier-content h3 {
+    color: var(--royal-navy);
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.horizon-tier-content > p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.horizon-tier-multiplier {
+    width: 100%;
+    padding: 18px 14px;
+    margin-bottom: 22px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    text-align: center;
+}
+
+.horizon-tier-multiplier strong {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--royal-navy);
+    line-height: 1.2;
+}
+
+.horizon-tier-multiplier span {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin-top: 5px;
+}
+
+.horizon-tier-card[data-tier="gold"]
+.horizon-tier-multiplier {
+    background: var(--horizon-cream);
+    border-color: var(--horizon-gold-light);
+}
+
+.horizon-tier-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 28px;
+}
+
+.horizon-tier-benefits li {
+    position: relative;
+    padding-left: 22px;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.horizon-tier-benefits li::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    left: 2px;
+    width: 6px;
+    height: 10px;
+    border-right: 2px solid var(--horizon-gold-dark);
+    border-bottom: 2px solid var(--horizon-gold-dark);
+    transform: rotate(45deg);
+}
+
+.horizon-tier-content > .btn {
+    margin-top: auto;
+    width: 100%;
+}
+
+.horizon-section-note {
+    max-width: 960px;
+    margin: 26px auto 0;
+    color: var(--text-muted);
+    font-size: 0.82rem;
+    line-height: 1.75;
+    text-align: center;
+}
+
+
+/* =========================================================
+   13. POINTS EARNING SECTION
+   ========================================================= */
+
+.horizon-earning-section {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    color: var(--white);
+    background: linear-gradient(
+        135deg,
+        var(--horizon-navy),
+        #102D65 65%,
+        #194780
+    );
+}
+
+.horizon-earning-section::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 600px;
+    height: 600px;
+    top: -300px;
+    right: -250px;
+    border-radius: 50%;
+    border: 1px solid rgba(203, 177, 123, 0.18);
+    box-shadow:
+        0 0 0 55px rgba(203, 177, 123, 0.04),
+        0 0 0 110px rgba(203, 177, 123, 0.03);
+}
+
+.horizon-earning-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 72px;
+}
+
+.horizon-earning-content .eyebrow {
+    color: var(--horizon-gold-light);
+}
+
+.horizon-earning-content h2 {
+    max-width: 600px;
+    color: var(--white);
+    font-size: clamp(2rem, 3.3vw, 3rem);
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+    margin-bottom: 20px;
+}
+
+.horizon-earning-content > p {
+    color: var(--horizon-light-text);
+    line-height: 1.8;
+    margin-bottom: 32px;
+}
+
+.horizon-earning-factors {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px;
+    margin-bottom: 36px;
+}
+
+.horizon-earning-factor {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.horizon-earning-factor > .icon {
+    flex-shrink: 0;
+    color: var(--horizon-gold-light);
+    width: 28px;
+    height: 28px;
+}
+
+.horizon-earning-factor h3 {
+    color: var(--white);
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.horizon-earning-factor p {
+    color: var(--horizon-light-text);
+    font-size: 0.85rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* =========================================================
+   14. MINI POINTS ESTIMATOR
+   ========================================================= */
+
+.horizon-estimator-card {
+    min-width: 0;
+    padding: 36px;
+    color: var(--text-primary);
+    background: var(--white);
+    border: 1px solid var(--horizon-gold-light);
+    border-radius: 20px;
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.18);
+}
+
+.horizon-estimator-label {
+    display: block;
+    color: var(--horizon-gold-dark);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    margin-bottom: 12px;
+}
+
+.horizon-estimator-card h3 {
+    color: var(--royal-navy);
+    font-size: 1.65rem;
+    line-height: 1.3;
+    margin-bottom: 10px;
+}
+
+.horizon-estimator-card > p {
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    line-height: 1.7;
+    margin-bottom: 26px;
+}
+
+.horizon-estimator-card .form-group {
+    margin-bottom: 20px;
+}
+
+.horizon-estimator-card .form-label {
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.horizon-estimator-card .form-control {
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+    color: var(--text-primary);
+    background: var(--white);
+}
+
+.horizon-estimator-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.horizon-estimator-result {
+    padding: 28px 18px;
+    margin-top: 24px;
+    color: var(--white);
+    background: linear-gradient(
+        135deg,
+        var(--horizon-navy),
+        var(--royal-blue)
+    );
+    border-radius: var(--radius-lg);
+    text-align: center;
+}
+
+.horizon-estimator-result > span {
+    display: block;
+    color: var(--horizon-gold-light);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    margin-bottom: 12px;
+}
+
+.horizon-estimator-result > strong {
+    display: block;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+.horizon-estimator-result > p {
+    color: var(--horizon-light-text);
+    font-size: 0.8rem;
+    line-height: 1.7;
+    margin: 14px 0 0;
+}
+
+.horizon-estimator-note {
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    line-height: 1.6;
+    text-align: center;
+    margin: 18px 0 0;
+}
+
+.horizon-estimator-card .experience-loading {
+    min-height: 160px;
+    color: var(--text-secondary);
+}
+
+#horizon-estimator-error {
+    margin: 16px 0;
+}
+
+#horizon-estimator-error p {
+    margin-bottom: 12px;
+}
+
+#horizon-estimator-validation {
+    margin-bottom: 16px;
+}
+
+
+/* =========================================================
+   15. REWARD EXPERIENCE CARDS
+   ========================================================= */
+
+.horizon-rewards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+}
+
+.horizon-reward-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--horizon-card-radius);
+    overflow: hidden;
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.horizon-reward-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--horizon-card-shadow);
+}
+
+.horizon-reward-image {
+    position: relative;
+    height: 240px;
+    overflow: hidden;
+    background: var(--ice-blue);
+}
+
+.horizon-reward-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 500ms ease;
+}
+
+.horizon-reward-card:hover
+.horizon-reward-image > img {
+    transform: scale(1.045);
+}
+
+.horizon-reward-label {
+    position: absolute;
+    left: 18px;
+    bottom: 18px;
+    max-width: calc(100% - 36px);
+    padding: 8px 12px;
+    color: var(--horizon-navy);
+    background: var(--horizon-gold-light);
+    border-radius: var(--radius-sm);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.horizon-reward-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    padding: 28px;
+}
+
+.horizon-reward-content h3 {
+    color: var(--royal-navy);
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+}
+
+.horizon-reward-content p {
+    color: var(--text-secondary);
+    font-size: 0.93rem;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.horizon-reward-content .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 0.88rem;
+    margin-top: auto;
+}
+
+
+/* =========================================================
+   16. PREMIUM MEMBERSHIP FEATURE
+   ========================================================= */
+
+.horizon-premium-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 470px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: var(--horizon-navy);
+    box-shadow: var(--horizon-card-shadow);
+}
+
+.horizon-premium-image {
+    position: relative;
+    min-height: 400px;
+}
+
+.horizon-premium-image > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.horizon-premium-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 48px;
+    background: linear-gradient(
+        135deg,
+        #081C42,
+        #172F53
+    );
+}
+
+.horizon-premium-label {
+    display: block;
+    color: var(--horizon-gold-light);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    margin-bottom: 16px;
+}
+
+.horizon-premium-content h2 {
+    color: var(--white);
+    font-size: clamp(1.8rem, 2.8vw, 2.6rem);
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+    margin-bottom: 20px;
+}
+
+.horizon-premium-content > p {
+    color: var(--horizon-light-text);
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+.horizon-premium-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px;
+}
+
+.horizon-premium-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--white);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.horizon-premium-list .icon {
+    flex-shrink: 0;
+    color: var(--horizon-gold-light);
+}
+
+.horizon-premium-content .horizon-premium-note {
+    color: var(--horizon-light-text);
+    font-size: 0.75rem;
+    margin: 18px 0 0;
+}
+
+
+/* =========================================================
+   17. GETTING STARTED STEPS
+   ========================================================= */
+
+.horizon-steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+}
+
+.horizon-step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px;
+    overflow: hidden;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--horizon-card-radius);
+}
+
+.horizon-step-number {
+    position: absolute;
+    top: 18px;
+    right: 24px;
+    color: #E1E7EF;
+    font-family: var(--font-heading);
+    font-size: 3.8rem;
+    font-weight: 800;
+    line-height: 1;
+    pointer-events: none;
+}
+
+.horizon-step-icon {
+    display: grid;
+    place-items: center;
+    width: 72px;
+    height: 72px;
+    margin-bottom: 24px;
+    background: var(--horizon-cream);
+    color: var(--horizon-gold-dark);
+    border-radius: 18px;
+}
+
+.horizon-step-icon .icon {
+    width: 36px;
+    height: 36px;
+}
+
+.horizon-step h3 {
+    color: var(--royal-navy);
+    font-size: 1.25rem;
+    margin-bottom: 14px;
+}
+
+.horizon-step p {
+    color: var(--text-secondary);
+    font-size: 0.93rem;
+    line-height: 1.75;
+    margin-bottom: 24px;
+}
+
+.horizon-step .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 0.88rem;
+    margin-top: auto;
+}
+
+
+/* =========================================================
+   18. PROGRAMME STATISTICS
+   ========================================================= */
+
+.horizon-statistics-section {
+    padding: 52px 0;
+    background: var(--horizon-cream);
+    border-top: 1px solid var(--horizon-gold-light);
+    border-bottom: 1px solid var(--horizon-gold-light);
+}
+
+.horizon-statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.horizon-statistic {
+    padding: 12px 24px;
+    text-align: center;
+}
+
+.horizon-statistic:not(:last-child) {
+    border-right: 1px solid var(--horizon-gold-light);
+}
+
+.horizon-statistic strong {
+    display: block;
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 3.6vw, 3.25rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+    margin-bottom: 8px;
+}
+
+.horizon-statistic span {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   19. FREQUENTLY ASKED QUESTIONS
+   ========================================================= */
+
+[data-horizon] .experience-faq[open] {
+    border-color: var(--horizon-gold);
+}
+
+[data-horizon] .experience-faq[open] summary {
+    color: var(--royal-navy);
+}
+
+[data-horizon] .experience-faq summary:hover {
+    color: var(--royal-blue);
+}
+
+[data-horizon] .experience-faq-answer {
+    color: var(--text-secondary);
+}
+
+[data-horizon] .section-heading .eyebrow {
+    color: var(--horizon-gold-dark);
+}
+
+
+/* =========================================================
+   20. EDUCATIONAL PROGRAMME NOTICE
+   ========================================================= */
+
+.horizon-disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 26px 30px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-left: 4px solid var(--royal-blue);
+    border-radius: var(--radius-lg);
+}
+
+.horizon-disclaimer > .icon {
+    color: var(--royal-blue);
+    flex-shrink: 0;
+}
+
+.horizon-disclaimer h3 {
+    color: var(--royal-navy);
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+.horizon-disclaimer p {
+    color: var(--text-secondary);
+    font-size: 0.86rem;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.horizon-disclaimer .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   21. MEMBERSHIP CALL TO ACTION
+   ========================================================= */
+
+.horizon-join-cta {
+    position: relative;
+    padding: 72px 0;
+    overflow: hidden;
+    isolation: isolate;
+    background: linear-gradient(
+        120deg,
+        var(--horizon-navy),
+        var(--royal-navy),
+        var(--royal-blue)
+    );
+}
+
+.horizon-join-cta::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 500px;
+    height: 500px;
+    top: -220px;
+    right: -120px;
+    border: 1px solid rgba(203, 177, 123, 0.25);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 45px rgba(203, 177, 123, 0.04),
+        0 0 0 90px rgba(203, 177, 123, 0.03);
+}
+
+.horizon-join-cta-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.horizon-join-cta-content {
+    max-width: 690px;
+}
+
+.horizon-join-cta-content .eyebrow {
+    color: var(--horizon-gold-light);
+}
+
+.horizon-join-cta-content h2 {
+    color: var(--white);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+    margin-bottom: 16px;
+}
+
+.horizon-join-cta-content p {
+    color: var(--horizon-light-text);
+    line-height: 1.8;
+    margin: 0;
+}
+
+.horizon-join-cta-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    flex-shrink: 0;
+    gap: 12px;
+    min-width: 240px;
+}
+
+
+/* =========================================================
+   22. SHARED HORIZON INNER PAGE HERO
+   For membership tiers, rewards and calculator pages
+   ========================================================= */
+
+.horizon-page-hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    color: var(--white);
+    background: linear-gradient(
+        125deg,
+        var(--horizon-navy),
+        var(--royal-navy),
+        var(--royal-blue)
+    );
+}
+
+.horizon-page-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    right: -150px;
+    top: -220px;
+    width: 560px;
+    height: 560px;
+    border: 1px solid rgba(203, 177, 123, 0.25);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 40px rgba(203, 177, 123, 0.05),
+        0 0 0 80px rgba(203, 177, 123, 0.03);
+}
+
+.horizon-page-hero-inner {
+    padding-top: 24px;
+    padding-bottom: 64px;
+}
+
+.horizon-page-hero-inner .horizon-breadcrumb {
+    margin-bottom: 36px;
+}
+
+.horizon-page-hero-content {
+    max-width: 800px;
+}
+
+.horizon-page-hero-content .eyebrow {
+    color: var(--horizon-gold-light);
+}
+
+.horizon-page-hero-content h1 {
+    color: var(--white);
+    font-size: clamp(2.4rem, 4vw, 3.8rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+    margin-bottom: 20px;
+}
+
+.horizon-page-hero-content p {
+    color: var(--horizon-light-text);
+    max-width: 680px;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+.horizon-page-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+
+/* =========================================================
+   23. SHARED MEMBERSHIP TIER BADGES
+   ========================================================= */
+
+.horizon-tier-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 7px 13px;
+    border-radius: var(--radius-full);
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.horizon-tier-badge[data-tier="blue"] {
+    background: #E7EFFB;
+    color: #194780;
+}
+
+.horizon-tier-badge[data-tier="silver"] {
+    background: #E4E9EF;
+    color: #344257;
+}
+
+.horizon-tier-badge[data-tier="gold"] {
+    background: #F3E7CC;
+    color: #70551F;
+}
+
+.horizon-tier-badge[data-tier="platinum"] {
+    background: #202B3D;
+    color: #FFFFFF;
+}
+
+
+/* =========================================================
+   24. SHARED HORIZON PANELS
+   ========================================================= */
+
+.horizon-panel {
+    padding: 30px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--horizon-card-radius);
+    box-shadow: var(--shadow-sm);
+}
+
+.horizon-panel h2,
+.horizon-panel h3 {
+    color: var(--royal-navy);
+}
+
+.horizon-panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.horizon-panel-heading h2,
+.horizon-panel-heading h3 {
+    margin: 0;
+}
+
+.horizon-panel-heading p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin: 6px 0 0;
+}
+
+.horizon-panel-icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 54px;
+    height: 54px;
+    color: var(--horizon-gold-dark);
+    background: var(--horizon-cream);
+    border-radius: 12px;
+}
+
+
+/* =========================================================
+   25. SHARED HORIZON FORM LAYOUTS
+   ========================================================= */
+
+.horizon-form-card {
+    padding: 36px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--horizon-card-radius);
+    box-shadow: var(--horizon-card-shadow);
+}
+
+.horizon-form-card h2,
+.horizon-form-card h3 {
+    color: var(--royal-navy);
+    margin-bottom: 16px;
+}
+
+.horizon-form-card .form-group {
+    margin-bottom: 22px;
+}
+
+.horizon-form-card .form-control {
+    width: 100%;
+    min-height: 48px;
+}
+
+.horizon-form-card .form-label {
+    font-weight: 600;
+}
+
+.horizon-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.horizon-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.horizon-form-note {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.7;
+    margin-top: 16px;
+}
+
+.horizon-form-divider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    margin: 24px 0;
+}
+
+.horizon-form-divider::before,
+.horizon-form-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border-light);
+}
+
+
+/* =========================================================
+   26. SHARED INFORMATION AND STATUS BOXES
+   ========================================================= */
+
+.horizon-information-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 22px;
+    background: var(--ice-blue);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.horizon-information-box > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.horizon-information-box h3 {
+    color: var(--royal-navy);
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.horizon-information-box p {
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.horizon-information-box.is-gold {
+    background: var(--horizon-cream);
+    border-color: var(--horizon-gold-light);
+}
+
+.horizon-information-box.is-gold > .icon {
+    color: var(--horizon-gold-dark);
+}
+
+.horizon-empty-state {
+    padding: 48px 24px;
+    text-align: center;
+    background: var(--background-light);
+    border: 1px dashed var(--platinum);
+    border-radius: var(--horizon-card-radius);
+}
+
+.horizon-empty-state > .icon {
+    width: 48px;
+    height: 48px;
+    color: var(--horizon-gold-dark);
+    margin-bottom: 20px;
+}
+
+.horizon-empty-state h3 {
+    color: var(--royal-navy);
+    margin-bottom: 12px;
+}
+
+.horizon-empty-state p {
+    max-width: 500px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin: 0 auto 24px;
+}
+
+
+/* =========================================================
+   27. SHARED COMPARISON TABLE
+   ========================================================= */
+
+.horizon-table-wrapper {
+    overflow-x: auto;
+    border: 1px solid var(--border-light);
+    border-radius: var(--horizon-card-radius);
+    background: var(--white);
+}
+
+.horizon-table-wrapper .table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+}
+
+.horizon-table-wrapper th {
+    padding: 18px;
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.horizon-table-wrapper td {
+    padding: 18px;
+    border-top: 1px solid var(--border-light);
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+.horizon-table-wrapper tbody tr:hover {
+    background: var(--background-light);
+}
+
+.horizon-table-wrapper .icon {
+    vertical-align: middle;
+}
+
+.horizon-table-wrapper .is-included {
+    color: var(--success);
+}
+
+.horizon-table-wrapper .is-unavailable {
+    color: var(--text-muted);
+}
+
+
+/* =========================================================
+   28. SHARED FILTER CONTROLS
+   ========================================================= */
+
+.horizon-filter-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.horizon-filter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 10px 18px;
+    color: var(--text-secondary);
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-full);
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        color var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.horizon-filter:hover {
+    color: var(--royal-navy);
+    border-color: var(--royal-blue);
+}
+
+.horizon-filter.is-active,
+.horizon-filter[aria-pressed="true"] {
+    background: var(--royal-navy);
+    color: var(--white);
+    border-color: var(--royal-navy);
+}
+
+.horizon-search-field {
+    position: relative;
+}
+
+.horizon-search-field > .icon {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    pointer-events: none;
+}
+
+.horizon-search-field .form-control {
+    padding-left: 48px;
+    width: 100%;
+}
+
+
+/* =========================================================
+   29. SHARED PROGRESS INDICATORS
+   ========================================================= */
+
+.horizon-progress-track {
+    width: 100%;
+    height: 10px;
+    background: var(--ice-blue);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.horizon-progress-fill {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(
+        90deg,
+        var(--royal-blue),
+        var(--horizon-gold)
+    );
+    border-radius: inherit;
+    transition: width 400ms ease;
+}
+
+.horizon-progress-labels {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    margin-top: 10px;
+}
+
+
+/* =========================================================
+   30. ACCESSIBILITY
+   ========================================================= */
+
+[data-horizon] a:focus-visible,
+[data-horizon] button:focus-visible,
+[data-horizon] input:focus-visible,
+[data-horizon] select:focus-visible,
+[data-horizon] summary:focus-visible {
+    outline: 3px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+.horizon-hero a:focus-visible,
+.horizon-page-hero a:focus-visible,
+.horizon-join-cta a:focus-visible,
+.horizon-premium-content a:focus-visible,
+.horizon-earning-content a:focus-visible {
+    outline-color: var(--horizon-gold-light);
+}
+
+.horizon-navigation-link:focus-visible {
+    outline-offset: -4px;
+}
+
+[data-horizon] button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+[data-horizon] [hidden] {
+    display: none !important;
+}
+
+
+/* =========================================================
+   31. LARGE TABLET RESPONSIVE LAYOUT
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .horizon-hero-layout {
+        gap: 40px;
+    }
+
+    .horizon-quick-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .horizon-tier-grid {
+        gap: 16px;
+    }
+
+    .horizon-tier-content {
+        padding: 22px 18px;
+    }
+
+    .horizon-tier-visual {
+        padding: 18px;
+    }
+
+    .horizon-benefits-grid {
+        gap: 18px;
+    }
+
+    .horizon-benefit-card {
+        padding: 26px 20px;
+    }
+
+    .horizon-earning-layout,
+    .horizon-introduction {
+        gap: 48px;
+    }
+
+    .horizon-premium-content {
+        padding: 36px;
+    }
+
+}
+
+
+/* =========================================================
+   32. TABLET RESPONSIVE LAYOUT
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    [data-horizon] section[id] {
+        scroll-margin-top: 100px;
+    }
+
+    .horizon-hero {
+        min-height: auto;
+    }
+
+    .horizon-hero-inner {
+        padding-bottom: 56px;
+    }
+
+    .horizon-hero-layout {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 28px;
+    }
+
+    .horizon-hero-content h1 {
+        font-size: clamp(2.4rem, 4.5vw, 3.4rem);
+    }
+
+    .horizon-hero-visual {
+        min-height: 340px;
+    }
+
+    .horizon-display-card {
+        width: 88%;
+        padding: 18px;
+    }
+
+    .horizon-display-card img {
+        width: 110px;
+    }
+
+    .horizon-display-card-blue {
+        top: 30px;
+    }
+
+    .horizon-display-card-gold {
+        top: 90px;
+        left: 8%;
+    }
+
+    .horizon-display-card-platinum {
+        top: 150px;
+        left: 12%;
+    }
+
+    .horizon-display-card-symbol {
+        right: 18px;
+        top: 50px;
+    }
+
+    .horizon-display-card-symbol .icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .horizon-navigation-inner {
+        gap: 28px;
+    }
+
+    .horizon-benefits-grid,
+    .horizon-tier-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .horizon-tier-visual {
+        aspect-ratio: 1.8;
+        padding: 24px;
+    }
+
+    .horizon-tier-brand img {
+        width: 135px;
+    }
+
+    .horizon-tier-content {
+        padding: 28px;
+    }
+
+    .horizon-introduction {
+        gap: 36px;
+    }
+
+    .horizon-introduction-image {
+        min-height: 380px;
+    }
+
+    .horizon-earning-layout {
+        gap: 36px;
+    }
+
+    .horizon-earning-factors {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .horizon-estimator-card {
+        padding: 28px;
+    }
+
+    .horizon-estimator-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .horizon-reward-image {
+        height: 200px;
+    }
+
+    .horizon-reward-content {
+        padding: 22px;
+    }
+
+    .horizon-premium-feature {
+        min-height: 420px;
+    }
+
+    .horizon-premium-content {
+        padding: 30px;
+    }
+
+    .horizon-step {
+        padding: 26px;
+    }
+
+    .horizon-join-cta-inner {
+        gap: 32px;
+    }
+
+}
+
+
+/* =========================================================
+   33. MOBILE RESPONSIVE LAYOUT
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .horizon-hero-inner {
+        padding-top: 20px;
+        padding-bottom: 48px;
+    }
+
+    .horizon-breadcrumb {
+        margin-bottom: 32px;
+        font-size: 0.8rem;
+    }
+
+    .horizon-hero-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        min-height: auto;
+    }
+
+    .horizon-hero-overlay {
+        background: linear-gradient(
+            135deg,
+            rgba(8, 28, 66, 0.96),
+            rgba(8, 28, 66, 0.85)
+        );
+    }
+
+    .horizon-brand {
+        margin-bottom: 24px;
+    }
+
+    .horizon-brand img {
+        width: 155px;
+    }
+
+    .horizon-brand span {
+        font-size: 0.95rem;
+    }
+
+    .horizon-hero-label {
+        font-size: 0.65rem;
+    }
+
+    .horizon-hero-content h1 {
+        font-size: clamp(2.3rem, 7.5vw, 3.3rem);
+        margin-bottom: 20px;
+    }
+
+    .horizon-hero-content > p {
+        font-size: 1rem;
+        margin-bottom: 26px;
+    }
+
+    .horizon-hero-actions {
+        gap: 12px;
+    }
+
+    .horizon-hero-actions .btn {
+        flex: 1 1 180px;
+        padding-inline: 18px;
+    }
+
+    .horizon-hero-note {
+        font-size: 0.75rem;
+    }
+
+    .horizon-hero-visual {
+        width: min(100%, 420px);
+        min-height: 350px;
+        margin: 0 auto;
+    }
+
+    .horizon-display-card {
+        width: 78%;
+    }
+
+    .horizon-display-card-blue {
+        left: 4%;
+        top: 10px;
+    }
+
+    .horizon-display-card-gold {
+        left: 13%;
+        top: 72px;
+    }
+
+    .horizon-display-card-platinum {
+        left: 19%;
+        top: 135px;
+    }
+
+    .horizon-navigation-inner {
+        gap: 24px;
+    }
+
+    .horizon-navigation-link {
+        min-height: 58px;
+        padding-block: 16px;
+        font-size: 0.85rem;
+    }
+
+    .horizon-quick-section {
+        padding: 24px 0;
+    }
+
+    .horizon-quick-grid {
+        gap: 12px;
+    }
+
+    .horizon-quick-card {
+        flex-direction: column;
+        align-items: flex-start;
+        position: relative;
+        padding: 18px 16px;
+        gap: 12px;
+    }
+
+    .horizon-quick-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .horizon-quick-card h3 {
+        font-size: 0.88rem;
+    }
+
+    .horizon-quick-card p {
+        font-size: 0.75rem;
+    }
+
+    .horizon-quick-arrow {
+        position: absolute;
+        right: 14px;
+        top: 28px;
+    }
+
+    .horizon-member-panel {
+        padding: 22px;
+        gap: 20px;
+    }
+
+    .horizon-member-copy {
+        flex-basis: calc(100% - 90px);
+    }
+
+    .horizon-member-stat {
+        flex: 1;
+        padding-left: 14px;
+    }
+
+    .horizon-member-panel > .btn {
+        width: 100%;
+    }
+
+    .horizon-introduction {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .horizon-introduction-image {
+        min-height: 320px;
+    }
+
+    .horizon-benefits-grid {
+        gap: 16px;
+    }
+
+    .horizon-benefit-card {
+        padding: 22px 18px;
+    }
+
+    .horizon-benefit-icon {
+        width: 52px;
+        height: 52px;
+        margin-bottom: 18px;
+    }
+
+    .horizon-benefit-card h3 {
+        font-size: 1.05rem;
+    }
+
+    .horizon-benefit-card p {
+        font-size: 0.85rem;
+    }
+
+    .horizon-tier-grid {
+        gap: 18px;
+    }
+
+    .horizon-tier-visual {
+        min-height: 155px;
+        padding: 18px;
+    }
+
+    .horizon-tier-brand img {
+        width: 100px;
+    }
+
+    .horizon-tier-visual > .icon {
+        width: 32px;
+        height: 32px;
+        right: 18px;
+    }
+
+    .horizon-tier-card-bottom strong {
+        font-size: 1.15rem;
+    }
+
+    .horizon-tier-content {
+        padding: 20px 18px;
+    }
+
+    .horizon-tier-content h3 {
+        font-size: 1.2rem;
+    }
+
+    .horizon-tier-benefits li {
+        font-size: 0.8rem;
+    }
+
+    .horizon-earning-layout {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .horizon-earning-factors {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .horizon-estimator-card {
+        padding: 26px;
+    }
+
+    .horizon-estimator-form-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .horizon-rewards-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .horizon-reward-image {
+        height: 250px;
+    }
+
+    .horizon-reward-content {
+        padding: 24px;
+    }
+
+    .horizon-premium-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .horizon-premium-image {
+        min-height: 280px;
+    }
+
+    .horizon-premium-content {
+        padding: 30px 24px;
+    }
+
+    .horizon-steps-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .horizon-step {
+        padding: 26px;
+    }
+
+    .horizon-statistics-section {
+        padding: 30px 0;
+    }
+
+    .horizon-statistics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .horizon-statistic {
+        padding: 22px 12px;
+    }
+
+    .horizon-statistic:nth-child(2) {
+        border-right: 0;
+    }
+
+    .horizon-statistic:nth-child(-n+2) {
+        border-bottom: 1px solid var(--horizon-gold-light);
+    }
+
+    .horizon-disclaimer {
+        padding: 22px;
+        gap: 14px;
+    }
+
+    .horizon-join-cta {
+        padding: 48px 0;
+    }
+
+    .horizon-join-cta-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 28px;
+    }
+
+    .horizon-join-cta-actions {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .horizon-page-hero-inner {
+        padding-bottom: 42px;
+    }
+
+    .horizon-page-hero-content h1 {
+        font-size: clamp(2rem, 7vw, 3rem);
+    }
+
+    .horizon-page-hero-content p {
+        font-size: 0.95rem;
+    }
+
+    .horizon-panel,
+    .horizon-form-card {
+        padding: 24px;
+    }
+
+    .horizon-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .horizon-form-actions .btn {
+        flex: 1 1 140px;
+    }
+
+    .horizon-table-wrapper th,
+    .horizon-table-wrapper td {
+        padding: 14px;
+    }
+
+}
+
+
+/* =========================================================
+   34. SMALL MOBILE RESPONSIVE LAYOUT
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .horizon-hero-actions {
+        flex-direction: column;
+    }
+
+    .horizon-hero-actions .btn {
+        flex: auto;
+        width: 100%;
+    }
+
+    .horizon-hero-visual {
+        min-height: 285px;
+    }
+
+    .horizon-display-card {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .horizon-display-card > span {
+        font-size: 0.55rem;
+        margin-bottom: 8px;
+    }
+
+    .horizon-display-card img {
+        width: 95px;
+    }
+
+    .horizon-display-card > strong {
+        font-size: 1rem;
+    }
+
+    .horizon-display-card > small {
+        font-size: 0.48rem;
+    }
+
+    .horizon-display-card-blue {
+        top: 5px;
+    }
+
+    .horizon-display-card-gold {
+        top: 58px;
+    }
+
+    .horizon-display-card-platinum {
+        top: 112px;
+    }
+
+    .horizon-display-card-symbol {
+        top: 42px;
+        right: 16px;
+    }
+
+    .horizon-display-card-symbol .icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .horizon-benefits-grid,
+    .horizon-tier-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .horizon-tier-visual {
+        aspect-ratio: 1.75;
+        padding: 26px;
+    }
+
+    .horizon-tier-brand img {
+        width: 130px;
+    }
+
+    .horizon-tier-visual > .icon {
+        width: 44px;
+        height: 44px;
+        right: 26px;
+    }
+
+    .horizon-tier-card-bottom strong {
+        font-size: 1.4rem;
+    }
+
+    .horizon-tier-content {
+        padding: 26px;
+    }
+
+    .horizon-tier-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .horizon-tier-benefits li {
+        font-size: 0.9rem;
+    }
+
+    .horizon-earning-factors {
+        grid-template-columns: 1fr;
+    }
+
+    .horizon-estimator-card {
+        padding: 22px;
+    }
+
+    .horizon-estimator-card h3 {
+        font-size: 1.4rem;
+    }
+
+    .horizon-estimator-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .horizon-reward-image {
+        height: 210px;
+    }
+
+    .horizon-introduction-image {
+        min-height: 280px;
+    }
+
+    .horizon-image-caption {
+        padding: 50px 20px 20px;
+    }
+
+    .horizon-image-caption strong {
+        font-size: 1.2rem;
+    }
+
+    .horizon-premium-image {
+        min-height: 230px;
+    }
+
+    .horizon-disclaimer {
+        flex-direction: column;
+    }
+
+    .horizon-panel,
+    .horizon-form-card {
+        padding: 20px;
+    }
+
+    .horizon-page-hero-actions {
+        flex-direction: column;
+    }
+
+    .horizon-page-hero-actions .btn {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .horizon-hero-visual {
+        min-height: 250px;
+    }
+
+    .horizon-display-card-gold {
+        top: 48px;
+    }
+
+    .horizon-display-card-platinum {
+        top: 94px;
+    }
+
+    .horizon-display-card-symbol {
+        top: 38px;
+    }
+
+    .horizon-quick-card {
+        padding: 16px 12px;
+    }
+
+    .horizon-quick-card h3 {
+        font-size: 0.82rem;
+    }
+
+    .horizon-member-panel {
+        padding: 18px;
+    }
+
+    .horizon-member-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .horizon-member-copy {
+        flex-basis: calc(100% - 70px);
+    }
+
+}
+
+
+/* =========================================================
+   35. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    [data-horizon] *,
+    [data-horizon] *::before,
+    [data-horizon] *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .horizon-quick-card:hover,
+    .horizon-benefit-card:hover,
+    .horizon-tier-card:hover,
+    .horizon-reward-card:hover,
+    .btn.horizon-btn-gold:hover {
+        transform: none;
+    }
+
+    .horizon-reward-card:hover
+    .horizon-reward-image > img {
+        transform: none;
+    }
+
+    .horizon-hero-visual:hover
+    .horizon-display-card-blue {
+        transform: rotate(-12deg);
+    }
+
+    .horizon-hero-visual:hover
+    .horizon-display-card-gold {
+        transform: rotate(5deg);
+    }
+
+    .horizon-hero-visual:hover
+    .horizon-display-card-platinum {
+        transform: rotate(-5deg);
+    }
+
+}
+
+
+/* =========================================================
+   36. PRINT STYLES
+   ========================================================= */
+
+@media print {
+
+    [data-horizon] .horizon-hero,
+    [data-horizon] .horizon-page-hero,
+    [data-horizon] .horizon-navigation,
+    [data-horizon] .horizon-quick-section,
+    [data-horizon] .horizon-join-cta,
+    [data-horizon] .horizon-hero-visual,
+    [data-horizon] .btn {
+        display: none !important;
+    }
+
+    [data-horizon] .section {
+        padding: 20px 0;
+    }
+
+    [data-horizon] .horizon-tier-card,
+    [data-horizon] .horizon-panel,
+    [data-horizon] .horizon-estimator-card,
+    [data-horizon] .horizon-reward-card {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    [data-horizon] .horizon-earning-section,
+    [data-horizon] .horizon-premium-content,
+    [data-horizon] .horizon-estimator-result {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+    }
+
+    [data-horizon] .horizon-earning-section *,
+    [data-horizon] .horizon-premium-content *,
+    [data-horizon] .horizon-estimator-result * {
+        color: #000000 !important;
+    }
+
+    [data-horizon] .horizon-tier-visual {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    [data-horizon] .horizon-table-wrapper {
+        overflow: visible;
+    }
+
+    [data-horizon] .horizon-table-wrapper .table {
+        min-width: 0;
+    }
+
+}
+
+
+/* =========================================================
+   END OF VELORA HORIZON SHARED STYLESHEET
+   ========================================================= */

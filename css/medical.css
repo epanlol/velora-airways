@@ -1,0 +1,1772 @@
+
+/* =========================================================
+   VELORA AIRWAYS
+   MEDICAL ASSISTANCE
+   ========================================================= */
+
+
+/* =========================================================
+   01. PAGE CONFIGURATION
+   ========================================================= */
+
+body[data-travel-info="medical"] {
+    --medical-teal: #167C80;
+    --medical-teal-dark: #105D61;
+    --medical-teal-light: #EAF6F6;
+    --medical-border: #D4E6E8;
+    --medical-navy: #102D65;
+    --medical-dark: #081C42;
+    --medical-white: #FFFFFF;
+    --medical-muted: #526174;
+}
+
+
+/* =========================================================
+   02. MEDICAL HERO
+   ========================================================= */
+
+.medical-hero {
+    background: linear-gradient(
+        115deg,
+        #081C42 0%,
+        #102D65 55%,
+        #176B79 100%
+    );
+}
+
+.medical-hero .travel-hero-icon-ring {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.25);
+}
+
+.medical-hero .travel-hero-icon-ring .icon {
+    color: #D6F1F0;
+}
+
+.medical-important-notice {
+    margin-top: 40px;
+}
+
+.medical-important-notice p + p {
+    margin-top: 12px;
+}
+
+
+/* =========================================================
+   03. MEDICAL SERVICES GRID
+   ========================================================= */
+
+.medical-services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.medical-service-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.medical-service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--medical-teal);
+    box-shadow: var(--shadow-md);
+}
+
+.medical-service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    margin-bottom: 24px;
+    border-radius: 18px;
+    background: var(--medical-teal-light);
+    color: var(--medical-teal);
+}
+
+.medical-service-icon .icon {
+    width: 36px;
+    height: 36px;
+}
+
+.medical-service-card h3 {
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    color: var(--royal-navy);
+}
+
+.medical-service-card p {
+    flex: 1;
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    font-size: 0.94rem;
+    line-height: 1.75;
+}
+
+.medical-service-card .btn {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.medical-service-card.is-selected {
+    border-color: var(--medical-teal);
+    background: var(--medical-teal-light);
+}
+
+
+/* =========================================================
+   04. MEDICAL FEATURE PANEL
+   ========================================================= */
+
+.medical-feature-panel,
+.medical-pregnancy-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    overflow: hidden;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.medical-feature-visual,
+.medical-pregnancy-visual {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    min-height: 420px;
+    padding: 48px 24px;
+    overflow: hidden;
+    background: linear-gradient(
+        145deg,
+        #102D65,
+        #176B79
+    );
+    color: var(--white);
+    text-align: center;
+}
+
+.medical-feature-visual::before,
+.medical-pregnancy-visual::before {
+    position: absolute;
+    z-index: -1;
+    top: -100px;
+    right: -100px;
+    width: 340px;
+    height: 340px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    content: "";
+}
+
+.medical-feature-visual::after,
+.medical-pregnancy-visual::after {
+    position: absolute;
+    z-index: -1;
+    bottom: -140px;
+    left: -120px;
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    content: "";
+}
+
+.medical-feature-visual > .icon,
+.medical-pregnancy-visual > .icon {
+    box-sizing: content-box;
+    width: 104px;
+    height: 104px;
+    padding: 42px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    color: #D6F1F0;
+    stroke-width: 1.25;
+}
+
+.medical-feature-visual > span,
+.medical-pregnancy-visual > span {
+    max-width: 260px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.medical-feature-content,
+.medical-pregnancy-content {
+    align-self: center;
+    padding: 48px;
+}
+
+.medical-feature-content .eyebrow,
+.medical-pregnancy-content .eyebrow {
+    color: var(--medical-teal-dark);
+}
+
+.medical-feature-content h2,
+.medical-pregnancy-content h2 {
+    margin: 12px 0 20px;
+    color: var(--royal-navy);
+    line-height: 1.25;
+}
+
+.medical-feature-content p,
+.medical-pregnancy-content p {
+    margin-bottom: 16px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.medical-feature-content .experience-feature-list,
+.medical-pregnancy-content .experience-feature-list {
+    margin: 24px 0 28px;
+}
+
+.medical-feature-content .experience-feature-list .icon,
+.medical-pregnancy-content .experience-feature-list .icon {
+    color: var(--medical-teal);
+}
+
+
+/* =========================================================
+   05. MEDICAL REVIEW CARDS
+   ========================================================= */
+
+.medical-review-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.medical-review-card {
+    padding: 28px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.medical-review-card > .icon {
+    margin-bottom: 20px;
+    color: var(--medical-teal);
+}
+
+.medical-review-card h3 {
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    color: var(--royal-navy);
+}
+
+.medical-review-card p {
+    margin: 0;
+    font-size: 0.94rem;
+    line-height: 1.75;
+    color: var(--text-secondary);
+}
+
+
+/* =========================================================
+   06. MEDICAL DOCUMENTATION PROCESS
+   ========================================================= */
+
+.medical-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.medical-process-card {
+    position: relative;
+    overflow: hidden;
+    padding: 32px 24px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+}
+
+.medical-process-number {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1;
+    color: #DCE6F0;
+}
+
+.medical-process-card > .icon {
+    position: relative;
+    margin-bottom: 24px;
+    color: var(--medical-teal);
+}
+
+.medical-process-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 1.1rem;
+}
+
+.medical-process-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.94rem;
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   07. MEDICATION INFORMATION
+   ========================================================= */
+
+.medical-medication-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.medical-information-card {
+    padding: 32px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.medical-information-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    margin-bottom: 24px;
+    border-radius: 16px;
+    background: var(--medical-teal-light);
+    color: var(--medical-teal);
+}
+
+.medical-information-icon .icon {
+    width: 32px;
+    height: 32px;
+}
+
+.medical-information-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 1.2rem;
+}
+
+.medical-information-card p {
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+}
+
+.medical-information-list {
+    display: grid;
+    gap: 14px;
+    margin: 0;
+    padding: 20px 0 0;
+    border-top: 1px solid var(--border-light);
+    list-style: none;
+}
+
+.medical-information-list li {
+    position: relative;
+    padding-left: 20px;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    line-height: 1.65;
+}
+
+.medical-information-list li::before {
+    position: absolute;
+    top: 9px;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--medical-teal);
+    content: "";
+}
+
+
+/* =========================================================
+   08. MEDICAL EQUIPMENT CARDS
+   ========================================================= */
+
+.medical-equipment-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.medical-equipment-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.medical-equipment-card:hover {
+    border-color: var(--medical-border);
+    box-shadow: var(--shadow-sm);
+}
+
+.medical-equipment-card > .icon {
+    margin-bottom: 24px;
+    color: var(--medical-teal);
+}
+
+.medical-equipment-card h3 {
+    margin-bottom: 12px;
+    font-size: 1.12rem;
+    line-height: 1.4;
+    color: var(--royal-navy);
+}
+
+.medical-equipment-card p {
+    flex: 1;
+    margin-bottom: 24px;
+    font-size: 0.94rem;
+    line-height: 1.75;
+    color: var(--text-secondary);
+}
+
+.medical-equipment-label {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    border-radius: var(--radius-full);
+    background: var(--medical-teal-light);
+    color: var(--medical-teal-dark);
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   09. EQUIPMENT PREPARATION TABLE
+   ========================================================= */
+
+.medical-table-panel {
+    overflow: hidden;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.medical-table-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 28px 32px;
+    background: var(--royal-navy);
+    color: var(--white);
+}
+
+.medical-table-header > .icon {
+    flex-shrink: 0;
+    color: #B9DFDF;
+}
+
+.medical-table-header h3 {
+    margin-bottom: 6px;
+    color: var(--white);
+    font-size: 1.2rem;
+}
+
+.medical-table-header p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #DCE5F3;
+}
+
+.medical-table-panel .table-wrapper {
+    overflow-x: auto;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+}
+
+.medical-equipment-table {
+    width: 100%;
+    min-width: 700px;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+.medical-equipment-table thead th {
+    padding: 18px 24px;
+    background: var(--medical-teal-light);
+    color: var(--medical-teal-dark);
+    text-align: left;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.medical-equipment-table tbody th,
+.medical-equipment-table tbody td {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+    text-align: left;
+    font-size: 0.94rem;
+    line-height: 1.65;
+}
+
+.medical-equipment-table tbody th {
+    width: 28%;
+    color: var(--royal-navy);
+    font-weight: 700;
+}
+
+.medical-equipment-table tbody td {
+    color: var(--text-secondary);
+}
+
+.medical-equipment-table tbody tr:nth-child(even) {
+    background: var(--background-light);
+}
+
+.medical-table-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 20px 24px;
+    background: var(--background-light);
+}
+
+.medical-table-note .icon {
+    flex-shrink: 0;
+    margin-top: 3px;
+    color: var(--medical-teal);
+}
+
+.medical-table-note p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   10. PREGNANCY INFORMATION
+   ========================================================= */
+
+.medical-pregnancy-panel {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+}
+
+.medical-pregnancy-visual {
+    background: linear-gradient(
+        145deg,
+        #105D61,
+        #102D65
+    );
+}
+
+
+/* =========================================================
+   11. MEDICAL PLANNER LAYOUT
+   ========================================================= */
+
+.medical-planner-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    align-items: start;
+    gap: 28px;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.medical-planner-form-card {
+    min-width: 0;
+    padding: 32px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.medical-planner-form-card .experience-card-label {
+    color: var(--medical-teal-dark);
+}
+
+.medical-planner-form-card > h3 {
+    margin: 12px 0;
+    color: var(--royal-navy);
+    font-size: 1.6rem;
+}
+
+.medical-planner-intro {
+    margin-bottom: 28px;
+    color: var(--text-secondary);
+    font-size: 0.94rem;
+    line-height: 1.75;
+}
+
+.medical-planner-form-card .form-group {
+    margin-bottom: 20px;
+}
+
+.medical-planner-form-card .form-label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--royal-navy);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.medical-planner-form-card .form-control {
+    width: 100%;
+    min-height: 50px;
+    background-color: var(--white);
+}
+
+.medical-planner-form-card .form-control:focus {
+    border-color: var(--medical-teal);
+    outline: 2px solid rgba(22, 124, 128, 0.2);
+    outline-offset: 1px;
+}
+
+
+/* =========================================================
+   12. PLANNER ADDITIONAL OPTIONS
+   ========================================================= */
+
+.medical-options-fieldset {
+    min-width: 0;
+    margin: 28px 0;
+    padding: 0;
+    border: 0;
+}
+
+.medical-options-fieldset legend {
+    padding: 0;
+}
+
+.medical-options-fieldset > .form-hint {
+    margin: 0 0 16px;
+    font-size: 0.85rem;
+    line-height: 1.65;
+}
+
+.medical-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+    padding: 16px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.medical-option:hover {
+    border-color: var(--medical-teal);
+}
+
+.medical-option.is-selected,
+.medical-option:has(input:checked) {
+    border-color: var(--medical-teal);
+    background: var(--medical-teal-light);
+}
+
+.medical-option input[type="checkbox"] {
+    flex-shrink: 0;
+    width: 19px;
+    height: 19px;
+    margin: 3px 0 0;
+    accent-color: var(--medical-teal);
+    cursor: pointer;
+}
+
+.medical-option > span {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.medical-option strong {
+    color: var(--royal-navy);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.medical-option small {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   13. PLANNER ACKNOWLEDGEMENT
+   ========================================================= */
+
+.medical-planner-acknowledgement {
+    margin: 24px 0;
+    padding: 18px;
+    border: 1px solid #E9D9AC;
+    border-radius: var(--radius-md);
+    background: #FFFAED;
+}
+
+.medical-planner-acknowledgement label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.medical-planner-acknowledgement input {
+    flex-shrink: 0;
+    width: 19px;
+    height: 19px;
+    margin: 3px 0 0;
+    accent-color: var(--royal-navy);
+}
+
+.medical-planner-acknowledgement span {
+    color: #72551B;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+#medical-planner-error {
+    margin-bottom: 20px;
+}
+
+.medical-planner-actions {
+    display: grid;
+    gap: 10px;
+}
+
+.medical-planner-actions .btn {
+    min-height: 50px;
+}
+
+
+/* =========================================================
+   14. MEDICAL PLANNER RESULT PANEL
+   ========================================================= */
+
+.medical-planner-result {
+    min-width: 0;
+    min-height: 520px;
+    padding: 36px;
+    background: linear-gradient(
+        150deg,
+        #102D65 0%,
+        #081C42 100%
+    );
+    border-radius: var(--radius-xl);
+    color: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.medical-result-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 448px;
+    padding: 24px;
+    text-align: center;
+}
+
+.medical-result-placeholder > .icon {
+    box-sizing: content-box;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 28px;
+    padding: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.07);
+    color: #B9DFDF;
+    stroke-width: 1.4;
+}
+
+.medical-result-placeholder h3 {
+    margin-bottom: 14px;
+    color: var(--white);
+    font-size: 1.6rem;
+}
+
+.medical-result-placeholder p {
+    max-width: 340px;
+    margin: 0;
+    color: #DCE5F3;
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.medical-result-label {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #B9DFDF;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+#medical-result-title {
+    margin-bottom: 14px;
+    color: var(--white);
+    font-size: 1.8rem;
+    line-height: 1.3;
+}
+
+#medical-result-summary {
+    margin-bottom: 28px;
+    color: #DCE5F3;
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   15. RESULT OVERVIEW
+   ========================================================= */
+
+.medical-result-overview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    overflow: hidden;
+    margin-bottom: 28px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: var(--radius-lg);
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.medical-result-overview > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    padding: 20px;
+    background: #17356A;
+}
+
+.medical-result-overview span {
+    color: #BFCFE8;
+    font-size: 0.67rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    line-height: 1.5;
+}
+
+.medical-result-overview strong {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   16. RESULT INFORMATION NOTICE
+   ========================================================= */
+
+.medical-result-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 28px;
+    padding: 20px;
+    background: rgba(22, 124, 128, 0.22);
+    border: 1px solid rgba(185, 223, 223, 0.35);
+    border-radius: var(--radius-md);
+}
+
+.medical-result-notice > .icon {
+    flex-shrink: 0;
+    color: #B9DFDF;
+}
+
+.medical-result-notice h4 {
+    margin-bottom: 8px;
+    color: #D6F1F0;
+    font-size: 1rem;
+}
+
+.medical-result-notice p {
+    margin: 0;
+    color: #E0EDF3;
+    font-size: 0.86rem;
+    line-height: 1.75;
+}
+
+.medical-result-notice.is-warning {
+    background: rgba(196, 164, 106, 0.14);
+    border-color: rgba(236, 211, 163, 0.45);
+}
+
+.medical-result-notice.is-warning > .icon,
+.medical-result-notice.is-warning h4 {
+    color: #ECD3A3;
+}
+
+
+/* =========================================================
+   17. RESULT RECOMMENDATION SECTIONS
+   ========================================================= */
+
+.medical-result-section {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.medical-result-section h4 {
+    margin-bottom: 16px;
+    color: var(--white);
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.medical-result-list {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.medical-result-list li {
+    position: relative;
+    padding-left: 20px;
+    color: #DCE5F3;
+    font-size: 0.9rem;
+    line-height: 1.75;
+}
+
+.medical-result-list li::before {
+    position: absolute;
+    top: 9px;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #B9DFDF;
+    content: "";
+}
+
+
+/* =========================================================
+   18. RESULT DISCLAIMER AND ACTIONS
+   ========================================================= */
+
+.medical-result-disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 32px;
+    padding: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.medical-result-disclaimer .icon {
+    flex-shrink: 0;
+    margin-top: 3px;
+    color: #B9DFDF;
+}
+
+.medical-result-disclaimer p {
+    margin: 0;
+    color: #DCE5F3;
+    font-size: 0.8rem;
+    line-height: 1.7;
+}
+
+.medical-result-actions {
+    display: grid;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.medical-result-actions .btn {
+    min-height: 50px;
+    text-align: center;
+}
+
+.medical-result-secondary,
+.medical-support-secondary {
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    background: transparent;
+    color: var(--white);
+}
+
+.medical-result-secondary:hover,
+.medical-support-secondary:hover {
+    border-color: var(--white);
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--white);
+}
+
+.medical-planner-layout + .experience-section-note {
+    max-width: 850px;
+    margin: 24px auto 0;
+    text-align: center;
+}
+
+
+/* =========================================================
+   19. MEDICAL CHECKLIST PANEL
+   ========================================================= */
+
+.medical-checklist-panel {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 36px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.medical-checklist-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.medical-checklist-header h3 {
+    margin-bottom: 8px;
+    color: var(--royal-navy);
+    font-size: 1.3rem;
+}
+
+#medical-checklist-count {
+    margin: 0;
+    color: var(--medical-teal-dark);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.medical-checklist-progress {
+    width: 100%;
+    height: 9px;
+    overflow: hidden;
+    margin-bottom: 28px;
+    border-radius: var(--radius-full);
+    background: var(--border-light);
+}
+
+.medical-checklist-progress > span {
+    display: block;
+    width: 0;
+    height: 100%;
+    border-radius: var(--radius-full);
+    background: var(--medical-teal);
+    transition: width 350ms ease;
+}
+
+.medical-checklist-progress.is-complete > span {
+    background: var(--success);
+}
+
+
+/* =========================================================
+   20. MEDICAL CHECKLIST ITEMS
+   ========================================================= */
+
+.medical-checklist-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.medical-checklist-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 20px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--background-light);
+    cursor: pointer;
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.medical-checklist-item:hover {
+    border-color: var(--medical-teal);
+}
+
+.medical-checklist-item.is-complete,
+.medical-checklist-item:has(input:checked) {
+    border-color: #A8D4BD;
+    background: #F0FAF4;
+}
+
+.medical-checklist-item input[type="checkbox"] {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    margin: 3px 0 0;
+    accent-color: var(--success);
+    cursor: pointer;
+}
+
+.medical-checklist-item > span {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.medical-checklist-item strong {
+    color: var(--royal-navy);
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.medical-checklist-item small {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.65;
+}
+
+.medical-checklist-item.is-complete strong,
+.medical-checklist-item:has(input:checked) strong {
+    color: var(--success);
+}
+
+#medical-checklist-complete {
+    margin-top: 24px;
+}
+
+.medical-checklist-note {
+    margin: 24px 0 0;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-light);
+    color: var(--text-muted);
+    font-size: 0.82rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+
+/* =========================================================
+   21. MEDICAL SUPPORT PANEL
+   ========================================================= */
+
+.medical-support-panel {
+    display: grid;
+    grid-template-columns: 160px minmax(0, 1fr);
+    align-items: center;
+    gap: 40px;
+    padding: 48px;
+    border-radius: var(--radius-xl);
+    background: linear-gradient(
+        125deg,
+        #081C42,
+        #102D65 65%,
+        #176B79
+    );
+    color: var(--white);
+}
+
+.medical-support-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 160px;
+    height: 160px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.medical-support-icon .icon {
+    width: 76px;
+    height: 76px;
+    color: #B9DFDF;
+    stroke-width: 1.4;
+}
+
+.medical-support-content .eyebrow {
+    color: #B9DFDF;
+}
+
+.medical-support-content h2 {
+    margin: 12px 0 20px;
+    color: var(--white);
+    line-height: 1.3;
+}
+
+.medical-support-content p {
+    margin-bottom: 16px;
+    color: #DCE5F3;
+    line-height: 1.8;
+}
+
+.medical-support-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+
+/* =========================================================
+   22. FAQ AND ACCESSIBILITY
+   ========================================================= */
+
+body[data-travel-info="medical"] .experience-faq[open] {
+    border-color: var(--medical-border);
+}
+
+body[data-travel-info="medical"] .experience-faq[open] summary {
+    color: var(--medical-teal-dark);
+}
+
+.medical-option:focus-within,
+.medical-checklist-item:focus-within {
+    outline: 2px solid var(--medical-teal);
+    outline-offset: 3px;
+}
+
+.medical-planner-result .btn:focus-visible,
+.medical-support-panel .btn:focus-visible {
+    outline: 3px solid #B9DFDF;
+    outline-offset: 4px;
+}
+
+body[data-travel-info="medical"] [hidden] {
+    display: none !important;
+}
+
+
+/* =========================================================
+   23. TABLET RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .medical-services-grid,
+    .medical-review-grid,
+    .medical-process-grid,
+    .medical-equipment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .medical-medication-grid {
+        gap: 18px;
+    }
+
+    .medical-information-card {
+        padding: 24px;
+    }
+
+    .medical-feature-content,
+    .medical-pregnancy-content {
+        padding: 36px;
+    }
+
+    .medical-planner-layout {
+        gap: 20px;
+    }
+
+    .medical-planner-form-card,
+    .medical-planner-result {
+        padding: 28px;
+    }
+
+    .medical-result-overview > div {
+        padding: 16px;
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .medical-feature-panel,
+    .medical-pregnancy-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .medical-feature-visual,
+    .medical-pregnancy-visual {
+        min-height: 300px;
+    }
+
+    .medical-feature-visual > .icon,
+    .medical-pregnancy-visual > .icon {
+        width: 80px;
+        height: 80px;
+        padding: 30px;
+    }
+
+    .medical-medication-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .medical-information-card {
+        padding: 28px;
+    }
+
+    .medical-planner-layout {
+        grid-template-columns: 1fr;
+        max-width: 720px;
+    }
+
+    .medical-planner-result {
+        min-height: 360px;
+    }
+
+    .medical-result-placeholder {
+        min-height: 300px;
+    }
+
+    .medical-support-panel {
+        grid-template-columns: 120px minmax(0, 1fr);
+        gap: 28px;
+        padding: 36px;
+    }
+
+    .medical-support-icon {
+        width: 120px;
+        height: 120px;
+    }
+
+    .medical-support-icon .icon {
+        width: 60px;
+        height: 60px;
+    }
+
+}
+
+
+/* =========================================================
+   24. MOBILE RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .medical-important-notice {
+        margin-top: 28px;
+    }
+
+    .medical-services-grid,
+    .medical-review-grid,
+    .medical-process-grid,
+    .medical-equipment-grid,
+    .medical-checklist-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .medical-service-card,
+    .medical-review-card,
+    .medical-process-card,
+    .medical-equipment-card,
+    .medical-information-card {
+        padding: 24px;
+    }
+
+    .medical-service-icon {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 18px;
+    }
+
+    .medical-service-icon .icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .medical-service-card:hover {
+        transform: none;
+    }
+
+    .medical-feature-visual,
+    .medical-pregnancy-visual {
+        min-height: 240px;
+        gap: 20px;
+        padding: 32px 20px;
+    }
+
+    .medical-feature-visual > .icon,
+    .medical-pregnancy-visual > .icon {
+        width: 64px;
+        height: 64px;
+        padding: 26px;
+    }
+
+    .medical-feature-content,
+    .medical-pregnancy-content {
+        padding: 26px 22px;
+    }
+
+    .medical-feature-content .btn,
+    .medical-pregnancy-content .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .medical-table-header {
+        align-items: flex-start;
+        gap: 14px;
+        padding: 24px 20px;
+    }
+
+    .medical-table-header > .icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .medical-table-header h3 {
+        font-size: 1.05rem;
+    }
+
+    .medical-equipment-table thead th,
+    .medical-equipment-table tbody th,
+    .medical-equipment-table tbody td {
+        padding: 16px 20px;
+    }
+
+    .medical-planner-form-card,
+    .medical-planner-result,
+    .medical-checklist-panel {
+        padding: 24px 20px;
+        border-radius: var(--radius-lg);
+    }
+
+    .medical-planner-form-card > h3 {
+        font-size: 1.4rem;
+    }
+
+    .medical-option {
+        padding: 14px;
+    }
+
+    .medical-planner-acknowledgement {
+        padding: 14px;
+    }
+
+    .medical-result-placeholder {
+        min-height: 280px;
+        padding: 12px;
+    }
+
+    .medical-result-placeholder > .icon {
+        width: 48px;
+        height: 48px;
+        padding: 24px;
+    }
+
+    .medical-result-placeholder h3 {
+        font-size: 1.35rem;
+    }
+
+    #medical-result-title {
+        font-size: 1.5rem;
+    }
+
+    .medical-result-overview {
+        grid-template-columns: 1fr;
+    }
+
+    .medical-result-notice {
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .medical-result-notice > .icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .medical-result-section {
+        margin-top: 20px;
+        padding-top: 20px;
+    }
+
+    .medical-checklist-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .medical-checklist-header h3 {
+        font-size: 1.15rem;
+    }
+
+    .medical-checklist-item {
+        padding: 16px;
+    }
+
+    .medical-support-panel {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 28px 24px;
+    }
+
+    .medical-support-icon {
+        width: 96px;
+        height: 96px;
+    }
+
+    .medical-support-icon .icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .medical-support-actions {
+        flex-direction: column;
+    }
+
+    .medical-support-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================================
+   25. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+    .medical-planner-form-card,
+    .medical-planner-result,
+    .medical-checklist-panel {
+        padding: 20px 16px;
+    }
+
+    .medical-service-card,
+    .medical-review-card,
+    .medical-process-card,
+    .medical-equipment-card,
+    .medical-information-card {
+        padding: 20px;
+    }
+
+    .medical-option strong,
+    .medical-checklist-item strong {
+        font-size: 0.85rem;
+    }
+
+    .medical-planner-actions .btn,
+    .medical-result-actions .btn {
+        font-size: 0.82rem;
+    }
+
+}
+
+
+/* =========================================================
+   26. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .medical-service-card,
+    .medical-equipment-card,
+    .medical-option,
+    .medical-checklist-item,
+    .medical-checklist-progress > span {
+        transition: none;
+    }
+
+    .medical-service-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   27. PRINTABLE MEDICAL PREPARATION GUIDE
+   ========================================================= */
+
+@media print {
+
+    body.print-medical-guide {
+        display: block !important;
+        min-height: 0 !important;
+        background: #FFFFFF !important;
+        color: #000000 !important;
+    }
+
+    body.print-medical-guide #site-header,
+    body.print-medical-guide #site-footer,
+    body.print-medical-guide .skip-link,
+    body.print-medical-guide main > :not(#medical-planner),
+    body.print-medical-guide #medical-planner .section-heading,
+    body.print-medical-guide .medical-planner-form-card,
+    body.print-medical-guide .medical-result-placeholder,
+    body.print-medical-guide .medical-result-actions,
+    body.print-medical-guide #medical-planner .experience-section-note,
+    body.print-medical-guide #medical-planner noscript {
+        display: none !important;
+    }
+
+    body.print-medical-guide #main-content,
+    body.print-medical-guide #medical-planner,
+    body.print-medical-guide #medical-planner > .container,
+    body.print-medical-guide .medical-planner-layout,
+    body.print-medical-guide .medical-planner-result {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+        min-height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: visible !important;
+        background: #FFFFFF !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+
+    body.print-medical-guide .medical-planner-result::before {
+        display: block;
+        margin-bottom: 20px;
+        padding-bottom: 14px;
+        border-bottom: 2px solid #102D65;
+        color: #102D65;
+        font-size: 20pt;
+        font-weight: 800;
+        content: "VELORA AIRWAYS";
+    }
+
+    body.print-medical-guide .medical-result-label {
+        color: #105D61 !important;
+    }
+
+    body.print-medical-guide #medical-result-title {
+        color: #102D65 !important;
+        font-size: 18pt !important;
+    }
+
+    body.print-medical-guide #medical-result-summary,
+    body.print-medical-guide .medical-result-list li,
+    body.print-medical-guide .medical-result-notice p,
+    body.print-medical-guide .medical-result-disclaimer p {
+        color: #333333 !important;
+        font-size: 10pt !important;
+    }
+
+    body.print-medical-guide .medical-result-overview {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0;
+        border: 1px solid #CCCCCC !important;
+        background: #FFFFFF !important;
+        break-inside: avoid;
+    }
+
+    body.print-medical-guide .medical-result-overview > div {
+        padding: 12px;
+        border: 1px solid #DDDDDD;
+        background: #FFFFFF !important;
+    }
+
+    body.print-medical-guide .medical-result-overview span {
+        color: #555555 !important;
+    }
+
+    body.print-medical-guide .medical-result-overview strong,
+    body.print-medical-guide .medical-result-section h4,
+    body.print-medical-guide .medical-result-notice h4 {
+        color: #102D65 !important;
+    }
+
+    body.print-medical-guide .medical-result-notice,
+    body.print-medical-guide .medical-result-disclaimer {
+        background: #FFFFFF !important;
+        border: 1px solid #CCCCCC !important;
+        break-inside: avoid;
+    }
+
+    body.print-medical-guide .medical-result-notice .icon,
+    body.print-medical-guide .medical-result-disclaimer .icon {
+        color: #102D65 !important;
+    }
+
+    body.print-medical-guide .medical-result-section {
+        margin-top: 18px;
+        padding-top: 18px;
+        border-top: 1px solid #CCCCCC !important;
+    }
+
+    body.print-medical-guide .medical-result-section h4 {
+        break-after: avoid;
+    }
+
+    body.print-medical-guide .medical-result-list li {
+        break-inside: avoid;
+    }
+
+    body.print-medical-guide .medical-result-list li::before {
+        background: #102D65 !important;
+    }
+
+    body.print-medical-guide .medical-result-disclaimer::after {
+        display: block;
+        margin-top: 10px;
+        color: #555555;
+        font-size: 9pt;
+        content: "Fictional airline - Educational demonstration only. Not valid as medical clearance or airline approval.";
+    }
+
+}
+
+
+/* =========================================================
+   END OF MEDICAL ASSISTANCE STYLES
+   ========================================================= */

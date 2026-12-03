@@ -1,0 +1,3915 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Flight Status Page
+   ================================================== */
+
+
+/* 01. HERO SECTION
+   ============================================== */
+
+.flight-status-hero {
+
+    position: relative;
+    min-height: 380px;
+    padding: 32px 0 110px;
+    color: var(--white);
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.96) 0%,
+            rgba(16, 45, 101, 0.85) 45%,
+            rgba(16, 45, 101, 0.25) 100%
+        ),
+        url("../assets/images/hero/hero-01.webp")
+        center 55% / cover no-repeat;
+
+}
+
+
+.flight-status-hero .breadcrumb {
+
+    margin-bottom: 42px;
+    color: rgba(255, 255, 255, 0.8);
+
+}
+
+
+.flight-status-hero .breadcrumb a {
+
+    color: rgba(255, 255, 255, 0.85);
+
+}
+
+
+.flight-status-hero .breadcrumb a:hover {
+
+    color: var(--white);
+
+}
+
+
+.flight-status-hero-content {
+
+    max-width: 700px;
+
+}
+
+
+.flight-status-hero-content .eyebrow {
+
+    color: #D2DFF2;
+    letter-spacing: 0.18em;
+
+}
+
+
+.flight-status-hero-content h1 {
+
+    color: var(--white);
+    margin: 12px 0 18px;
+
+}
+
+
+.flight-status-hero-content > p {
+
+    max-width: 620px;
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.9);
+
+}
+
+
+.flight-status-hero-notice {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 24px;
+    padding: 10px 16px;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--radius-full);
+
+    background: rgba(255, 255, 255, 0.1);
+
+    font-size: 0.8125rem;
+    font-weight: 600;
+
+}
+
+
+.flight-status-hero-notice .icon {
+
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+
+}
+
+
+/* 02. SEARCH SECTION
+   ============================================== */
+
+.status-search-section {
+
+    position: relative;
+    z-index: 10;
+
+    margin-top: -65px;
+    padding-bottom: 48px;
+
+    background:
+        linear-gradient(
+            transparent 65px,
+            var(--background-light) 65px
+        );
+
+}
+
+
+.status-search-card {
+
+    padding: 32px;
+
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+
+    box-shadow: var(--shadow-lg);
+
+}
+
+
+.status-search-heading {
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    margin-bottom: 28px;
+
+}
+
+
+.status-search-icon {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 68px;
+    height: 68px;
+
+    flex-shrink: 0;
+
+    color: var(--royal-blue);
+    background: var(--ice-blue);
+
+    border-radius: var(--radius-lg);
+
+}
+
+
+.status-search-heading h2 {
+
+    margin-bottom: 6px;
+    font-size: 1.65rem;
+    color: var(--royal-navy);
+
+}
+
+
+.status-search-heading p {
+
+    margin: 0;
+    color: var(--text-secondary);
+
+}
+
+
+/* 03. SEARCH METHOD TABS
+   ============================================== */
+
+.status-search-tabs {
+
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+
+    margin-bottom: 28px;
+
+    border-bottom: 1px solid var(--border-light);
+
+}
+
+
+.status-search-tab {
+
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 56px;
+    padding: 14px 24px;
+
+    border: 0;
+    border-bottom: 3px solid transparent;
+
+    background: transparent;
+    color: var(--text-secondary);
+
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        color var(--transition-fast),
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+
+}
+
+
+.status-search-tab:hover {
+
+    color: var(--royal-blue);
+    background: var(--background-light);
+
+}
+
+
+.status-search-tab.is-active,
+.status-search-tab[aria-selected="true"] {
+
+    color: var(--royal-navy);
+    border-bottom-color: var(--royal-blue);
+
+}
+
+
+.status-search-tab .icon {
+
+    width: 21px;
+    height: 21px;
+
+}
+
+
+.status-search-panel {
+
+    animation: statusPanelAppear 200ms ease;
+
+}
+
+
+@keyframes statusPanelAppear {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(4px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* 04. SEARCH FORM LAYOUT
+   ============================================== */
+
+.status-number-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.3fr)
+        minmax(0, 1fr)
+        minmax(180px, 0.65fr);
+
+    gap: 20px;
+    align-items: start;
+
+}
+
+
+.status-route-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        44px
+        minmax(0, 1fr)
+        minmax(170px, 0.8fr)
+        minmax(160px, 0.7fr);
+
+    gap: 16px;
+    align-items: start;
+
+}
+
+
+.status-search-card .form-group {
+
+    min-width: 0;
+    margin: 0;
+
+}
+
+
+.status-search-card .form-label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 0.875rem;
+    font-weight: 700;
+
+    color: var(--text-primary);
+
+}
+
+
+.status-input-wrap {
+
+    position: relative;
+
+}
+
+
+.status-input-wrap > .icon {
+
+    position: absolute;
+
+    top: 50%;
+    left: 17px;
+
+    width: 22px;
+    height: 22px;
+
+    color: var(--royal-blue);
+
+    transform: translateY(-50%);
+
+    pointer-events: none;
+    z-index: 2;
+
+}
+
+
+.status-input-wrap > .form-control {
+
+    width: 100%;
+    height: 60px;
+
+    padding: 12px 16px 12px 50px;
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+
+    background: var(--white);
+    color: var(--text-primary);
+
+    font-size: 0.95rem;
+
+    transition:
+        border-color var(--transition-fast),
+        box-shadow var(--transition-fast);
+
+}
+
+
+.status-input-wrap > .form-control:hover {
+
+    border-color: var(--platinum);
+
+}
+
+
+.status-input-wrap > .form-control:focus {
+
+    outline: none;
+
+    border-color: var(--royal-blue);
+
+    box-shadow:
+        0 0 0 3px rgba(36, 89, 166, 0.12);
+
+}
+
+
+.status-input-wrap > input[type="date"] {
+
+    min-width: 0;
+    color-scheme: light;
+
+}
+
+
+.status-input-wrap
+input[type="date"]::-webkit-calendar-picker-indicator {
+
+    cursor: pointer;
+
+}
+
+
+#status-flight-number {
+
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-weight: 600;
+
+}
+
+
+.status-search-card .form-hint {
+
+    display: block;
+    margin-top: 8px;
+
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+
+}
+
+
+.status-search-card .form-error {
+
+    display: block;
+    margin-top: 7px;
+
+    font-size: 0.8125rem;
+    color: var(--error);
+
+}
+
+
+.status-input-wrap > .is-invalid,
+.status-input-wrap > [aria-invalid="true"] {
+
+    border-color: var(--error);
+
+}
+
+
+.status-input-wrap > [aria-invalid="true"]:focus {
+
+    box-shadow:
+        0 0 0 3px rgba(180, 35, 24, 0.1);
+
+}
+
+
+.status-submit-group {
+
+    padding-top: 29px;
+
+}
+
+
+.status-submit-group .btn {
+
+    width: 100%;
+    min-height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    white-space: nowrap;
+
+}
+
+
+.status-submit-group .btn:disabled {
+
+    opacity: 0.65;
+    cursor: not-allowed;
+
+}
+
+
+/* 05. AIRPORT AUTOCOMPLETE
+   ============================================== */
+
+.status-airport-field {
+
+    position: relative;
+
+}
+
+
+.status-airport-suggestions {
+
+    position: absolute;
+
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+
+    z-index: 50;
+
+    min-width: 260px;
+    max-height: 320px;
+
+    margin: 0;
+    padding: 6px;
+
+    overflow-y: auto;
+
+    list-style: none;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+
+    box-shadow: var(--shadow-lg);
+
+}
+
+
+.status-airport-suggestions [role="option"],
+.status-airport-option {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+
+    padding: 12px;
+
+    border-radius: var(--radius-sm);
+
+    color: var(--text-primary);
+
+    cursor: pointer;
+
+    transition: background var(--transition-fast);
+
+}
+
+
+.status-airport-suggestions [role="option"]:hover,
+.status-airport-suggestions [aria-selected="true"],
+.status-airport-suggestions .is-active {
+
+    background: var(--ice-blue);
+
+}
+
+
+.status-airport-option-code {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 48px;
+    min-height: 42px;
+
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+
+    border-radius: var(--radius-sm);
+
+    font-family: var(--font-heading);
+    font-weight: 800;
+
+}
+
+
+.status-airport-option-details {
+
+    min-width: 0;
+
+}
+
+
+.status-airport-option-details strong {
+
+    display: block;
+
+    font-size: 0.9rem;
+    color: var(--text-primary);
+
+}
+
+
+.status-airport-option-details small {
+
+    display: block;
+
+    margin-top: 3px;
+
+    font-size: 0.75rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+
+}
+
+
+.status-airport-empty {
+
+    padding: 16px;
+
+    color: var(--text-muted);
+    font-size: 0.875rem;
+
+}
+
+
+/* 06. SWAP AIRPORT BUTTON
+   ============================================== */
+
+.status-swap-group {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding-top: 37px;
+
+}
+
+
+.status-swap-button {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    border: 1px solid var(--border-light);
+    border-radius: 50%;
+
+    background: var(--white);
+    color: var(--royal-blue);
+
+    cursor: pointer;
+
+    transition:
+        background var(--transition-fast),
+        color var(--transition-fast),
+        border-color var(--transition-fast);
+
+}
+
+
+.status-swap-button:hover {
+
+    background: var(--royal-blue);
+    color: var(--white);
+    border-color: var(--royal-blue);
+
+}
+
+
+.status-swap-button .icon {
+
+    width: 20px;
+    height: 20px;
+
+}
+
+
+/* 07. QUICK DATE SHORTCUTS
+   ============================================== */
+
+.status-date-shortcuts {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-top: 24px;
+    padding-top: 22px;
+
+    border-top: 1px solid var(--border-light);
+
+}
+
+
+.status-date-shortcuts > span {
+
+    margin-right: 4px;
+
+    color: var(--text-muted);
+
+    font-size: 0.8125rem;
+    font-weight: 600;
+
+}
+
+
+.status-date-button {
+
+    min-height: 36px;
+    padding: 8px 16px;
+
+    background: var(--white);
+    color: var(--text-secondary);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-full);
+
+    font-family: var(--font-body);
+    font-size: 0.8125rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background var(--transition-fast),
+        color var(--transition-fast),
+        border-color var(--transition-fast);
+
+}
+
+
+.status-date-button:hover {
+
+    border-color: var(--royal-blue);
+    color: var(--royal-blue);
+
+}
+
+
+.status-date-button.is-active {
+
+    background: var(--royal-navy);
+    color: var(--white);
+    border-color: var(--royal-navy);
+
+}
+
+
+#status-search-error {
+
+    margin-top: 24px;
+
+}
+
+
+#status-search-error p {
+
+    margin: 0;
+
+}
+
+
+/* 08. SIMULATION NOTICE
+   ============================================== */
+
+.status-simulation-notice {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    margin-top: 24px;
+    padding: 18px 22px;
+
+    background: #EAF1FB;
+
+    border: 1px solid #D5E3F6;
+    border-radius: var(--radius-md);
+
+    color: var(--royal-navy);
+
+}
+
+
+.status-simulation-notice .icon {
+
+    flex-shrink: 0;
+    margin-top: 2px;
+
+}
+
+
+.status-simulation-notice p {
+
+    margin: 0;
+
+    font-size: 0.875rem;
+    line-height: 1.7;
+
+}
+
+
+/* 09. LOADING STATE
+   ============================================== */
+
+.status-state-section {
+
+    padding: 32px 0 72px;
+    background: var(--background-light);
+
+}
+
+
+.status-state-card {
+
+    padding: 64px 24px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+
+    text-align: center;
+
+}
+
+
+.status-state-card h2 {
+
+    margin: 20px 0 8px;
+    font-size: 1.5rem;
+
+}
+
+
+.status-state-card p {
+
+    margin: 0;
+    color: var(--text-muted);
+
+}
+
+
+.status-spinner {
+
+    width: 48px;
+    height: 48px;
+
+    margin: 0 auto;
+
+    border: 4px solid var(--ice-blue);
+    border-top-color: var(--royal-blue);
+    border-radius: 50%;
+
+    animation: statusSpin 0.8s linear infinite;
+
+}
+
+
+@keyframes statusSpin {
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+
+/* 10. RESULTS SECTION
+   ============================================== */
+
+.status-results-section {
+
+    padding: 16px 0 80px;
+
+    background: var(--background-light);
+
+}
+
+
+.status-results-heading {
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+
+    margin-bottom: 28px;
+
+}
+
+
+.status-results-heading h2 {
+
+    margin: 8px 0 10px;
+    color: var(--royal-navy);
+
+}
+
+
+.status-results-heading p {
+
+    margin: 0;
+    color: var(--text-secondary);
+
+}
+
+
+.status-refresh-area {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+
+    flex-shrink: 0;
+
+}
+
+
+.status-last-updated {
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+
+}
+
+
+.status-last-updated strong {
+
+    color: var(--text-secondary);
+    font-weight: 600;
+
+}
+
+
+#status-refresh {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+}
+
+
+/* 11. RESULTS DATE NAVIGATION
+   ============================================== */
+
+.status-date-navigation {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+
+    margin-bottom: 24px;
+    padding: 16px 20px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+
+}
+
+
+.status-date-navigation .btn {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    min-height: 42px;
+
+    font-size: 0.875rem;
+
+}
+
+
+.status-date-navigation .btn:disabled {
+
+    opacity: 0.45;
+    cursor: not-allowed;
+
+}
+
+
+.status-current-date {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    color: var(--royal-navy);
+
+}
+
+
+.status-current-date strong {
+
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    text-align: center;
+
+}
+
+
+/* 12. FILTER AND SORT TOOLBAR
+   ============================================== */
+
+.status-results-toolbar {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    margin-bottom: 20px;
+
+}
+
+
+#status-result-count {
+
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 0.875rem;
+    font-weight: 600;
+
+}
+
+
+.status-results-controls {
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+}
+
+
+.status-filter-group {
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+
+.status-filter-group label {
+
+    color: var(--text-muted);
+
+    font-size: 0.8125rem;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+}
+
+
+.status-filter-group .form-control {
+
+    width: auto;
+    min-width: 150px;
+    min-height: 42px;
+
+    padding: 8px 32px 8px 12px;
+
+    background-color: var(--white);
+
+    font-size: 0.8125rem;
+
+}
+
+
+/* 13. FLIGHT STATUS BADGES
+   ============================================== */
+
+.flight-status-badge {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    width: fit-content;
+
+    padding: 7px 13px;
+
+    border: 1px solid transparent;
+    border-radius: var(--radius-full);
+
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1.4;
+
+    white-space: nowrap;
+
+}
+
+
+.flight-status-badge::before {
+
+    content: "";
+
+    width: 8px;
+    height: 8px;
+
+    flex-shrink: 0;
+
+    background: currentColor;
+    border-radius: 50%;
+
+}
+
+
+.flight-status-badge[data-status="scheduled"] {
+
+    color: #526174;
+    background: #F0F3F7;
+    border-color: #DDE4ED;
+
+}
+
+
+.flight-status-badge[data-status="check-in-open"] {
+
+    color: #16794A;
+    background: #EAF7EF;
+    border-color: #C8E8D4;
+
+}
+
+
+.flight-status-badge[data-status="check-in-closed"] {
+
+    color: #946200;
+    background: #FFF6DF;
+    border-color: #F0DDA6;
+
+}
+
+
+.flight-status-badge[data-status="boarding"] {
+
+    color: #2459A6;
+    background: #EAF1FB;
+    border-color: #C8D9F0;
+
+}
+
+
+.flight-status-badge[data-status="in-flight"] {
+
+    color: #2459A6;
+    background: #EAF1FB;
+    border-color: #C8D9F0;
+
+}
+
+
+.flight-status-badge[data-status="arrived"] {
+
+    color: #16794A;
+    background: #EAF7EF;
+    border-color: #C8E8D4;
+
+}
+
+
+.flight-status-badge[data-status="boarding"]::before,
+.flight-status-badge[data-status="in-flight"]::before {
+
+    animation: statusPulse 2s ease-in-out infinite;
+
+}
+
+
+@keyframes statusPulse {
+
+    0%,
+    100% {
+
+        opacity: 1;
+
+    }
+
+    50% {
+
+        opacity: 0.4;
+
+    }
+
+}
+
+
+/* 14. FLIGHT RESULT CARDS
+   ============================================== */
+
+.status-flight-list {
+
+    display: grid;
+    gap: 24px;
+
+}
+
+
+.status-flight-card {
+
+    min-width: 0;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-sm);
+
+    overflow: hidden;
+
+    transition:
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+
+}
+
+
+.status-flight-card:hover {
+
+    border-color: var(--platinum);
+    box-shadow: var(--shadow-md);
+
+}
+
+
+.status-flight-card-header {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 24px 28px;
+
+    border-bottom: 1px solid var(--border-light);
+
+}
+
+
+.status-flight-identity {
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+}
+
+
+.status-flight-identity > img {
+
+    width: 48px;
+    height: 48px;
+
+    object-fit: contain;
+    flex-shrink: 0;
+
+}
+
+
+.status-flight-identity .eyebrow {
+
+    display: block;
+
+    margin-bottom: 3px;
+
+    font-size: 0.625rem;
+    letter-spacing: 0.12em;
+
+}
+
+
+.status-flight-identity h3 {
+
+    margin: 0;
+
+    color: var(--royal-navy);
+
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 800;
+
+}
+
+
+.status-flight-identity p {
+
+    margin: 3px 0 0;
+
+    color: var(--text-muted);
+    font-size: 0.8125rem;
+
+}
+
+
+.status-flight-badge-area {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 7px;
+
+}
+
+
+.status-flight-badge-area > small {
+
+    color: var(--text-muted);
+    font-size: 0.6875rem;
+
+}
+
+
+/* 15. DEPARTURE AND ARRIVAL DISPLAY
+   ============================================== */
+
+.status-flight-route {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(120px, 0.8fr)
+        minmax(0, 1fr);
+
+    align-items: center;
+    gap: 32px;
+
+    padding: 32px 40px;
+
+}
+
+
+.status-flight-point {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+
+    min-width: 0;
+
+}
+
+
+.status-flight-point:last-child {
+
+    align-items: flex-end;
+    text-align: right;
+
+}
+
+
+.status-point-label {
+
+    margin-bottom: 4px;
+
+    color: var(--text-muted);
+
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+
+}
+
+
+.status-flight-point > strong {
+
+    color: var(--royal-navy);
+
+    font-family: var(--font-heading);
+    font-size: clamp(1.8rem, 4vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.15;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+.status-airport-code {
+
+    color: var(--royal-blue);
+
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+
+}
+
+
+.status-flight-point
+[data-field="origin-city"],
+.status-flight-point
+[data-field="destination-city"] {
+
+    color: var(--text-primary);
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+}
+
+
+.status-flight-point > small {
+
+    color: var(--text-muted);
+
+    font-size: 0.8125rem;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+.status-flight-path {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    text-align: center;
+
+}
+
+
+.status-flight-path > span {
+
+    color: var(--text-secondary);
+
+    font-size: 0.875rem;
+    font-weight: 700;
+
+}
+
+
+.status-flight-path-line {
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+
+}
+
+
+.status-flight-path-line > span {
+
+    flex: 1;
+    height: 1px;
+
+    background: var(--platinum);
+
+}
+
+
+.status-flight-path-line .icon {
+
+    color: var(--royal-blue);
+
+    flex-shrink: 0;
+
+}
+
+
+.status-flight-path > small {
+
+    color: var(--text-muted);
+    font-size: 0.75rem;
+
+}
+
+
+/* 16. SIMULATED FLIGHT PROGRESS
+   ============================================== */
+
+.status-flight-progress {
+
+    margin: 0 40px 28px;
+    padding: 20px 24px;
+
+    background: var(--background-light);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+
+}
+
+
+.status-flight-progress-heading {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+
+    margin-bottom: 16px;
+
+    font-size: 0.8125rem;
+    color: var(--text-secondary);
+
+}
+
+
+.status-flight-progress-heading strong {
+
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+
+}
+
+
+.status-progress-track {
+
+    position: relative;
+
+    height: 8px;
+
+    margin: 0 10px;
+
+    background: #DDE5F0;
+    border-radius: var(--radius-full);
+
+}
+
+
+.status-progress-fill {
+
+    position: relative;
+
+    width: 0%;
+    max-width: 100%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--royal-navy),
+            var(--royal-blue)
+        );
+
+    border-radius: var(--radius-full);
+
+    transition: width 600ms ease;
+
+}
+
+
+.status-progress-fill > .icon {
+
+    position: absolute;
+
+    top: 50%;
+    right: 0;
+
+    width: 24px;
+    height: 24px;
+
+    color: var(--royal-blue);
+
+    fill: var(--white);
+
+    transform: translate(50%, -50%) rotate(45deg);
+
+}
+
+
+.status-progress-endpoints {
+
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 14px;
+
+    color: var(--text-muted);
+
+    font-size: 0.75rem;
+    font-weight: 700;
+
+}
+
+
+/* 17. OPERATIONAL INFORMATION
+   ============================================== */
+
+.status-flight-information {
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    margin: 0 28px;
+
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+
+}
+
+
+.status-flight-information > div {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    min-width: 0;
+
+    padding: 22px 18px;
+
+}
+
+
+.status-flight-information > div + div {
+
+    border-left: 1px solid var(--border-light);
+
+}
+
+
+.status-flight-information > div > .icon {
+
+    width: 22px;
+    height: 22px;
+
+    color: var(--royal-blue);
+
+    flex-shrink: 0;
+
+}
+
+
+.status-flight-information > div > div {
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    min-width: 0;
+
+}
+
+
+.status-flight-information span {
+
+    color: var(--text-muted);
+    font-size: 0.75rem;
+
+}
+
+
+.status-flight-information strong {
+
+    color: var(--text-primary);
+
+    font-size: 0.875rem;
+    font-weight: 700;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* 18. FLIGHT STATUS MESSAGE
+   ============================================== */
+
+.status-flight-message {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    margin: 24px 28px 0;
+    padding: 16px 18px;
+
+    background: var(--ice-blue);
+
+    border-radius: var(--radius-md);
+
+    color: var(--royal-navy);
+
+}
+
+
+.status-flight-message .icon {
+
+    width: 20px;
+    height: 20px;
+
+    margin-top: 2px;
+    flex-shrink: 0;
+
+}
+
+
+.status-flight-message p {
+
+    margin: 0;
+
+    font-size: 0.875rem;
+    line-height: 1.65;
+
+}
+
+
+/* 19. FLIGHT CARD FOOTER
+   ============================================== */
+
+.status-flight-card-footer {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+
+    padding: 24px 28px;
+
+}
+
+
+.status-details-toggle {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding-left: 0;
+
+    color: var(--royal-blue);
+
+    font-size: 0.875rem;
+    font-weight: 700;
+
+}
+
+
+.status-details-toggle .icon {
+
+    transition: transform var(--transition-normal);
+
+}
+
+
+.status-details-toggle[aria-expanded="true"] .icon {
+
+    transform: rotate(180deg);
+
+}
+
+
+.status-flight-actions {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+
+
+/* 20. EXPANDED FLIGHT DETAILS
+   ============================================== */
+
+.status-expanded-details {
+
+    padding: 28px;
+
+    background: var(--background-light);
+
+    border-top: 1px solid var(--border-light);
+
+    animation: statusPanelAppear 200ms ease;
+
+}
+
+
+.status-expanded-grid {
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 32px;
+
+}
+
+
+.status-expanded-aircraft {
+
+    display: flex;
+    flex-direction: column;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+
+    overflow: hidden;
+
+}
+
+
+.status-expanded-aircraft > img {
+
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+
+}
+
+
+.status-expanded-aircraft > div {
+
+    padding: 24px;
+
+}
+
+
+.status-expanded-aircraft h4 {
+
+    margin: 8px 0 12px;
+
+    color: var(--royal-navy);
+
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+
+}
+
+
+.status-expanded-aircraft p {
+
+    margin-bottom: 16px;
+
+    color: var(--text-secondary);
+
+    font-size: 0.875rem;
+    line-height: 1.7;
+
+}
+
+
+.status-expanded-information {
+
+    padding: 24px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+
+}
+
+
+.status-expanded-information h4,
+.status-expanded-timeline h4 {
+
+    margin: 0 0 20px;
+
+    color: var(--royal-navy);
+
+    font-family: var(--font-heading);
+    font-size: 1.125rem;
+    font-weight: 800;
+
+}
+
+
+.status-expanded-information dl {
+
+    margin: 0;
+
+}
+
+
+.status-expanded-information dl > div {
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 16px;
+
+    padding: 13px 0;
+
+    border-bottom: 1px solid var(--border-light);
+
+}
+
+
+.status-expanded-information dl > div:last-child {
+
+    padding-bottom: 0;
+    border-bottom: 0;
+
+}
+
+
+.status-expanded-information dt {
+
+    color: var(--text-muted);
+
+    font-size: 0.8125rem;
+
+}
+
+
+.status-expanded-information dd {
+
+    margin: 0;
+
+    color: var(--text-primary);
+
+    font-size: 0.8125rem;
+    font-weight: 600;
+    text-align: right;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* 21. SCHEDULED FLIGHT TIMELINE
+   ============================================== */
+
+.status-expanded-timeline {
+
+    margin-top: 28px;
+    padding: 24px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+
+}
+
+
+.status-timeline-list {
+
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+
+}
+
+
+.status-timeline-list > li {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    padding-right: 16px;
+
+}
+
+
+.status-timeline-list > li:not(:last-child)::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 8px;
+    left: 18px;
+    right: 0;
+
+    height: 2px;
+
+    background: var(--border-light);
+
+}
+
+
+.status-timeline-marker {
+
+    position: relative;
+    z-index: 1;
+
+    display: block;
+
+    width: 18px;
+    height: 18px;
+
+    background: var(--white);
+
+    border: 3px solid var(--platinum);
+    border-radius: 50%;
+
+    flex-shrink: 0;
+
+}
+
+
+.status-timeline-list > li.is-complete
+.status-timeline-marker,
+
+.status-timeline-list > li[data-state="complete"]
+.status-timeline-marker {
+
+    background: var(--success);
+    border-color: var(--success);
+
+}
+
+
+.status-timeline-list > li.is-complete::after,
+.status-timeline-list > li[data-state="complete"]::after {
+
+    background: var(--success);
+
+}
+
+
+.status-timeline-list > li.is-current
+.status-timeline-marker,
+
+.status-timeline-list > li[data-state="current"]
+.status-timeline-marker {
+
+    background: var(--royal-blue);
+    border-color: var(--royal-blue);
+
+    box-shadow:
+        0 0 0 4px rgba(36, 89, 166, 0.15);
+
+}
+
+
+.status-timeline-list > li > div {
+
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+}
+
+
+.status-timeline-list strong {
+
+    color: var(--text-primary);
+
+    font-size: 0.8125rem;
+    font-weight: 700;
+
+}
+
+
+.status-timeline-list li > div > span {
+
+    color: var(--text-muted);
+
+    font-size: 0.75rem;
+    line-height: 1.6;
+
+}
+
+
+/* 22. EMPTY RESULTS
+   ============================================== */
+
+.status-empty-state {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 64px 24px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+
+    text-align: center;
+
+}
+
+
+.status-empty-icon {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 80px;
+    height: 80px;
+
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+
+    border-radius: 50%;
+
+}
+
+
+.status-empty-state > .icon {
+
+    color: var(--royal-blue);
+
+}
+
+
+.status-empty-state h3 {
+
+    margin: 20px 0 12px;
+
+    color: var(--royal-navy);
+
+    font-size: 1.4rem;
+
+}
+
+
+.status-empty-state p {
+
+    max-width: 480px;
+
+    margin: 0 0 24px;
+
+    color: var(--text-secondary);
+    line-height: 1.7;
+
+}
+
+
+/* 23. TIME ZONE NOTICE
+   ============================================== */
+
+.status-timezone-note {
+
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    margin-top: 24px;
+
+    color: var(--text-muted);
+
+}
+
+
+.status-timezone-note .icon {
+
+    flex-shrink: 0;
+    margin-top: 2px;
+
+}
+
+
+.status-timezone-note p {
+
+    margin: 0;
+
+    font-size: 0.8125rem;
+    line-height: 1.7;
+
+}
+
+
+/* 24. FLIGHT STATUS GUIDE
+   ============================================== */
+
+.status-guide-grid {
+
+    align-items: stretch;
+
+}
+
+
+.status-guide-card {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 28px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+
+}
+
+
+.status-guide-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: var(--platinum);
+
+    box-shadow: var(--shadow-md);
+
+}
+
+
+.status-guide-icon {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 60px;
+    height: 60px;
+
+    margin-bottom: 20px;
+
+    color: var(--royal-blue);
+    background: var(--ice-blue);
+
+    border-radius: var(--radius-md);
+
+}
+
+
+.status-guide-card .flight-status-badge {
+
+    margin-bottom: 16px;
+
+}
+
+
+.status-guide-card .flight-status-badge::before {
+
+    animation: none;
+
+}
+
+
+.status-guide-card h3 {
+
+    margin: 0 0 12px;
+
+    color: var(--royal-navy);
+
+    font-size: 1.125rem;
+
+}
+
+
+.status-guide-card p {
+
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 0.9rem;
+    line-height: 1.75;
+
+}
+
+
+.status-guide-card .text-link {
+
+    margin-top: 18px;
+
+    font-size: 0.875rem;
+    font-weight: 700;
+
+}
+
+
+/* 25. JOURNEY ESSENTIALS
+   ============================================== */
+
+.status-essentials-grid {
+
+    align-items: stretch;
+
+}
+
+
+.status-essentials-grid .card {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+.status-essentials-grid .card-image {
+
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+}
+
+
+.status-essentials-grid .card-body {
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 26px;
+
+}
+
+
+.status-essentials-grid .eyebrow {
+
+    margin-bottom: 10px;
+
+    font-size: 0.6875rem;
+
+}
+
+
+.status-essentials-grid .card-title {
+
+    margin-bottom: 12px;
+
+    color: var(--royal-navy);
+
+}
+
+
+.status-essentials-grid .card-body p {
+
+    margin-bottom: 20px;
+
+    color: var(--text-secondary);
+
+    font-size: 0.9rem;
+    line-height: 1.7;
+
+}
+
+
+.status-essentials-grid .text-link {
+
+    margin-top: auto;
+
+    font-size: 0.875rem;
+    font-weight: 700;
+
+}
+
+
+/* 26. FREQUENTLY ASKED QUESTIONS
+   ============================================== */
+
+.status-faq-layout {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.75fr)
+        minmax(0, 1.5fr);
+
+    gap: 64px;
+
+    align-items: start;
+
+}
+
+
+.status-faq-introduction h2 {
+
+    margin: 12px 0 20px;
+
+    color: var(--royal-navy);
+
+}
+
+
+.status-faq-introduction p {
+
+    margin-bottom: 24px;
+
+    color: var(--text-secondary);
+    line-height: 1.8;
+
+}
+
+
+.status-faq-introduction .btn {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+}
+
+
+.status-faq-list {
+
+    border-top: 1px solid var(--border-light);
+
+}
+
+
+.status-faq-item {
+
+    border-bottom: 1px solid var(--border-light);
+
+}
+
+
+.status-faq-item summary {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 22px 4px;
+
+    color: var(--text-primary);
+
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+
+    list-style: none;
+    cursor: pointer;
+
+    transition: color var(--transition-fast);
+
+}
+
+
+.status-faq-item summary::-webkit-details-marker {
+
+    display: none;
+
+}
+
+
+.status-faq-item summary:hover {
+
+    color: var(--royal-blue);
+
+}
+
+
+.status-faq-item summary .icon {
+
+    color: var(--royal-blue);
+
+    flex-shrink: 0;
+
+    transition: transform var(--transition-normal);
+
+}
+
+
+.status-faq-item[open] summary {
+
+    color: var(--royal-blue);
+
+}
+
+
+.status-faq-item[open] summary .icon {
+
+    transform: rotate(180deg);
+
+}
+
+
+.status-faq-answer {
+
+    padding: 0 36px 24px 4px;
+
+}
+
+
+.status-faq-answer p {
+
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 0.9375rem;
+    line-height: 1.8;
+
+}
+
+
+/* 27. SUPPORT BANNER
+   ============================================== */
+
+.status-support-banner {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+}
+
+
+.status-support-banner > div {
+
+    max-width: 760px;
+
+}
+
+
+.status-support-banner .eyebrow {
+
+    color: #D2DFF2;
+
+}
+
+
+.status-support-banner h2 {
+
+    margin: 12px 0 16px;
+
+    color: var(--white);
+
+}
+
+
+.status-support-banner p {
+
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.85);
+
+    line-height: 1.8;
+
+}
+
+
+.status-support-banner .btn {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    flex-shrink: 0;
+
+}
+
+
+/* 28. LARGE TABLET RESPONSIVENESS
+   ============================================== */
+
+@media (max-width: 1200px) {
+
+    .status-route-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            44px
+            minmax(0, 1fr);
+
+    }
+
+
+    .status-route-grid > .form-group:nth-child(4) {
+
+        grid-column: 1 / 3;
+
+    }
+
+
+    .status-route-grid > .status-submit-group {
+
+        grid-column: 3;
+
+    }
+
+
+    .status-faq-layout {
+
+        gap: 40px;
+
+    }
+
+
+    .status-flight-information > div {
+
+        padding: 20px 12px;
+
+    }
+
+}
+
+
+/* 29. TABLET RESPONSIVENESS
+   ============================================== */
+
+@media (max-width: 1024px) {
+
+    .flight-status-hero {
+
+        min-height: 350px;
+
+    }
+
+
+    .status-search-card {
+
+        padding: 26px;
+
+    }
+
+
+    .status-number-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+
+    }
+
+
+    .status-number-grid .status-submit-group {
+
+        grid-column: 1 / -1;
+        padding-top: 0;
+
+    }
+
+
+    .status-number-grid .status-submit-group .btn {
+
+        width: auto;
+        min-width: 200px;
+
+    }
+
+
+    .status-guide-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+
+    .status-flight-information {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+
+    .status-flight-information > div {
+
+        padding: 18px;
+
+    }
+
+
+    .status-flight-information > div:nth-child(3) {
+
+        border-left: 0;
+
+    }
+
+
+    .status-flight-information > div:nth-child(n + 3) {
+
+        border-top: 1px solid var(--border-light);
+
+    }
+
+
+    .status-expanded-grid {
+
+        gap: 20px;
+
+    }
+
+
+    .status-expanded-information {
+
+        padding: 20px;
+
+    }
+
+
+    .status-expanded-information dl > div {
+
+        gap: 10px;
+
+    }
+
+
+    .status-faq-layout {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 32px;
+
+    }
+
+
+    .status-faq-introduction {
+
+        max-width: 650px;
+
+    }
+
+}
+
+
+/* 30. MOBILE RESPONSIVENESS
+   ============================================== */
+
+@media (max-width: 767px) {
+
+    .flight-status-hero {
+
+        min-height: 340px;
+
+        padding: 24px 0 90px;
+
+        background-position: 60% center;
+
+    }
+
+
+    .flight-status-hero .breadcrumb {
+
+        margin-bottom: 28px;
+
+        font-size: 0.75rem;
+
+    }
+
+
+    .flight-status-hero-content h1 {
+
+        margin: 10px 0 14px;
+
+    }
+
+
+    .flight-status-hero-content > p {
+
+        font-size: 0.9375rem;
+        line-height: 1.75;
+
+    }
+
+
+    .flight-status-hero-notice {
+
+        margin-top: 20px;
+        padding: 8px 12px;
+
+        font-size: 0.75rem;
+
+    }
+
+
+    .status-search-section {
+
+        margin-top: -45px;
+        padding-bottom: 32px;
+
+        background:
+            linear-gradient(
+                transparent 45px,
+                var(--background-light) 45px
+            );
+
+    }
+
+
+    .status-search-card {
+
+        padding: 20px;
+
+        border-radius: var(--radius-lg);
+
+    }
+
+
+    .status-search-heading {
+
+        gap: 14px;
+        margin-bottom: 20px;
+
+    }
+
+
+    .status-search-icon {
+
+        width: 52px;
+        height: 52px;
+
+    }
+
+
+    .status-search-icon .icon {
+
+        width: 28px;
+        height: 28px;
+
+    }
+
+
+    .status-search-heading h2 {
+
+        font-size: 1.25rem;
+
+    }
+
+
+    .status-search-heading p {
+
+        font-size: 0.8125rem;
+        line-height: 1.6;
+
+    }
+
+
+    .status-search-tabs {
+
+        gap: 0;
+        margin-bottom: 20px;
+
+    }
+
+
+    .status-search-tab {
+
+        flex: 1;
+
+        gap: 8px;
+        padding: 12px 8px;
+
+        font-size: 0.875rem;
+
+    }
+
+
+    .status-search-tab .icon {
+
+        width: 18px;
+        height: 18px;
+
+    }
+
+
+    .status-number-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 18px;
+
+    }
+
+
+    .status-route-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            42px;
+
+        gap: 16px 12px;
+
+    }
+
+
+    .status-route-grid > .form-group:first-child {
+
+        grid-column: 1;
+        grid-row: 1;
+
+    }
+
+
+    .status-route-grid > .status-swap-group {
+
+        grid-column: 2;
+        grid-row: 1 / 3;
+
+        align-self: center;
+
+        padding-top: 0;
+
+    }
+
+
+    .status-route-grid > .form-group:nth-child(3) {
+
+        grid-column: 1;
+        grid-row: 2;
+
+    }
+
+
+    .status-route-grid > .form-group:nth-child(4) {
+
+        grid-column: 1 / -1;
+        grid-row: 3;
+
+    }
+
+
+    .status-route-grid > .status-submit-group {
+
+        grid-column: 1 / -1;
+        grid-row: 4;
+
+        padding-top: 0;
+
+    }
+
+
+    .status-swap-button {
+
+        width: 40px;
+        height: 40px;
+
+    }
+
+
+    .status-swap-button .icon {
+
+        transform: rotate(90deg);
+
+    }
+
+
+    .status-number-grid .status-submit-group .btn,
+    .status-route-grid .status-submit-group .btn {
+
+        width: 100%;
+        min-width: 0;
+        min-height: 54px;
+
+    }
+
+
+    .status-input-wrap > .form-control {
+
+        height: 56px;
+
+        padding-left: 44px;
+        padding-right: 12px;
+
+        font-size: 0.875rem;
+
+    }
+
+
+    .status-input-wrap > .icon {
+
+        left: 14px;
+
+        width: 20px;
+        height: 20px;
+
+    }
+
+
+    .status-airport-suggestions {
+
+        min-width: 0;
+        max-height: 260px;
+
+    }
+
+
+    .status-date-shortcuts {
+
+        gap: 8px;
+
+        margin-top: 20px;
+        padding-top: 18px;
+
+    }
+
+
+    .status-date-shortcuts > span {
+
+        width: 100%;
+
+    }
+
+
+    .status-date-button {
+
+        padding: 8px 12px;
+
+        font-size: 0.75rem;
+
+    }
+
+
+    .status-simulation-notice {
+
+        padding: 16px;
+
+    }
+
+
+    .status-simulation-notice p {
+
+        font-size: 0.8125rem;
+
+    }
+
+
+    .status-results-section {
+
+        padding: 12px 0 48px;
+
+    }
+
+
+    .status-results-heading {
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 18px;
+
+    }
+
+
+    .status-refresh-area {
+
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+
+        width: 100%;
+
+    }
+
+
+    .status-last-updated {
+
+        font-size: 0.75rem;
+
+    }
+
+
+    #status-refresh {
+
+        min-height: 40px;
+
+        font-size: 0.8125rem;
+
+    }
+
+
+    .status-date-navigation {
+
+        display: grid;
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+
+        gap: 12px;
+
+        padding: 14px;
+
+    }
+
+
+    .status-current-date {
+
+        grid-column: 1 / -1;
+        grid-row: 1;
+
+        padding-bottom: 8px;
+
+    }
+
+
+    #status-previous-date {
+
+        grid-column: 1;
+        grid-row: 2;
+
+    }
+
+
+    #status-next-date {
+
+        grid-column: 2;
+        grid-row: 2;
+
+    }
+
+
+    .status-date-navigation .btn {
+
+        justify-content: center;
+
+        gap: 6px;
+        padding: 10px;
+
+        font-size: 0.75rem;
+
+    }
+
+
+    .status-results-toolbar {
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 14px;
+
+    }
+
+
+    .status-results-controls {
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+
+        width: 100%;
+
+    }
+
+
+    .status-filter-group {
+
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 6px;
+
+    }
+
+
+    .status-filter-group .form-control {
+
+        width: 100%;
+        min-width: 0;
+
+    }
+
+
+    .status-flight-card-header {
+
+        gap: 12px;
+        padding: 20px;
+
+    }
+
+
+    .status-flight-identity {
+
+        gap: 10px;
+
+    }
+
+
+    .status-flight-identity > img {
+
+        width: 38px;
+        height: 38px;
+
+    }
+
+
+    .status-flight-identity h3 {
+
+        font-size: 1.125rem;
+
+    }
+
+
+    .status-flight-identity p {
+
+        font-size: 0.75rem;
+
+    }
+
+
+    .flight-status-badge {
+
+        gap: 6px;
+        padding: 6px 10px;
+
+        font-size: 0.75rem;
+
+    }
+
+
+    .status-flight-route {
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(60px, 0.65fr)
+            minmax(0, 1fr);
+
+        gap: 14px;
+
+        padding: 24px 20px;
+
+    }
+
+
+    .status-flight-point > strong {
+
+        font-size: 1.8rem;
+
+    }
+
+
+    .status-airport-code {
+
+        font-size: 1.25rem;
+
+    }
+
+
+    .status-flight-point
+    [data-field="origin-city"],
+
+    .status-flight-point
+    [data-field="destination-city"] {
+
+        font-size: 0.8125rem;
+
+    }
+
+
+    .status-flight-point > small {
+
+        font-size: 0.6875rem;
+
+    }
+
+
+    .status-flight-path {
+
+        gap: 8px;
+
+    }
+
+
+    .status-flight-path > span {
+
+        font-size: 0.75rem;
+
+    }
+
+
+    .status-flight-path > small {
+
+        font-size: 0.625rem;
+
+    }
+
+
+    .status-flight-path-line {
+
+        gap: 5px;
+
+    }
+
+
+    .status-flight-path-line .icon {
+
+        width: 24px;
+        height: 24px;
+
+    }
+
+
+    .status-flight-progress {
+
+        margin: 0 20px 24px;
+        padding: 18px;
+
+    }
+
+
+    .status-flight-information {
+
+        margin: 0 20px;
+
+    }
+
+
+    .status-flight-information > div {
+
+        gap: 10px;
+        padding: 16px 10px;
+
+    }
+
+
+    .status-flight-information > div > .icon {
+
+        width: 19px;
+        height: 19px;
+
+    }
+
+
+    .status-flight-information strong {
+
+        font-size: 0.8125rem;
+
+    }
+
+
+    .status-flight-message {
+
+        margin: 20px 20px 0;
+        padding: 14px;
+
+    }
+
+
+    .status-flight-message p {
+
+        font-size: 0.8125rem;
+
+    }
+
+
+    .status-flight-card-footer {
+
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 12px;
+
+        padding: 20px;
+
+    }
+
+
+    .status-details-toggle {
+
+        justify-content: space-between;
+
+        padding: 10px 0;
+
+    }
+
+
+    .status-flight-actions {
+
+        display: flex;
+        gap: 10px;
+
+    }
+
+
+    .status-flight-actions .btn {
+
+        flex: 1;
+
+        min-width: 0;
+
+        font-size: 0.8125rem;
+
+    }
+
+
+    .status-expanded-details {
+
+        padding: 20px;
+
+    }
+
+
+    .status-expanded-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+    }
+
+
+    .status-expanded-timeline {
+
+        padding: 20px;
+
+    }
+
+
+    .status-timeline-list {
+
+        grid-template-columns: minmax(0, 1fr);
+
+    }
+
+
+    .status-timeline-list > li {
+
+        flex-direction: row;
+
+        gap: 16px;
+
+        padding: 0 0 26px;
+
+    }
+
+
+    .status-timeline-list > li:last-child {
+
+        padding-bottom: 0;
+
+    }
+
+
+    .status-timeline-list > li:not(:last-child)::after {
+
+        top: 18px;
+        bottom: 0;
+        left: 8px;
+        right: auto;
+
+        width: 2px;
+        height: auto;
+
+    }
+
+
+    .status-guide-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 16px;
+
+    }
+
+
+    .status-guide-card {
+
+        padding: 22px;
+
+    }
+
+
+    .status-essentials-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+    }
+
+
+    .status-essentials-grid .card-image {
+
+        height: 230px;
+
+    }
+
+
+    .status-support-banner {
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 24px;
+
+    }
+
+}
+
+
+/* 31. SMALL MOBILE DEVICES
+   ============================================== */
+
+@media (max-width: 480px) {
+
+    .status-search-card {
+
+        padding: 16px;
+
+    }
+
+
+    .status-search-heading {
+
+        align-items: flex-start;
+
+    }
+
+
+    .status-search-heading h2 {
+
+        font-size: 1.125rem;
+
+    }
+
+
+    .status-search-icon {
+
+        width: 44px;
+        height: 44px;
+
+    }
+
+
+    .status-input-wrap > input[type="date"] {
+
+        padding-left: 14px;
+
+    }
+
+
+    .status-input-wrap:has(input[type="date"]) > .icon {
+
+        display: none;
+
+    }
+
+
+    .status-flight-card-header {
+
+        padding: 16px;
+
+    }
+
+
+    .status-flight-identity > img {
+
+        width: 32px;
+        height: 32px;
+
+    }
+
+
+    .status-flight-identity .eyebrow {
+
+        font-size: 0.5625rem;
+
+    }
+
+
+    .status-flight-badge-area > small {
+
+        font-size: 0.625rem;
+
+    }
+
+
+    .status-flight-route {
+
+        gap: 10px;
+        padding: 24px 16px;
+
+    }
+
+
+    .status-flight-point > strong {
+
+        font-size: 1.5rem;
+
+    }
+
+
+    .status-airport-code {
+
+        font-size: 1.125rem;
+
+    }
+
+
+    .status-point-label {
+
+        font-size: 0.625rem;
+
+    }
+
+
+    .status-flight-progress {
+
+        margin-left: 16px;
+        margin-right: 16px;
+
+        padding: 16px;
+
+    }
+
+
+    .status-flight-information {
+
+        margin: 0 16px;
+
+    }
+
+
+    .status-flight-information > div {
+
+        gap: 8px;
+        padding: 14px 8px;
+
+    }
+
+
+    .status-flight-information span {
+
+        font-size: 0.6875rem;
+
+    }
+
+
+    .status-flight-message {
+
+        margin-left: 16px;
+        margin-right: 16px;
+
+    }
+
+
+    .status-flight-card-footer {
+
+        padding: 16px;
+
+    }
+
+
+    .status-expanded-details {
+
+        padding: 16px;
+
+    }
+
+
+    .status-expanded-information {
+
+        padding: 16px;
+
+    }
+
+
+    .status-expanded-aircraft > div {
+
+        padding: 18px;
+
+    }
+
+
+    .status-expanded-information dl > div {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 5px;
+
+    }
+
+
+    .status-expanded-information dd {
+
+        text-align: left;
+
+    }
+
+
+    .status-guide-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+    }
+
+
+    .status-guide-card {
+
+        padding: 24px;
+
+    }
+
+
+    .status-guide-card:hover {
+
+        transform: none;
+
+    }
+
+
+    .status-faq-item summary {
+
+        font-size: 0.9375rem;
+
+    }
+
+
+    .status-support-banner .btn {
+
+        width: 100%;
+
+    }
+
+}
+
+
+/* 32. VERY SMALL MOBILE DEVICES
+   ============================================== */
+
+@media (max-width: 360px) {
+
+    .status-flight-card-header {
+
+        flex-wrap: wrap;
+
+    }
+
+
+    .status-flight-badge-area {
+
+        align-items: flex-start;
+
+    }
+
+
+    .status-flight-point > strong {
+
+        font-size: 1.3rem;
+
+    }
+
+
+    .status-flight-actions {
+
+        flex-direction: column;
+        align-items: stretch;
+
+    }
+
+
+    .status-date-button {
+
+        padding: 8px 10px;
+
+    }
+
+}
+
+
+/* 33. ACCESSIBILITY
+   ============================================== */
+
+.status-search-tab:focus-visible,
+.status-swap-button:focus-visible,
+.status-date-button:focus-visible,
+.status-faq-item summary:focus-visible,
+.status-details-toggle:focus-visible {
+
+    outline: 3px solid var(--royal-blue);
+    outline-offset: 3px;
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .status-search-panel,
+    .status-expanded-details,
+    .status-spinner,
+    .flight-status-badge::before {
+
+        animation: none !important;
+
+    }
+
+
+    .status-progress-fill,
+    .status-guide-card,
+    .status-flight-card,
+    .status-details-toggle .icon,
+    .status-faq-item summary .icon {
+
+        transition: none !important;
+
+    }
+
+
+    .status-guide-card:hover {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* 34. PRINT STYLES
+   ============================================== */
+
+@media print {
+
+    .flight-status-page {
+
+        background: #FFFFFF !important;
+
+    }
+
+
+    .flight-status-page #site-header,
+    .flight-status-page #site-footer,
+    .flight-status-page .flight-status-hero,
+    .flight-status-page .status-search-section,
+    .flight-status-page .status-refresh-area,
+    .flight-status-page .status-date-navigation,
+    .flight-status-page .status-results-toolbar,
+    .flight-status-page .status-flight-card-footer,
+    .flight-status-page #status-guide-section,
+    .flight-status-page .status-essentials-grid,
+    .flight-status-page .status-faq-layout,
+    .flight-status-page .status-support-banner,
+    .flight-status-page .status-results-section ~ section {
+
+        display: none !important;
+
+    }
+
+
+    .status-results-section {
+
+        padding: 0;
+        background: #FFFFFF;
+
+    }
+
+
+    .status-flight-card {
+
+        box-shadow: none;
+
+        break-inside: avoid;
+        page-break-inside: avoid;
+
+    }
+
+
+    .status-flight-list {
+
+        gap: 20px;
+
+    }
+
+
+    .flight-status-badge,
+    .status-progress-fill,
+    .status-flight-message {
+
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+
+    }
+
+}
+
+
+/* ==================================================
+   END OF FLIGHT STATUS STYLES
+   ================================================== */

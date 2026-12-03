@@ -1,0 +1,1822 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Flight Results Page
+   ================================================== */
+
+
+/* 01. PAGE FOUNDATION
+   ================================================== */
+
+.flight-results-page {
+    background: var(--background-light);
+}
+
+.flight-results-page main {
+    min-width: 0;
+}
+
+
+/* 02. BOOKING PROGRESS
+   ================================================== */
+
+.booking-progress-section {
+    background: var(--white);
+    border-bottom: 1px solid var(--border-light);
+    padding: 24px 0;
+}
+
+.booking-progress {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.progress-step {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex: 1;
+    color: var(--text-muted);
+}
+
+.progress-step:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    width: 20px;
+    height: 1px;
+    background: var(--border-light);
+}
+
+.progress-number {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    border: 1px solid var(--border-light);
+    border-radius: 50%;
+    background: var(--background-light);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.progress-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.progress-step.is-current {
+    color: var(--royal-navy);
+}
+
+.progress-step.is-current .progress-number {
+    background: var(--royal-navy);
+    border-color: var(--royal-navy);
+    color: var(--white);
+}
+
+.progress-step.is-completed {
+    color: var(--royal-blue);
+}
+
+.progress-step.is-completed .progress-number {
+    background: var(--ice-blue);
+    border-color: var(--royal-blue);
+    color: var(--royal-blue);
+}
+
+
+/* 03. JOURNEY SUMMARY BANNER
+   ================================================== */
+
+.results-journey-banner {
+    background: linear-gradient(
+        115deg,
+        var(--navy-dark),
+        var(--royal-navy) 65%,
+        var(--royal-blue)
+    );
+    color: var(--white);
+    padding: 38px 0;
+}
+
+.results-journey-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.results-journey-content {
+    min-width: 0;
+}
+
+.results-eyebrow {
+    display: block;
+    color: var(--platinum);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    margin-bottom: 10px;
+}
+
+.results-journey-banner h1 {
+    color: var(--white);
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    line-height: 1.25;
+    margin-bottom: 14px;
+}
+
+.journey-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.95rem;
+}
+
+.journey-meta-separator {
+    color: var(--platinum);
+}
+
+.results-journey-inner > .btn {
+    flex-shrink: 0;
+}
+
+
+/* 04. MAIN RESULTS SECTION
+   ================================================== */
+
+.results-main-section {
+    padding: 36px 0 48px;
+}
+
+.flight-results-layout {
+    display: grid;
+    grid-template-columns: 270px minmax(0, 1fr);
+    align-items: start;
+    gap: 28px;
+}
+
+.results-content {
+    min-width: 0;
+}
+
+
+/* 05. LOADING, ERROR AND EMPTY STATES
+   ================================================== */
+
+.results-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 18px;
+    min-height: 320px;
+    padding: 48px 24px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+}
+
+.results-state h2,
+.results-state h3 {
+    margin: 0;
+    color: var(--royal-navy);
+}
+
+.results-state p {
+    max-width: 460px;
+    margin: 0;
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.results-state > .icon {
+    width: 48px;
+    height: 48px;
+    color: var(--royal-blue);
+}
+
+.results-error-state > .icon {
+    color: var(--error);
+}
+
+.results-spinner {
+    width: 48px;
+    height: 48px;
+    border: 4px solid var(--ice-blue);
+    border-top-color: var(--royal-blue);
+    border-radius: 50%;
+    animation: results-spin 0.85s linear infinite;
+}
+
+@keyframes results-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* 06. OUTBOUND AND RETURN TABS
+   ================================================== */
+
+.journey-selection-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.journey-selection-tab {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    min-height: 88px;
+    padding: 20px 24px;
+    text-align: left;
+    font-family: var(--font-body);
+    color: var(--text-secondary);
+    background: var(--white);
+    border: 2px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition:
+        background var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.journey-selection-tab > .icon {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+}
+
+.journey-selection-tab > span:not(
+    .journey-selected-indicator
+) {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.journey-selection-tab strong {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.journey-selection-tab small {
+    font-size: 0.85rem;
+}
+
+.journey-selection-tab.is-active {
+    border-color: var(--royal-blue);
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+}
+
+.journey-selection-tab:hover:not(:disabled) {
+    border-color: var(--royal-blue);
+}
+
+.journey-selection-tab:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.journey-selected-indicator {
+    display: flex;
+    margin-left: auto;
+    color: var(--success);
+}
+
+.journey-selected-indicator .icon {
+    width: 22px;
+    height: 22px;
+}
+
+.journey-selection-tabs:has(#inbound-tab[hidden]) {
+    grid-template-columns: 1fr;
+}
+
+
+/* 07. FILTER SIDEBAR
+   ================================================== */
+
+.results-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: sticky;
+    top: 150px;
+}
+
+.results-filter-card {
+    padding: 24px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.results-filter-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.results-filter-heading h2 {
+    font-size: 1.15rem;
+    margin: 0;
+}
+
+.results-text-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 4px 0;
+    border: 0;
+    background: transparent;
+    color: var(--royal-blue);
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.results-text-button:hover {
+    text-decoration: underline;
+}
+
+.results-filter-group {
+    padding: 22px 0;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.results-filter-group:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.results-filter-group h3,
+.results-filter-label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--royal-navy);
+    margin: 0 0 12px;
+}
+
+.results-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.results-checkbox input {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    margin: 2px 0 0;
+    accent-color: var(--royal-blue);
+}
+
+.results-filter-group .form-control {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    font-size: 0.85rem;
+}
+
+.results-filter-group .form-hint {
+    display: block;
+    font-size: 0.75rem;
+    line-height: 1.6;
+    margin-top: 8px;
+}
+
+.results-sidebar-information {
+    padding: 24px;
+    background: var(--ice-blue);
+    border-radius: var(--radius-lg);
+}
+
+.results-sidebar-information > .icon {
+    color: var(--royal-blue);
+    margin-bottom: 14px;
+}
+
+.results-sidebar-information h3 {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+.results-sidebar-information p {
+    font-size: 0.85rem;
+    line-height: 1.7;
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+}
+
+.results-sidebar-information a {
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+
+/* 08. RESULTS HEADING
+   ================================================== */
+
+.results-content-heading {
+    margin-bottom: 24px;
+}
+
+.results-content-heading .eyebrow {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.results-content-heading h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    margin-bottom: 8px;
+}
+
+.results-content-heading p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+
+/* 09. DATE NAVIGATION
+   ================================================== */
+
+.results-date-navigation {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+    padding: 10px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    margin-bottom: 24px;
+}
+
+.results-date-button {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.results-date-button:hover:not(:disabled) {
+    background: var(--royal-blue);
+    color: var(--white);
+}
+
+.results-date-button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.results-date-strip {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: 6px;
+    flex: 1;
+    min-width: 0;
+}
+
+.results-date-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-width: 0;
+    min-height: 78px;
+    padding: 10px 5px;
+    background: var(--background-light);
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    cursor: pointer;
+}
+
+.results-date-option span,
+.results-date-option small {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.results-date-option strong {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.results-date-option:hover:not(:disabled) {
+    border-color: var(--royal-blue);
+}
+
+.results-date-option.is-active,
+.results-date-option[aria-pressed="true"] {
+    background: var(--royal-navy);
+    color: var(--white);
+}
+
+.results-date-option.is-active span,
+.results-date-option.is-active small,
+.results-date-option[aria-pressed="true"] span,
+.results-date-option[aria-pressed="true"] small {
+    color: var(--platinum);
+}
+
+.results-date-option:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+
+/* 10. RESULTS TOOLBAR
+   ================================================== */
+
+.results-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.results-toolbar > p {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.results-sort {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.results-sort label {
+    flex-shrink: 0;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.results-sort .form-control {
+    width: auto;
+    min-width: 165px;
+    min-height: 42px;
+    font-size: 0.85rem;
+    background-color: var(--white);
+}
+
+
+/* 11. SELECTED OUTBOUND SUMMARY
+   ================================================== */
+
+.selected-flight-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    background: var(--ice-blue);
+    border: 1px solid var(--border-light);
+    border-left: 4px solid var(--royal-blue);
+    border-radius: var(--radius-md);
+}
+
+.selected-flight-summary .eyebrow {
+    font-size: 0.7rem;
+}
+
+.selected-flight-summary p {
+    margin: 6px 0 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.6;
+    color: var(--royal-navy);
+}
+
+
+/* 12. FLIGHT RESULT CARDS
+   ================================================== */
+
+.flight-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.flight-result-card {
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.flight-result-card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.flight-result-card.is-selected {
+    border: 2px solid var(--royal-blue);
+}
+
+.flight-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 24px 0;
+}
+
+.flight-card-airline {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.flight-airline-symbol {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.flight-card-airline > div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.flight-card-airline strong {
+    color: var(--royal-navy);
+    font-size: 0.9rem;
+}
+
+.flight-card-airline span {
+    color: var(--text-muted);
+    font-size: 0.78rem;
+}
+
+.flight-card-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.flight-card-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 205px;
+    align-items: center;
+    gap: 28px;
+    padding: 26px 24px;
+}
+
+
+/* 13. FLIGHT TIMELINE
+   ================================================== */
+
+.flight-timeline {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(85px, 1.3fr)
+        minmax(0, 1fr);
+    align-items: center;
+    gap: 16px;
+}
+
+.flight-time-block {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.flight-time {
+    font-family: var(--font-heading);
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+    line-height: 1.2;
+    font-weight: 800;
+    color: var(--royal-navy);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.flight-airport-code {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.flight-time-block small {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    overflow-wrap: anywhere;
+}
+
+.arrival-block {
+    align-items: flex-end;
+    text-align: right;
+}
+
+.flight-arrival-time {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    gap: 3px;
+}
+
+.flight-arrival-time sup {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--royal-blue);
+}
+
+.flight-timeline-middle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.flight-duration {
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.flight-timeline-line {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+}
+
+.timeline-point {
+    width: 7px;
+    height: 7px;
+    border: 2px solid var(--royal-blue);
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.timeline-track {
+    flex: 1;
+    height: 1px;
+    background: var(--platinum);
+}
+
+.flight-timeline-line .icon {
+    width: 20px;
+    height: 20px;
+    color: var(--royal-blue);
+    transform: rotate(45deg);
+    flex-shrink: 0;
+}
+
+.flight-stops {
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+/* 14. STARTING FARE
+   ================================================== */
+
+.flight-starting-fare {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+    padding-left: 24px;
+    border-left: 1px solid var(--border-light);
+}
+
+.flight-starting-fare > span {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
+
+.flight-starting-fare > strong {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    line-height: 1.3;
+    font-weight: 800;
+    color: var(--royal-navy);
+    font-variant-numeric: tabular-nums;
+}
+
+.flight-starting-fare > small {
+    color: var(--text-muted);
+    font-size: 0.75rem;
+}
+
+.flight-select-button {
+    width: 100%;
+    margin-top: 12px;
+    font-size: 0.85rem;
+    justify-content: space-between;
+}
+
+.flight-select-button .icon,
+.flight-card-footer button .icon {
+    transition: transform var(--transition-normal);
+}
+
+.flight-select-button[aria-expanded="true"] .icon,
+.flight-card-footer button[aria-expanded="true"] .icon {
+    transform: rotate(180deg);
+}
+
+
+/* 15. FLIGHT CARD FOOTER
+   ================================================== */
+
+.flight-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 24px;
+    background: var(--background-light);
+    border-top: 1px solid var(--border-light);
+}
+
+.flight-card-footer > span {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+}
+
+
+/* 16. EXPANDED FLIGHT DETAILS
+   ================================================== */
+
+.flight-expanded-details {
+    padding: 26px 24px;
+    border-top: 1px solid var(--border-light);
+}
+
+.flight-expanded-details h3 {
+    font-size: 1.1rem;
+    margin-bottom: 24px;
+}
+
+.flight-segment {
+    position: relative;
+    padding: 20px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+}
+
+.flight-segment + .flight-segment {
+    margin-top: 16px;
+}
+
+.flight-segment-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 16px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.flight-segment-header strong {
+    color: var(--royal-navy);
+    font-size: 0.9rem;
+}
+
+.flight-segment-header span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.flight-segment-route {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 20px;
+}
+
+.flight-segment-airport {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.flight-segment-airport strong {
+    color: var(--royal-navy);
+    font-size: 1.25rem;
+}
+
+.flight-segment-airport span {
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.flight-segment-airport small {
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+
+.flight-segment-information {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    padding-top: 16px;
+    margin-top: 16px;
+    border-top: 1px solid var(--border-light);
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+}
+
+.flight-connection {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 16px 0;
+    padding: 14px 18px;
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+    font-size: 0.85rem;
+}
+
+.flight-connection .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+
+/* 17. EXPANDABLE FARE OPTIONS
+   ================================================== */
+
+.flight-fare-options {
+    padding: 26px 24px;
+    background: var(--background-light);
+    border-top: 1px solid var(--border-light);
+}
+
+.flight-fare-heading {
+    margin-bottom: 22px;
+}
+
+.flight-fare-heading h3 {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+}
+
+.flight-fare-heading p {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.flight-fare-options-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.flight-fare-option {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 22px 18px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.flight-fare-option:hover {
+    border-color: var(--royal-blue);
+}
+
+.flight-fare-option.is-featured {
+    border-color: var(--royal-blue);
+}
+
+.flight-fare-option.is-selected {
+    border: 2px solid var(--royal-blue);
+    box-shadow: var(--shadow-sm);
+}
+
+.flight-fare-option-label {
+    color: var(--royal-blue);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin-bottom: 10px;
+}
+
+.flight-fare-option h4 {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin: 0 0 10px;
+}
+
+.flight-fare-option-description {
+    min-height: 60px;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.flight-fare-option-price {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.flight-fare-option-price strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+.flight-fare-option-price small {
+    color: var(--text-muted);
+    font-size: 0.72rem;
+}
+
+.flight-fare-option-benefits {
+    list-style: none;
+    padding: 20px 0;
+    margin: 0;
+    flex: 1;
+}
+
+.flight-fare-option-benefits li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 12px;
+    font-size: 0.78rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+}
+
+.flight-fare-option-benefits li::before {
+    content: "\2713";
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: var(--royal-blue);
+    font-weight: 700;
+}
+
+.flight-fare-option-benefits li:last-child {
+    margin-bottom: 0;
+}
+
+.flight-fare-option .btn {
+    margin-top: auto;
+    min-height: 44px;
+    font-size: 0.8rem;
+}
+
+.flight-fare-option.is-selected .btn {
+    background: var(--royal-navy);
+    border-color: var(--royal-navy);
+    color: var(--white);
+}
+
+
+/* 18. PRICE INFORMATION
+   ================================================== */
+
+.results-price-information {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 24px;
+    padding: 16px 0;
+}
+
+.results-price-information .icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    color: var(--royal-blue);
+    margin-top: 2px;
+}
+
+.results-price-information p {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* 19. RUNNING BOOKING SUMMARY
+   ================================================== */
+
+.booking-selection-bar {
+    position: sticky;
+    bottom: 0;
+    z-index: 150;
+    padding: 20px 0;
+    background: var(--white);
+    border-top: 1px solid var(--border-light);
+    box-shadow: 0 -6px 30px rgba(8, 28, 66, 0.09);
+}
+
+.booking-selection-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 32px;
+}
+
+.booking-selection-information {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.booking-selection-status {
+    color: var(--royal-navy);
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.booking-selection-description {
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.booking-selection-price {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.booking-selection-price > span {
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+.booking-selection-price > strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.65rem;
+    font-weight: 800;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+}
+
+.booking-selection-price > small {
+    color: var(--text-muted);
+    font-size: 0.7rem;
+}
+
+.booking-selection-inner > .btn {
+    min-width: 180px;
+}
+
+.booking-selection-inner > .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+
+/* 20. SIMULATION NOTICE
+   ================================================== */
+
+.results-simulation-section {
+    padding: 8px 0 32px;
+}
+
+.results-simulation-section .booking-simulation-notice {
+    margin-top: 0;
+}
+
+
+/* 21. SMALL DESKTOP SCREENS
+   ================================================== */
+
+@media (max-width: 1200px) {
+
+    .flight-results-layout {
+        grid-template-columns: 235px minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .results-filter-card,
+    .results-sidebar-information {
+        padding: 20px;
+    }
+
+    .flight-card-main {
+        grid-template-columns: minmax(0, 1fr) 180px;
+        gap: 20px;
+    }
+
+    .flight-starting-fare {
+        padding-left: 18px;
+    }
+
+    .flight-fare-option {
+        padding: 20px 14px;
+    }
+
+    .progress-step {
+        gap: 8px;
+    }
+
+    .progress-label {
+        font-size: 0.75rem;
+    }
+
+    .progress-step:not(:last-child)::after {
+        width: 12px;
+    }
+
+}
+
+
+/* 22. TABLET RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+    .flight-results-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .results-sidebar {
+        position: static;
+    }
+
+    .results-filter-card {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .results-filter-heading {
+        grid-column: 1 / -1;
+        padding-bottom: 16px;
+    }
+
+    .results-filter-group {
+        padding: 0;
+        border-bottom: 0;
+    }
+
+    .results-sidebar-information {
+        display: none;
+    }
+
+    .progress-step {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .progress-step:not(:last-child)::after {
+        top: 17px;
+        right: -15%;
+        width: 30%;
+    }
+
+    .booking-selection-inner {
+        gap: 20px;
+    }
+
+    .booking-selection-price > strong {
+        font-size: 1.4rem;
+    }
+
+}
+
+
+/* 23. MOBILE RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 767px) {
+
+    .booking-progress-section {
+        padding: 18px 0;
+    }
+
+    .progress-number {
+        width: 28px;
+        height: 28px;
+        font-size: 0.75rem;
+    }
+
+    .progress-label {
+        font-size: 0.65rem;
+        line-height: 1.4;
+    }
+
+    .progress-step:not(:last-child)::after {
+        top: 14px;
+        width: 20%;
+        right: -10%;
+    }
+
+    .results-journey-banner {
+        padding: 28px 0;
+    }
+
+    .results-journey-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .results-journey-banner h1 {
+        font-size: 1.8rem;
+    }
+
+    .journey-meta {
+        gap: 6px 10px;
+        font-size: 0.82rem;
+    }
+
+    .results-journey-inner > .btn {
+        min-height: 42px;
+        font-size: 0.85rem;
+    }
+
+    .results-main-section {
+        padding: 24px 0 32px;
+    }
+
+    .journey-selection-tabs {
+        gap: 10px;
+        margin-bottom: 22px;
+    }
+
+    .journey-selection-tab {
+        min-height: 76px;
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .journey-selection-tab > .icon {
+        width: 22px;
+        height: 22px;
+    }
+
+    .journey-selection-tab strong {
+        font-size: 0.82rem;
+    }
+
+    .journey-selection-tab small {
+        font-size: 0.72rem;
+    }
+
+    .journey-selected-indicator .icon {
+        width: 17px;
+        height: 17px;
+    }
+
+    .results-filter-card {
+        padding: 18px;
+        gap: 18px 14px;
+    }
+
+    .results-filter-heading h2 {
+        font-size: 1rem;
+    }
+
+    .results-filter-group h3,
+    .results-filter-label {
+        font-size: 0.8rem;
+    }
+
+    .results-checkbox {
+        font-size: 0.78rem;
+    }
+
+    .results-filter-group .form-control {
+        font-size: 0.78rem;
+    }
+
+    .results-date-navigation {
+        gap: 5px;
+        padding: 7px;
+    }
+
+    .results-date-button {
+        width: 28px;
+        font-size: 1rem;
+    }
+
+    .results-date-strip {
+        gap: 4px;
+        grid-auto-columns: minmax(64px, 1fr);
+        overflow-x: auto;
+        scrollbar-width: thin;
+    }
+
+    .results-date-option {
+        min-height: 65px;
+        padding: 8px 4px;
+    }
+
+    .results-date-option strong {
+        font-size: 0.78rem;
+    }
+
+    .results-date-option span,
+    .results-date-option small {
+        font-size: 0.68rem;
+    }
+
+    .results-toolbar {
+        gap: 10px;
+    }
+
+    .results-toolbar > p {
+        font-size: 0.78rem;
+    }
+
+    .results-sort {
+        gap: 6px;
+    }
+
+    .results-sort label {
+        font-size: 0.75rem;
+    }
+
+    .results-sort .form-control {
+        min-width: 130px;
+        max-width: 160px;
+        font-size: 0.78rem;
+    }
+
+    .flight-card-header {
+        padding: 18px 18px 0;
+    }
+
+    .flight-card-main {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 22px 18px;
+    }
+
+    .flight-timeline {
+        gap: 10px;
+    }
+
+    .flight-time {
+        font-size: 1.7rem;
+    }
+
+    .flight-starting-fare {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        justify-items: start;
+        gap: 5px 14px;
+        padding: 18px 0 0;
+        border-left: 0;
+        border-top: 1px solid var(--border-light);
+    }
+
+    .flight-starting-fare > span,
+    .flight-starting-fare > strong,
+    .flight-starting-fare > small {
+        grid-column: 1;
+    }
+
+    .flight-starting-fare > strong {
+        font-size: 1.25rem;
+    }
+
+    .flight-select-button {
+        grid-column: 2;
+        grid-row: 1 / 4;
+        width: auto;
+        margin-top: 0;
+        padding: 12px 16px;
+    }
+
+    .flight-card-footer {
+        padding: 14px 18px;
+        gap: 10px;
+    }
+
+    .flight-card-footer > span {
+        font-size: 0.72rem;
+    }
+
+    .flight-card-footer .results-text-button {
+        font-size: 0.75rem;
+        flex-shrink: 0;
+    }
+
+    .flight-expanded-details,
+    .flight-fare-options {
+        padding: 22px 18px;
+    }
+
+    .flight-fare-options-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .flight-fare-option {
+        padding: 22px;
+    }
+
+    .flight-fare-option-description {
+        min-height: 0;
+    }
+
+    .flight-fare-option-price strong {
+        font-size: 1.4rem;
+    }
+
+    .flight-fare-option-benefits li {
+        font-size: 0.85rem;
+    }
+
+    .selected-flight-summary {
+        padding: 16px;
+    }
+
+    .selected-flight-summary p {
+        font-size: 0.8rem;
+    }
+
+    .booking-selection-bar {
+        padding: 14px 0;
+        padding-bottom: calc(
+            14px + env(safe-area-inset-bottom, 0px)
+        );
+    }
+
+    .booking-selection-inner {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 12px;
+    }
+
+    .booking-selection-information {
+        grid-column: 1 / -1;
+    }
+
+    .booking-selection-status {
+        font-size: 0.85rem;
+    }
+
+    .booking-selection-description {
+        font-size: 0.75rem;
+    }
+
+    .booking-selection-price {
+        align-items: flex-start;
+    }
+
+    .booking-selection-price > strong {
+        font-size: 1.3rem;
+    }
+
+    .booking-selection-inner > .btn {
+        min-width: 0;
+        min-height: 46px;
+        font-size: 0.85rem;
+        padding: 12px 18px;
+    }
+
+}
+
+
+/* 24. SMALL MOBILE SCREENS
+   ================================================== */
+
+@media (max-width: 480px) {
+
+    .progress-label {
+        font-size: 0.6rem;
+    }
+
+    .journey-selection-tab {
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .journey-selection-tab > .icon {
+        display: none;
+    }
+
+    .results-filter-card {
+        padding: 16px;
+    }
+
+    .flight-time {
+        font-size: 1.5rem;
+    }
+
+    .flight-time-block small {
+        font-size: 0.7rem;
+    }
+
+    .flight-duration,
+    .flight-stops {
+        font-size: 0.7rem;
+    }
+
+    .flight-timeline-line .icon {
+        width: 16px;
+        height: 16px;
+    }
+
+    .flight-timeline {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(65px, 1fr)
+            minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    .flight-card-tag {
+        font-size: 0.65rem;
+        padding: 5px 8px;
+    }
+
+    .flight-segment {
+        padding: 16px;
+    }
+
+    .flight-segment-route {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .flight-segment-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .results-sort label {
+        display: none;
+    }
+
+    .results-sort .form-control {
+        min-width: 125px;
+    }
+
+    .flight-starting-fare > strong {
+        font-size: 1.1rem;
+    }
+
+    .flight-select-button {
+        font-size: 0.78rem;
+        padding: 10px 12px;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .results-filter-card {
+        grid-template-columns: 1fr;
+    }
+
+    .flight-card-footer {
+        flex-wrap: wrap;
+    }
+
+    .flight-starting-fare {
+        grid-template-columns: 1fr;
+    }
+
+    .flight-select-button {
+        grid-column: 1;
+        grid-row: auto;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .booking-selection-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-selection-inner > .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* 25. REDUCED MOTION
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .results-spinner {
+        animation: none;
+    }
+
+    .flight-result-card,
+    .flight-fare-option,
+    .journey-selection-tab,
+    .flight-select-button .icon,
+    .flight-card-footer button .icon {
+        transition: none;
+    }
+
+}
+
+
+/* 26. PRINT STYLES
+   ================================================== */
+
+@media print {
+
+    .results-sidebar,
+    .results-date-navigation,
+    .results-toolbar,
+    .booking-selection-bar,
+    .booking-progress-section,
+    .flight-select-button,
+    .results-journey-inner > .btn {
+        display: none !important;
+    }
+
+    .flight-results-layout {
+        display: block;
+    }
+
+    .flight-result-card {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+}
+
+
+/* ==================================================
+   END OF FLIGHT RESULTS STYLESHEET
+   ================================================== */

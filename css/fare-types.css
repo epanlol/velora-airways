@@ -1,0 +1,1764 @@
+
+/* ==================================================
+   VELORA AIRWAYS
+   Fare Types Page
+   ================================================== */
+
+
+/* 01. HERO SECTION
+   ================================================== */
+
+.fare-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 460px;
+    padding: 28px 0 80px;
+    color: var(--white);
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 28, 66, 0.97) 0%,
+            rgba(16, 45, 101, 0.88) 45%,
+            rgba(16, 45, 101, 0.25) 100%
+        ),
+        url("../assets/images/hero/hero-01.webp")
+        center 55% / cover no-repeat;
+}
+
+.fare-hero .breadcrumb {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.fare-hero .breadcrumb a {
+    color: var(--white);
+}
+
+.fare-hero-content {
+    max-width: 720px;
+    padding-top: 70px;
+}
+
+.fare-hero-content .eyebrow {
+    color: var(--platinum);
+}
+
+.fare-hero-content h1 {
+    margin: 16px 0 20px;
+    color: var(--white);
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.12;
+    letter-spacing: -0.045em;
+}
+
+.fare-hero-content p {
+    max-width: 590px;
+    margin-bottom: 32px;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 1.125rem;
+    line-height: 1.8;
+}
+
+
+/* 02. FARE INTRODUCTION
+   ================================================== */
+
+.fare-intro-grid {
+    margin-top: 40px;
+}
+
+.fare-intro-card {
+    height: 100%;
+    padding: 36px 30px;
+    text-align: center;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.fare-intro-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.fare-intro-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+.fare-intro-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+}
+
+.fare-intro-card p {
+    margin: 0;
+    color: var(--text-secondary);
+    line-height: 1.75;
+}
+
+
+/* 03. COMPARISON SECTION
+   ================================================== */
+
+.fare-comparison-section {
+    scroll-margin-top: 150px;
+}
+
+.fare-cabin-selector {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: 920px;
+    margin: 36px auto 40px;
+    padding: 6px;
+    gap: 6px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.fare-cabin-button {
+    min-height: 54px;
+    padding: 12px 16px;
+    border: 0;
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: var(--text-secondary);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        color var(--transition-fast),
+        background var(--transition-fast);
+}
+
+.fare-cabin-button:hover {
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+}
+
+.fare-cabin-button.is-active,
+.fare-cabin-button[aria-pressed="true"] {
+    background: var(--royal-navy);
+    color: var(--white);
+}
+
+.fare-cabin-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* 04. LOADING AND ERROR STATES
+   ================================================== */
+
+.fare-state-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 280px;
+    padding: 40px 24px;
+    text-align: center;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.fare-state-card h3 {
+    margin: 20px 0 10px;
+    color: var(--royal-navy);
+}
+
+.fare-state-card p {
+    max-width: 480px;
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+}
+
+.fare-state-card > .icon {
+    color: var(--royal-blue);
+}
+
+.fare-spinner {
+    width: 44px;
+    height: 44px;
+    border: 4px solid var(--ice-blue);
+    border-top-color: var(--royal-blue);
+    border-radius: 50%;
+    animation: fare-spin 0.8s linear infinite;
+}
+
+@keyframes fare-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* 05. SELECTED CABIN OVERVIEW
+   ================================================== */
+
+.fare-cabin-overview {
+    display: grid;
+    grid-template-columns: 42% minmax(0, 1fr);
+    overflow: hidden;
+    margin-bottom: 40px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.fare-cabin-overview > img {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    max-height: 360px;
+    object-fit: cover;
+}
+
+.fare-cabin-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 40px;
+}
+
+.fare-cabin-content h3 {
+    margin: 12px 0;
+    color: var(--royal-navy);
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+}
+
+.fare-cabin-content > p {
+    margin-bottom: 24px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+}
+
+.fare-cabin-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    margin-bottom: 24px;
+}
+
+.fare-cabin-highlights > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+}
+
+.fare-cabin-highlights .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.fare-cabin-content .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+}
+
+
+/* 06. FARE PACKAGE CARDS
+   ================================================== */
+
+.fare-package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 24px;
+    padding-top: 28px;
+}
+
+.fare-package-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 32px 28px 28px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition:
+        box-shadow var(--transition-normal),
+        transform var(--transition-normal);
+}
+
+.fare-package-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-3px);
+}
+
+.fare-package-card.is-recommended,
+.fare-package-card[data-package="comfort"] {
+    border: 2px solid var(--royal-blue);
+    box-shadow: var(--shadow-md);
+}
+
+.fare-package-recommendation {
+    position: absolute;
+    top: -28px;
+    left: -2px;
+    right: -2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 30px;
+    padding: 6px 12px;
+    border-radius: 10px 10px 0 0;
+    background: var(--royal-blue);
+    color: var(--white);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-align: center;
+}
+
+.fare-package-card.is-recommended,
+.fare-package-card[data-package="comfort"] {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
+
+.fare-package-header {
+    min-height: 220px;
+    padding-bottom: 24px;
+}
+
+.fare-package-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    margin-bottom: 20px;
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+.fare-package-icon .icon {
+    width: 28px;
+    height: 28px;
+}
+
+.fare-package-header .eyebrow {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+}
+
+.fare-package-header h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 2rem;
+    letter-spacing: -0.035em;
+}
+
+.fare-package-header p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.fare-package-baggage {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px 18px;
+    margin-bottom: 26px;
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+}
+
+.fare-package-baggage > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.fare-package-baggage > div {
+    display: flex;
+    flex-direction: column;
+}
+
+.fare-package-baggage strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.fare-package-baggage span {
+    margin-top: 4px;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.fare-package-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    flex: 1;
+    margin: 0 0 28px;
+    padding: 0;
+    list-style: none;
+}
+
+.fare-benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.fare-benefit-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 21px;
+    height: 21px;
+    color: var(--success);
+}
+
+.fare-benefit-icon .icon {
+    width: 18px;
+    height: 18px;
+}
+
+.fare-benefit-icon.is-neutral,
+.fare-benefit-item.is-neutral .fare-benefit-icon {
+    color: var(--text-muted);
+}
+
+.fare-benefit-icon.is-limited,
+.fare-benefit-item.is-limited .fare-benefit-icon {
+    color: var(--warning);
+}
+
+.fare-benefit-icon.is-unavailable,
+.fare-benefit-item.is-unavailable .fare-benefit-icon {
+    color: var(--text-muted);
+}
+
+.fare-package-points {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 0;
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.fare-package-points > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.fare-package-points > div {
+    display: flex;
+    flex-direction: column;
+}
+
+.fare-package-points strong {
+    color: var(--royal-navy);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.fare-package-points span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.fare-package-footer {
+    margin-top: 24px;
+}
+
+.fare-package-footer .btn {
+    justify-content: center;
+    gap: 10px;
+}
+
+.fare-package-card.is-recommended .fare-package-footer .btn,
+.fare-package-card[data-package="comfort"] .fare-package-footer .btn {
+    background: var(--royal-blue);
+    border-color: var(--royal-blue);
+    color: var(--white);
+}
+
+.fare-package-card.is-recommended .fare-package-footer .btn:hover,
+.fare-package-card[data-package="comfort"] .fare-package-footer .btn:hover {
+    background: var(--blue-hover);
+    border-color: var(--blue-hover);
+}
+
+.fare-package-footer small {
+    display: block;
+    margin-top: 12px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    line-height: 1.6;
+}
+
+
+/* 07. DETAILED COMPARISON TABLE
+   ================================================== */
+
+.fare-table-section {
+    margin-top: 64px;
+}
+
+.fare-table-heading {
+    margin-bottom: 28px;
+}
+
+.fare-table-heading h3 {
+    margin: 10px 0 12px;
+    color: var(--royal-navy);
+    font-size: 1.85rem;
+}
+
+.fare-table-heading p {
+    color: var(--text-secondary);
+}
+
+.fare-table-wrapper {
+    overflow-x: auto;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    scrollbar-width: thin;
+    scrollbar-color: var(--platinum) transparent;
+}
+
+.fare-comparison-table {
+    width: 100%;
+    min-width: 720px;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.fare-comparison-table thead th {
+    padding: 22px 18px;
+    background: var(--royal-navy);
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.fare-comparison-table thead th:first-child {
+    width: 28%;
+    text-align: left;
+}
+
+.fare-comparison-table thead th:not(:first-child) {
+    width: 24%;
+}
+
+.fare-comparison-table thead th.fare-comfort-column {
+    background: var(--royal-blue);
+}
+
+.fare-comparison-table tbody th,
+.fare-comparison-table tbody td {
+    padding: 19px 18px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: middle;
+}
+
+.fare-comparison-table tbody th {
+    background: var(--white);
+    color: var(--text-primary);
+    font-weight: 600;
+    text-align: left;
+}
+
+.fare-comparison-table tbody td {
+    color: var(--text-secondary);
+    text-align: center;
+}
+
+.fare-comparison-table tbody tr:nth-child(even) th,
+.fare-comparison-table tbody tr:nth-child(even) td {
+    background: var(--background-light);
+}
+
+.fare-comparison-table tbody td:nth-child(3) {
+    background: rgba(36, 89, 166, 0.055);
+}
+
+.fare-comparison-table tbody tr:nth-child(even) td:nth-child(3) {
+    background: rgba(36, 89, 166, 0.085);
+}
+
+.fare-comparison-table tbody tr:last-child th,
+.fare-comparison-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.fare-comparison-table tbody tr:hover th,
+.fare-comparison-table tbody tr:hover td {
+    background: var(--ice-blue);
+}
+
+.fare-comparison-table .fare-table-value {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.fare-comparison-table .fare-table-value .icon {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+}
+
+.fare-comparison-table .is-included {
+    color: var(--success);
+    font-weight: 600;
+}
+
+.fare-comparison-table .is-limited {
+    color: var(--warning);
+}
+
+.fare-comparison-table .is-unavailable {
+    color: var(--text-muted);
+}
+
+.fare-comparison-table .is-highlighted {
+    color: var(--royal-navy);
+    font-weight: 700;
+}
+
+.fare-comparison-table .fare-table-category th,
+.fare-comparison-table .fare-table-category td {
+    padding: 13px 18px;
+    background: var(--ice-blue);
+    color: var(--royal-navy);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    text-align: left;
+}
+
+.fare-mobile-table-hint {
+    display: none;
+    margin: 12px 0 0;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+
+/* 08. IMPORTANT FARE CONDITIONS
+   ================================================== */
+
+.fare-conditions-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 28px;
+    padding: 24px;
+    border: 1px solid #CCD9EB;
+    border-left: 4px solid var(--royal-blue);
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+}
+
+.fare-conditions-note > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.fare-conditions-note strong {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--royal-navy);
+}
+
+.fare-conditions-note p {
+    margin-bottom: 12px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.75;
+}
+
+.fare-conditions-note .text-link {
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+
+/* 09. FARE FLEXIBILITY CARDS
+   ================================================== */
+
+.fare-condition-grid {
+    margin-top: 32px;
+}
+
+.fare-condition-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 30px;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+}
+
+.fare-condition-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 24px;
+    border-radius: var(--radius-md);
+    background: var(--ice-blue);
+    color: var(--royal-blue);
+}
+
+.fare-condition-card h3 {
+    margin-bottom: 12px;
+    color: var(--royal-navy);
+    font-size: 1.3rem;
+}
+
+.fare-condition-card > p {
+    margin-bottom: 22px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.75;
+}
+
+.fare-condition-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
+}
+
+.fare-condition-list li {
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border-light);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.fare-condition-list li:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.fare-condition-list strong {
+    color: var(--royal-navy);
+}
+
+.fare-condition-card > small {
+    display: block;
+    margin-top: auto;
+    padding: 14px;
+    border-radius: var(--radius-sm);
+    background: var(--background-light);
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    line-height: 1.65;
+}
+
+.fare-policy-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 28px;
+    padding: 18px 20px;
+    background: var(--background-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+}
+
+.fare-policy-notice .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+}
+
+.fare-policy-notice p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+
+/* 10. BAGGAGE ALLOWANCE TABLE
+   ================================================== */
+
+.fare-baggage-section .fare-table-wrapper {
+    margin-top: 36px;
+}
+
+.fare-baggage-table {
+    min-width: 780px;
+}
+
+.fare-baggage-table thead th:first-child {
+    width: 28%;
+}
+
+.fare-baggage-table thead th:not(:first-child) {
+    width: 18%;
+}
+
+.fare-baggage-table tbody td {
+    color: var(--royal-navy);
+    font-weight: 600;
+}
+
+.fare-baggage-table tbody td:nth-child(3) {
+    background: var(--white);
+}
+
+.fare-baggage-table tbody tr:nth-child(even) td:nth-child(3) {
+    background: var(--background-light);
+}
+
+.fare-baggage-table tbody tr.is-selected th,
+.fare-baggage-table tbody tr.is-selected td {
+    background: var(--ice-blue);
+}
+
+.fare-baggage-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.fare-baggage-footer p {
+    flex: 1;
+    min-width: 240px;
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.7;
+}
+
+.fare-baggage-footer .btn {
+    gap: 10px;
+}
+
+
+/* 11. HORIZON MEMBERSHIP BANNER
+   ================================================== */
+
+.fare-horizon-banner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+    background: var(--royal-navy);
+    box-shadow: var(--shadow-md);
+}
+
+.fare-horizon-content {
+    padding: 48px;
+    color: var(--white);
+    background: linear-gradient(
+        135deg,
+        var(--navy-dark),
+        var(--royal-navy)
+    );
+}
+
+.fare-horizon-content .eyebrow {
+    color: var(--platinum);
+}
+
+.fare-horizon-content h2 {
+    margin: 14px 0 18px;
+    color: var(--white);
+    line-height: 1.25;
+}
+
+.fare-horizon-content > p {
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.75;
+}
+
+.fare-points-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 30px 0 20px;
+    padding: 24px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.fare-points-grid > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 12px;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.fare-points-grid > div:last-child {
+    border-right: 0;
+}
+
+.fare-points-grid strong {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(1.6rem, 3vw, 2.75rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+}
+
+.fare-points-grid span {
+    margin-top: 6px;
+    color: var(--platinum);
+    font-size: 0.8rem;
+}
+
+.fare-horizon-content .fare-points-note {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.8rem;
+    line-height: 1.7;
+}
+
+.fare-horizon-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.fare-horizon-outline {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    background: transparent;
+    color: var(--white);
+}
+
+.fare-horizon-outline:hover {
+    border-color: var(--white);
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--white);
+}
+
+.fare-horizon-image {
+    position: relative;
+    min-height: 100%;
+}
+
+.fare-horizon-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* 12. FREQUENTLY ASKED QUESTIONS
+   ================================================== */
+
+.fare-faq-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.5fr);
+    align-items: start;
+    gap: 64px;
+}
+
+.fare-faq-introduction h2 {
+    margin: 14px 0 18px;
+    color: var(--royal-navy);
+}
+
+.fare-faq-introduction p {
+    margin-bottom: 28px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+}
+
+.fare-faq-introduction .btn {
+    gap: 10px;
+}
+
+.fare-faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.fare-faq-item {
+    overflow: hidden;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    transition: border-color var(--transition-fast);
+}
+
+.fare-faq-item[open] {
+    border-color: #A9BFDE;
+}
+
+.fare-faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 70px;
+    padding: 20px 24px;
+    color: var(--royal-navy);
+    font-weight: 600;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    cursor: pointer;
+    list-style: none;
+}
+
+.fare-faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.fare-faq-item summary::marker {
+    content: "";
+}
+
+.fare-faq-item summary:hover {
+    background: var(--background-light);
+}
+
+.fare-faq-item summary > .icon {
+    flex-shrink: 0;
+    color: var(--royal-blue);
+    transition: transform var(--transition-normal);
+}
+
+.fare-faq-item[open] summary > .icon {
+    transform: rotate(180deg);
+}
+
+.fare-faq-item[open] summary {
+    background: var(--ice-blue);
+}
+
+.fare-faq-answer {
+    padding: 20px 24px 24px;
+}
+
+.fare-faq-answer p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.85;
+}
+
+
+/* 13. BOOKING CALL TO ACTION
+   ================================================== */
+
+.fare-booking-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.fare-booking-banner > div {
+    max-width: 760px;
+}
+
+.fare-booking-banner .eyebrow {
+    color: var(--platinum);
+}
+
+.fare-booking-banner h2 {
+    margin: 12px 0 16px;
+    color: var(--white);
+}
+
+.fare-booking-banner p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.75;
+}
+
+.fare-booking-banner > .btn {
+    flex-shrink: 0;
+    gap: 12px;
+}
+
+
+/* 14. ACADEMIC SIMULATION NOTICE
+   ================================================== */
+
+.fare-simulation-section {
+    padding: 24px 0;
+    background: var(--background-light);
+    border-top: 1px solid var(--border-light);
+}
+
+.fare-simulation-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--text-muted);
+}
+
+.fare-simulation-notice > .icon {
+    flex-shrink: 0;
+    width: 19px;
+    height: 19px;
+    color: var(--royal-blue);
+}
+
+.fare-simulation-notice p {
+    margin: 0;
+    font-size: 0.8rem;
+    line-height: 1.75;
+}
+
+.fare-simulation-notice strong {
+    color: var(--text-primary);
+}
+
+.fare-simulation-notice a {
+    color: var(--royal-blue);
+    text-decoration: underline;
+}
+
+
+/* 15. LARGE TABLET RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 1200px) {
+
+    .fare-package-grid {
+        gap: 18px;
+    }
+
+    .fare-package-card {
+        padding: 28px 22px 24px;
+    }
+
+    .fare-package-header {
+        min-height: 230px;
+    }
+
+    .fare-condition-card {
+        padding: 24px;
+    }
+
+    .fare-horizon-content {
+        padding: 40px;
+    }
+
+    .fare-faq-layout {
+        gap: 40px;
+    }
+
+}
+
+
+/* 16. TABLET RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+    .fare-hero {
+        min-height: 420px;
+        padding-bottom: 64px;
+    }
+
+    .fare-hero-content {
+        padding-top: 52px;
+    }
+
+    .fare-comparison-section {
+        scroll-margin-top: 100px;
+    }
+
+    .fare-intro-card {
+        padding: 28px 22px;
+    }
+
+    .fare-package-grid {
+        gap: 14px;
+    }
+
+    .fare-package-card {
+        padding: 26px 18px 22px;
+    }
+
+    .fare-package-header h3 {
+        font-size: 1.75rem;
+    }
+
+    .fare-package-header p {
+        font-size: 0.875rem;
+    }
+
+    .fare-package-baggage {
+        gap: 12px;
+        padding: 18px 12px;
+    }
+
+    .fare-package-baggage strong {
+        font-size: 1.75rem;
+    }
+
+    .fare-benefit-item {
+        gap: 8px;
+        font-size: 0.85rem;
+    }
+
+    .fare-cabin-content {
+        padding: 30px;
+    }
+
+    .fare-horizon-content {
+        padding: 32px;
+    }
+
+    .fare-faq-layout {
+        gap: 32px;
+    }
+
+}
+
+
+/* 17. SMALL TABLET RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 900px) {
+
+    .fare-package-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        max-width: 620px;
+        margin: 0 auto;
+        padding-top: 0;
+    }
+
+    .fare-package-card {
+        padding: 30px;
+    }
+
+    .fare-package-header {
+        min-height: auto;
+    }
+
+    .fare-package-header h3 {
+        font-size: 2rem;
+    }
+
+    .fare-package-header p {
+        font-size: 0.95rem;
+    }
+
+    .fare-package-baggage {
+        padding: 22px 18px;
+    }
+
+    .fare-package-baggage strong {
+        font-size: 2rem;
+    }
+
+    .fare-benefit-item {
+        font-size: 0.9rem;
+    }
+
+    .fare-package-card:hover {
+        transform: none;
+    }
+
+    .fare-horizon-banner {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .fare-horizon-image {
+        min-height: 300px;
+    }
+
+    .fare-faq-layout {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .fare-faq-introduction {
+        max-width: 620px;
+    }
+
+}
+
+
+/* 18. MOBILE RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 767px) {
+
+    .fare-hero {
+        min-height: 400px;
+        padding: 22px 0 56px;
+        background:
+            linear-gradient(
+                90deg,
+                rgba(8, 28, 66, 0.94),
+                rgba(16, 45, 101, 0.65)
+            ),
+            url("../assets/images/hero/hero-01.webp")
+            center / cover no-repeat;
+    }
+
+    .fare-hero-content {
+        padding-top: 44px;
+    }
+
+    .fare-hero-content h1 {
+        font-size: clamp(2.3rem, 7vw, 3.4rem);
+    }
+
+    .fare-hero-content p {
+        font-size: 1rem;
+        line-height: 1.75;
+    }
+
+    .fare-intro-grid,
+    .fare-condition-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .fare-intro-card {
+        padding: 28px 24px;
+    }
+
+    .fare-intro-icon {
+        width: 72px;
+        height: 72px;
+        margin-bottom: 18px;
+    }
+
+    .fare-intro-icon .icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .fare-cabin-selector {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 28px auto;
+    }
+
+    .fare-cabin-button {
+        min-height: 50px;
+        padding: 10px 12px;
+        font-size: 0.85rem;
+    }
+
+    .fare-cabin-overview {
+        grid-template-columns: 1fr;
+        margin-bottom: 32px;
+    }
+
+    .fare-cabin-overview > img {
+        height: 260px;
+        min-height: 0;
+        max-height: none;
+    }
+
+    .fare-cabin-content {
+        padding: 28px 24px;
+    }
+
+    .fare-cabin-highlights {
+        gap: 12px 20px;
+    }
+
+    .fare-table-section {
+        margin-top: 48px;
+    }
+
+    .fare-table-heading h3 {
+        font-size: 1.5rem;
+    }
+
+    .fare-comparison-table thead th,
+    .fare-comparison-table tbody th,
+    .fare-comparison-table tbody td {
+        padding: 16px 14px;
+    }
+
+    .fare-mobile-table-hint {
+        display: block;
+    }
+
+    .fare-conditions-note {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .fare-condition-card {
+        padding: 24px;
+    }
+
+    .fare-baggage-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .fare-baggage-footer p {
+        min-width: 0;
+    }
+
+    .fare-horizon-content {
+        padding: 32px 24px;
+    }
+
+    .fare-horizon-image {
+        min-height: 240px;
+    }
+
+    .fare-faq-item summary {
+        min-height: 64px;
+        padding: 18px 20px;
+        font-size: 0.9rem;
+    }
+
+    .fare-faq-answer {
+        padding: 18px 20px 20px;
+    }
+
+    .fare-booking-banner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+}
+
+
+/* 19. SMALL MOBILE RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 540px) {
+
+    .fare-hero {
+        min-height: 380px;
+    }
+
+    .fare-hero-content {
+        padding-top: 36px;
+    }
+
+    .fare-hero-content h1 {
+        margin-top: 12px;
+        margin-bottom: 16px;
+    }
+
+    .fare-hero-content p {
+        margin-bottom: 24px;
+    }
+
+    .fare-hero-content > .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .fare-cabin-button {
+        font-size: 0.8rem;
+    }
+
+    .fare-cabin-overview > img {
+        height: 210px;
+    }
+
+    .fare-cabin-content {
+        padding: 24px 20px;
+    }
+
+    .fare-cabin-highlights {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .fare-package-card {
+        padding: 26px 22px;
+    }
+
+    .fare-package-header h3 {
+        font-size: 1.8rem;
+    }
+
+    .fare-package-baggage strong {
+        font-size: 1.8rem;
+    }
+
+    .fare-package-benefits {
+        gap: 14px;
+    }
+
+    .fare-conditions-note > .icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .fare-baggage-footer .btn {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .fare-horizon-content {
+        padding: 28px 22px;
+    }
+
+    .fare-points-grid {
+        margin-top: 24px;
+        padding: 20px 0;
+    }
+
+    .fare-points-grid > div {
+        padding: 0 8px;
+    }
+
+    .fare-points-grid strong {
+        font-size: 1.8rem;
+    }
+
+    .fare-points-grid span {
+        font-size: 0.75rem;
+    }
+
+    .fare-horizon-actions {
+        flex-direction: column;
+    }
+
+    .fare-horizon-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .fare-horizon-image {
+        min-height: 210px;
+    }
+
+    .fare-faq-item summary {
+        gap: 12px;
+        padding: 16px 18px;
+    }
+
+    .fare-faq-answer {
+        padding: 16px 18px 20px;
+    }
+
+    .fare-booking-banner > .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+}
+
+
+/* 20. EXTRA SMALL SCREENS
+   ================================================== */
+
+@media (max-width: 380px) {
+
+    .fare-cabin-button {
+        padding: 10px 6px;
+        font-size: 0.75rem;
+    }
+
+    .fare-package-card {
+        padding: 24px 18px;
+    }
+
+    .fare-points-grid strong {
+        font-size: 1.55rem;
+    }
+
+    .fare-points-grid span {
+        font-size: 0.7rem;
+    }
+
+    .fare-horizon-content {
+        padding: 26px 18px;
+    }
+
+}
+
+
+/* 21. ACCESSIBILITY
+   ================================================== */
+
+.fare-cabin-button:focus-visible,
+.fare-faq-item summary:focus-visible,
+.fare-table-wrapper:focus-visible {
+    outline: 3px solid var(--royal-blue);
+    outline-offset: 3px;
+}
+
+.fare-faq-item summary:focus-visible {
+    outline-offset: -4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .fare-intro-card,
+    .fare-package-card,
+    .fare-cabin-button,
+    .fare-faq-item,
+    .fare-faq-item summary > .icon {
+        transition: none;
+    }
+
+    .fare-intro-card:hover,
+    .fare-package-card:hover {
+        transform: none;
+    }
+
+    .fare-spinner {
+        animation: none;
+    }
+
+}
+
+
+/* 22. PRINT STYLES
+   ================================================== */
+
+@media print {
+
+    .fare-types-page #site-header,
+    .fare-types-page #site-footer,
+    .fare-types-page .fare-hero,
+    .fare-types-page .fare-introduction,
+    .fare-types-page .fare-cabin-selector,
+    .fare-types-page .fare-horizon-section,
+    .fare-types-page .fare-faq-section,
+    .fare-types-page .fare-booking-banner,
+    .fare-types-page .fare-package-footer,
+    .fare-types-page .fare-mobile-table-hint,
+    .fare-types-page .fare-baggage-footer .btn,
+    .fare-types-page .fare-cabin-content .text-link {
+        display: none !important;
+    }
+
+    .fare-types-page .section {
+        padding: 20px 0;
+    }
+
+    .fare-types-page .fare-package-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        max-width: none;
+        padding-top: 28px;
+    }
+
+    .fare-types-page .fare-package-card {
+        padding: 14px;
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .fare-types-page .fare-package-header {
+        min-height: 0;
+    }
+
+    .fare-types-page .fare-table-wrapper {
+        overflow: visible;
+        box-shadow: none;
+    }
+
+    .fare-types-page .fare-comparison-table {
+        min-width: 0;
+        font-size: 9pt;
+    }
+
+    .fare-types-page .fare-comparison-table th,
+    .fare-types-page .fare-comparison-table td {
+        padding: 8px;
+    }
+
+    .fare-types-page .fare-comparison-table thead th {
+        background: #EEEEEE !important;
+        color: #000000 !important;
+    }
+
+    .fare-types-page .fare-comparison-table tr {
+        break-inside: avoid;
+    }
+
+    .fare-types-page .fare-cabin-overview {
+        grid-template-columns: 30% 70%;
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .fare-types-page .fare-cabin-overview > img {
+        min-height: 0;
+        height: 160px;
+    }
+
+    .fare-types-page .fare-cabin-content {
+        padding: 16px;
+    }
+
+    .fare-types-page .fare-condition-card {
+        break-inside: avoid;
+    }
+
+    .fare-types-page .fare-package-recommendation {
+        background: #EEEEEE !important;
+        color: #000000 !important;
+    }
+
+}
+
+
+/* ==================================================
+   END OF FARE TYPES STYLESHEET
+   ================================================== */
